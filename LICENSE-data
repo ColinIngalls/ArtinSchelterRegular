@@ -1,0 +1,16 @@
+Data, results and documentation licence
+
+Copyright (c) 2026 Colin Ingalls
+
+Except where a file states otherwise, all data files, computational results and logs,
+tables, certificates, documentation and the web pages in site/ in this repository are
+licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt this material for any purpose, provided you give
+appropriate credit (see CITATION.cff), provide a link to the licence, and indicate if
+changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source code (Macaulay2, Magma, Python and shell scripts) is licensed separately under
+the MIT License; see LICENSE.

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.aux
+*.log.tmp
+*.out.tmp
+.DS_Store
+site/_site/

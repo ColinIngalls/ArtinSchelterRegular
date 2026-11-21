@@ -1,0 +1,35 @@
+# ArtinSchelterRegular
+
+Companion code and data for papers on Artin-Schelter regular algebras by Colin Ingalls and coauthors.
+The repository is meant to be live: it is updated with new results and new papers.  Each tagged release
+is archived (Zenodo DOI, to be added at the first public release) so that papers can cite a fixed version.
+
+**Status:** private, in preparation.  It becomes public when the first paper is released.
+
+## Layout
+
+| folder | contents |
+|---|---|
+| `classification/` | four-dimensional Koszul AS-regular algebras with twisted superpotentials: strata, families, certificates |
+| `quantum-orders/` | quantum orders (with B. Pym) |
+| `elliptic/` | the elliptic 2+2 family and Clifford families |
+| `nookala/` | K_Q families (with Nookala) |
+| `lib/m2`, `lib/magma` | code shared between the projects |
+| `site/` | a web page on AS-regular algebras (Markdown, published with GitHub Pages) |
+
+Each paper folder has a README mapping the statements of the paper to the scripts that prove them and the logs
+of those runs.
+
+## Software
+
+Macaulay2 (version 1.25 or later) and Magma (V2.25 or later); some scripts need Python 3.
+Each script states which system it needs.
+
+## Licences
+
+- Code: MIT License (`LICENSE`).
+- Data, results, documentation and the web page: CC BY 4.0 (`LICENSE-data`).
+
+## Citation
+
+See `CITATION.cff`.  Please cite the relevant paper as well as the repository.
