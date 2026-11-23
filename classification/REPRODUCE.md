@@ -26,7 +26,7 @@ Expected output: ten lines starting with `PASS` and exit code 0. The checks:
 | 4 | the four weight sets | Section 12 |
 | 5 | 8 order-2 obstruction certificates and the single-torus-orbit check | Prop 9.1.1 |
 | 6 | Appendix B from the printed text, at 3 random points mod p | Appendix B |
-| 7 | regenerate `paper_data/` from the stage data and compare byte by byte | Thm A, Conj B, Thm D, Tables 3, 4 |
+| 7 | regenerate `paper_data/` from the stage data and compare (all files identical except the snapshot date in `PAPER_DATA.md`) | Thm A, Conj B, Thm D, Tables 3, 4 |
 | 8 | the universal bound in dimensions 3 and 4 | Thm 13.1.2 |
 
 ## 2. Rerunning a Magma stage
