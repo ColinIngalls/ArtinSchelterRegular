@@ -1,0 +1,39 @@
+Magma V2.25-7     Sat Oct 10 2026 11:30:25 on ottawa   [Seed = 1105293723]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st115_222_113.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [115 222 113] toric-solving...
+    ToricSolver: 34 equations, 19 variables, rank 11, nullity 8
+      all invariant factors are 1 -- no roots needed
+  [115 222 113] STUCK after toric solve (59 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [115 222 113] t-space round 1: relation 1 of 59 is linear in t6 -- eliminating (7 toric parameter(s) remain after this).
+  [115 222 113] t-space round 2: relation 2 of 55 is linear in t3 -- eliminating (6 toric parameter(s) remain after this).
+  [115 222 113] t-space elimination: STUCK after 2 round(s) -- no leftover relation is linear in any of the 6 remaining toric parameter(s) with a coefficient that is nonzero on the component (12 skipped).
+[115 222 113] ELIM: 15 steps (15 eliminations, transforms []), 5 free
+HILB 115 222 113 degree 3 dim 20 expected 20 (16108.5s)
+HILB 115 222 113 degree 4 dim 37 expected 35 (16108.7s)
+VERDICT 115 222 113 DEAD_HILBERT method=ELIM dims=[ <3, 20, 20>, <4, 37, 35> ] (16108.7s)
+
+Total time: 15807.869 seconds, Total memory usage: 73.59MB

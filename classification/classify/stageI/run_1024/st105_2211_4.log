@@ -1,0 +1,77 @@
+Magma V2.25-7     Wed Sep 30 2026 10:38:55 on ottawa   [Seed = 4146103163]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st105_2211_4.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 105 2211 4 CANDIDATE method=RATIONAL dims=[] (3.0E-2s)
+REL 105 2211 4 x1^2 + -$.2/$.6*x3*x4 + -$.2/$.6*x4*x3
+REL 105 2211 4 x1*x2 + $.5/$.6*x1*x3 + z*x2*x1 + z*$.5/$.6*x3*x1
+REL 105 2211 4 x1*x4 + -1*x4*x1
+REL 105 2211 4 x2^2 + $.1/$.4*x3*x2 + $.3/$.4*x3^2 + $.2/$.4*x4^2
+REL 105 2211 4 x2*x3 + -1*x3*x2
+REL 105 2211 4 x2*x4 + $.5/$.6*x3*x4 + x4*x2 + $.5/$.6*x4*x3
+MODULI 105 2211 4 fibre_dim=5 centraliser_dim=6 orbit_dim=5 moduli=0 family_dim=0
+DONE 105 2211 4 (5.0E-2s)
+ISUPPORT 105 2211 4 [ 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 15, 16 ]
+IETA 105 2211 4 [
+z,
+-1,
+-1,
+1
+]
+ISTAB 105 2211 4 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 1, 3, 2, 4 ]
+], galois [ 1, 3 ], dimQ 6, others [ st105_2211_2, st105_2211_3, st105_2211_4, st105_2211_5 ] dims [ 6, 6, 6, 6 ]
+ISAME 105 2211 4 id st105_2211_4 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 105 2211 4 id st105_2211_4 pi=[ 1, 3, 2, 4 ] k=1
+IFAMILY 105 2211 4 matches [ st105_2211_4 ] (5.0E-2s)
+ITWIST 105 2211 4 G finite: invariants [ 1, 1, 4 ], order 4 (mod scalars: /gcd with 4), exponent 4, K has mu_4
+ISAME 105 2211 4 tw[ 1, 2, 2 ] st105_2211_2 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 105 2211 4 tw[ 1, 2, 2 ] st105_2211_2 pi=[ 1, 3, 2, 4 ] k=1
+ITWISTED 105 2211 4 t=zeta_4^[ 1, 2, 2 ] eta_ratio=[
+1,
+1,
+1,
+1
+] matches [ st105_2211_2 ]
+ISAME 105 2211 4 tw[ 2, 0, 0 ] st105_2211_5 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 105 2211 4 tw[ 2, 0, 0 ] st105_2211_5 pi=[ 1, 3, 2, 4 ] k=1
+ITWISTED 105 2211 4 t=zeta_4^[ 2, 0, 0 ] eta_ratio=[
+1,
+1,
+1,
+1
+] matches [ st105_2211_5 ]
+ISAME 105 2211 4 tw[ 3, 2, 2 ] st105_2211_3 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 105 2211 4 tw[ 3, 2, 2 ] st105_2211_3 pi=[ 1, 3, 2, 4 ] k=1
+ITWISTED 105 2211 4 t=zeta_4^[ 3, 2, 2 ] eta_ratio=[
+1,
+1,
+1,
+1
+] matches [ st105_2211_3 ]
+ILAMBDA 105 2211 4 rank_Lambda=8 jacobian_rank_wrt_Ft_vars=2 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 105 2211 4 (0.1s)
+
+Total time: 1.189 seconds, Total memory usage: 32.09MB

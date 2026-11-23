@@ -1,0 +1,43 @@
+Magma V2.25-7     Sun Oct  4 2026 23:45:28 on ottawa   [Seed = 3429219239]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st102_2211_44.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+HILB 102 2211 44 degree 3 dim 20 expected 20 (5.0E-2s)
+HILB 102 2211 44 degree 4 dim 35 expected 35 (6.0E-2s)
+HILB 102 2211 44 degree 5 dim 56 expected 56 (0.1s)
+HILB 102 2211 44 degree 6 dim 84 expected 84 (0.3s)
+HILB 102 2211 44 degree 7 dim 120 expected 120 (1.3s)
+HILB 102 2211 44 degree 8 dim 165 expected 165 (5.4s)
+VERDICT 102 2211 44 CANDIDATE method=RATIONAL dims=[ <3, 20, 20>, <4, 35, 35>, <5, 56, 56>, <6, 84, 84>, <7, 120, 120>, <8, 165, 165> ] (5.4s)
+REL 102 2211 44 x1^2 + z^2*$.2/$.3*x4^2
+REL 102 2211 44 x1*x2 + z^7*x2*x1
+REL 102 2211 44 x1*x4 + -z*$.1/$.2*x3^2 + x4*x1
+REL 102 2211 44 x2*x3 + -z^5*x3*x2
+REL 102 2211 44 x2*x4 + z*x4*x2
+REL 102 2211 44 x3*x4 + x4*x3
+MODULI 102 2211 44 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=0
+DONE 102 2211 44 (5.4s)
+
+Total time: 5.740 seconds, Total memory usage: 32.09MB

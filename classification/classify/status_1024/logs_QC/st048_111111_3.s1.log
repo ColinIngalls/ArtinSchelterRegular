@@ -1,0 +1,42 @@
+Magma V2.25-7     Thu Oct  8 2026 13:25:53 on ottawa   [Seed = 4216734507]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st048_111111_3.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 48 111111 3 CANDIDATE method=RATIONAL dims=[] (4.0E-2s)
+REL 48 111111 3 x1*x2 + z^9*$.4/$.2*x2*x1
+REL 48 111111 3 x1*x3 + $.3/$.2*x3*x1
+REL 48 111111 3 x1*x4 + -z^5*$.1*$.2/($.3*$.4)*x3^2 + (-z^10 + z^8 - z^6 + z^4 - z^2 + 1)*$.2^2/($.3*$.4)*x4*x1
+REL 48 111111 3 x2*x3 + -z^11*x3*x2
+REL 48 111111 3 x2*x4 + z^3*$.4/$.2*x4*x2
+REL 48 111111 3 x3*x4 + $.3/$.2*x4*x3
+MODULI 48 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+DONE 48 111111 3 (6.0E-2s)
+KOSZUL 48 111111 3 dual_relations=10
+KOSZUL 48 111111 3 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 48 111111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (0.2s, total 0.2s)
+RVERDICT 48 111111 3 CERTIFIED_REGULAR (0.0s, total 0.2s)
+QCTEST 48 111111 3 mu_symmetric free_pairs=0 dualH_at_p=[ 1, 4, 6, 4, 1, 0 ] frob=true | free=[] normal_part_dim=3/4 classes=10 seq=[ 3, 4 ]
+QCVERDICT 48 111111 3 CERTIFIED_REGULAR_BY_SKEW_CLIFFORD (7.0E-2s, total 0.3s)
+
+Total time: 0.680 seconds, Total memory usage: 32.09MB

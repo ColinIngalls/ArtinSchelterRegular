@@ -1,0 +1,16 @@
+Magma V2.25-7     Fri Sep 25 2026 20:53:18 on ottawa   [Seed = 2521557915]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st020.m"
+STRATUM 20 NC=7 blocks=[ 5x5, 4x2, 2x4 ] granks=[ 4, 2, 2 ] caps=[ 4, 1, 1 ] combos=1
+COMP 20 [ 4, 1, 1 ] 1 dim=4 zero=[]
+GEN 20 [ 4, 1, 1 ] 1 c[2]*c[3] + s1*c[4]^2
+GEN 20 [ 4, 1, 1 ] 1 c[2]*c[6] + s1*c[4]*c[7]
+GEN 20 [ 4, 1, 1 ] 1 c[2]*c[7] + -1*c[4]*c[5]
+GEN 20 [ 4, 1, 1 ] 1 c[3]*c[5] + s1*c[4]*c[7]
+GEN 20 [ 4, 1, 1 ] 1 c[3]*c[7] + -1*c[4]*c[6]
+GEN 20 [ 4, 1, 1 ] 1 c[5]*c[6] + s1*c[7]^2
+COMBO 20 [ 4, 1, 1 ] components=1 kept=1 (6.0E-2s)
+STRATUM 20 DONE (0.1s)
+
+Total time: 0.400 seconds, Total memory usage: 32.09MB

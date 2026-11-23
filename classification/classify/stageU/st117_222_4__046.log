@@ -1,0 +1,49 @@
+Magma V2.25-7     Sun Oct 11 2026 12:17:59 on ottawa   [Seed = 2419149872]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st117_222_4__046.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 117 222 4 CANDIDATE method=RATIONAL dims=[] (8.0E-2s)
+REL 117 222 4 x1^2 + (-$.1*$.4 + $.2*$.3)/($.2*$.6 - $.4*$.5)*x2*x4 + (z^2*$.2*$.4 - z^2*$.3*$.4)/($.2*$.6 - $.4*$.5)*x3*x2 + (-z^2*$.1*$.4 + z^2*$.2^2)/($.2*$.6 - $.4*$.5)*x4*x2
+REL 117 222 4 x1*x2 + (z^3 - z)*x2*x1
+REL 117 222 4 x1*x3 + -z*x3*x1
+REL 117 222 4 x1*x4 + -z*x4*x1
+REL 117 222 4 x2*x3 + ($.1*$.6 - $.3*$.5)/($.2*$.6 - $.4*$.5)*x2*x4 + (z^2*$.3*$.6 - z^2*$.4*$.5)/($.2*$.6 - $.4*$.5)*x3*x2 + (z^2*$.1*$.6 - z^2*$.2*$.5)/($.2*$.6 - $.4*$.5)*x4*x2
+REL 117 222 4 x3^2 + $.2/$.4*x3*x4 + $.3/$.4*x4*x3 + $.1/$.4*x4^2
+MODULI 117 222 4 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 117 222 4 (9.0E-2s)
+
+In file "st117_222_4__046.m", line 352, column 13:
+>>     ov := [ KK!0 : k in [1..D^4] ]; ovr := ov;
+               ^
+User error: Identifier 'KK' has not been declared or assigned
+
+In file "st117_222_4__046.m", line 360, column 54:
+>>     if assigned UFIELD then UF := UFIELD; else UF := KK; end if;
+                                                        ^
+User error: Identifier 'KK' has not been declared or assigned
+URESULT 117 222 4 target_stratum 46 hits [] reasons { support } (3.0E-2s)
+UDONE 117 222 4
+
+Total time: 0.610 seconds, Total memory usage: 32.09MB

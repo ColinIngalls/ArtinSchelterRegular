@@ -1,0 +1,35 @@
+Magma V2.25-7     Wed Sep 30 2026 16:44:22 on ottawa   [Seed = 3256212540]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st112_222_4.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+  [112 222 4] toric-solving...
+    ToricSolver: 5 equations, 11 variables, rank 4, nullity 7
+      all invariant factors are 1 -- no roots needed
+  [112 222 4] STUCK after toric solve (8 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [112 222 4] t-space round 1: relation 1 of 8 is linear in t1 -- eliminating (6 toric parameter(s) remain after this).
+  [112 222 4] t-space elimination: all leftover relations vanished after 1 round(s) -- SOLVED
+HILB 112 222 4 degree 3 dim 21 expected 20 (0.4s)
+VERDICT 112 222 4 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 21, 20> ] (0.4s)
+
+Total time: 1.270 seconds, Total memory usage: 32.09MB

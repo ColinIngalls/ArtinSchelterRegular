@@ -1,0 +1,41 @@
+Magma V2.25-7     Thu Oct  1 2026 11:57:32 on ottawa   [Seed = 687653076]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st086_21111_37.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 86 21111 37 CANDIDATE method=RATIONAL dims=[] (4.0E-2s)
+REL 86 21111 37 x1^2 + $.2/$.4*x2*x3 + -$.3/$.4*x3*x2
+REL 86 21111 37 x1*x2 + $.2/$.1*x3*x4 + $.3/$.1*x4*x3
+REL 86 21111 37 x1*x3 + (z^3 - z^2 + z - 1)*x3*x1
+REL 86 21111 37 x1*x4 + -z^2*x4*x1
+REL 86 21111 37 x2*x1 + (-z^3 + z^2 - z + 1)*$.2/$.1*x3*x4 + (-z^3 + z^2 - z + 1)*$.3/$.1*x4*x3
+REL 86 21111 37 x2*x4 + (z^3 - z^2 + z - 1)*$.2/$.3*x4*x2
+MODULI 86 21111 37 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+DONE 86 21111 37 (5.0E-2s)
+KOSZUL 86 21111 37 dual_relations=10
+KOSZUL 86 21111 37 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (7.0E-2s)
+KVERDICT 86 21111 37 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (8.0E-2s, total 0.1s)
+KS 86 21111 37 dimA3=20 syzygies=4 (3.0E-2s)
+KSVERDICT 86 21111 37 NOT_COMPONENT_TANGENT HH2=2 KSrank=1 params=4 dimZ=16 dimB=14 homRR=36 (0.3s)
+
+Total time: 1.300 seconds, Total memory usage: 32.09MB

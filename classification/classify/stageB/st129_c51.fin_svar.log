@@ -1,0 +1,9 @@
+Magma V2.25-7     Thu Oct  1 2026 15:13:01 on ottawa   [Seed = 687665758]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st129_c51_importfin_svar.m"
+STRATUM 129 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 5, 1 ] combos=1
+COMBO 129 [ 5, 1 ] components=6 kept=0 (20.9s, via Macaulay2 minimalPrimes + M2 step 2)
+STRATUM 129 DONE (20.9s)
+
+Total time: 21.870 seconds, Total memory usage: 79.12MB

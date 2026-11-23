@@ -1,0 +1,71 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 120 222 1 CANDIDATE method=RATIONAL dims=[] (0.2s)
+REL 120 222 1 x1^2 + -$.4*$.7/($.5*$.9)*x2*x4 + ((z - 1)*$.7 + $.8)/$.9*x3*x2 + ((z - 1)*$.4*$.7 + $.5*$.6)/($.5*$.9)*x4*x2
+REL 120 222 1 x1*x2 + ($.4*$.8 - $.5*$.6)/($.4*$.7)*x2*x1 + $.3/$.7*x3^2 + $.1/$.7*x4*x3 + $.2/$.7*x4^2
+REL 120 222 1 x1*x3 + $.4^2/($.4*$.8 - $.5*$.6)*x2^2 + ($.4*$.7 - z*$.5*$.6)/($.4*$.8 - $.5*$.6)*x3*x1 + -z*$.4*$.6/($.4*$.8 - $.5*$.6)*x4*x1
+REL 120 222 1 x1*x4 + -$.4*$.5/($.4*$.8 - $.5*$.6)*x2^2 + (-$.5*$.7 + z*$.5*$.8)/($.4*$.8 - $.5*$.6)*x3*x1 + z*$.4*$.8/($.4*$.8 - $.5*$.6)*x4*x1
+REL 120 222 1 x2*x3 + $.4/$.5*x2*x4 + (-z + 1)*x3*x2 + (-z + 1)*$.4/$.5*x4*x2
+REL 120 222 1 x3*x4 + -1*x4*x3
+LIE 120 222 1 dim=1
+LIEBASIS 120 222 1 [
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1
+]
+MINPOLY 120 222 1 $.1 - 18 squarefree=true
+EIGENBASIS 120 222 1 ok=true P=[
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1
+]
+OMEGA 120 222 1 dim=1
+NEWSUPPORT 120 222 1 [ 1113, 1114, 1131, 1141, 1234, 1243, 1311, 1323, 1324, 1342, 1411, 1423, 1424, 1432, 2134, 2143, 2223, 2224, 2232, 2242, 2313, 2314, 2322, 2341, 2413, 2414, 2422, 2431, 3111, 3124, 3132, 3142, 3214, 3222, 3231, 3241, 3334, 3343, 3412, 3421, 3433, 3434, 3444, 4111, 4123, 4132, 4142, 4213, 4222, 4231, 4241, 4312, 4321, 4333, 4343, 4344, 4434, 4443 ]
+OLDSUPPORT 120 222 1 [ 1113, 1114, 1131, 1141, 1234, 1243, 1311, 1323, 1324, 1342, 1411, 1423, 1424, 1432, 2134, 2143, 2223, 2224, 2232, 2242, 2313, 2314, 2322, 2341, 2413, 2414, 2422, 2431, 3111, 3124, 3132, 3142, 3214, 3222, 3231, 3241, 3334, 3343, 3412, 3421, 3433, 3434, 3444, 4111, 4123, 4132, 4142, 4213, 4222, 4231, 4241, 4312, 4321, 4333, 4343, 4344, 4434, 4443 ]
+LIEDONE 120 222 1

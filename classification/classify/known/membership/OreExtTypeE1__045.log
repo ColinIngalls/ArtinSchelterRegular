@@ -1,0 +1,62 @@
+Magma V2.25-7     Thu Oct  8 2026 15:24:06 on ottawa   [Seed = 3497875312]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "OreExtTypeE1__045.m"
+KNOWN OreExtTypeE1 rank_R=6 dim_omega=1 (5.0E-2s)
+KNOWN OreExtTypeE1 eta [
+(zeta_9^5 + zeta_9^2)*d,
+-zeta_9^2*d,
+-zeta_9^5*d,
+-1/d^3
+] (file: [
+zeta_9/d,
+(-zeta_9^4 - zeta_9)/d,
+zeta_9^4/d,
+d^3
+])
+KMATCH OreExtTypeE1 st045_111111_2 pi=[ 3, 1, 4, 2 ] rho=zeta_9^3
+KMATCH OreExtTypeE1 st045_111111_2 pi=[ 4, 3, 1, 2 ] rho=zeta_9^3
+KMATCH OreExtTypeE1 st045_111111_2 pi=[ 1, 4, 3, 2 ] rho=zeta_9^3
+KRESULT OreExtTypeE1 stratum 45 twisted=false members_of [ st045_111111_2 ] 
+(0.1s)
+KWHY OreExtTypeE1 {* eta^^3, ideal:st045_111111_1^^3, support^^42 *}
+KSUPPORT OreExtTypeE1 [
+[ 1, 1, 2, 4 ],
+[ 1, 1, 4, 2 ],
+[ 1, 2, 1, 4 ],
+[ 1, 2, 4, 1 ],
+[ 1, 3, 3, 4 ],
+[ 1, 3, 4, 3 ],
+[ 1, 4, 1, 2 ],
+[ 1, 4, 2, 1 ],
+[ 1, 4, 3, 3 ],
+[ 2, 1, 1, 4 ],
+[ 2, 1, 4, 1 ],
+[ 2, 2, 3, 4 ],
+[ 2, 2, 4, 3 ],
+[ 2, 3, 2, 4 ],
+[ 2, 3, 4, 2 ],
+[ 2, 4, 1, 1 ],
+[ 2, 4, 2, 3 ],
+[ 2, 4, 3, 2 ],
+[ 3, 1, 3, 4 ],
+[ 3, 1, 4, 3 ],
+[ 3, 2, 2, 4 ],
+[ 3, 2, 4, 2 ],
+[ 3, 3, 1, 4 ],
+[ 3, 3, 4, 1 ],
+[ 3, 4, 1, 3 ],
+[ 3, 4, 2, 2 ],
+[ 3, 4, 3, 1 ],
+[ 4, 1, 1, 2 ],
+[ 4, 1, 2, 1 ],
+[ 4, 1, 3, 3 ],
+[ 4, 2, 1, 1 ],
+[ 4, 2, 2, 3 ],
+[ 4, 2, 3, 2 ],
+[ 4, 3, 1, 3 ],
+[ 4, 3, 2, 2 ],
+[ 4, 3, 3, 1 ]
+]
+
+Total time: 1.040 seconds, Total memory usage: 32.09MB

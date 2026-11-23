@@ -1,0 +1,52 @@
+# Manifest: statements of the paper → scripts → logs
+
+Paper: C. Ingalls, *Koszul AS-regular algebras of dimension four* (numbering of v34). All paths are relative to this
+folder (`classification/` of the repository ArtinSchelterRegular).
+
+**Field and exactness.** "generic" means a computation over the function field F_t of the generic point of the family,
+or over Q(ζ_N) for strata; it is exact. "point" means a computation at an explicit exact point over a number field; it
+proves the statement for that point. "mod p" means a screen over a finite field; it is evidence, not proof. The
+verifiers in `verify_quick.sh` need only Python and Macaulay2 and run in about 2 minutes (see `REPRODUCE.md`). Every
+other entry is a Magma computation whose log is included.
+
+## Strata and support (Sections 4–7)
+
+| statement | script | output / log | field | expected |
+|---|---|---|---|---|
+| Lemma 4.1.2, Prop 4.2.2: 136 strata, their closed weight sets and branches | `classify/strata.py` | `classify/strata.json` | exact (integers) | verify_quick #1: identical to the committed file |
+| Lemma 6.1 on all strata | `classify/check_lemma61.py` | stdout | F_p, p ≡ 1 mod 10080, 2 points per stratum | `failures: 0`, plus 2 negative controls that fail |
+| Lemmas 5.1–5.7 (support filters), Thm 6.4, Cor 6.6: fibre decomposition (stage B) | `classify/make_stageB.py`, `stageB_template.m`, `tg_filter.m`; Macaulay2 route `classify/m2B/cluster/m2b_interp5.m2`, `m2b_import_m2.m2` | `classify/stageB/*.log` (COMP and GEN lines = the prime ideals) | exact over Q(ζ_N); covering certificate modulo primes for the strata of U | per stratum: DONE, or one of the statuses in `paper_data/strata.csv` |
+
+## Candidates, certificates and components (Sections 8–9)
+
+| statement | script | log | field | expected |
+|---|---|---|---|---|
+| stage C: generic point, rank 6, H_A to degree 8, moduli | `classify/stageC_template.m`, `param_elim.m`, `SolvePipeline.m` | `classify/stageC/*.log`, `classify/stageRC/*.log` (VERDICT, MODULI) | generic | CANDIDATE / DEAD_HILBERT / DEAD_TWO_GENERATOR per component (`paper_data/components.csv`) |
+| stage K: H_{A^!} = (1+t)^4, Frobenius, QGB ⇒ Koszul | `classify/stageK_tail.m` | `classify/stageK/*.log` (KVERDICT) | generic | |
+| Thm 8.3.1 / Cor 8.3.3 certificates: Ore (Prop 8.4.1), NE, QC, KM, QGB degeneration | `stageR_tail.m`, `stageNE_tail.m`, `stageNE_pt_tail.m`, `stageQC_tail.m`, `stageKM_tail.m` | `classify/stageR`, `stageNE`, `stageQC`, `stageKM` | generic (R); point (NE pt, KM), which suffices by Thm 8.3.1 | `paper_data/families.csv`, column `certificate` |
+| Ore degeneration (new certificate, 11-22): st120_222_6, st120_222_48, st117_222_28 | `final1122/item2/stageDOM_pt_tail.m`, `make_dom.sh` | `final1122/item2/jobs3/*.dom.log`, `jobs5/` | point; cross-check in Macaulay2 `final1122/item2/chk/` | `DOM ... CERTIFIED lam=[1,1,0,0]` |
+| Prop 9.2 (KS component test) | `classify/stageKS_tail.m`, `stageKSp_tail.m` | `classify/stageK/*.log`, `classify/stageRC/*_KS.log`, `classify/stageKSp/` (KSVERDICT lines) | generic for 81 families; point for F83–F87 | COMPONENT / NOT_COMPONENT_TANGENT |
+| Prop 9.1.1 (order-2 obstruction): F45, F47, F49, F51 | `classify/obcert/ob_cert.m2`, `verify_cert.m2`, `make_input.py`, `torus_check.py` | `classify/obcert/verify.log`, `torus_check.out`; Magma `classify/stageOb2/` | point (2 points per family), exact over Q | verify_quick #5: 8 × VERIFIED, control F41 SOLVABLE, 4 × ONE_TORUS_ORBIT |
+| Section 9 centralisers (repeated eigenvalues) | `classify/check_centralizer_blocks.py` | stdout | exact | `blocks not closed ... : none` |
+
+## Families, closure, theorems (Sections 10–12; Thm A, Conj B, Thm D)
+
+| statement | script | log / data | field | expected |
+|---|---|---|---|---|
+| stage I: isomorphism up to permutation and Galois | `classify/make_stageI.py`, `stageI_tail.m`, `analyse_stageI.py` | `classify/stageI/run_1024/` (`iso_classes.json`) | generic | |
+| twists (stage T, Thm E) | `classify/make_stageT.py`, `stageT_tail.m`, `twist_analysis.py`, `stageTw_tail.m` | `classify/stageT/`, `paper_data/twist_classes.csv` | generic | |
+| Lemma 11.4.1: closure links (stage U, Ug; split pieces) | `classify/make_stageU.py`, `make_stageU_ub2.py`, `stageU_tail.m`, `stageUg_tail.m`, `classify/ug_split/` | `classify/stageU/*.log`, `stageUg/`, `ug_split/*.ugs.log` (UCONTAINED / UGCONTAINED lines) | generic | 343 links (`paper_data/summary.json`, `closure_links`) |
+| the 8 formerly unclassified components (11-22) | `final1122/item3/` (`geom/gen2gen.m2`: two-generator test on the prime ideal; `make_gen.sh`, `spec_block.m`) | `final1122/item3/**.log`, `geom/gen2gen_all.out` | generic (exact on the prime ideal) | 4 dead, 3 candidates up to twist, 1 new maximal (F92) |
+| Thm A, Conj B, Thm D(b)–(c), Tables 3, 4, "unresolved" | `classify/status_table_1024.py` → `status_1024/`; overrides `final1122/item8/overrides.json`; `classify/make_paper_data.py`, `make_paper_summary.py` | `paper_data/` (CSV, `summary.json`, `tex/macros.tex`, `PAPER_DATA.md`) | — | verify_quick #7: regenerated byte-identically |
+| Thm D(a): generic members are domains | `final1122/item5/stageDOM_gen_tail.m`, `stageNEgen_tail.m`; `classify/check_qp_degeneration.py` | `final1122/item5/domgen_summary.json`, `jobs/`, `negen/`, `skew/` | generic | 79 of the maximal families (`paper_data/maximal_families.csv`, column `domain`) |
+| Section 12: the four weight sets | `classify/check_four_sets.py` | stdout | exact | `containing none of the four sets: none` |
+| §8.9–8.10: bi-Galois test [HNVVW] on the undetermined families | `final1122/hopf/glmef_lib.m`, `stageGL_tail.m`, `make_gl.sh` | `final1122/hopf/jobs/*.gl.log` (GLVERDICT) | mod p (screen) at an exact point | no 1 in the GB up to degree 6 (5 for two families) |
+
+## Section 13 and Appendix B
+
+| statement | script | log / data | field | expected |
+|---|---|---|---|---|
+| Thm 13.1.2 bound; dimension 5 | `twist2/bound.py n d`, `twist2/bound5.py` | `twist2/bound5.out` | exact | dimension 4: 2^5, dimension 3: 3^2 (verify_quick #8); dimension 5: v_5 = 3 (about 5 min) |
+| Thm 13.2.1, Cor 13.2.4, 13.2.8, Table 8: minimal orders, witnesses | `twist2/cc_*.py`, `cc_*_tail.m` | `twist2/WITNESS_MANIFEST.md`, `twist2/*.json`, `twist2/domain/*.wit3.log` | exact | |
+| Appendix B: printed relations = certified generic relation space | `classify/make_relcheck_exact.py` (Magma) | `classify/relcheck/F*.log` (EXACTCHECK), `paper_data/check_appendix_relations_exact.out` | generic | `rankP 6 rankG 6 rankJ 6 OK` for every family |
+| Appendix B, independently of the pipeline | `classify/check_appendix_relations.py` | `paper_data/check_appendix_relations.out` | F_p, 3 random points | verify_quick #6: `families 92 failing 0` |

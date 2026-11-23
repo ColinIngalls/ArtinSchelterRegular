@@ -1,0 +1,62 @@
+Magma V2.25-7     Thu Oct  8 2026 15:23:58 on ottawa   [Seed = 2470319148]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "CentExtTypeE__045.m"
+KNOWN CentExtTypeE rank_R=6 dim_omega=1 (3.0E-2s)
+KNOWN CentExtTypeE eta [
+-1,
+zeta_9^5 + zeta_9^2,
+-zeta_9^2,
+-zeta_9^5
+] (file: [
+1,
+zeta_9,
+-zeta_9^4 - zeta_9,
+zeta_9^4
+])
+KMATCH CentExtTypeE st045_111111_2 pi=[ 2, 4, 3, 1 ] rho=zeta_9^3
+KMATCH CentExtTypeE st045_111111_2 pi=[ 2, 3, 1, 4 ] rho=zeta_9^3
+KMATCH CentExtTypeE st045_111111_2 pi=[ 2, 1, 4, 3 ] rho=zeta_9^3
+KRESULT CentExtTypeE stratum 45 twisted=false members_of [ st045_111111_2 ] 
+(0.1s)
+KWHY CentExtTypeE {* eta^^3, ideal:st045_111111_1^^3, support^^42 *}
+KSUPPORT CentExtTypeE [
+[ 1, 2, 2, 3 ],
+[ 1, 2, 3, 2 ],
+[ 1, 2, 4, 4 ],
+[ 1, 3, 2, 2 ],
+[ 1, 3, 3, 4 ],
+[ 1, 3, 4, 3 ],
+[ 1, 4, 2, 4 ],
+[ 1, 4, 3, 3 ],
+[ 1, 4, 4, 2 ],
+[ 2, 1, 2, 3 ],
+[ 2, 1, 3, 2 ],
+[ 2, 1, 4, 4 ],
+[ 2, 2, 1, 3 ],
+[ 2, 2, 3, 1 ],
+[ 2, 3, 1, 2 ],
+[ 2, 3, 2, 1 ],
+[ 2, 4, 1, 4 ],
+[ 2, 4, 4, 1 ],
+[ 3, 1, 2, 2 ],
+[ 3, 1, 3, 4 ],
+[ 3, 1, 4, 3 ],
+[ 3, 2, 1, 2 ],
+[ 3, 2, 2, 1 ],
+[ 3, 3, 1, 4 ],
+[ 3, 3, 4, 1 ],
+[ 3, 4, 1, 3 ],
+[ 3, 4, 3, 1 ],
+[ 4, 1, 2, 4 ],
+[ 4, 1, 3, 3 ],
+[ 4, 1, 4, 2 ],
+[ 4, 2, 1, 4 ],
+[ 4, 2, 4, 1 ],
+[ 4, 3, 1, 3 ],
+[ 4, 3, 3, 1 ],
+[ 4, 4, 1, 2 ],
+[ 4, 4, 2, 1 ]
+]
+
+Total time: 1.209 seconds, Total memory usage: 32.09MB

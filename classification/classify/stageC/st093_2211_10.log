@@ -1,0 +1,41 @@
+Magma V2.25-7     Thu Oct  1 2026 13:27:29 on ottawa   [Seed = 266075471]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st093_2211_10.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+  [93 2211 10] toric-solving...
+    ToricSolver: 6 equations, 14 variables, rank 3, nullity 11
+      all invariant factors are 1 -- no roots needed
+  [93 2211 10] STUCK after toric solve (69 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [93 2211 10] t-space round 1: relation 1 of 69 is linear in t9 -- eliminating (10 toric parameter(s) remain after this).
+  [93 2211 10] t-space round 2: relation 5 of 68 is linear in t5 -- eliminating (9 toric parameter(s) remain after this).
+  [93 2211 10] t-space round 3: relation 5 of 67 is linear in t3 -- eliminating (8 toric parameter(s) remain after this).
+  [93 2211 10] t-space round 4: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [93 2211 10] t-space round 4: relation 6 of 65 is linear in t6 -- eliminating (7 toric parameter(s) remain after this).
+  [93 2211 10] t-space round 5: relation 9 of 64 is linear in t2 -- eliminating (6 toric parameter(s) remain after this).
+  [93 2211 10] t-space round 6: relation 14 of 58 is linear in t2 -- eliminating (5 toric parameter(s) remain after this).
+  [93 2211 10] t-space elimination: all leftover relations vanished after 6 round(s) -- SOLVED
+HILB 93 2211 10 degree 3 dim 22 expected 20 (166.2s)
+VERDICT 93 2211 10 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 22, 20> ] (166.2s)
+
+Total time: 162.849 seconds, Total memory usage: 32.09MB

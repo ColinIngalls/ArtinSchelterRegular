@@ -1,0 +1,115 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [89 2211 5] toric-solving...
+    ToricSolver: 8 equations, 12 variables, rank 4, nullity 8
+      all invariant factors are 1 -- no roots needed
+  [89 2211 5] STUCK after toric solve (25 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [89 2211 5] t-space round 1: relation 1 of 25 is linear in t4 -- eliminating (7 toric parameter(s) remain after this).
+  [89 2211 5] t-space round 2: relation 1 of 22 is linear in t2 -- eliminating (6 toric parameter(s) remain after this).
+  [89 2211 5] t-space elimination: STUCK after 2 round(s) -- no leftover relation is linear in any of the 6 remaining toric parameter(s) with a coefficient that is nonzero on the component (0 skipped).
+[89 2211 5] ELIM: 11 steps (9 eliminations, transforms [ A, B ]), 5 free
+VERDICT 89 2211 5 CANDIDATE method=ELIM dims=[] (4.3s)
+REL 89 2211 5 x1^2 + (1/2*z*$.1^2 + 1/2*z^2*$.2^2)/($.2*$.5)*x4^2
+REL 89 2211 5 x1*x2 + -z^3*$.3/$.4*x2*x1 + (-z^3*$.1^2*$.3*$.4 - z^3*$.1*$.2*$.3^2 - $.1*$.2*$.4^2 - $.2^2*$.3*$.4)/($.1*$.2*$.4*$.5)*x3*x1
+REL 89 2211 5 x1*x3 + z^3*$.5/$.4*x2*x1 + (z^3*$.1^2*$.4 + z^3*$.1*$.2*$.3 + $.2^2*$.4)/($.1*$.2*$.4)*x3*x1
+REL 89 2211 5 x2^2 + ($.1^2*$.4 + $.1*$.2*$.3 - z*$.2^2*$.4)/($.1*$.2*$.5)*x2*x3 + $.3/$.5*x3*x2 + ($.1^2*$.3*$.4 + $.1*$.2*$.3^2 - z*$.1*$.2*$.4^2 - z*$.2^2*$.3*$.4)/($.1*$.2*$.5^2)*x3^2
+REL 89 2211 5 x2*x4 + ($.1^4*$.4 + $.1^3*$.2*$.3 - z*$.1*$.2^3*$.3 + z^2*$.2^4*$.4)/($.1^3*$.2*$.4 + z*$.1*$.2^3*$.4)*x4*x2 + ($.1^4*$.3*$.4 + $.1^3*$.2*$.3^2 - z*$.1^3*$.2*$.4^2 - 2*z*$.1^2*$.2^2*$.3*$.4 - z*$.1*$.2^3*$.3^2 + z^2*$.1*$.2^3*$.4^2 + z^2*$.2^4*$.3*$.4)/($.1^3*$.2*$.4*$.5 + z*$.1*$.2^3*$.4*$.5)*x4*x3
+REL 89 2211 5 x3*x4 + (-$.1^2*$.5 + z*$.2^2*$.5)/($.1^2*$.4 + z*$.2^2*$.4)*x4*x2 + (-$.1^2*$.3 + 2*z*$.1*$.2*$.4 + z*$.2^2*$.3)/($.1^2*$.4 + z*$.2^2*$.4)*x4*x3
+LIE 89 2211 5 dim=3
+LIEBASIS 89 2211 5 [
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1
+]
+LIEBASIS 89 2211 5 [
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0
+]
+LIEBASIS 89 2211 5 [
+0,
+0,
+0,
+0,
+0,
+0,
+1/1231210697512*(-245534987635*z^3 - 30501240700*z^2 - 3788974000*z - 470680000),
+0,
+0,
+1,
+1/8618474882584*(-1567317412360*z^3 - 194697815200*z^2 - 24186064000*z - 9454159523183),
+0,
+0,
+0,
+0,
+0
+]
+MINPOLY 89 2211 5 $.1^3 + 1/8618474882584*(48586839783160*z^3 + 6035632271200*z^2 + 749767984000*z - 336069721209959)*$.1^2 + 1/1231210697512*(-104148755364885*z^3 - 12937733585700*z^2 - 1607171874000*z + 135529905730601)*$.1 + 1/8618474882584*(-12140742675620125*z^3 - 1508166792002500*z^2 - 187349912050000*z + 51662172212994200) squarefree=true
+EIGENBASIS 89 2211 5 ok=true P=[
+1,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+1/205*(-1127*z + 140),
+1832/2009,
+0,
+0,
+0,
+0,
+1
+]
+OMEGA 89 2211 5 dim=1
+NEWSUPPORT 89 2211 5 [ 1123, 1132, 1213, 1231, 1312, 1321, 2113, 2131, 2311, 2344, 2434, 2443, 3112, 3121, 3211, 3244, 3424, 3442, 4234, 4243, 4324, 4342, 4423, 4432 ]
+OLDSUPPORT 89 2211 5 [ 1122, 1123, 1132, 1133, 1213, 1221, 1231, 1312, 1321, 1331, 2112, 2113, 2131, 2211, 2244, 2311, 2344, 2424, 2434, 2442, 2443, 3112, 3113, 3121, 3211, 3244, 3311, 3344, 3424, 3434, 3442, 3443, 4224, 4234, 4242, 4243, 4324, 4334, 4342, 4343, 4422, 4423, 4432, 4433 ]
+LIEDONE 89 2211 5

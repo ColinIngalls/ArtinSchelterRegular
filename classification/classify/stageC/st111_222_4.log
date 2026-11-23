@@ -1,0 +1,34 @@
+Magma V2.25-7     Sat Oct 10 2026 10:58:47 on ottawa   [Seed = 145240249]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st111_222_4.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [111 222 4] toric-solving...
+    ToricSolver: 14 equations, 15 variables, rank 8, nullity 7
+      invariant factors > 1: [ 2 ]
+[111 222 4] ELIM: U2 needs a root: adjoin $.1^2 + z^3, Ls -> 1; restarting
+[111 222 4] ELIM: 11 steps (11 eliminations, transforms [ S2 ]), 6 free
+VERDICT 111 222 4 DEAD_TWO_GENERATOR method=ELIM_EXT[$.1^2 + z^3;s=t^1]_SPLIT2 pair=[ 2, 3 ] confined_relations=2 (0.8s)
+
+Total time: 1.250 seconds, Total memory usage: 32.09MB

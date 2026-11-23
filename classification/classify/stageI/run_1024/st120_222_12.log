@@ -1,0 +1,74 @@
+Magma V2.25-7     Sat Oct 17 2026 08:16:13 on ottawa   [Seed = 3279605297]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st120_222_12.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 120 222 12 CANDIDATE method=RATIONAL dims=[] (0.2s)
+REL 120 222 12 x1*x2 + (-z + 1)*x2*x1 + $.2/$.6*x3*x4 + -$.2/$.6*x4*x3
+REL 120 222 12 x1*x3 + (2*z*$.1*$.2*$.4 - 4*z*$.2^2*$.5)/($.1^2*$.6 - 4*$.2*$.3*$.6)*x2^2 + -z*x3*x1
+REL 120 222 12 x1*x4 + (2*z*$.1*$.2*$.5 - 4*z*$.2*$.3*$.4)/($.1^2*$.6 - 4*$.2*$.3*$.6)*x2^2 + -z*x4*x1
+REL 120 222 12 x2*x3 + (-z + 1)*x3*x2
+REL 120 222 12 x2*x4 + (-z + 1)*x4*x2
+REL 120 222 12 x3^2 + 1/2*$.1/$.3*x3*x4 + 1/2*$.1/$.3*x4*x3 + $.2/$.3*x4^2
+MODULI 120 222 12 fibre_dim=5 centraliser_dim=6 orbit_dim=5 moduli=0 family_dim=0
+DONE 120 222 12 (0.2s)
+ISUPPORT 120 222 12 [ 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 ]
+IETA 120 222 12 [
+-z + 1,
+z,
+-1,
+-1
+]
+ISTAB 120 222 12 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 2, 1, 3, 4 ],
+[ 1, 2, 4, 3 ],
+[ 2, 1, 4, 3 ]
+], galois [ 1, 5 ], dimQ 6, others [ st120_222_12, st120_222_13, st120_222_2, st120_222_31, st120_222_32, st120_222_39, st120_222_40, st120_222_45, st120_222_46, st120_222_47, st120_222_52 ] dims [ 6, 6, 8, 6, 6, 6, 6, 6, 6, 6, 5 ]
+ISAME 120 222 12 id st120_222_12 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 120 222 12 id st120_222_12 pi=[ 1, 2, 4, 3 ] k=1
+ISAME 120 222 12 id st120_222_13 pi=[ 2, 1, 3, 4 ] k=5
+ISAME 120 222 12 id st120_222_13 pi=[ 2, 1, 4, 3 ] k=5
+IFAMILY 120 222 12 matches [ st120_222_13, st120_222_12 ] (0.5s)
+ITWIST 120 222 12 G finite: invariants [ 1, 1, 3 ], order 3 (mod scalars: /gcd with 4), exponent 3, K has mu_6
+ISAME 120 222 12 tw[ 1, 2, 0 ] st120_222_12 pi=[ 1, 2, 3, 4 ] k=5
+ISAME 120 222 12 tw[ 1, 2, 0 ] st120_222_12 pi=[ 1, 2, 4, 3 ] k=5
+ISAME 120 222 12 tw[ 1, 2, 0 ] st120_222_13 pi=[ 2, 1, 3, 4 ] k=1
+ISAME 120 222 12 tw[ 1, 2, 0 ] st120_222_13 pi=[ 2, 1, 4, 3 ] k=1
+ITWISTED 120 222 12 t=zeta_3^[ 1, 2, 0 ] eta_ratio=[
+z - 1,
+-z,
+1,
+1
+] matches [ st120_222_13, st120_222_12 ]
+ITWISTED 120 222 12 t=zeta_3^[ 2, 1, 0 ] eta_ratio=[
+-z,
+z - 1,
+1,
+1
+] matches []
+ILAMBDA 120 222 12 rank_Lambda=13 jacobian_rank_wrt_Ft_vars=2 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 120 222 12 (0.8s)
+
+Total time: 0.950 seconds, Total memory usage: 32.09MB

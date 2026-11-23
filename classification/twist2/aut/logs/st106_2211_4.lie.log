@@ -1,0 +1,98 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [106 2211 4] toric-solving...
+    ToricSolver: 7 equations, 16 variables, rank 7, nullity 9
+      all invariant factors are 1 -- no roots needed
+  [106 2211 4] STUCK after toric solve (10 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [106 2211 4] t-space round 1: relation 1 of 10 is linear in t1 -- eliminating (8 toric parameter(s) remain after this).
+  [106 2211 4] t-space round 2: relation 1 of 9 is linear in t2 -- eliminating (7 toric parameter(s) remain after this).
+  [106 2211 4] t-space round 3: relation 1 of 5 is linear in t2 -- eliminating (6 toric parameter(s) remain after this).
+  [106 2211 4] t-space round 4: relation 1 of 1 is linear in t2 -- eliminating (5 toric parameter(s) remain after this).
+  [106 2211 4] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+VERDICT 106 2211 4 CANDIDATE method=TORIC_LINEAR dims=[] (0.3s)
+REL 106 2211 4 x1^2 + (z*$.3 + (-z - 1)*$.4)/$.5*x3*x4 + (-$.3 + $.4)/$.2*x4*x2 + ((z - 1)*$.3 - z*$.4)/$.5*x4*x3
+REL 106 2211 4 x1*x2 + $.2/$.5*x1*x3 + -1*x2*x1 + -$.2/$.5*x3*x1
+REL 106 2211 4 x1*x4 + x4*x1
+REL 106 2211 4 x2^2 + ((-z - 1)*$.2*$.3 + (-z + 1)*$.2*$.4)/($.3*$.5 - $.4*$.5)*x3*x2 + (z*$.2^2*$.3^2 - 2*$.2^2*$.3*$.4 - z*$.2^2*$.4^2)/($.3^2*$.5^2 - 2*$.3*$.4*$.5^2 + $.4^2*$.5^2)*x3^2 + (2*z*$.2*$.3^2 + (-z - 3)*$.2*$.3*$.4 + (-z + 1)*$.2*$.4^2)/($.1*$.3*$.5 - $.1*$.4*$.5)*x4^2
+REL 106 2211 4 x2*x3 + z*x3*x2 + ((-z + 1)*$.2*$.3 + (z + 1)*$.2*$.4)/($.3*$.5 - $.4*$.5)*x3^2 + ((-z + 1)*$.3 + (z + 1)*$.4)/$.1*x4^2
+REL 106 2211 4 x2*x4 + $.2/$.5*x3*x4 + z*x4*x2 + z*$.2/$.5*x4*x3
+LIE 106 2211 4 dim=2
+LIEBASIS 106 2211 4 [
+1,
+0,
+0,
+0,
+0,
+0,
+1/35525*(-5166*z - 8487),
+0,
+0,
+-49/41,
+1/725*(-126*z + 518),
+0,
+0,
+0,
+0,
+1
+]
+LIEBASIS 106 2211 4 [
+0,
+0,
+0,
+0,
+0,
+1,
+1/35525*(5166*z + 8487),
+0,
+0,
+49/41,
+1/725*(126*z + 207),
+0,
+0,
+0,
+0,
+0
+]
+MINPOLY 106 2211 4 $.1^2 + 1/725*(-3402*z - 35314)*$.1 + 1/725*(23814*z + 211673) squarefree=true
+EIGENBASIS 106 2211 4 ok=true P=[
+1,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+1/369*(686*z - 1127),
+49/41,
+0,
+0,
+0,
+0,
+1
+]
+OMEGA 106 2211 4 dim=1
+NEWSUPPORT 106 2211 4 [ 1134, 1143, 1314, 1341, 1413, 1431, 2223, 2232, 2322, 2344, 2434, 2443, 3114, 3141, 3222, 3244, 3411, 3424, 3442, 4113, 4131, 4234, 4243, 4311, 4324, 4342, 4423, 4432 ]
+OLDSUPPORT 106 2211 4 [ 1124, 1134, 1142, 1143, 1214, 1241, 1314, 1341, 1412, 1413, 1421, 1431, 2114, 2141, 2223, 2232, 2233, 2244, 2322, 2332, 2333, 2344, 2411, 2424, 2434, 2442, 2443, 3114, 3141, 3222, 3223, 3233, 3244, 3322, 3323, 3332, 3344, 3411, 3424, 3434, 3442, 3443, 4112, 4113, 4121, 4131, 4211, 4224, 4234, 4242, 4243, 4311, 4324, 4334, 4342, 4343, 4422, 4423, 4432, 4433 ]
+LIEDONE 106 2211 4

@@ -1,0 +1,39 @@
+Magma V2.25-7     Thu Oct  8 2026 09:49:40 on ottawa   [Seed = 3311939810]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st120_411_25.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [120 411 25] toric-solving...
+    ToricSolver: 1 equations, 9 variables, rank 1, nullity 8
+      all invariant factors are 1 -- no roots needed
+  [120 411 25] STUCK after toric solve (8 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [120 411 25] t-space round 1: relation 1 of 8 is linear in t1 -- eliminating (7 toric parameter(s) remain after this).
+  [120 411 25] t-space round 2: relation 2 of 7 is linear in t5 -- eliminating (6 toric parameter(s) remain after this).
+  [120 411 25] t-space round 3: relation 1 of 1 is linear in t3 -- eliminating (5 toric parameter(s) remain after this).
+  [120 411 25] t-space elimination: all leftover relations vanished after 3 round(s) -- SOLVED
+HILB 120 411 25 degree 3 dim 20 expected 20 (2.6s)
+HILB 120 411 25 degree 4 dim 40 expected 35 (2.7s)
+VERDICT 120 411 25 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 20, 20>, <4, 40, 35> ] (2.7s)
+
+Total time: 3.020 seconds, Total memory usage: 32.09MB

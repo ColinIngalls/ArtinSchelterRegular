@@ -1,0 +1,74 @@
+Magma V2.25-7     Wed Sep 30 2026 10:44:14 on ottawa   [Seed = 3607141806]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st057_111111_5__003.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 57 111111 5 CANDIDATE method=RATIONAL dims=[] (3.0E-2s)
+REL 57 111111 5 x1*x2 + z*$.2^2/$.1^2*x2*x1
+REL 57 111111 5 x1*x3 + (-z^5 + z)*$.1/$.2*x3*x1
+REL 57 111111 5 x1*x4 + (-z^5 + z)*$.1/$.2*x4*x1
+REL 57 111111 5 x2*x3 + -$.2/$.1*x3*x2
+REL 57 111111 5 x2*x4 + $.2/$.1*x4*x2
+REL 57 111111 5 x3^2 + $.1/$.3*x4^2
+MODULI 57 111111 5 fibre_dim=2 centraliser_dim=4 orbit_dim=1 moduli=1 family_dim=1
+DONE 57 111111 5 (4.0E-2s)
+TTORUS 57 111111 5 dim 2 basis [
+(1 0 0),
+(0 1 0)
+]
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 4, 1 ] k=1
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 4, 1 ] k=5
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 4, 1 ] k=7
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 4, 1 ] k=11
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 4, 1 ] k=13
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 4, 1 ] k=17
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 4, 1 ] k=19
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 4, 1 ] k=23
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 4, 1 ] k=1
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 4, 1 ] k=5
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 4, 1 ] k=7
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 4, 1 ] k=11
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 4, 1 ] k=13
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 4, 1 ] k=17
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 4, 1 ] k=19
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 4, 1 ] k=23
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 1, 4 ] k=1
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 1, 4 ] k=5
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 1, 4 ] k=7
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 1, 4 ] k=11
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 1, 4 ] k=13
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 1, 4 ] k=17
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 1, 4 ] k=19
+TCONTAINED 57 111111 5 st003_111111_2 CANDIDATE pi=[ 2, 3, 1, 4 ] k=23
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 1, 4 ] k=1
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 1, 4 ] k=5
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 1, 4 ] k=7
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 1, 4 ] k=11
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 1, 4 ] k=13
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 1, 4 ] k=17
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 1, 4 ] k=19
+TCONTAINED 57 111111 5 st003_111111_1 CANDIDATE pi=[ 3, 2, 1, 4 ] k=23
+TRESULT 57 111111 5 target_stratum 3 hits [ st003_111111_2:CANDIDATE, st003_111111_1:CANDIDATE ] reasons { support, CONTAINED, not_contained } (0.4s)
+TDONE 57 111111 5
+
+Total time: 1.260 seconds, Total memory usage: 32.09MB

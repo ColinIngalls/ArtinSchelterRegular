@@ -1,0 +1,50 @@
+Magma V2.25-7     Sun Nov 22 2026 19:51:58 on ottawa   [Seed = 1761709187]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/hopf/jobs/st117_222_2.s1.gl.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 117 222 2 CANDIDATE method=RATIONAL dims=[] hilbert_at=random[ 57, 32, 21, 22, -41, 36, -55 ][]_mod18049 (85.2s)
+REL 117 222 2 x1^2 + 2320*x2*x4 + 9672*x3*x2 + 4341*x4*x2
+REL 117 222 2 x1*x2 + 945*x3^2 + 2810*x3*x4 + 5687*x4*x3 + 844*x4^2
+REL 117 222 2 x1*x3 + 12625*x2^2 + 13206*x3*x1 + 17187*x4*x1
+REL 117 222 2 x1*x4 + 6417*x2^2 + 14929*x3*x1 + 13216*x4*x1
+REL 117 222 2 x2*x1 + 12534*x3^2 + 15013*x3*x4 + 8459*x4*x3 + 5511*x4^2
+REL 117 222 2 x2*x3 + 3432*x2*x4 + 16973*x3*x2 + 10018*x4*x2
+MODULI 117 222 2 fibre_dim=6 centraliser_dim=6 orbit_dim=5 moduli=1 family_dim=1
+DONE 117 222 2 (102.2s)
+SPECPOINT 117 222 2 [*
+[
+9,
+49,
+27,
+45,
+41,
+44,
+26
+]
+*]
+Loading "../final1122/hopf/glmef_lib.m"
+GLPOT 117 222 2 p=10009 dim(R V V cap V R V cap V V R)=1
+GLPOT 117 222 2 nondegenerate=true rank(d^2 f)=6 d^2f=R:true #terms=80
+  HOPF degree 5: GB size 11548 (302.800s)

@@ -1,0 +1,26 @@
+Magma V2.25-7     Wed Sep 30 2026 11:11:52 on ottawa   [Seed = 3523583571]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "AlgebraF1.m"
+KNOWN AlgebraF1 rank_R=6 dim_omega=1 (9.0E-2s)
+KETA AlgebraF1 [
+-1/q14^2*q13*q23*q24,
+-q14^3,
+-1/q14,
+-1/q13/q23/q24
+] (file: [
+q14^2/q13/q23/q24,
+1/q14^3,
+q14,
+q13*q23*q24
+])
+KATOMS AlgebraF1 [
+[ 0, 1, 3, 0 ],
+[ 1, 1, 1, 1 ]
+]
+KSUPP AlgebraF1 [
+[ 0, 1, 3, 0 ],
+[ 1, 1, 1, 1 ]
+]
+
+Total time: 0.950 seconds, Total memory usage: 32.09MB

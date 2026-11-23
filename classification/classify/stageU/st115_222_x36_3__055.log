@@ -1,0 +1,49 @@
+Magma V2.25-7     Sun Oct 11 2026 12:16:40 on ottawa   [Seed = 1341035298]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st115_222_x36_3__055.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 115 222 x36_3 CANDIDATE method=RATIONAL dims=[] (7.4s)
+REL 115 222 x36_3 x1^2 + ((-z^14 - z^4)*$.2 + (-z^22 - z^12 + z^10 + 1)*$.3)/$.5*x3*x2 + (1/3*(-z^22 - 2*z^20 + z^18 - z^16 + 2*z^14 + z^12 + 2*z^10 + z^8 - 2*z^6 - z^4 - z^2 + 1)*$.1*$.2 + 1/3*(z^22 + z^20 + 2*z^18 - z^16 - 2*z^14 + z^12 - 2*z^10 + z^8 - z^6 - z^4 + z^2 - 2)*$.1*$.3)/($.2*$.5 + 1/3*(z^22 + z^20 + 2*z^18 - z^16 - 2*z^14 + z^12 - 2*z^10 + z^8 - z^6 - z^4 + z^2 - 2)*$.3*$.5)*x3*x4 + (1/3*(z^22 - 2*z^20 - z^18 + 2*z^16 + z^14 + z^12 + z^10 + z^8 + 2*z^6 - z^4 - 2*z^2 + 1)*$.1*$.2 + 1/3*(-z^22 - 2*z^20 + z^18 - z^16 + 2*z^14 + z^12 - z^10 + z^8 - 2*z^6 - z^4 - z^2 - 2)*$.1*$.3)/($.2*$.5 + 1/3*(z^22 + z^20 + 2*z^18 - z^16 - 2*z^14 + z^12 - 2*z^10 + z^8 - z^6 - z^4 + z^2 - 2)*$.3*$.5)*x4*x3
+REL 115 222 x36_3 x1*x2 + ((z^22 - z^20 - z^16 + z^14 + z^8 - z^2)*$.2 + (z^18 - z^10 - z^6 + z^4 + 1)*$.3)/($.2 + (z^18 - z^6)*$.3)*x2*x1 + (z^22 + 2*z^18 + z^14 - 2*z^12 - z^10 - z^8 - z^6 + z^4 + 2)*$.1*$.4/($.2*$.5 + (z^18 - z^6)*$.3*$.5)*x3^2 + (-2*z^22 + z^20 + 2*z^16 + z^12 - z^8 - z^6 - z^4 + z^2)*$.1/($.2 + (z^18 - z^6)*$.3)*x4*x1
+REL 115 222 x36_3 x1*x3 + (1/3*(-z^20 + z^16 - z^12 + 2*z^8 - 2*z^4 + 2)*$.2^2 + 1/3*(-2*z^22 + z^20 + 2*z^18 + 2*z^16 + z^14 - 2*z^12 + z^10 + z^8 - z^6 - z^4 - 2*z^2 + 1)*$.2*$.3 + 1/3*(-z^22 + z^18 - z^14 - z^10 + z^6 - z^2)*$.3^2)/($.2*$.4 + 1/3*(z^22 + z^20 + 2*z^18 - z^16 - 2*z^14 + z^12 - 2*z^10 + z^8 - z^6 - z^4 + z^2 - 2)*$.3*$.4)*x2*x4 + -z^4*x3*x1 + (1/3*(-z^22 + z^18 - z^14 + 2*z^10 + z^6 - z^2)*$.2^2 + 1/3*(-2*z^22 - z^20 + 2*z^18 + z^16 + z^14 - z^12 + z^10 + 2*z^8 - z^6 - 2*z^4 - 2*z^2 - 1)*$.2*$.3 + 1/3*(-2*z^20 + 2*z^16 - 2*z^12 + z^8 - z^4 + 1)*$.3^2)/($.2*$.4 + 1/3*(z^22 + z^20 + 2*z^18 - z^16 - 2*z^14 + z^12 - 2*z^10 + z^8 - z^6 - z^4 + z^2 - 2)*$.3*$.4)*x4*x2 + (1/3*(z^20 + 2*z^16 + z^12 - 2*z^8 - z^4 + 1)*$.1*$.2 + 1/3*(-z^22 + z^18 - z^14 - z^10 - 2*z^6 + 2*z^2)*$.1*$.3)/($.2*$.4 + 1/3*(z^22 + z^20 + 2*z^18 - z^16 - 2*z^14 + z^12 - 2*z^10 + z^8 - z^6 - z^4 + z^2 - 2)*$.3*$.4)*x4^2
+REL 115 222 x36_3 x1*x4 + ((-2*z^20 - z^18 + 2*z^14 - z^10 + z^6 + z^4 - z^2 - 1)*$.2^2 + (3*z^22 - z^20 - 2*z^18 + 2*z^14 + 2*z^12 - 4*z^10 - z^8 + 2*z^6 + 4*z^4 - 2)*$.2*$.3 + (z^22 - 2*z^18 - z^16 + z^14 + 2*z^12 - z^10 - z^8 + z^4 - 2)*$.3^2)/($.1*$.2 + (z^18 - z^6)*$.1*$.3)*x2*x1 + ((z^22 + z^18 - z^16 - z^12 + z^4 + 1)*$.2*$.4 + (-z^20 + z^12 + z^8 - z^6 - z^4 - z^2)*$.3*$.4)/($.2*$.5 + (z^18 - z^6)*$.3*$.5)*x3^2 + ((z^20 + z^16 - z^14 - z^10 + z^2)*$.2 + (-z^18 - z^16 + z^10 + z^6 - z^2 - 1)*$.3)/($.2 + (z^18 - z^6)*$.3)*x4*x1
+REL 115 222 x36_3 x2^2 + (1/3*(-3*z^22 + 2*z^20 + 3*z^18 - 2*z^16 - 3*z^14 + 2*z^12 + 3*z^10 - 4*z^8 + 4*z^4 - 4)*$.1*$.2 + 1/3*(4*z^22 - 4*z^20 - 4*z^18 + z^16 + z^14 - z^12 - 2*z^10 + 5*z^8 + 2*z^6 - 5*z^4 + z^2 + 2)*$.1*$.3)/($.2^2 + 1/3*(z^22 + 4*z^20 + 2*z^18 - z^16 - 2*z^14 + z^12 - 2*z^10 + z^8 - z^6 - z^4 + z^2 - 2)*$.2*$.3 + 1/3*(-z^22 - z^20 - 2*z^18 + z^16 - z^14 - z^12 + 2*z^10 - z^8 + z^6 - 2*z^4 - z^2 + 2)*$.3^2)*x2*x4 + (1/3*(2*z^22 + 3*z^20 - 2*z^18 + 2*z^14 - 3*z^12 - 4*z^10 + 4*z^6 - 3*z^4 + 2*z^2 + 3)*$.1*$.2 + 1/3*(-3*z^22 - 2*z^20 + 3*z^18 - 4*z^16 + 4*z^12 + 3*z^10 - 2*z^8 + 2*z^4 - 3*z^2 - 2)*$.1*$.3)/($.2^2 + 1/3*(z^22 + 4*z^20 + 2*z^18 - z^16 - 2*z^14 + z^12 - 2*z^10 + z^8 - z^6 - z^4 + z^2 - 2)*$.2*$.3 + 1/3*(-z^22 - z^20 - 2*z^18 + z^16 - z^14 - z^12 + 2*z^10 - z^8 + z^6 - 2*z^4 - z^2 + 2)*$.3^2)*x4*x2 + 1/3*(-2*z^20 - 4*z^16 + 4*z^12 + 4*z^8 + 2*z^4 - 3*z^2 - 2)*$.1^2/($.2^2 + 1/3*(z^22 + 4*z^20 + 2*z^18 - z^16 - 2*z^14 + z^12 - 2*z^10 + z^8 - z^6 - z^4 + z^2 - 2)*$.2*$.3 + 1/3*(-z^22 - z^20 - 2*z^18 + z^16 - z^14 - z^12 + 2*z^10 - z^8 + z^6 - 2*z^4 - z^2 + 2)*$.3^2)*x4^2
+REL 115 222 x36_3 x2*x3 + z^14*x3*x2 + 1/3*(z^22 + 2*z^20 - z^18 + z^16 - 2*z^14 - z^12 - 2*z^10 - z^8 + 2*z^6 + z^4 + z^2 + 2)*$.1/($.2 + 1/3*(z^22 + z^20 + 2*z^18 - z^16 - 2*z^14 + z^12 - 2*z^10 + z^8 - z^6 - z^4 + z^2 - 2)*$.3)*x3*x4 + 1/3*(-z^22 + 2*z^20 + z^18 - 2*z^16 - z^14 - z^12 - z^10 - z^8 + z^6 + z^4 + 2*z^2 - 1)*$.1/($.2 + 1/3*(z^22 + z^20 + 2*z^18 - z^16 - 2*z^14 + z^12 - 2*z^10 + z^8 - z^6 - z^4 + z^2 - 2)*$.3)*x4*x3
+MODULI 115 222 x36_3 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 115 222 x36_3 (8.2s)
+
+In file "st115_222_x36_3__055.m", line 349, column 13:
+>>     ov := [ KK!0 : k in [1..D^4] ]; ovr := ov;
+               ^
+User error: Identifier 'KK' has not been declared or assigned
+
+In file "st115_222_x36_3__055.m", line 357, column 54:
+>>     if assigned UFIELD then UF := UFIELD; else UF := KK; end if;
+                                                        ^
+User error: Identifier 'KK' has not been declared or assigned
+URESULT 115 222 x36_3 target_stratum 55 hits [] reasons { support } (4.0E-2s)
+UDONE 115 222 x36_3
+
+Total time: 7.259 seconds, Total memory usage: 32.09MB

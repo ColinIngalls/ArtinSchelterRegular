@@ -1,0 +1,44 @@
+Magma V2.25-7     Thu Oct  8 2026 13:26:00 on ottawa   [Seed = 1340274578]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st067_211110_8.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 67 211110 8 CANDIDATE method=RATIONAL dims=[] (2.0E-2s)
+REL 67 211110 8 x1*x2 + (-z^3 + z)*x2*x1
+REL 67 211110 8 x1*x3 + (z^2 - 1)*x3*x1
+REL 67 211110 8 x1*x4 + z*$.1/$.2*x2^2 + (-z^2 + 1)*x4*x1
+REL 67 211110 8 x2*x3 + (-z^3 + z)*x3*x2
+REL 67 211110 8 x2*x4 + (-z^3 + z)*x4*x2
+REL 67 211110 8 x3^2 + $.2/$.3*x4^2
+MODULI 67 211110 8 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=0
+DONE 67 211110 8 (3.0E-2s)
+KOSZUL 67 211110 8 dual_relations=10
+KOSZUL 67 211110 8 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (7.0E-2s)
+KVERDICT 67 211110 8 NOT_PBW no quadratic GB in 48 orders (0.3s, total 0.3s)
+RTEST_D 67 211110 8 FAIL initial_spaces=8 pbw=6 pbw_wrong_dual_hilbert=6 (1.2s)
+RTEST_O 67 211110 8 CERTIFIED x1 op=false ore[delta0=false B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (1.3s)
+RVERDICT 67 211110 8 CERTIFIED_REGULAR_BY_ORE (1.3s, total 1.6s)
+QCTEST 67 211110 8 mu_symmetric free_pairs=1 dualH_at_p=[ 1, 4, 6, 4, 1, 0 ] frob=true | free=[ 1 ] normal_part_dim=3/4 classes=9 seq=[ 3, 4 ]
+QCVERDICT 67 211110 8 CERTIFIED_REGULAR_BY_SKEW_CLIFFORD (9.0E-2s, total 1.7s)
+
+Total time: 1.909 seconds, Total memory usage: 32.09MB

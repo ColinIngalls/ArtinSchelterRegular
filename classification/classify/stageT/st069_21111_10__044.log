@@ -1,0 +1,45 @@
+Magma V2.25-7     Wed Sep 30 2026 10:44:18 on ottawa   [Seed = 1990278254]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st069_21111_10__044.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 69 21111 10 CANDIDATE method=BINOMIAL dims=[] (7.0E-2s)
+REL 69 21111 10 x1*x2 + z*K1.1^2*$.3/$.2*x3^2 + z*K1.1^3*$.1/$.2*x4^2
+REL 69 21111 10 x1*x3 + z*K1.1^3*x3*x1
+REL 69 21111 10 x1*x4 + z*K1.1^3*x4*x1
+REL 69 21111 10 x2*x1 + $.3/$.2*x3^2 + K1.1*$.1/$.2*x4^2
+REL 69 21111 10 x2*x3 + -K1.1*x3*x2
+REL 69 21111 10 x2*x4 + K1.1*x4*x2
+MODULI 69 21111 10 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=0
+DONE 69 21111 10 (0.1s)
+TTORUS 69 21111 10 dim 1 basis [
+( 1 -1  0)
+]
+TCONTAINED 69 21111 10 st044_21111_4 CANDIDATE pi=[ 1, 2, 3, 4 ] k=1
+TCONTAINED 69 21111 10 st044_21111_4 CANDIDATE pi=[ 1, 2, 3, 4 ] k=5
+TCONTAINED 69 21111 10 st044_21111_5 CANDIDATE pi=[ 2, 1, 3, 4 ] k=1
+TCONTAINED 69 21111 10 st044_21111_5 CANDIDATE pi=[ 2, 1, 3, 4 ] k=5
+TRESULT 69 21111 10 target_stratum 44 hits [ st044_21111_5:CANDIDATE, st044_21111_4:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (0.2s)
+TDONE 69 21111 10
+
+Total time: 1.270 seconds, Total memory usage: 32.09MB

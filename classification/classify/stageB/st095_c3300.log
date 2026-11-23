@@ -1,0 +1,20 @@
+Magma V2.25-7     Sun Sep 27 2026 11:14:33 on ottawa   [Seed = 687566852]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st095_c3300.m"
+STRATUM 95 NC=15 blocks=[ 5x4, 4x5, 5x2, 2x5 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+COMP 95 [ 3, 3, 0, 0 ] 1 dim=5 zero=[ 3, 5, 6, 8, 10, 11, 12, 14, 15 ]
+GEN 95 [ 3, 3, 0, 0 ] 1 c[3]
+GEN 95 [ 3, 3, 0, 0 ] 1 c[4]*c[13] - c[7]*c[9]
+GEN 95 [ 3, 3, 0, 0 ] 1 c[5]
+GEN 95 [ 3, 3, 0, 0 ] 1 c[6]
+GEN 95 [ 3, 3, 0, 0 ] 1 c[8]
+GEN 95 [ 3, 3, 0, 0 ] 1 c[10]
+GEN 95 [ 3, 3, 0, 0 ] 1 c[11]
+GEN 95 [ 3, 3, 0, 0 ] 1 c[12]
+GEN 95 [ 3, 3, 0, 0 ] 1 c[14]
+GEN 95 [ 3, 3, 0, 0 ] 1 c[15]
+COMBO 95 [ 3, 3, 0, 0 ] components=1 kept=1 (0.2s)
+STRATUM 95 DONE (0.3s)
+
+Total time: 0.730 seconds, Total memory usage: 32.09MB

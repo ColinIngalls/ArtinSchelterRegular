@@ -1,0 +1,46 @@
+Magma V2.25-7     Thu Oct  8 2026 11:58:59 on ottawa   [Seed = 2752082716]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageNE/st087_21111_2.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 87 21111 2 CANDIDATE method=RATIONAL dims=[] (0.1s)
+REL 87 21111 2 x1^2 + (-1/2*z*$.1*$.2^2*$.4 + 1/2*z^2*$.2^3*$.4)/($.3^2*$.5^2)*x2*x3 + (1/2*z^2*$.1*$.2^2*$.4 - 1/2*z^3*$.2^3*$.4)/($.3^2*$.5^2)*x3*x2
+REL 87 21111 2 x1*x2 + z^2*x2*x1 + (z^2*$.1*$.2 - z^3*$.2^2)/($.3*$.5)*x4*x3
+REL 87 21111 2 x1*x3 + -z^3*x3*x1 + (z^3 - z^2 + z - 1)*$.2/$.5*x4^2
+REL 87 21111 2 x1*x4 + -z^3*$.2*$.4/($.3*$.5)*x2^2 + (z^3 - z^2 + z - 1)*x4*x1
+REL 87 21111 2 x2*x4 + $.2/$.3*x3^2 + z^2*x4*x2
+REL 87 21111 2 x3*x4 + z*x4*x3
+MODULI 87 21111 2 fibre_dim=4 centraliser_dim=4 orbit_dim=3 moduli=1 family_dim=1
+DONE 87 21111 2 (0.1s)
+KOSZUL 87 21111 2 dual_relations=10
+KOSZUL 87 21111 2 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 87 21111 2 NOT_PBW no quadratic GB in 48 orders (0.6s, total 0.7s)
+RTEST_D 87 21111 2 FAIL initial_spaces=54 pbw=19 pbw_wrong_dual_hilbert=19 (7.7s)
+RTEST_O 87 21111 2 FAIL x1:xi^2_term x2:xi^2_term x3:xi^2_term x4:xi^2_term x1op:xi^2_term x2op:xi^2_term x3op:xi^2_term x4op:xi^2_term (7.7s)
+RVERDICT 87 21111 2 NOT_PBW_NO_CERTIFICATE (7.7s, total 8.4s)
+NE 87 21111 2 point 8,41,23,38,34; normal-element ideal: 951 generators (2.6s)
+NE 87 21111 2 components (projdim:GB degrees): 
+NETEST 87 21111 2 no_normal_element_of_degree_1
+NEVERDICT 87 21111 2 NE_FAIL (2.7s, total 11.1s)
+
+Total time: 8.689 seconds, Total memory usage: 32.09MB

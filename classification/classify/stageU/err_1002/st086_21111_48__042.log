@@ -1,0 +1,43 @@
+Magma V2.25-7     Fri Oct  2 2026 09:26:09 on ottawa   [Seed = 2976148302]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st086_21111_48__042.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 86 21111 48 CANDIDATE method=BINOMIAL dims=[] (0.1s)
+REL 86 21111 48 x1*x2 + 1/2*z^2*$.2/$.3*x3*x4 + 1/2*z^3*K1.1*$.2/$.3*x4*x3
+REL 86 21111 48 x1*x3 + (-z^3 + z^2 - z + 1)*x3*x1 + z^2*K1.1*$.2/$.1*x4^2
+REL 86 21111 48 x1*x4 + K1.1*x4*x1
+REL 86 21111 48 x2*x1 + 1/2*(z^3 - z^2 + z - 1)*K1.1*$.2/$.3*x3*x4 + 1/2*(z^3 - z^2 + z - 1)*$.2/$.3*x4*x3
+REL 86 21111 48 x2*x3 + z*K1.1*x3*x2
+REL 86 21111 48 x2*x4 + z^2*K1.1*$.1/$.3*x3^2 + z*x4*x2
+MODULI 86 21111 48 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=0
+DONE 86 21111 48 (0.2s)
+
+In file "st086_21111_48__042.m", line 267, column 34:
+>>   <"st042_21111_1", "CANDIDATE", [ R | cB[1], cB[2], cB[3]*cB[8] + -1*cB[5]
+                                    ^
+Runtime error in [ ... ]: Coerce failed for sequence element
+
+
+Total time: 0.700 seconds, Total memory usage: 32.09MB

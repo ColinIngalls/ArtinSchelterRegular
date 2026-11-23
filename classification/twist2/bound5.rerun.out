@@ -1,0 +1,6 @@
+atoms 126
+r<=3 best 2 ((0, 0, 0, 1, 4), (0, 0, 1, 2, 2), (0, 0, 4, 0, 1))
+r=4 prefilter done 36s; candidate counts by v5(minor gcd): {3: 240}
+after r=4: best v5 = 3, e.g. [(0, 0, 0, 1, 4), (0, 0, 1, 3, 1), (0, 1, 3, 0, 1), (0, 4, 1, 0, 0)]
+r=5 prefilter done 498s; candidate counts by v5(minor gcd): {}
+after r=5: best v5 = 3, e.g. [(0, 0, 0, 1, 4), (0, 0, 1, 3, 1), (0, 1, 3, 0, 1), (0, 4, 1, 0, 0)]

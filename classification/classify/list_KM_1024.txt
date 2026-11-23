@@ -1,0 +1,14 @@
+../stageKM/st120_222_3.s1
+../stageKM/st120_222_3.s2
+../stageKM/st087_21111_2.s1
+../stageKM/st087_21111_2.s2
+../stageKM/st087_21111_3.s1
+../stageKM/st087_21111_3.s2
+../stageKM/st103_2022_1.s1
+../stageKM/st103_2022_1.s2
+../stageKM/st103_2220_15.s1
+../stageKM/st103_2220_15.s2
+../stageKM/st112_222_8g1.s1
+../stageKM/st112_222_8g1.s2
+../stageKM/st112_222_8g2.s1
+../stageKM/st112_222_8g2.s2

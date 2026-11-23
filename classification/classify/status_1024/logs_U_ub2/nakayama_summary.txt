@@ -1,0 +1,398 @@
+== st002_111111_1.strat.nak.s1.log
+OB2STRAT 2 111111 1 dimZ(incl Hom)=54 dimH=53 dim(Z cap stratum)=54 -> extra in stratum 1, leaving 0 (KS in ambient: true; ambient dim 54) 
+OB2STRATDIR 2 111111 1 e1 in stratum ambient: true 
+OB2NAK 2 111111 1 dim W4 = 1 
+OB2NAK 2 111111 1 sigma0 = [ 37, 0, 0, 0, 0, 1/1258, 0, 0, 0, 0, 34, 0, 0, 0, 0, 1 ] (diagonal: true) 
+OB2NAK 2 111111 1 e1 sigma1 = [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 17/19, 0, 0, 0, 0, -1/38 ] 
+OB2NAKBLOCK 2 111111 1 e1 eigenvalue 1/1258 indices [ 2 ]: block [ 0 ] -> zero 
+OB2NAKMU 2 111111 1 e1 lambda=1/1258 idx=[ 2 ] charpoly=[ 0, 1 ] roots=[ <0, 1> ] 
+OB2NAKBLOCK 2 111111 1 e1 eigenvalue 34 indices [ 3 ]: block [ 17/19 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 2 111111 1 e1 lambda=34 idx=[ 3 ] charpoly=[ -17/19, 1 ] roots=[ <17/19, 1> ] 
+OB2NAKBLOCK 2 111111 1 e1 eigenvalue 1 indices [ 4 ]: block [ -1/38 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 2 111111 1 e1 lambda=1 idx=[ 4 ] charpoly=[ 1/38, 1 ] roots=[ <-1/38, 1> ] 
+OB2NAKBLOCK 2 111111 1 e1 eigenvalue 37 indices [ 1 ]: block [ 0 ] -> zero 
+OB2NAKMU 2 111111 1 e1 lambda=37 idx=[ 1 ] charpoly=[ 0, 1 ] roots=[ <0, 1> ] Total time: 1.199 seconds, Total memory usage: 32.09MB 
+== st072_2211_1.strat.nak.s1.log
+OB2STRAT 72 2211 1 dimZ(incl Hom)=54 dimH=53 dim(Z cap stratum)=53 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 57) 
+OB2STRATDIR 72 2211 1 e1 in stratum ambient: false 
+OB2NAK 72 2211 1 dim W4 = 1 
+OB2NAK 72 2211 1 sigma0 = [ 26, 0, 0, 0, 0, 1/14872, 0, 0, 0, 0, 22, 0, 0, 0, 0, 26 ] (diagonal: true) 
+OB2NAK 72 2211 1 e1 sigma1 = [ 11867154447859/1993338945860570, 0, 0, -5733011/15474026480, 0, -1497/41129155496, 0, 0, 0, 0, 2387409283159/498264280543120, 0, 483470550641/4419820279070, 0, 0, 84331/34310480 ] 
+OB2NAKBLOCK 72 2211 1 e1 eigenvalue 22 indices [ 3 ]: block [ 2387409283159/498264280543120 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 72 2211 1 e1 lambda=22 idx=[ 3 ] charpoly=[ -2387409283159/498264280543120, 1 ] roots=[ <2387409283159/498264280543120, 1> ] 
+OB2NAKBLOCK 72 2211 1 e1 eigenvalue 1/14872 indices [ 2 ]: block [ -1497/41129155496 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 72 2211 1 e1 lambda=1/14872 idx=[ 2 ] charpoly=[ 1497/41129155496, 1 ] roots=[ <-1497/41129155496, 1> ] 
+OB2NAKBLOCK 72 2211 1 e1 eigenvalue 26 indices [ 1, 4 ]: block [ 11867154447859/1993338945860570, -5733011/15474026480, 483470550641/4419820279070, 84331/34310480 ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 72 2211 1 e1 lambda=26 idx=[ 1, 4 ] charpoly=[ 22429263077/406623465674440, -134132319217579/15946711566884560, 1 ] roots=[] Total time: 2.310 seconds, Total memory usage: 32.09MB 
+== st073_2211_4.strat.nak.s1.log
+OB2STRAT 73 2211 4 dimZ(incl Hom)=52 dimH=51 dim(Z cap stratum)=52 -> extra in stratum 1, leaving 0 (KS in ambient: true; ambient dim 58) 
+OB2STRATDIR 73 2211 4 e1 in stratum ambient: true 
+OB2NAK 73 2211 4 dim W4 = 1 
+OB2NAK 73 2211 4 sigma0 = [ 37, 0, 0, 0, 0, 1/1369, 0, 0, 0, 0, 37, 0, 0, 0, 0, 1 ] (diagonal: true) 
+OB2NAK 73 2211 4 e1 sigma1 = [ 59751857849/51725239584, 0, 0, 0, 0, 472944745/8851481623812, 0, 0, 0, 0, 59751857849/51725239584, 0, 0, 0, 0, -34431/253936 ] 
+OB2NAKBLOCK 73 2211 4 e1 eigenvalue 1 indices [ 4 ]: block [ -34431/253936 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 73 2211 4 e1 lambda=1 idx=[ 4 ] charpoly=[ 34431/253936, 1 ] roots=[ <-34431/253936, 1> ] 
+OB2NAKBLOCK 73 2211 4 e1 eigenvalue 37 indices [ 1, 3 ]: block [ 59751857849/51725239584, 0, 0, 59751857849/51725239584 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 73 2211 4 e1 lambda=37 idx=[ 1, 3 ] charpoly=[ 3570284516407102906801/2675500410022200493056, -59751857849/25862619792, 1 ] roots=[ <59751857849/51725239584, 2> ] 
+OB2NAKBLOCK 73 2211 4 e1 eigenvalue 1/1369 indices [ 2 ]: block [ 472944745/8851481623812 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 73 2211 4 e1 lambda=1/1369 idx=[ 2 ] charpoly=[ -472944745/8851481623812, 1 ] roots=[ <472944745/8851481623812, 1> ] Total time: 1.840 seconds, Total memory usage: 32.09MB 
+== st076_2211_3.strat.nak.s1.log
+OB2STRAT 76 2211 3 dimZ(incl Hom)=52 dimH=51 dim(Z cap stratum)=51 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 55) 
+OB2STRATDIR 76 2211 3 e1 in stratum ambient: false 
+OB2NAK 76 2211 3 dim W4 = 1 
+OB2NAK 76 2211 3 sigma0 = [ -8, 0, 0, 0, 0, 1/8, 0, 0, 0, 0, 1/8, 0, 0, 0, 0, 8 ] (diagonal: true) 
+OB2NAK 76 2211 3 e1 sigma1 = [ 0, 0, 0, 0, 0, 79201/4360432, -37/4624, 0, 0, -253955/10083499, -79201/4360432, 0, 0, 0, 0, 0 ] 
+OB2NAKBLOCK 76 2211 3 e1 eigenvalue -8 indices [ 1 ]: block [ 0 ] -> zero 
+OB2NAKMU 76 2211 3 e1 lambda=-8 idx=[ 1 ] charpoly=[ 0, 1 ] roots=[ <0, 1> ] 
+OB2NAKBLOCK 76 2211 3 e1 eigenvalue 8 indices [ 4 ]: block [ 0 ] -> zero 
+OB2NAKMU 76 2211 3 e1 lambda=8 idx=[ 4 ] charpoly=[ 0, 1 ] roots=[ <0, 1> ] 
+OB2NAKBLOCK 76 2211 3 e1 eigenvalue 1/8 indices [ 2, 3 ]: block [ 79201/4360432, -37/4624, -253955/10083499, -79201/4360432 ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 76 2211 3 e1 lambda=1/8 idx=[ 2, 3 ] charpoly=[ -34963569/65790198016, 0, 1 ] roots=[ <-5913/256496, 1>, <5913/256496, 1> ] Total time: 3.149 seconds, Total memory usage: 32.09MB 
+== st080_2211_3.strat.nak.s1.log
+OB2STRAT 80 2211 3 dimZ(incl Hom)=53 dimH=52 dim(Z cap stratum)=53 -> extra in stratum 1, leaving 0 (KS in ambient: true; ambient dim 59) 
+OB2STRATDIR 80 2211 3 e1 in stratum ambient: true 
+OB2NAK 80 2211 3 dim W4 = 1 
+OB2NAK 80 2211 3 sigma0 = [ -22, 0, 0, 0, 0, -22, 0, 0, 0, 0, 1/10648, 0, 0, 0, 0, 22 ] (diagonal: true) 
+OB2NAK 80 2211 3 e1 sigma1 = [ 35457087/672328853, 506/469, 0, 0, 47971353/1344657706, 489429891/672328853, 0, 0, 0, 0, 152613/30528603952, 0, 0, 0, 0, -559581/1433537 ] 
+OB2NAKBLOCK 80 2211 3 e1 eigenvalue 22 indices [ 4 ]: block [ -559581/1433537 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 80 2211 3 e1 lambda=22 idx=[ 4 ] charpoly=[ 559581/1433537, 1 ] roots=[ <-559581/1433537, 1> ] 
+OB2NAKBLOCK 80 2211 3 e1 eigenvalue 1/10648 indices [ 3 ]: block [ 152613/30528603952 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 80 2211 3 e1 lambda=1/10648 idx=[ 3 ] charpoly=[ -152613/30528603952, 1 ] roots=[ <152613/30528603952, 1> ] 
+OB2NAKBLOCK 80 2211 3 e1 eigenvalue -22 indices [ 1, 2 ]: block [ 35457087/672328853, 506/469, 47971353/1344657706, 489429891/672328853 ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 80 2211 3 e1 lambda=-22 idx=[ 1, 2 ] charpoly=[ -44725269199416/452026086576295609, -1119162/1433537, 1 ] roots=[] Total time: 1.929 seconds, Total memory usage: 32.09MB 
+== st081_2211_4.strat.nak.s1.log
+OB2STRAT 81 2211 4 dimZ(incl Hom)=53 dimH=51 dim(Z cap stratum)=52 -> extra in stratum 1, leaving 1 (KS in ambient: true; ambient dim 58) 
+OB2STRATDIR 81 2211 4 e1 in stratum ambient: false 
+OB2STRATDIR 81 2211 4 e2 in stratum ambient: false 
+OB2NAK 81 2211 4 dim W4 = 1 
+OB2NAK 81 2211 4 sigma0 = [ z, 0, 0, 0, 0, z, 0, 0, 0, 0, -z, 0, 0, 0, 0, 1 ] (diagonal: true) 
+OB2NAK 81 2211 4 e1 sigma1 = [ 1/70891649462713*(906476449824*z + 1168483707648), 1/2758783*(48898*z - 88044), 0, 0, 1/70891649462713*(-2503617744384*z + 1978266469536), 1/70891649462713*(3701000143872*z - 2924393911488), 0, 0, 0, 0, 1/25696711*(-835056*z + 318240), 0, 0, 0, 0, 1/25696711*(-954720*z - 1550448) ] 
+OB2NAKBLOCK 81 2211 4 e1 eigenvalue -z indices [ 3 ]: block [ 1/25696711*(-835056*z + 318240) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 81 2211 4 e1 lambda=-z idx=[ 3 ] charpoly=[ 1/25696711*(835056*z - 318240), 1 ] roots=[ <1/25696711*(-835056*z + 318240), 1> ] 
+OB2NAKBLOCK 81 2211 4 e1 eigenvalue 1 indices [ 4 ]: block [ 1/25696711*(-954720*z - 1550448) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 81 2211 4 e1 lambda=1 idx=[ 4 ] charpoly=[ 1/25696711*(954720*z + 1550448), 1 ] roots=[ <1/25696711*(-954720*z - 1550448), 1> ] 
+OB2NAKBLOCK 81 2211 4 e1 eigenvalue z indices [ 1, 2 ]: block [ 1/70891649462713*(906476449824*z + 1168483707648), 1/2758783*(48898*z - 88044), 1/70891649462713*(-2503617744384*z + 1978266469536), 1/70891649462713*(3701000143872*z - 2924393911488) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 81 2211 4 e1 lambda=z idx=[ 1, 2 ] charpoly=[ 1/5025625963544176381577320369*(24358853011499923325760*z - 5442104696532205372894080), 1/25696711*(-1670112*z + 636480), 1 ] roots=[] 
+OB2NAK 81 2211 4 e2 sigma1 = [ 1/4607957215076345*(241604798504976*z - 353855962854432), 1/179320895*(-8455102*z + 15223956), 0, 0, 1/4607957215076345*(432908163887616*z - 342068076058464), 1/4607957215076345*(-241604798504976*z + 353855962854432), 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] 
+OB2NAKBLOCK 81 2211 4 e2 eigenvalue -z indices [ 3 ]: block [ 0 ] -> zero 
+OB2NAKMU 81 2211 4 e2 lambda=-z idx=[ 3 ] charpoly=[ 0, 1 ] roots=[ <0, 1> ] 
+OB2NAKBLOCK 81 2211 4 e2 eigenvalue 1 indices [ 4 ]: block [ 0 ] -> zero 
+OB2NAKMU 81 2211 4 e2 lambda=1 idx=[ 4 ] charpoly=[ 0, 1 ] roots=[ <0, 1> ] 
+OB2NAKBLOCK 81 2211 4 e2 eigenvalue z indices [ 1, 2 ]: block [ 1/4607957215076345*(241604798504976*z - 353855962854432), 1/179320895*(-8455102*z + 15223956), 1/4607957215076345*(432908163887616*z - 342068076058464), 1/4607957215076345*(-241604798504976*z + 353855962854432) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 81 2211 4 e2 lambda=z idx=[ 1, 2 ] charpoly=[ 1/21233269695974145212164178559025*(-37005705817211178422173209024*z - 27079443935124388501308149376), 0, 1 ] roots=[] Total time: 2.120 seconds, Total memory usage: 32.09MB 
+== st090_2211_7.strat.nak.s1.log
+OB2STRAT 90 2211 7 dimZ(incl Hom)=53 dimH=52 dim(Z cap stratum)=53 -> extra in stratum 1, leaving 0 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 90 2211 7 e1 in stratum ambient: true 
+OB2NAK 90 2211 7 dim W4 = 1 
+OB2NAK 90 2211 7 sigma0 = [ 5153632, 0, 0, 0, 0, 1/10648, 0, 0, 0, 0, 1/10648, 0, 0, 0, 0, 22 ] (diagonal: true) 
+OB2NAK 90 2211 7 e1 sigma1 = [ 1140605546194270041848561984/416454254264915108442603, 0, 0, 0, 0, -1051508442047966257/270197518384098625212317997, -21373927734258072905/52721467001775341504842536, 0, 0, -78852694197224882561126/43394532045041391504973907272191, -311948513996341588722821/4233612882443062585851112904604, 0, 0, 0, 0, 29942432608/4620171207249 ] 
+OB2NAKBLOCK 90 2211 7 e1 eigenvalue 22 indices [ 4 ]: block [ 29942432608/4620171207249 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 90 2211 7 e1 lambda=22 idx=[ 4 ] charpoly=[ -29942432608/4620171207249, 1 ] roots=[ <29942432608/4620171207249, 1> ] 
+OB2NAKBLOCK 90 2211 7 e1 eigenvalue 1/10648 indices [ 2, 3 ]: block [ -1051508442047966257/270197518384098625212317997, -21373927734258072905/52721467001775341504842536, -78852694197224882561126/43394532045041391504973907272191, -311948513996341588722821/4233612882443062585851112904604 ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 90 2211 7 e1 lambda=1/10648 idx=[ 2, 3 ] charpoly=[ -123714293284410794444358604793/274963846420618719016453590777593360381536338, 20812041290761859716735/268281496414475372519158623012, 1 ] roots=[ <-170127458/2049815958949473, 1>, <1454371854358874796617/268281496414475372519158623012, 1> ] 
+OB2NAKBLOCK 90 2211 7 e1 eigenvalue 5153632 indices [ 1 ]: block [ 1140605546194270041848561984/416454254264915108442603 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 90 2211 7 e1 lambda=5153632 idx=[ 1 ] charpoly=[ -1140605546194270041848561984/416454254264915108442603, 1 ] roots=[ <1140605546194270041848561984/416454254264915108442603, 1> ] Total time: 5.150 seconds, Total memory usage: 32.09MB 
+== st091_2211_10.strat.nak.s1.log
+OB2STRAT 91 2211 10 dimZ(incl Hom)=52 dimH=51 dim(Z cap stratum)=51 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 58) 
+OB2STRATDIR 91 2211 10 e1 in stratum ambient: false 
+OB2NAK 91 2211 10 dim W4 = 1 
+OB2NAK 91 2211 10 sigma0 = [ -37, 0, 0, 0, 0, 37, 0, 0, 0, 0, 1/50653, 0, 0, 0, 0, 37 ] (diagonal: true) 
+OB2NAK 91 2211 10 e1 sigma1 = [ 0, 0, 0, 0, 0, -1887784128552308246720/1126370470236595474446657, 0, 120492075761543192/1126370470236595474446657, 0, 0, 1333321355/1491653268234054297, 0, 0, -13428567779593743991400/1126370470236595474446657, 0, 857108597214797165/1126370470236595474446657 ] 
+OB2NAKBLOCK 91 2211 10 e1 eigenvalue 37 indices [ 2, 4 ]: block [ -1887784128552308246720/1126370470236595474446657, 120492075761543192/1126370470236595474446657, -13428567779593743991400/1126370470236595474446657, 857108597214797165/1126370470236595474446657 ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 91 2211 10 e1 lambda=37 idx=[ 2, 4 ] charpoly=[ 0, 1825316934995/1089593329608513, 1 ] roots=[ <0, 1>, <-1825316934995/1089593329608513, 1> ] 
+OB2NAKBLOCK 91 2211 10 e1 eigenvalue 1/50653 indices [ 3 ]: block [ 1333321355/1491653268234054297 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 91 2211 10 e1 lambda=1/50653 idx=[ 3 ] charpoly=[ -1333321355/1491653268234054297, 1 ] roots=[ <1333321355/1491653268234054297, 1> ] 
+OB2NAKBLOCK 91 2211 10 e1 eigenvalue -37 indices [ 1 ]: block [ 0 ] -> zero 
+OB2NAKMU 91 2211 10 e1 lambda=-37 idx=[ 1 ] charpoly=[ 0, 1 ] roots=[ <0, 1> ] Total time: 31.670 seconds, Total memory usage: 32.09MB 
+== st091_2211_11.strat.nak.s1.log
+OB2STRAT 91 2211 11 dimZ(incl Hom)=52 dimH=51 dim(Z cap stratum)=51 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 58) 
+OB2STRATDIR 91 2211 11 e1 in stratum ambient: false 
+OB2NAK 91 2211 11 dim W4 = 1 
+OB2NAK 91 2211 11 sigma0 = [ -37, 0, 0, 0, 0, 37, 0, 0, 0, 0, 1/50653, 0, 0, 0, 0, 37 ] (diagonal: true) 
+OB2NAK 91 2211 11 e1 sigma1 = [ 0, 0, 0, 0, 0, -1887784128552308246720/1126370470236595474446657, 0, 120492075761543192/1126370470236595474446657, 0, 0, 1333321355/1491653268234054297, 0, 0, -13428567779593743991400/1126370470236595474446657, 0, 857108597214797165/1126370470236595474446657 ] 
+OB2NAKBLOCK 91 2211 11 e1 eigenvalue 37 indices [ 2, 4 ]: block [ -1887784128552308246720/1126370470236595474446657, 120492075761543192/1126370470236595474446657, -13428567779593743991400/1126370470236595474446657, 857108597214797165/1126370470236595474446657 ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 91 2211 11 e1 lambda=37 idx=[ 2, 4 ] charpoly=[ 0, 1825316934995/1089593329608513, 1 ] roots=[ <0, 1>, <-1825316934995/1089593329608513, 1> ] 
+OB2NAKBLOCK 91 2211 11 e1 eigenvalue 1/50653 indices [ 3 ]: block [ 1333321355/1491653268234054297 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 91 2211 11 e1 lambda=1/50653 idx=[ 3 ] charpoly=[ -1333321355/1491653268234054297, 1 ] roots=[ <1333321355/1491653268234054297, 1> ] 
+OB2NAKBLOCK 91 2211 11 e1 eigenvalue -37 indices [ 1 ]: block [ 0 ] -> zero 
+OB2NAKMU 91 2211 11 e1 lambda=-37 idx=[ 1 ] charpoly=[ 0, 1 ] roots=[ <0, 1> ] Total time: 30.910 seconds, Total memory usage: 32.09MB 
+== st092_2211_1.strat.nak.s1.log
+OB2STRAT 92 2211 1 dimZ(incl Hom)=52 dimH=51 dim(Z cap stratum)=51 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 57) 
+OB2STRATDIR 92 2211 1 e1 in stratum ambient: false 
+OB2NAK 92 2211 1 dim W4 = 1 
+OB2NAK 92 2211 1 sigma0 = [ z, 0, 0, 0, 0, z^3, 0, 0, 0, 0, z, 0, 0, 0, 0, 1 ] (diagonal: true) 
+OB2NAK 92 2211 1 e1 sigma1 = [ -3/23*z, 0, 0, 0, 0, 1/23*z^3, 0, 0, 0, 0, -3/23*z, 0, 0, 0, 0, 5/23 ] 
+OB2NAKBLOCK 92 2211 1 e1 eigenvalue 1 indices [ 4 ]: block [ 5/23 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 92 2211 1 e1 lambda=1 idx=[ 4 ] charpoly=[ -5/23, 1 ] roots=[ <5/23, 1> ] 
+OB2NAKBLOCK 92 2211 1 e1 eigenvalue z^3 indices [ 2 ]: block [ 1/23*z^3 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 92 2211 1 e1 lambda=z^3 idx=[ 2 ] charpoly=[ -1/23*z^3, 1 ] roots=[ <1/23*z^3, 1> ] 
+OB2NAKBLOCK 92 2211 1 e1 eigenvalue z indices [ 1, 3 ]: block [ -3/23*z, 0, 0, -3/23*z ] -> scalar (eigenvalue moves) 
+OB2NAKMU 92 2211 1 e1 lambda=z idx=[ 1, 3 ] charpoly=[ 9/529*z^2, 6/23*z, 1 ] roots=[ <-3/23*z, 2> ] Total time: 2.859 seconds, Total memory usage: 32.09MB 
+== st096_2211_13.strat.nak.s1.log
+OB2STRAT 96 2211 13 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 58) 
+OB2STRATDIR 96 2211 13 e1 in stratum ambient: false 
+OB2NAK 96 2211 13 dim W4 = 1 
+OB2NAK 96 2211 13 sigma0 = [ -z, 0, 0, 0, 0, z, 0, 0, 0, 0, -z^5, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 96 2211 13 e1 sigma1 = [ 1/68537507822417*(-278536364376*z^7 - 2516223681792*z^6 - 1411540114176*z^5 - 3151811151192*z^4 - 1768089182376*z^3 - 2171840694660*z^2 - 1218349657980*z + 496521345192), 0, 0, 0, 0, 1/276317057559286556776924817*(83420316871353396995226616*z^7 - 19004309925445593118322688*z^6 - 52911156182469954336655264*z^5 - 132670735288832600433899592*z^4 - 158886312984051140163994136*z^3 - 169812821173543723336097212*z^2 - 171656051549899907860476868*z - 105849937983169305396
+OB2NAKBLOCK 96 2211 13 e1 eigenvalue -z indices [ 1 ]: block [ 1/68537507822417*(-278536364376*z^7 - 2516223681792*z^6 - 1411540114176*z^5 - 3151811151192*z^4 - 1768089182376*z^3 - 2171840694660*z^2 - 1218349657980*z + 496521345192) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 96 2211 13 e1 lambda=-z idx=[ 1 ] charpoly=[ 1/68537507822417*(278536364376*z^7 + 2516223681792*z^6 + 1411540114176*z^5 + 3151811151192*z^4 + 1768089182376*z^3 + 2171840694660*z^2 + 1218349657980*z - 496521345192), 1 ] roots=[ <1/68537507822417*(-278536364376*z^7 - 2516223681792*z^6 - 1411540114176*z^5 - 3151811151192*z^4 - 1768089182376*z^3 - 2171840694660*z^2 - 1218349657980*z + 496521345192), 1> ] 
+OB2NAKBLOCK 96 2211 13 e1 eigenvalue -z^5 indices [ 3 ]: block [ 1/68537507822417*(589363060792*z^7 + 723946898220*z^6 + 406116552660*z^5 - 165507115064*z^4 - 92845454792*z^3 - 838741227264*z^2 - 470513371392*z - 1050603717064) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 96 2211 13 e1 lambda=-z^5 idx=[ 3 ] charpoly=[ 1/68537507822417*(-589363060792*z^7 - 723946898220*z^6 - 406116552660*z^5 + 165507115064*z^4 + 92845454792*z^3 + 838741227264*z^2 + 470513371392*z + 1050603717064), 1 ] roots=[ <1/68537507822417*(589363060792*z^7 + 723946898220*z^6 + 406116552660*z^5 - 165507115064*z^4 - 92845454792*z^3 - 838741227264*z^2 - 470513371392*z - 1050603717064), 1> ] 
+OB2NAKBLOCK 96 2211 13 e1 eigenvalue z indices [ 2, 4 ]: block [ 1/276317057559286556776924817*(83420316871353396995226616*z^7 - 19004309925445593118322688*z^6 - 52911156182469954336655264*z^5 - 132670735288832600433899592*z^4 - 158886312984051140163994136*z^3 - 169812821173543723336097212*z^2 - 171656051549899907860476868*z - 105849937983169305396695176), 1/276317057559286556776924817*(-396284338035853014189666056*z^7 - 272571868736254897404557520*z^6 + 38038828045571339147390128*z^5 + 27434340
+OB2NAKMU 96 2211 13 e1 lambda=z idx=[ 2, 4 ] charpoly=[ 1/4697389978507871465207721889*(-38552214917382270390374400*z^7 - 29466335977878775643277120*z^6 - 20927654945261243204469120*z^5 + 2037335734811186098034640*z^4 + 8871591113561626791229920*z^3 + 32518463525287595544158160*z^2 + 33692296555394589306199680*z + 43812035076311417958217920), 1/68537507822417*(185690909584*z^7 + 1677482454528*z^6 + 941026742784*z^5 + 2101207434128*z^4 + 1178726121584*z^3 + 1447893796440*z^2 + 812233105320*z - 33
+== st096_2211_14.strat.nak.s1.log
+OB2STRAT 96 2211 14 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 58) 
+OB2STRATDIR 96 2211 14 e1 in stratum ambient: false 
+OB2NAK 96 2211 14 dim W4 = 1 
+OB2NAK 96 2211 14 sigma0 = [ -z, 0, 0, 0, 0, z, 0, 0, 0, 0, -z^5, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 96 2211 14 e1 sigma1 = [ 1/68537507822417*(772824584148*z^7 - 1926435832620*z^6 - 1080683515860*z^5 + 1753734480684*z^4 + 983802269652*z^3 - 628096709376*z^2 - 352346934528*z - 1377643823916), 0, 0, 0, 0, 1/276317057559286556776924817*(42987701167491752844150668*z^7 - 49516354292330269772627412*z^6 - 74420294771763047979784076*z^5 + 11374075486048536841102452*z^4 + 62867774713223367581829356*z^3 + 33654462881868293314793344*z^2 - 13160283949275964489840960*z - 58656806344700648661264180),
+OB2NAKBLOCK 96 2211 14 e1 eigenvalue -z indices [ 1 ]: block [ 1/68537507822417*(772824584148*z^7 - 1926435832620*z^6 - 1080683515860*z^5 + 1753734480684*z^4 + 983802269652*z^3 - 628096709376*z^2 - 352346934528*z - 1377643823916) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 96 2211 14 e1 lambda=-z idx=[ 1 ] charpoly=[ 1/68537507822417*(-772824584148*z^7 + 1926435832620*z^6 + 1080683515860*z^5 - 1753734480684*z^4 - 983802269652*z^3 + 628096709376*z^2 + 352346934528*z + 1377643823916), 1 ] roots=[ <1/68537507822417*(772824584148*z^7 - 1926435832620*z^6 - 1080683515860*z^5 + 1753734480684*z^4 + 983802269652*z^3 - 628096709376*z^2 - 352346934528*z - 1377643823916), 1> ] 
+OB2NAKBLOCK 96 2211 14 e1 eigenvalue z indices [ 2, 4 ]: block [ 1/276317057559286556776924817*(42987701167491752844150668*z^7 - 49516354292330269772627412*z^6 - 74420294771763047979784076*z^5 + 11374075486048536841102452*z^4 + 62867774713223367581829356*z^3 + 33654462881868293314793344*z^2 - 13160283949275964489840960*z - 58656806344700648661264180), 1/276317057559286556776924817*(-254379011237896184042965252*z^7 - 267318602874986513199533036*z^6 + 81116239296989002913079540*z^5 + 3210209897627
+OB2NAKMU 96 2211 14 e1 lambda=z idx=[ 2, 4 ] charpoly=[ 1/4697389978507871465207721889*(-6727328225063507099750400*z^7 - 7061692095017441528394720*z^6 - 5805826686581974697670720*z^5 + 11952690572309969356243440*z^4 + 15237392466733174789377120*z^3 - 9871932224889674933978640*z^2 - 15870936817991538601465920*z + 1544492666815605256895520), 1/68537507822417*(-515216389432*z^7 + 1284290555080*z^6 + 720455677240*z^5 - 1169156320456*z^4 - 655868179768*z^3 + 418731139584*z^2 + 234897956352*z + 918429
+OB2NAKBLOCK 96 2211 14 e1 eigenvalue -z^5 indices [ 3 ]: block [ 1/68537507822417*(-327934089884*z^7 + 209365569792*z^6 + 117448978176*z^5 + 459214607972*z^4 + 257608194716*z^3 - 642145277540*z^2 - 360227838620*z + 584578160228) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 96 2211 14 e1 lambda=-z^5 idx=[ 3 ] charpoly=[ 1/68537507822417*(327934089884*z^7 - 209365569792*z^6 - 117448978176*z^5 - 459214607972*z^4 - 257608194716*z^3 + 642145277540*z^2 + 360227838620*z - 584578160228), 1 ] roots=[ <1/68537507822417*(-327934089884*z^7 + 209365569792*z^6 + 117448978176*z^5 + 459214607972*z^4 + 257608194716*z^3 - 642145277540*z^2 - 360227838620*z + 584578160228), 1> ] Total time: 12.300 seconds, Total memory usage: 64.12MB 
+== st099_222_8.strat.nak.s1.log
+OB2STRAT 99 222 8 dimZ(incl Hom)=53 dimH=52 dim(Z cap stratum)=52 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 99 222 8 e1 in stratum ambient: false 
+OB2NAK 99 222 8 dim W4 = 1 
+OB2NAK 99 222 8 sigma0 = [ 22, 0, 0, 0, 0, -1/22, 0, 0, 0, 0, z, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 99 222 8 e1 sigma1 = [ 1/17723438676347359188809213485*(-1126692682393785496570398598*z - 2513078975772464427233352106), 0, 0, 0, 0, 1/389915650879641902153802696670*(-270563694841457189725335489*z - 89015178827915477552373903), 0, 0, 0, 0, 1/126885148145257501*(-161971965810312*z - 1107322308555500), 1/126885148145257501*(-1283445805475100*z + 2018475927890204), 0, 0, 1/5202291073955557541*(-15582520851378368*z - 12120464085737408), 1/126885148145257501*(342495385740184*z + 2677689514278
+OB2NAKBLOCK 99 222 8 e1 eigenvalue 22 indices [ 1 ]: block [ 1/17723438676347359188809213485*(-1126692682393785496570398598*z - 2513078975772464427233352106) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 99 222 8 e1 lambda=22 idx=[ 1 ] charpoly=[ 1/17723438676347359188809213485*(1126692682393785496570398598*z + 2513078975772464427233352106), 1 ] roots=[ <1/17723438676347359188809213485*(-1126692682393785496570398598*z - 2513078975772464427233352106), 1> ] 
+OB2NAKBLOCK 99 222 8 e1 eigenvalue z indices [ 3, 4 ]: block [ 1/126885148145257501*(-161971965810312*z - 1107322308555500), 1/126885148145257501*(-1283445805475100*z + 2018475927890204), 1/5202291073955557541*(-15582520851378368*z - 12120464085737408), 1/126885148145257501*(342495385740184*z + 2677689514278148) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 99 222 8 e1 lambda=z idx=[ 3, 4 ] charpoly=[ 1/63759913828140039510001*(-1684039089421291584*z - 7227904567503446640), 1/252507255001*(-359249872*z - 3125102648), 1 ] roots=[ <1/252507255001*(-179624936*z - 1562551324), 1>, <1/252507255001*(538874808*z + 4687653972), 1> ] 
+OB2NAKBLOCK 99 222 8 e1 eigenvalue -1/22 indices [ 2 ]: block [ 1/389915650879641902153802696670*(-270563694841457189725335489*z - 89015178827915477552373903) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 99 222 8 e1 lambda=-1/22 idx=[ 2 ] charpoly=[ 1/389915650879641902153802696670*(270563694841457189725335489*z + 89015178827915477552373903), 1 ] roots=[ <1/389915650879641902153802696670*(-270563694841457189725335489*z - 89015178827915477552373903), 1> ] Total time: 28.449 seconds, Total memory usage: 32.09MB 
+== st104_2211_19.strat.nak.s1.log
+OB2STRAT 104 2211 19 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 104 2211 19 e1 in stratum ambient: false 
+OB2NAK 104 2211 19 dim W4 = 1 
+OB2NAK 104 2211 19 sigma0 = [ -z, 0, 0, 0, 0, -z^5, 0, 0, 0, 0, -z^5, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 104 2211 19 e1 sigma1 = [ -4/697*z^2, 0, 0, 0, 0, 1/445383*(15088*z^7 + 12532*z^6 - 15088*z^3 - 15088*z^2 - 15088*z - 15088), 1/10863*(-1886*z^7 - 608*z^6 + 1886*z^3 + 1886*z^2 + 1886*z + 1886), 0, 0, 1/445383*(2944*z^7 + 2944*z^6 - 2944*z^3 - 2944*z^2 - 2944*z - 2944), 1/445383*(-15088*z^7 - 7420*z^6 + 15088*z^3 + 15088*z^2 + 15088*z + 15088), 0, 0, 0, 0, 4/697*z^2 ] 
+OB2NAKBLOCK 104 2211 19 e1 eigenvalue -z indices [ 1 ]: block [ -4/697*z^2 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 104 2211 19 e1 lambda=-z idx=[ 1 ] charpoly=[ 4/697*z^2, 1 ] roots=[ <-4/697*z^2, 1> ] 
+OB2NAKBLOCK 104 2211 19 e1 eigenvalue -z^5 indices [ 2, 3 ]: block [ 1/445383*(15088*z^7 + 12532*z^6 - 15088*z^3 - 15088*z^2 - 15088*z - 15088), 1/10863*(-1886*z^7 - 608*z^6 + 1886*z^3 + 1886*z^2 + 1886*z + 1886), 1/445383*(2944*z^7 + 2944*z^6 - 2944*z^3 - 2944*z^2 - 2944*z - 2944), 1/445383*(-15088*z^7 - 7420*z^6 + 15088*z^3 + 15088*z^2 + 15088*z + 15088) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 104 2211 19 e1 lambda=-z^5 idx=[ 2, 3 ] charpoly=[ 48/485809*z^4, -8/697*z^6, 1 ] roots=[ <-4/697*z^6, 1>, <12/697*z^6, 1> ] 
+OB2NAKBLOCK 104 2211 19 e1 eigenvalue z indices [ 4 ]: block [ 4/697*z^2 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 104 2211 19 e1 lambda=z idx=[ 4 ] charpoly=[ -4/697*z^2, 1 ] roots=[ <4/697*z^2, 1> ] Total time: 20.469 seconds, Total memory usage: 64.12MB 
+== st104_2211_20.strat.nak.s1.log
+OB2STRAT 104 2211 20 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 104 2211 20 e1 in stratum ambient: false 
+OB2NAK 104 2211 20 dim W4 = 1 
+OB2NAK 104 2211 20 sigma0 = [ -z, 0, 0, 0, 0, -z^5, 0, 0, 0, 0, -z^5, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 104 2211 20 e1 sigma1 = [ -4/697*z^2, 0, 0, 0, 0, 1/445383*(-15088*z^7 + 12532*z^6 + 15088*z^5 - 15088*z^3 - 15088*z^2 + 15088), 1/10863*(1886*z^7 - 608*z^6 - 1886*z^5 + 1886*z^3 + 1886*z^2 - 1886), 0, 0, 1/445383*(-2944*z^7 + 2944*z^6 + 2944*z^5 - 2944*z^3 - 2944*z^2 + 2944), 1/445383*(15088*z^7 - 7420*z^6 - 15088*z^5 + 15088*z^3 + 15088*z^2 - 15088), 0, 0, 0, 0, 4/697*z^2 ] 
+OB2NAKBLOCK 104 2211 20 e1 eigenvalue -z^5 indices [ 2, 3 ]: block [ 1/445383*(-15088*z^7 + 12532*z^6 + 15088*z^5 - 15088*z^3 - 15088*z^2 + 15088), 1/10863*(1886*z^7 - 608*z^6 - 1886*z^5 + 1886*z^3 + 1886*z^2 - 1886), 1/445383*(-2944*z^7 + 2944*z^6 + 2944*z^5 - 2944*z^3 - 2944*z^2 + 2944), 1/445383*(15088*z^7 - 7420*z^6 - 15088*z^5 + 15088*z^3 + 15088*z^2 - 15088) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 104 2211 20 e1 lambda=-z^5 idx=[ 2, 3 ] charpoly=[ 48/485809*z^4, -8/697*z^6, 1 ] roots=[ <-4/697*z^6, 1>, <12/697*z^6, 1> ] 
+OB2NAKBLOCK 104 2211 20 e1 eigenvalue z indices [ 4 ]: block [ 4/697*z^2 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 104 2211 20 e1 lambda=z idx=[ 4 ] charpoly=[ -4/697*z^2, 1 ] roots=[ <4/697*z^2, 1> ] 
+OB2NAKBLOCK 104 2211 20 e1 eigenvalue -z indices [ 1 ]: block [ -4/697*z^2 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 104 2211 20 e1 lambda=-z idx=[ 1 ] charpoly=[ 4/697*z^2, 1 ] roots=[ <-4/697*z^2, 1> ] Total time: 19.910 seconds, Total memory usage: 64.12MB 
+== st104_2211_21.strat.nak.s1.log
+OB2STRAT 104 2211 21 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 104 2211 21 e1 in stratum ambient: false 
+OB2NAK 104 2211 21 dim W4 = 1 
+OB2NAK 104 2211 21 sigma0 = [ -z, 0, 0, 0, 0, -z^5, 0, 0, 0, 0, -z^5, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 104 2211 21 e1 sigma1 = [ -4/697*z^2, 0, 0, 0, 0, 1/445383*(-15088*z^7 + 12532*z^6 + 15088*z^3 - 15088*z^2 + 15088*z - 15088), 1/10863*(1886*z^7 - 608*z^6 - 1886*z^3 + 1886*z^2 - 1886*z + 1886), 0, 0, 1/445383*(-2944*z^7 + 2944*z^6 + 2944*z^3 - 2944*z^2 + 2944*z - 2944), 1/445383*(15088*z^7 - 7420*z^6 - 15088*z^3 + 15088*z^2 - 15088*z + 15088), 0, 0, 0, 0, 4/697*z^2 ] 
+OB2NAKBLOCK 104 2211 21 e1 eigenvalue z indices [ 4 ]: block [ 4/697*z^2 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 104 2211 21 e1 lambda=z idx=[ 4 ] charpoly=[ -4/697*z^2, 1 ] roots=[ <4/697*z^2, 1> ] 
+OB2NAKBLOCK 104 2211 21 e1 eigenvalue -z indices [ 1 ]: block [ -4/697*z^2 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 104 2211 21 e1 lambda=-z idx=[ 1 ] charpoly=[ 4/697*z^2, 1 ] roots=[ <-4/697*z^2, 1> ] 
+OB2NAKBLOCK 104 2211 21 e1 eigenvalue -z^5 indices [ 2, 3 ]: block [ 1/445383*(-15088*z^7 + 12532*z^6 + 15088*z^3 - 15088*z^2 + 15088*z - 15088), 1/10863*(1886*z^7 - 608*z^6 - 1886*z^3 + 1886*z^2 - 1886*z + 1886), 1/445383*(-2944*z^7 + 2944*z^6 + 2944*z^3 - 2944*z^2 + 2944*z - 2944), 1/445383*(15088*z^7 - 7420*z^6 - 15088*z^3 + 15088*z^2 - 15088*z + 15088) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 104 2211 21 e1 lambda=-z^5 idx=[ 2, 3 ] charpoly=[ 48/485809*z^4, -8/697*z^6, 1 ] roots=[ <-4/697*z^6, 1>, <12/697*z^6, 1> ] Total time: 20.000 seconds, Total memory usage: 64.12MB 
+== st104_2211_22.strat.nak.s1.log
+OB2STRAT 104 2211 22 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 104 2211 22 e1 in stratum ambient: false 
+OB2NAK 104 2211 22 dim W4 = 1 
+OB2NAK 104 2211 22 sigma0 = [ -z, 0, 0, 0, 0, -z^5, 0, 0, 0, 0, -z^5, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 104 2211 22 e1 sigma1 = [ -4/697*z^2, 0, 0, 0, 0, 1/445383*(15088*z^7 + 12532*z^6 - 15088*z^5 + 15088*z^3 - 15088*z^2 + 15088), 1/10863*(-1886*z^7 - 608*z^6 + 1886*z^5 - 1886*z^3 + 1886*z^2 - 1886), 0, 0, 1/445383*(2944*z^7 + 2944*z^6 - 2944*z^5 + 2944*z^3 - 2944*z^2 + 2944), 1/445383*(-15088*z^7 - 7420*z^6 + 15088*z^5 - 15088*z^3 + 15088*z^2 - 15088), 0, 0, 0, 0, 4/697*z^2 ] 
+OB2NAKBLOCK 104 2211 22 e1 eigenvalue -z indices [ 1 ]: block [ -4/697*z^2 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 104 2211 22 e1 lambda=-z idx=[ 1 ] charpoly=[ 4/697*z^2, 1 ] roots=[ <-4/697*z^2, 1> ] 
+OB2NAKBLOCK 104 2211 22 e1 eigenvalue -z^5 indices [ 2, 3 ]: block [ 1/445383*(15088*z^7 + 12532*z^6 - 15088*z^5 + 15088*z^3 - 15088*z^2 + 15088), 1/10863*(-1886*z^7 - 608*z^6 + 1886*z^5 - 1886*z^3 + 1886*z^2 - 1886), 1/445383*(2944*z^7 + 2944*z^6 - 2944*z^5 + 2944*z^3 - 2944*z^2 + 2944), 1/445383*(-15088*z^7 - 7420*z^6 + 15088*z^5 - 15088*z^3 + 15088*z^2 - 15088) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 104 2211 22 e1 lambda=-z^5 idx=[ 2, 3 ] charpoly=[ 48/485809*z^4, -8/697*z^6, 1 ] roots=[ <-4/697*z^6, 1>, <12/697*z^6, 1> ] 
+OB2NAKBLOCK 104 2211 22 e1 eigenvalue z indices [ 4 ]: block [ 4/697*z^2 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 104 2211 22 e1 lambda=z idx=[ 4 ] charpoly=[ -4/697*z^2, 1 ] roots=[ <4/697*z^2, 1> ] Total time: 18.850 seconds, Total memory usage: 64.12MB 
+== st106_2211_1.strat.nak.s1.log
+OB2STRAT 106 2211 1 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 58) 
+OB2STRATDIR 106 2211 1 e1 in stratum ambient: false 
+OB2NAK 106 2211 1 dim W4 = 1 
+OB2NAK 106 2211 1 sigma0 = [ -1, 0, 0, 0, 0, -z, 0, 0, 0, 0, -z, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 106 2211 1 e1 sigma1 = [ -61/1394*z, 0, 0, 0, 0, 1/7200010*(-171166*z - 208437), 1/8682365*(171166*z - 736758), 0, 0, 1/2985370*(-85583*z - 261751), 1/7200010*(171166*z - 421693), 0, 0, 0, 0, -61/1394 ] 
+OB2NAKBLOCK 106 2211 1 e1 eigenvalue z indices [ 4 ]: block [ -61/1394 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 106 2211 1 e1 lambda=z idx=[ 4 ] charpoly=[ 61/1394, 1 ] roots=[ <-61/1394, 1> ] 
+OB2NAKBLOCK 106 2211 1 e1 eigenvalue -z indices [ 2, 3 ]: block [ 1/7200010*(-171166*z - 208437), 1/8682365*(171166*z - 736758), 1/2985370*(-85583*z - 261751), 1/7200010*(171166*z - 421693) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 106 2211 1 e1 lambda=-z idx=[ 2, 3 ] charpoly=[ -11163/1943236, 61/697, 1 ] roots=[ <-183/1394, 1>, <61/1394, 1> ] 
+OB2NAKBLOCK 106 2211 1 e1 eigenvalue -1 indices [ 1 ]: block [ -61/1394*z ] -> scalar (eigenvalue moves) 
+OB2NAKMU 106 2211 1 e1 lambda=-1 idx=[ 1 ] charpoly=[ 61/1394*z, 1 ] roots=[ <-61/1394*z, 1> ] 
+OB2ATOMS 106 2211 1 e1 surviving 3 of 10: [ [ 0, 1, 1, 2 ], [ 0, 1, 3, 0 ], [ 2, 1, 0, 1 ] ] 
+OB2ATOMS 106 2211 1 e1 surviving 3 of 10: [ [ 0, 1, 1, 2 ], [ 0, 3, 1, 0 ], [ 2, 0, 1, 1 ] ] 
+OB2UBASIS 106 2211 1 e1 [ 0, 0, 0, 1, 0, 1/10330*(1403*z + 4291), 1/211765*(-23851*z + 102663), 0, 0, 1/10330*(-1403*z + 6039), 1/211765*(23851*z - 102663), 0, 1, 0, 0, 0 ] 
+OB2UBASIST 106 2211 1 e1 [ 0, 0, 0, 1, 0, 1, 41/34, 0, 0, 1, 1/2074*(-943*z - 1558), 0, 1, 0, 0, 0 ] Total time: 1.889 seconds, Total memory usage: 32.09MB 
+== st106_2211_2.strat.nak.s1.log
+OB2STRAT 106 2211 2 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 58) 
+OB2STRATDIR 106 2211 2 e1 in stratum ambient: false 
+OB2NAK 106 2211 2 dim W4 = 1 
+OB2NAK 106 2211 2 sigma0 = [ -1, 0, 0, 0, 0, -z, 0, 0, 0, 0, -z, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 106 2211 2 e1 sigma1 = [ -61/1394*z, 0, 0, 0, 0, 1/7200010*(-171166*z - 208437), 1/8682365*(171166*z - 736758), 0, 0, 1/2985370*(-85583*z - 261751), 1/7200010*(171166*z - 421693), 0, 0, 0, 0, -61/1394 ] 
+OB2NAKBLOCK 106 2211 2 e1 eigenvalue z indices [ 4 ]: block [ -61/1394 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 106 2211 2 e1 lambda=z idx=[ 4 ] charpoly=[ 61/1394, 1 ] roots=[ <-61/1394, 1> ] 
+OB2NAKBLOCK 106 2211 2 e1 eigenvalue -z indices [ 2, 3 ]: block [ 1/7200010*(-171166*z - 208437), 1/8682365*(171166*z - 736758), 1/2985370*(-85583*z - 261751), 1/7200010*(171166*z - 421693) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 106 2211 2 e1 lambda=-z idx=[ 2, 3 ] charpoly=[ -11163/1943236, 61/697, 1 ] roots=[ <-183/1394, 1>, <61/1394, 1> ] 
+OB2NAKBLOCK 106 2211 2 e1 eigenvalue -1 indices [ 1 ]: block [ -61/1394*z ] -> scalar (eigenvalue moves) 
+OB2NAKMU 106 2211 2 e1 lambda=-1 idx=[ 1 ] charpoly=[ 61/1394*z, 1 ] roots=[ <-61/1394*z, 1> ] Total time: 1.389 seconds, Total memory usage: 32.09MB 
+== st106_2211_3.strat.nak.s1.log
+OB2STRAT 106 2211 3 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 58) 
+OB2STRATDIR 106 2211 3 e1 in stratum ambient: false 
+OB2NAK 106 2211 3 dim W4 = 1 
+OB2NAK 106 2211 3 sigma0 = [ -1, 0, 0, 0, 0, -z, 0, 0, 0, 0, -z, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 106 2211 3 e1 sigma1 = [ -15/1394*z, 0, 0, 0, 0, 1/2326586*(10350*z - 51255), 1/2805589*(-10350*z - 23850), 0, 0, 1/964682*(5175*z - 38145), 1/2326586*(-10350*z + 1185), 0, 0, 0, 0, -15/1394 ] 
+OB2NAKBLOCK 106 2211 3 e1 eigenvalue z indices [ 4 ]: block [ -15/1394 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 106 2211 3 e1 lambda=z idx=[ 4 ] charpoly=[ 15/1394, 1 ] roots=[ <-15/1394, 1> ] 
+OB2NAKBLOCK 106 2211 3 e1 eigenvalue -z indices [ 2, 3 ]: block [ 1/2326586*(10350*z - 51255), 1/2805589*(-10350*z - 23850), 1/964682*(5175*z - 38145), 1/2326586*(-10350*z + 1185) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 106 2211 3 e1 lambda=-z idx=[ 2, 3 ] charpoly=[ -675/1943236, 15/697, 1 ] roots=[ <-45/1394, 1>, <15/1394, 1> ] 
+OB2NAKBLOCK 106 2211 3 e1 eigenvalue -1 indices [ 1 ]: block [ -15/1394*z ] -> scalar (eigenvalue moves) 
+OB2NAKMU 106 2211 3 e1 lambda=-1 idx=[ 1 ] charpoly=[ 15/1394*z, 1 ] roots=[ <-15/1394*z, 1> ] Total time: 1.480 seconds, Total memory usage: 32.09MB 
+== st106_2211_4.strat.nak.s1.log
+OB2STRAT 106 2211 4 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 58) 
+OB2STRATDIR 106 2211 4 e1 in stratum ambient: false 
+OB2NAK 106 2211 4 dim W4 = 1 
+OB2NAK 106 2211 4 sigma0 = [ -1, 0, 0, 0, 0, -z, 0, 0, 0, 0, -z, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 106 2211 4 e1 sigma1 = [ -15/1394*z, 0, 0, 0, 0, 1/2326586*(10350*z - 51255), 1/2805589*(-10350*z - 23850), 0, 0, 1/964682*(5175*z - 38145), 1/2326586*(-10350*z + 1185), 0, 0, 0, 0, -15/1394 ] 
+OB2NAKBLOCK 106 2211 4 e1 eigenvalue z indices [ 4 ]: block [ -15/1394 ] -> scalar (eigenvalue moves) 
+OB2NAKMU 106 2211 4 e1 lambda=z idx=[ 4 ] charpoly=[ 15/1394, 1 ] roots=[ <-15/1394, 1> ] 
+OB2NAKBLOCK 106 2211 4 e1 eigenvalue -z indices [ 2, 3 ]: block [ 1/2326586*(10350*z - 51255), 1/2805589*(-10350*z - 23850), 1/964682*(5175*z - 38145), 1/2326586*(-10350*z + 1185) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 106 2211 4 e1 lambda=-z idx=[ 2, 3 ] charpoly=[ -675/1943236, 15/697, 1 ] roots=[ <-45/1394, 1>, <15/1394, 1> ] 
+OB2NAKBLOCK 106 2211 4 e1 eigenvalue -1 indices [ 1 ]: block [ -15/1394*z ] -> scalar (eigenvalue moves) 
+OB2NAKMU 106 2211 4 e1 lambda=-1 idx=[ 1 ] charpoly=[ 15/1394*z, 1 ] roots=[ <-15/1394*z, 1> ] Total time: 1.439 seconds, Total memory usage: 32.09MB 
+== st109_2211_10.strat.nak.s1.log
+OB2STRAT 109 2211 10 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 109 2211 10 e1 in stratum ambient: false 
+OB2NAK 109 2211 10 dim W4 = 1 
+OB2NAK 109 2211 10 sigma0 = [ z, 0, 0, 0, 0, z, 0, 0, 0, 0, -z, 0, 0, 0, 0, 1 ] (diagonal: true) 
+OB2NAK 109 2211 10 e1 sigma1 = [ 1/386482235542809*(-1029929003008*z - 1029929003008), 1/409843303863*(2135179264*z + 2135179264), 0, 0, 1/9426395988849*(-17081434112*z - 17081434112), 1/386482235542809*(1791598016512*z + 1791598016512), 0, 0, 0, 0, 1/14255550719*(14047232*z + 14047232), 0, 0, 0, 0, 1/14255550719*(14047232*z - 14047232) ] 
+OB2NAKBLOCK 109 2211 10 e1 eigenvalue 1 indices [ 4 ]: block [ 1/14255550719*(14047232*z - 14047232) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 109 2211 10 e1 lambda=1 idx=[ 4 ] charpoly=[ 1/14255550719*(-14047232*z + 14047232), 1 ] roots=[ <1/14255550719*(14047232*z - 14047232), 1> ] 
+OB2NAKBLOCK 109 2211 10 e1 eigenvalue z indices [ 1, 2 ]: block [ 1/386482235542809*(-1029929003008*z - 1029929003008), 1/409843303863*(2135179264*z + 2135179264), 1/9426395988849*(-17081434112*z - 17081434112), 1/386482235542809*(1791598016512*z + 1791598016512) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 109 2211 10 e1 lambda=z idx=[ 1, 2 ] charpoly=[ -1183948361170944/203220726301981416961*z, 1/14255550719*(-28094464*z - 28094464), 1 ] roots=[ <1/14255550719*(-14047232*z - 14047232), 1>, <1/14255550719*(42141696*z + 42141696), 1> ] 
+OB2NAKBLOCK 109 2211 10 e1 eigenvalue -z indices [ 3 ]: block [ 1/14255550719*(14047232*z + 14047232) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 109 2211 10 e1 lambda=-z idx=[ 3 ] charpoly=[ 1/14255550719*(-14047232*z - 14047232), 1 ] roots=[ <1/14255550719*(14047232*z + 14047232), 1> ] Total time: 1.710 seconds, Total memory usage: 32.09MB 
+== st109_2211_7.strat.nak.s1.log
+OB2STRAT 109 2211 7 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 109 2211 7 e1 in stratum ambient: false 
+OB2NAK 109 2211 7 dim W4 = 1 
+OB2NAK 109 2211 7 sigma0 = [ z, 0, 0, 0, 0, z, 0, 0, 0, 0, -z, 0, 0, 0, 0, 1 ] (diagonal: true) 
+OB2NAK 109 2211 7 e1 sigma1 = [ 1/386482235542809*(-1029929003008*z - 1029929003008), 1/409843303863*(2135179264*z + 2135179264), 0, 0, 1/9426395988849*(-17081434112*z - 17081434112), 1/386482235542809*(1791598016512*z + 1791598016512), 0, 0, 0, 0, 1/14255550719*(14047232*z + 14047232), 0, 0, 0, 0, 1/14255550719*(14047232*z - 14047232) ] 
+OB2NAKBLOCK 109 2211 7 e1 eigenvalue 1 indices [ 4 ]: block [ 1/14255550719*(14047232*z - 14047232) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 109 2211 7 e1 lambda=1 idx=[ 4 ] charpoly=[ 1/14255550719*(-14047232*z + 14047232), 1 ] roots=[ <1/14255550719*(14047232*z - 14047232), 1> ] 
+OB2NAKBLOCK 109 2211 7 e1 eigenvalue z indices [ 1, 2 ]: block [ 1/386482235542809*(-1029929003008*z - 1029929003008), 1/409843303863*(2135179264*z + 2135179264), 1/9426395988849*(-17081434112*z - 17081434112), 1/386482235542809*(1791598016512*z + 1791598016512) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 109 2211 7 e1 lambda=z idx=[ 1, 2 ] charpoly=[ -1183948361170944/203220726301981416961*z, 1/14255550719*(-28094464*z - 28094464), 1 ] roots=[ <1/14255550719*(-14047232*z - 14047232), 1>, <1/14255550719*(42141696*z + 42141696), 1> ] 
+OB2NAKBLOCK 109 2211 7 e1 eigenvalue -z indices [ 3 ]: block [ 1/14255550719*(14047232*z + 14047232) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 109 2211 7 e1 lambda=-z idx=[ 3 ] charpoly=[ 1/14255550719*(-14047232*z - 14047232), 1 ] roots=[ <1/14255550719*(14047232*z + 14047232), 1> ] Total time: 1.560 seconds, Total memory usage: 32.09MB 
+== st109_2211_8.strat.nak.s1.log
+OB2STRAT 109 2211 8 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 109 2211 8 e1 in stratum ambient: false 
+OB2NAK 109 2211 8 dim W4 = 1 
+OB2NAK 109 2211 8 sigma0 = [ z, 0, 0, 0, 0, z, 0, 0, 0, 0, -z, 0, 0, 0, 0, 1 ] (diagonal: true) 
+OB2NAK 109 2211 8 e1 sigma1 = [ 1/386482235542809*(-1029929003008*z - 1029929003008), 1/409843303863*(2135179264*z + 2135179264), 0, 0, 1/9426395988849*(-17081434112*z - 17081434112), 1/386482235542809*(1791598016512*z + 1791598016512), 0, 0, 0, 0, 1/14255550719*(14047232*z + 14047232), 0, 0, 0, 0, 1/14255550719*(14047232*z - 14047232) ] 
+OB2NAKBLOCK 109 2211 8 e1 eigenvalue 1 indices [ 4 ]: block [ 1/14255550719*(14047232*z - 14047232) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 109 2211 8 e1 lambda=1 idx=[ 4 ] charpoly=[ 1/14255550719*(-14047232*z + 14047232), 1 ] roots=[ <1/14255550719*(14047232*z - 14047232), 1> ] 
+OB2NAKBLOCK 109 2211 8 e1 eigenvalue z indices [ 1, 2 ]: block [ 1/386482235542809*(-1029929003008*z - 1029929003008), 1/409843303863*(2135179264*z + 2135179264), 1/9426395988849*(-17081434112*z - 17081434112), 1/386482235542809*(1791598016512*z + 1791598016512) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 109 2211 8 e1 lambda=z idx=[ 1, 2 ] charpoly=[ -1183948361170944/203220726301981416961*z, 1/14255550719*(-28094464*z - 28094464), 1 ] roots=[ <1/14255550719*(-14047232*z - 14047232), 1>, <1/14255550719*(42141696*z + 42141696), 1> ] 
+OB2NAKBLOCK 109 2211 8 e1 eigenvalue -z indices [ 3 ]: block [ 1/14255550719*(14047232*z + 14047232) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 109 2211 8 e1 lambda=-z idx=[ 3 ] charpoly=[ 1/14255550719*(-14047232*z - 14047232), 1 ] roots=[ <1/14255550719*(14047232*z + 14047232), 1> ] Total time: 1.429 seconds, Total memory usage: 32.09MB 
+== st109_2211_9.strat.nak.s1.log
+OB2STRAT 109 2211 9 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 109 2211 9 e1 in stratum ambient: false 
+OB2NAK 109 2211 9 dim W4 = 1 
+OB2NAK 109 2211 9 sigma0 = [ z, 0, 0, 0, 0, z, 0, 0, 0, 0, -z, 0, 0, 0, 0, 1 ] (diagonal: true) 
+OB2NAK 109 2211 9 e1 sigma1 = [ 1/386482235542809*(-1029929003008*z - 1029929003008), 1/409843303863*(2135179264*z + 2135179264), 0, 0, 1/9426395988849*(-17081434112*z - 17081434112), 1/386482235542809*(1791598016512*z + 1791598016512), 0, 0, 0, 0, 1/14255550719*(14047232*z + 14047232), 0, 0, 0, 0, 1/14255550719*(14047232*z - 14047232) ] 
+OB2NAKBLOCK 109 2211 9 e1 eigenvalue 1 indices [ 4 ]: block [ 1/14255550719*(14047232*z - 14047232) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 109 2211 9 e1 lambda=1 idx=[ 4 ] charpoly=[ 1/14255550719*(-14047232*z + 14047232), 1 ] roots=[ <1/14255550719*(14047232*z - 14047232), 1> ] 
+OB2NAKBLOCK 109 2211 9 e1 eigenvalue z indices [ 1, 2 ]: block [ 1/386482235542809*(-1029929003008*z - 1029929003008), 1/409843303863*(2135179264*z + 2135179264), 1/9426395988849*(-17081434112*z - 17081434112), 1/386482235542809*(1791598016512*z + 1791598016512) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 109 2211 9 e1 lambda=z idx=[ 1, 2 ] charpoly=[ -1183948361170944/203220726301981416961*z, 1/14255550719*(-28094464*z - 28094464), 1 ] roots=[ <1/14255550719*(-14047232*z - 14047232), 1>, <1/14255550719*(42141696*z + 42141696), 1> ] 
+OB2NAKBLOCK 109 2211 9 e1 eigenvalue -z indices [ 3 ]: block [ 1/14255550719*(14047232*z + 14047232) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 109 2211 9 e1 lambda=-z idx=[ 3 ] charpoly=[ 1/14255550719*(-14047232*z - 14047232), 1 ] roots=[ <1/14255550719*(14047232*z + 14047232), 1> ] Total time: 1.590 seconds, Total memory usage: 32.09MB 
+== st110_2220_10.strat.nak.s1.log
+OB2STRAT 110 2220 10 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 110 2220 10 e1 in stratum ambient: false 
+OB2NAK 110 2220 10 dim W4 = 1 
+OB2NAK 110 2220 10 sigma0 = [ -z, 0, 0, 0, 0, -z, 0, 0, 0, 0, -z^3, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 110 2220 10 e1 sigma1 = [ 1/179384579269961493343297337890829*(376346776115830373679598075232*z^3 + 357598327611840626413658572192*z^2 - 339203276715638333060245729184*z - 39551643636384223702421588192), 1/1047304405897262007037*(334781474130728960*z^3 + 8760230006495280736*z^2 + 14660916389934498496*z - 5730129930990906464), 0, 0, 1/179384579269961493343297337890829*(106488359684073391812620781056*z^3 + 122546105212384408355388267520*z^2 - 58115731449209693455320073728*z - 25602221410153
+OB2NAKBLOCK 110 2220 10 e1 eigenvalue z indices [ 4 ]: block [ 1/278980683157016319351939872303*(201357593131443604090747488*z^3 + 349137903805575914890257696*z^2 + 98217033175571211737908832*z - 127618830578297722448520800) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 110 2220 10 e1 lambda=z idx=[ 4 ] charpoly=[ 1/278980683157016319351939872303*(-201357593131443604090747488*z^3 - 349137903805575914890257696*z^2 - 98217033175571211737908832*z + 127618830578297722448520800), 1 ] roots=[ <1/278980683157016319351939872303*(201357593131443604090747488*z^3 + 349137903805575914890257696*z^2 + 98217033175571211737908832*z - 127618830578297722448520800), 1> ] 
+OB2NAKBLOCK 110 2220 10 e1 eigenvalue -z indices [ 1, 2 ]: block [ 1/179384579269961493343297337890829*(376346776115830373679598075232*z^3 + 357598327611840626413658572192*z^2 - 339203276715638333060245729184*z - 39551643636384223702421588192), 1/1047304405897262007037*(334781474130728960*z^3 + 8760230006495280736*z^2 + 14660916389934498496*z - 5730129930990906464), 1/179384579269961493343297337890829*(106488359684073391812620781056*z^3 + 122546105212384408355388267520*z^2 - 58115731449209693455
+OB2NAKMU 110 2220 10 e1 lambda=-z idx=[ 1, 2 ] charpoly=[ 1/77830221574755529054554730442877813538555899030651946523809*(-51565611104556801485315318530887229101021892311724032*z^3 + 360034310082984987340568003699293465582637022800578560*z^2 + 497015465387907118900359491867116545933036175442239488*z + 435492602295202967868866999696322667611914049025849344), 1/278980683157016319351939872303*(-402715186262887208181494976*z^3 - 698275807611151829780515392*z^2 - 196434066351142423475817664*z + 255237
+OB2NAKBLOCK 110 2220 10 e1 eigenvalue -z^3 indices [ 3 ]: block [ 1/278980683157016319351939872303*(-98217033175571211737908832*z^3 + 127618830578297722448520800*z^2 + 201357593131443604090747488*z + 349137903805575914890257696) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 110 2220 10 e1 lambda=-z^3 idx=[ 3 ] charpoly=[ 1/278980683157016319351939872303*(98217033175571211737908832*z^3 - 127618830578297722448520800*z^2 - 201357593131443604090747488*z - 349137903805575914890257696), 1 ] roots=[ <1/278980683157016319351939872303*(-98217033175571211737908832*z^3 + 127618830578297722448520800*z^2 + 201357593131443604090747488*z + 349137903805575914890257696), 1> ] Total time: 11.779 seconds, Total memory usage: 32.09MB 
+== st110_2220_11.strat.nak.s1.log
+OB2STRAT 110 2220 11 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 110 2220 11 e1 in stratum ambient: false 
+OB2NAK 110 2220 11 dim W4 = 1 
+OB2NAK 110 2220 11 sigma0 = [ -z, 0, 0, 0, 0, -z, 0, 0, 0, 0, -z^3, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 110 2220 11 e1 sigma1 = [ 1/179384579269961493343297337890829*(-376346776115830373679598075232*z^3 + 357598327611840626413658572192*z^2 + 339203276715638333060245729184*z - 39551643636384223702421588192), 1/1047304405897262007037*(-334781474130728960*z^3 + 8760230006495280736*z^2 - 14660916389934498496*z - 5730129930990906464), 0, 0, 1/179384579269961493343297337890829*(-106488359684073391812620781056*z^3 + 122546105212384408355388267520*z^2 + 58115731449209693455320073728*z - 25602221410
+OB2NAKBLOCK 110 2220 11 e1 eigenvalue z indices [ 4 ]: block [ 1/278980683157016319351939872303*(-201357593131443604090747488*z^3 + 349137903805575914890257696*z^2 - 98217033175571211737908832*z - 127618830578297722448520800) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 110 2220 11 e1 lambda=z idx=[ 4 ] charpoly=[ 1/278980683157016319351939872303*(201357593131443604090747488*z^3 - 349137903805575914890257696*z^2 + 98217033175571211737908832*z + 127618830578297722448520800), 1 ] roots=[ <1/278980683157016319351939872303*(-201357593131443604090747488*z^3 + 349137903805575914890257696*z^2 - 98217033175571211737908832*z - 127618830578297722448520800), 1> ] 
+OB2NAKBLOCK 110 2220 11 e1 eigenvalue -z^3 indices [ 3 ]: block [ 1/278980683157016319351939872303*(98217033175571211737908832*z^3 + 127618830578297722448520800*z^2 - 201357593131443604090747488*z + 349137903805575914890257696) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 110 2220 11 e1 lambda=-z^3 idx=[ 3 ] charpoly=[ 1/278980683157016319351939872303*(-98217033175571211737908832*z^3 - 127618830578297722448520800*z^2 + 201357593131443604090747488*z - 349137903805575914890257696), 1 ] roots=[ <1/278980683157016319351939872303*(98217033175571211737908832*z^3 + 127618830578297722448520800*z^2 - 201357593131443604090747488*z + 349137903805575914890257696), 1> ] 
+OB2NAKBLOCK 110 2220 11 e1 eigenvalue -z indices [ 1, 2 ]: block [ 1/179384579269961493343297337890829*(-376346776115830373679598075232*z^3 + 357598327611840626413658572192*z^2 + 339203276715638333060245729184*z - 39551643636384223702421588192), 1/1047304405897262007037*(-334781474130728960*z^3 + 8760230006495280736*z^2 - 14660916389934498496*z - 5730129930990906464), 1/179384579269961493343297337890829*(-106488359684073391812620781056*z^3 + 122546105212384408355388267520*z^2 + 58115731449209693
+OB2NAKMU 110 2220 11 e1 lambda=-z idx=[ 1, 2 ] charpoly=[ 1/77830221574755529054554730442877813538555899030651946523809*(51565611104556801485315318530887229101021892311724032*z^3 + 360034310082984987340568003699293465582637022800578560*z^2 - 497015465387907118900359491867116545933036175442239488*z + 435492602295202967868866999696322667611914049025849344), 1/278980683157016319351939872303*(402715186262887208181494976*z^3 - 698275807611151829780515392*z^2 + 196434066351142423475817664*z + 25523766
+== st110_2220_12.strat.nak.s1.log
+OB2STRAT 110 2220 12 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 110 2220 12 e1 in stratum ambient: false 
+OB2NAK 110 2220 12 dim W4 = 1 
+OB2NAK 110 2220 12 sigma0 = [ -z, 0, 0, 0, 0, -z, 0, 0, 0, 0, -z^3, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 110 2220 12 e1 sigma1 = [ 1/179384579269961493343297337890829*(-376346776115830373679598075232*z^3 + 357598327611840626413658572192*z^2 + 339203276715638333060245729184*z - 39551643636384223702421588192), 1/1047304405897262007037*(-334781474130728960*z^3 + 8760230006495280736*z^2 - 14660916389934498496*z - 5730129930990906464), 0, 0, 1/179384579269961493343297337890829*(-106488359684073391812620781056*z^3 + 122546105212384408355388267520*z^2 + 58115731449209693455320073728*z - 25602221410
+OB2NAKBLOCK 110 2220 12 e1 eigenvalue -z indices [ 1, 2 ]: block [ 1/179384579269961493343297337890829*(-376346776115830373679598075232*z^3 + 357598327611840626413658572192*z^2 + 339203276715638333060245729184*z - 39551643636384223702421588192), 1/1047304405897262007037*(-334781474130728960*z^3 + 8760230006495280736*z^2 - 14660916389934498496*z - 5730129930990906464), 1/179384579269961493343297337890829*(-106488359684073391812620781056*z^3 + 122546105212384408355388267520*z^2 + 58115731449209693
+OB2NAKMU 110 2220 12 e1 lambda=-z idx=[ 1, 2 ] charpoly=[ 1/77830221574755529054554730442877813538555899030651946523809*(51565611104556801485315318530887229101021892311724032*z^3 + 360034310082984987340568003699293465582637022800578560*z^2 - 497015465387907118900359491867116545933036175442239488*z + 435492602295202967868866999696322667611914049025849344), 1/278980683157016319351939872303*(402715186262887208181494976*z^3 - 698275807611151829780515392*z^2 + 196434066351142423475817664*z + 25523766
+OB2NAKBLOCK 110 2220 12 e1 eigenvalue -z^3 indices [ 3 ]: block [ 1/278980683157016319351939872303*(98217033175571211737908832*z^3 + 127618830578297722448520800*z^2 - 201357593131443604090747488*z + 349137903805575914890257696) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 110 2220 12 e1 lambda=-z^3 idx=[ 3 ] charpoly=[ 1/278980683157016319351939872303*(-98217033175571211737908832*z^3 - 127618830578297722448520800*z^2 + 201357593131443604090747488*z - 349137903805575914890257696), 1 ] roots=[ <1/278980683157016319351939872303*(98217033175571211737908832*z^3 + 127618830578297722448520800*z^2 - 201357593131443604090747488*z + 349137903805575914890257696), 1> ] 
+OB2NAKBLOCK 110 2220 12 e1 eigenvalue z indices [ 4 ]: block [ 1/278980683157016319351939872303*(-201357593131443604090747488*z^3 + 349137903805575914890257696*z^2 - 98217033175571211737908832*z - 127618830578297722448520800) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 110 2220 12 e1 lambda=z idx=[ 4 ] charpoly=[ 1/278980683157016319351939872303*(201357593131443604090747488*z^3 - 349137903805575914890257696*z^2 + 98217033175571211737908832*z + 127618830578297722448520800), 1 ] roots=[ <1/278980683157016319351939872303*(-201357593131443604090747488*z^3 + 349137903805575914890257696*z^2 - 98217033175571211737908832*z - 127618830578297722448520800), 1> ] Total time: 11.460 seconds, Total memory usage: 32.09MB 
+== st110_2220_9.strat.nak.s1.log
+OB2STRAT 110 2220 9 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60) 
+OB2STRATDIR 110 2220 9 e1 in stratum ambient: false 
+OB2NAK 110 2220 9 dim W4 = 1 
+OB2NAK 110 2220 9 sigma0 = [ -z, 0, 0, 0, 0, -z, 0, 0, 0, 0, -z^3, 0, 0, 0, 0, z ] (diagonal: true) 
+OB2NAK 110 2220 9 e1 sigma1 = [ 1/179384579269961493343297337890829*(376346776115830373679598075232*z^3 + 357598327611840626413658572192*z^2 - 339203276715638333060245729184*z - 39551643636384223702421588192), 1/1047304405897262007037*(334781474130728960*z^3 + 8760230006495280736*z^2 + 14660916389934498496*z - 5730129930990906464), 0, 0, 1/179384579269961493343297337890829*(106488359684073391812620781056*z^3 + 122546105212384408355388267520*z^2 - 58115731449209693455320073728*z - 256022214101536
+OB2NAKBLOCK 110 2220 9 e1 eigenvalue -z^3 indices [ 3 ]: block [ 1/278980683157016319351939872303*(-98217033175571211737908832*z^3 + 127618830578297722448520800*z^2 + 201357593131443604090747488*z + 349137903805575914890257696) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 110 2220 9 e1 lambda=-z^3 idx=[ 3 ] charpoly=[ 1/278980683157016319351939872303*(98217033175571211737908832*z^3 - 127618830578297722448520800*z^2 - 201357593131443604090747488*z - 349137903805575914890257696), 1 ] roots=[ <1/278980683157016319351939872303*(-98217033175571211737908832*z^3 + 127618830578297722448520800*z^2 + 201357593131443604090747488*z + 349137903805575914890257696), 1> ] 
+OB2NAKBLOCK 110 2220 9 e1 eigenvalue -z indices [ 1, 2 ]: block [ 1/179384579269961493343297337890829*(376346776115830373679598075232*z^3 + 357598327611840626413658572192*z^2 - 339203276715638333060245729184*z - 39551643636384223702421588192), 1/1047304405897262007037*(334781474130728960*z^3 + 8760230006495280736*z^2 + 14660916389934498496*z - 5730129930990906464), 1/179384579269961493343297337890829*(106488359684073391812620781056*z^3 + 122546105212384408355388267520*z^2 - 581157314492096934553
+OB2NAKMU 110 2220 9 e1 lambda=-z idx=[ 1, 2 ] charpoly=[ 1/77830221574755529054554730442877813538555899030651946523809*(-51565611104556801485315318530887229101021892311724032*z^3 + 360034310082984987340568003699293465582637022800578560*z^2 + 497015465387907118900359491867116545933036175442239488*z + 435492602295202967868866999696322667611914049025849344), 1/278980683157016319351939872303*(-402715186262887208181494976*z^3 - 698275807611151829780515392*z^2 - 196434066351142423475817664*z + 2552376
+OB2NAKBLOCK 110 2220 9 e1 eigenvalue z indices [ 4 ]: block [ 1/278980683157016319351939872303*(201357593131443604090747488*z^3 + 349137903805575914890257696*z^2 + 98217033175571211737908832*z - 127618830578297722448520800) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 110 2220 9 e1 lambda=z idx=[ 4 ] charpoly=[ 1/278980683157016319351939872303*(-201357593131443604090747488*z^3 - 349137903805575914890257696*z^2 - 98217033175571211737908832*z + 127618830578297722448520800), 1 ] roots=[ <1/278980683157016319351939872303*(201357593131443604090747488*z^3 + 349137903805575914890257696*z^2 + 98217033175571211737908832*z - 127618830578297722448520800), 1> ] Total time: 11.900 seconds, Total memory usage: 32.09MB 
+== st112_222_10g1.strat.nak.s1.log
+OB2STRAT 112 222 10g1 dimZ(incl Hom)=53 dimH=52 dim(Z cap stratum)=52 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 58) 
+OB2STRATDIR 112 222 10g1 e1 in stratum ambient: false 
+OB2NAK 112 222 10g1 dim W4 = 1 
+OB2NAK 112 222 10g1 sigma0 = [ 484, 0, 0, 0, 0, 1/484, 0, 0, 0, 0, -1, 0, 0, 0, 0, -1 ] (diagonal: true) 
+OB2NAK 112 222 10g1 e1 sigma1 = [ 1/43159119636161637381*(-134360917568843378600*z - 5450662271760268847946), 0, 0, 0, 0, 1/5055141364744340263161768*(67180458784421689300*z + 2725331135880134423973), 0, 0, 0, 0, 1/5996887741578599244694315*(16915706931592977448644*z + 716619894779598108349827), 1/264929676391380*(-380000146086*z - 27714665996143), 0, 0, 1/1755186656071785144788580*(5638568977197659149548*z + 238873298259866036116609), 1/5996887741578599244694315*(-16915706931592977448644*z - 71
+OB2NAKBLOCK 112 222 10g1 e1 eigenvalue 484 indices [ 1 ]: block [ 1/43159119636161637381*(-134360917568843378600*z - 5450662271760268847946) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 112 222 10g1 e1 lambda=484 idx=[ 1 ] charpoly=[ 1/43159119636161637381*(134360917568843378600*z + 5450662271760268847946), 1 ] roots=[ <1/43159119636161637381*(-134360917568843378600*z - 5450662271760268847946), 1> ] 
+OB2NAKBLOCK 112 222 10g1 e1 eigenvalue 1/484 indices [ 2 ]: block [ 1/5055141364744340263161768*(67180458784421689300*z + 2725331135880134423973) ] -> scalar (eigenvalue moves) 
+OB2NAKMU 112 222 10g1 e1 lambda=1/484 idx=[ 2 ] charpoly=[ 1/5055141364744340263161768*(-67180458784421689300*z - 2725331135880134423973), 1 ] roots=[ <1/5055141364744340263161768*(67180458784421689300*z + 2725331135880134423973), 1> ] 
+OB2NAKBLOCK 112 222 10g1 e1 eigenvalue -1 indices [ 3, 4 ]: block [ 1/5996887741578599244694315*(16915706931592977448644*z + 716619894779598108349827), 1/264929676391380*(-380000146086*z - 27714665996143), 1/1755186656071785144788580*(5638568977197659149548*z + 238873298259866036116609), 1/5996887741578599244694315*(-16915706931592977448644*z - 716619894779598108349827) ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 112 222 10g1 e1 lambda=-1 idx=[ 3, 4 ] charpoly=[ 1/5178623412253776842340456612155375299873602237968400*(-739906238466441646741804933890129099993572692446*z - 204119276247274628034348608712154835717180041453), 0, 1 ] roots=[] Total time: 2.540 seconds, Total memory usage: 32.09MB 
+== st112_222_7.strat.nak.s1.log
+OB2STRAT 112 222 7 dimZ(incl Hom)=53 dimH=52 dim(Z cap stratum)=53 -> extra in stratum 1, leaving 0 (KS in ambient: true; ambient dim 61) 
+OB2STRATDIR 112 222 7 e1 in stratum ambient: true 
+OB2NAK 112 222 7 dim W4 = 1 
+OB2NAK 112 222 7 sigma0 = [ 22, 0, 0, 0, 0, 1/22, 0, 0, 0, 0, -1, 0, 0, 0, 0, -1 ] (diagonal: true) 
+OB2NAK 112 222 7 e1 sigma1 = [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1361600/298485117, 2190400/298485117, 0, 0, -5920/410571, 1361600/298485117 ] 
+OB2NAKBLOCK 112 222 7 e1 eigenvalue 22 indices [ 1 ]: block [ 0 ] -> zero 
+OB2NAKMU 112 222 7 e1 lambda=22 idx=[ 1 ] charpoly=[ 0, 1 ] roots=[ <0, 1> ] 
+OB2NAKBLOCK 112 222 7 e1 eigenvalue 1/22 indices [ 2 ]: block [ 0 ] -> zero 
+OB2NAKMU 112 222 7 e1 lambda=1/22 idx=[ 2 ] charpoly=[ 0, 1 ] roots=[ <0, 1> ] 
+OB2NAKBLOCK 112 222 7 e1 eigenvalue -1 indices [ 3, 4 ]: block [ -1361600/298485117, 2190400/298485117, -5920/410571, 1361600/298485117 ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 112 222 7 e1 lambda=-1 idx=[ 3, 4 ] charpoly=[ 350464000/4122974921121, 0, 1 ] roots=[] Total time: 2.460 seconds, Total memory usage: 32.09MB 
+== st114_222_13.strat.nak.s1.log
+OB2STRAT 114 222 13 dimZ(incl Hom)=53 dimH=52 dim(Z cap stratum)=53 -> extra in stratum 1, leaving 0 (KS in ambient: true; ambient dim 62) 
+OB2STRATDIR 114 222 13 e1 in stratum ambient: true 
+OB2NAK 114 222 13 dim W4 = 1 
+OB2NAK 114 222 13 sigma0 = [ 22, 0, 0, 0, 0, 1/22, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1 ] (diagonal: true) 
+OB2NAK 114 222 13 e1 sigma1 = [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4737879008/796435546875, 4438013248/796435546875, 0, 0, -1620896/254859375, 4737879008/796435546875 ] 
+OB2NAKBLOCK 114 222 13 e1 eigenvalue 22 indices [ 1 ]: block [ 0 ] -> zero 
+OB2NAKMU 114 222 13 e1 lambda=22 idx=[ 1 ] charpoly=[ 0, 1 ] roots=[ <0, 1> ] 
+OB2NAKBLOCK 114 222 13 e1 eigenvalue 1/22 indices [ 2 ]: block [ 0 ] -> zero 
+OB2NAKMU 114 222 13 e1 lambda=1/22 idx=[ 2 ] charpoly=[ 0, 1 ] roots=[ <0, 1> ] 
+OB2NAKBLOCK 114 222 13 e1 eigenvalue 1 indices [ 3, 4 ]: block [ -4737879008/796435546875, 4438013248/796435546875, -1620896/254859375, 4737879008/796435546875 ] -> non-scalar (eigenvalues split) 
+OB2NAKMU 114 222 13 e1 lambda=1 idx=[ 3, 4 ] charpoly=[ 3596778960815104/70478842258453369140625, 0, 1 ] roots=[] Total time: 15.460 seconds, Total memory usage: 32.09MB 

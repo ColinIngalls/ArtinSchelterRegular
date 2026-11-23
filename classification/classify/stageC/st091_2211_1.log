@@ -1,0 +1,42 @@
+Magma V2.25-7     Thu Oct  1 2026 15:42:03 on ottawa   [Seed = 2371440848]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st091_2211_1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+HILB 91 2211 1 degree 3 dim 20 expected 20 (8.0E-2s)
+HILB 91 2211 1 degree 4 dim 35 expected 35 (0.1s)
+HILB 91 2211 1 degree 5 dim 56 expected 56 (0.2s)
+HILB 91 2211 1 degree 6 dim 84 expected 84 (0.5s)
+HILB 91 2211 1 degree 7 dim 120 expected 120 (2.0s)
+HILB 91 2211 1 degree 8 dim 165 expected 165 (7.9s)
+VERDICT 91 2211 1 CANDIDATE method=RATIONAL dims=[ <3, 20, 20>, <4, 35, 35>, <5, 56, 56>, <6, 84, 84>, <7, 120, 120>, <8, 165, 165> ] (7.9s)
+REL 91 2211 1 x1^2 + (-s1*$.2*$.4 + s1*$.3^2)/($.3*$.6 + -1*$.4*$.5)*x2*x4 + (-s1*$.2*$.4 + s1*$.3^2)/($.3*$.6 + -1*$.4*$.5)*x4*x2 + (-s1^2*$.1*$.4 + s1^2*$.2*$.3)/($.3*$.6 + -1*$.4*$.5)*x4^2
+REL 91 2211 1 x1*x2 + s1*$.5/$.6*x1*x4 + x2*x1 + s1*$.5/$.6*x4*x1
+REL 91 2211 1 x1*x3 + -1/s1*x3*x1
+REL 91 2211 1 x2^2 + (s1*$.2*$.6 + -s1*$.3*$.5)/($.3*$.6 + -1*$.4*$.5)*x2*x4 + (s1*$.2*$.6 + -s1*$.3*$.5)/($.3*$.6 + -1*$.4*$.5)*x4*x2 + (s1^2*$.1*$.6 + -s1^2*$.2*$.5)/($.3*$.6 + -1*$.4*$.5)*x4^2
+REL 91 2211 1 x2*x3 + 1/s1*x3*x2
+REL 91 2211 1 x3*x4 + s1*x4*x3
+MODULI 91 2211 1 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=2
+DONE 91 2211 1 (7.9s)
+
+Total time: 8.519 seconds, Total memory usage: 32.09MB

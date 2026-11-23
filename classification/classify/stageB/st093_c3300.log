@@ -1,0 +1,17 @@
+Magma V2.25-7     Sun Sep 27 2026 11:14:33 on ottawa   [Seed = 586250766]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st093_c3300.m"
+STRATUM 93 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+COMP 93 [ 3, 3, 0, 0 ] 1 dim=7 zero=[ 9, 10, 11, 12, 13, 14 ]
+GEN 93 [ 3, 3, 0, 0 ] 1 c[1]*c[2]*c[6]*c[8] + (-z + 1)*c[1]*c[2]*c[7]*c[8] + c[1]*c[3]*c[5]*c[8] + z*c[1]*c[3]*c[6]*c[8] + z*c[1]*c[4]*c[5]*c[8] - z*c[1]*c[4]*c[7]*c[8] - c[1]*c[5]^2*c[6] - z*c[1]*c[5]*c[6]^2 + (z - 1)*c[1]*c[5]*c[7]^2 - c[1]*c[6]*c[7]^2 - z*c[2]^2*c[4]*c[8] + z*c[2]^2*c[6]^2 + z*c[2]*c[3]^2*c[8] - z*c[2]*c[3]*c[5]*c[6] - z*c[2]*c[3]*c[6]*c[7] - c[2]*c[4]^2*c[8] + z*c[2]*c[4]*c[5]*c[7] + (z - 1)*c[2]*c[4]*c[6]*c[7] + c[3]^2*c[4]*c[8] - c[3]*c[4]*c[5]*c[6] + (-z + 1)*c[3]*c[4]*c[5]*c[7] + c[4]^2*c[5]^2
+GEN 93 [ 3, 3, 0, 0 ] 1 c[9]
+GEN 93 [ 3, 3, 0, 0 ] 1 c[10]
+GEN 93 [ 3, 3, 0, 0 ] 1 c[11]
+GEN 93 [ 3, 3, 0, 0 ] 1 c[12]
+GEN 93 [ 3, 3, 0, 0 ] 1 c[13]
+GEN 93 [ 3, 3, 0, 0 ] 1 c[14]
+COMBO 93 [ 3, 3, 0, 0 ] components=1 kept=1 (0.2s)
+STRATUM 93 DONE (0.2s)
+
+Total time: 0.600 seconds, Total memory usage: 32.09MB

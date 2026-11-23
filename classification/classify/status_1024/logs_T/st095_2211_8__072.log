@@ -1,0 +1,75 @@
+Magma V2.25-7     Tue Oct  6 2026 20:15:17 on ottawa   [Seed = 3312066564]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st095_2211_8__072.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 95 2211 8 CANDIDATE method=RATIONAL dims=[] (0.3s)
+REL 95 2211 8 x1*x2 + (-z^5*$.1*$.2*$.5 - z^5*$.1*$.3*$.6 + z^5*$.2^2*$.4 + z^5*$.2^2*$.6)/($.1^2*$.5 - $.1*$.2*$.4)*x2*x1 + (-z^5*$.1*$.3 + z^5*$.2^2)/($.1*$.5 - $.2*$.4)*x3*x1
+REL 95 2211 8 x1*x3 + (z^5*$.1*$.5^2 - z^5*$.2*$.4*$.5 - z^5*$.2*$.5*$.6 + z^5*$.3*$.4*$.6)/($.1^2*$.5 - $.1*$.2*$.4)*x2*x1 + (-z^5*$.2*$.5 + z^5*$.3*$.4)/($.1*$.5 - $.2*$.4)*x3*x1
+REL 95 2211 8 x1*x4 + z*$.1/$.3*x4*x1
+REL 95 2211 8 x2^2 + ($.1*$.3*$.4 - $.2^2*$.4)/($.1*$.5^2 - $.2*$.4*$.5 - $.2*$.5*$.6 + $.3*$.4*$.6)*x2*x3 + ($.1*$.3*$.6 - $.2^2*$.6)/($.1*$.5^2 - $.2*$.4*$.5 - $.2*$.5*$.6 + $.3*$.4*$.6)*x3*x2 + ($.1^2*$.3 - $.1*$.2^2)/($.1*$.5^2 - $.2*$.4*$.5 - $.2*$.5*$.6 + $.3*$.4*$.6)*x3^2
+REL 95 2211 8 x2*x4 + ($.1*$.2*$.5 + $.1*$.3*$.4 - $.2^2*$.4 - $.2^2*$.6)/($.1^2*$.5 - $.1*$.2*$.6)*x4*x2 + ($.1*$.3 - $.2^2)/($.1*$.5 - $.2*$.6)*x4*x3
+REL 95 2211 8 x3*x4 + (-$.1*$.5^2 + $.2*$.4*$.5 + $.2*$.5*$.6 - $.3*$.4*$.6)/($.1^2*$.5 - $.1*$.2*$.6)*x4*x2 + ($.2*$.5 - $.3*$.6)/($.1*$.5 - $.2*$.6)*x4*x3
+MODULI 95 2211 8 fibre_dim=5 centraliser_dim=6 orbit_dim=2 moduli=3 family_dim=3
+DONE 95 2211 8 (0.4s)
+TTORUS 95 2211 8 dim 2 basis [
+(1 0 0),
+(0 1 1)
+]
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 4, 1, 2 ] k=1
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 4, 1, 2 ] k=3
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 4, 1, 2 ] k=5
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 4, 1, 2 ] k=7
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 4, 1, 2 ] k=9
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 4, 1, 2 ] k=11
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 4, 1, 2 ] k=13
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 4, 1, 2 ] k=15
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 1, 4, 2 ] k=1
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 1, 4, 2 ] k=3
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 1, 4, 2 ] k=5
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 1, 4, 2 ] k=7
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 1, 4, 2 ] k=9
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 1, 4, 2 ] k=11
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 1, 4, 2 ] k=13
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 3, 1, 4, 2 ] k=15
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 4, 1, 3 ] k=1
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 4, 1, 3 ] k=3
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 4, 1, 3 ] k=5
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 4, 1, 3 ] k=7
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 4, 1, 3 ] k=9
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 4, 1, 3 ] k=11
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 4, 1, 3 ] k=13
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 4, 1, 3 ] k=15
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 1, 4, 3 ] k=1
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 1, 4, 3 ] k=3
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 1, 4, 3 ] k=5
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 1, 4, 3 ] k=7
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 1, 4, 3 ] k=9
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 1, 4, 3 ] k=11
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 1, 4, 3 ] k=13
+TCONTAINED 95 2211 8 st072_2211_1 timeout pi=[ 2, 1, 4, 3 ] k=15
+TRESULT 95 2211 8 target_stratum 72 hits [ st072_2211_1:timeout ] reasons { support, CONTAINED, not_contained } (3.8s)
+TDONE 95 2211 8
+
+Total time: 4.410 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,11199 @@
+{
+ "1": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "2": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "3": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "4": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "5": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "6": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "7": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "8": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "9": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "10": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "11": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": []
+ },
+ "12": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "13": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "14": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": []
+ },
+ "15": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     4
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     4
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "16": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": []
+ },
+ "17": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "18": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "DEAD_CAINES"
+   }
+  ]
+ },
+ "19": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "20": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     4,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "21": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "22": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "23": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 10,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 11,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4
+    ],
+    "verdict": "DEAD_CAINES"
+   }
+  ]
+ },
+ "24": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     2
+    ],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "25": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "26": {
+  "status": "DONE",
+  "combos": 0,
+  "combos_done": 0,
+  "components": []
+ },
+ "27": {
+  "status": "DONE",
+  "combos": 0,
+  "combos_done": 0,
+  "components": []
+ },
+ "28": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     2
+    ],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "29": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     4,
+     8
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     4,
+     8
+    ],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "30": {
+  "status": "DONE",
+  "combos": 0,
+  "combos_done": 0,
+  "components": []
+ },
+ "31": {
+  "status": "DONE",
+  "combos": 0,
+  "combos_done": 0,
+  "components": []
+ },
+ "32": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     2
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "33": {
+  "status": "DONE",
+  "combos": 3,
+  "combos_done": 3,
+  "components": [
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     6,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     5
+    ],
+    "verdict": "DEAD_CAINES"
+   }
+  ]
+ },
+ "34": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     2
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "35": {
+  "status": "DONE",
+  "combos": 2,
+  "combos_done": 2,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "36": {
+  "status": "DONE",
+  "combos": 2,
+  "combos_done": 2,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "37": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     8
+    ],
+    "verdict": "DEAD_CAINES"
+   }
+  ]
+ },
+ "38": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     8
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "39": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     5
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     5
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     6,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     6,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4
+    ],
+    "verdict": "DEAD_CAINES"
+   }
+  ]
+ },
+ "40": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "41": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     5
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "42": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     2
+    ],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "43": {
+  "status": "DONE",
+  "combos": 4,
+  "combos_done": 4,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "44": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "45": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     4,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "46": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     1,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     2,
+     9
+    ],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "47": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     4,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 10,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 11,
+    "dim": 3,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 12,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "48": {
+  "status": "TIMEOUT",
+  "combos": 1,
+  "combos_done": 0,
+  "components": []
+ },
+ "49": {
+  "status": "TIMEOUT",
+  "combos": 1,
+  "combos_done": 0,
+  "components": []
+ },
+ "50": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     8,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     8
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     8,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 4,
+    "zero": [
+     8
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 4,
+    "zero": [
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "51": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     2
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     3,
+     4,
+     5
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     2,
+     6
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 4,
+    "zero": [
+     6
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 4,
+    "zero": [
+     6
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 4,
+    "zero": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "52": {
+  "status": "DONE",
+  "combos": 3,
+  "combos_done": 3,
+  "components": [
+   {
+    "combo": [
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 2,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 2,
+    "zero": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     2
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     2,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     3,
+     4,
+     5,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "53": {
+  "status": "DONE",
+  "combos": 3,
+  "combos_done": 3,
+  "components": [
+   {
+    "combo": [
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 2,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 2,
+    "zero": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     8,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     8
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     8,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "54": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     4,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     4,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 5,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     4,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 5,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "55": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 10,
+    "dim": 3,
+    "zero": [
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 11,
+    "dim": 3,
+    "zero": [
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 12,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 13,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 14,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4
+    ],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "56": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     1,
+     3,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 4,
+    "zero": [
+     2,
+     3,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 4,
+    "zero": [
+     2,
+     3
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 4,
+    "zero": [
+     2,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "57": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     4,
+     5,
+     6,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     4,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     2,
+     3,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     2,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 10,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     10
+    ],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "58": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": []
+ },
+ "59": {
+  "status": "DONE",
+  "combos": 3,
+  "combos_done": 3,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     7,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "60": {
+  "status": "DONE",
+  "combos": 2,
+  "combos_done": 2,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7
+    ],
+    "verdict": "DEAD_CAINES"
+   }
+  ]
+ },
+ "61": {
+  "status": "DONE",
+  "combos": 3,
+  "combos_done": 3,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     2,
+     3
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     2,
+     3
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 2,
+    "dim": 5,
+    "zero": [
+     2,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   }
+  ]
+ },
+ "62": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     4,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 6,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     4,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 6,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "63": {
+  "status": "DONE",
+  "combos": 3,
+  "combos_done": 3,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     2,
+     3,
+     4,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     11
+    ],
+    "verdict": "DEAD_TERM_RANK"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     5,
+     6,
+     7,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     1,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 10,
+    "dim": 3,
+    "zero": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     8,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0,
+     0
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     8,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0,
+     0
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0,
+     0
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0,
+     0
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "64": {
+  "status": "DONE",
+  "combos": 5,
+  "combos_done": 5,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     7,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CAINES"
+   }
+  ]
+ },
+ "65": {
+  "status": "DONE",
+  "combos": 3,
+  "combos_done": 3,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     2,
+     7,
+     8
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     7,
+     8
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     7,
+     8
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 4,
+    "zero": [
+     2,
+     3,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 4,
+    "zero": [
+     3,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 4,
+    "zero": [
+     3,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     3,
+     4,
+     6,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 6,
+    "zero": [
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CAINES"
+   }
+  ]
+ },
+ "66": {
+  "status": "TIMEOUT",
+  "combos": 3,
+  "combos_done": 1,
+  "components": [
+   {
+    "combo": [
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "67": {
+  "status": "DONE",
+  "combos": 7,
+  "combos_done": 7,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [
+     1,
+     2,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CAINES"
+   }
+  ]
+ },
+ "68": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": []
+ },
+ "69": {
+  "status": "DONE",
+  "combos": 3,
+  "combos_done": 3,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     1,
+     4,
+     5,
+     6,
+     11
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 10,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 11,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 6,
+    "zero": [
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CAINES"
+   }
+  ]
+ },
+ "70": {
+  "status": "DONE",
+  "combos": 3,
+  "combos_done": 3,
+  "components": [
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [
+     2,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 5,
+    "zero": [
+     7,
+     8,
+     9,
+     11
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     1,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 4,
+    "zero": [
+     1,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 10,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [
+     1,
+     4,
+     5,
+     6
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 2,
+    "dim": 5,
+    "zero": [
+     1,
+     4,
+     5,
+     6,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "71": {
+  "status": "DONE",
+  "combos": 5,
+  "combos_done": 5,
+  "components": [
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     5,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     9
+    ],
+    "verdict": "DEAD_TERM_RANK"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     5,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     0,
+     2
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     0,
+     2
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     0,
+     2
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     0,
+     2
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     0,
+     2
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     0,
+     2
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     2,
+     0
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     2,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     2,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     6,
+     8,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     6,
+     8,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "72": {
+  "status": "DONE",
+  "combos": 2,
+  "combos_done": 2,
+  "components": [
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 6,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 6,
+    "zero": [
+     3,
+     6,
+     9,
+     11
+    ],
+    "verdict": "DEAD_TERM_RANK"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 6,
+    "zero": [
+     1,
+     4,
+     8,
+     10
+    ],
+    "verdict": "DEAD_TERM_RANK"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 5,
+    "zero": [],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "73": {
+  "status": "TIMEOUT",
+  "combos": 2,
+  "combos_done": 0,
+  "components": []
+ },
+ "74": {
+  "status": "DONE",
+  "combos": 4,
+  "combos_done": 4,
+  "components": [
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     1,
+     3,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     5,
+     8,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     5,
+     8,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 10,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 11,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     10,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1,
+     0
+    ],
+    "comp": 12,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     10,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     4,
+     5,
+     6,
+     7,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     4,
+     5,
+     6,
+     7,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "comp": 10,
+    "dim": 3,
+    "zero": [
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "comp": 11,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     6,
+     7,
+     9,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "comp": 12,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     6,
+     7,
+     9,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   }
+  ]
+ },
+ "75": {
+  "status": "DONE",
+  "combos": 10,
+  "combos_done": 10,
+  "components": [
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     2,
+     3,
+     4,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     5,
+     7,
+     9,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 9,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 10,
+    "dim": 3,
+    "zero": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 11,
+    "dim": 3,
+    "zero": [
+     1,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 12,
+    "dim": 3,
+    "zero": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     0
+    ],
+    "comp": 13,
+    "dim": 3,
+    "zero": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "76": {
+  "status": "TIMEOUT",
+  "combos": 4,
+  "combos_done": 1,
+  "components": []
+ },
+ "77": {
+  "status": "DONE",
+  "combos": 5,
+  "combos_done": 5,
+  "components": [
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 3,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 4,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 5,
+    "dim": 2,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 6,
+    "dim": 2,
+    "zero": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 3,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 4,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 5,
+    "dim": 2,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 6,
+    "dim": 2,
+    "zero": [
+     1,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8,
+     9,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     2,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     2,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     1,
+     3,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     1,
+     3
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 9,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 10,
+    "dim": 4,
+    "zero": [
+     1,
+     3,
+     10,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 11,
+    "dim": 4,
+    "zero": [
+     1,
+     3,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 12,
+    "dim": 4,
+    "zero": [
+     3,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 13,
+    "dim": 4,
+    "zero": [
+     2,
+     3,
+     10,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 14,
+    "dim": 4,
+    "zero": [
+     2,
+     3,
+     10,
+     11
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "comp": 15,
+    "dim": 4,
+    "zero": [
+     3,
+     10,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     2,
+     0
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     2,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     2,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     2,
+     0
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     2,
+     0
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "78": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": []
+ },
+ "79": {
+  "status": "DONE",
+  "combos": 5,
+  "combos_done": 5,
+  "components": [
+   {
+    "combo": [
+     0,
+     0,
+     2,
+     2,
+     2
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     0,
+     2,
+     2
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     0,
+     2,
+     2
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     8,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     0,
+     2,
+     2
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     8,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     0,
+     2,
+     2
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     0,
+     2,
+     2
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     8,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     3,
+     4,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     2,
+     3
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 4,
+    "zero": [
+     2,
+     5,
+     6,
+     7,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 7,
+    "dim": 4,
+    "zero": [
+     3,
+     4,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 8,
+    "dim": 4,
+    "zero": [
+     3,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 9,
+    "dim": 4,
+    "zero": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 10,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 11,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "comp": 12,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "comp": 6,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     5,
+     7,
+     11,
+     12
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     2,
+     3,
+     5,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CAINES"
+   }
+  ]
+ },
+ "80": {
+  "status": "TIMEOUT",
+  "combos": 2,
+  "combos_done": 0,
+  "components": []
+ },
+ "81": {
+  "status": "TIMEOUT",
+  "combos": 2,
+  "combos_done": 0,
+  "components": []
+ },
+ "82": {
+  "status": "DONE",
+  "combos": 2,
+  "combos_done": 2,
+  "components": []
+ },
+ "83": {
+  "status": "DONE",
+  "combos": 2,
+  "combos_done": 2,
+  "components": []
+ },
+ "84": {
+  "status": "DONE",
+  "combos": 2,
+  "combos_done": 2,
+  "components": []
+ },
+ "85": {
+  "status": "DONE",
+  "combos": 5,
+  "combos_done": 5,
+  "components": [
+   {
+    "combo": [
+     0,
+     0,
+     2,
+     2,
+     2
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "comp": 2,
+    "dim": 5,
+    "zero": [
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "comp": 3,
+    "dim": 5,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "comp": 4,
+    "dim": 5,
+    "zero": [],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     14
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "comp": 6,
+    "dim": 4,
+    "zero": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "comp": 7,
+    "dim": 4,
+    "zero": [
+     2,
+     6,
+     7,
+     8,
+     9,
+     10,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     2,
+     0
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     2,
+     0
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11,
+     12,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     2,
+     0
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     2,
+     0
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12,
+     14
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     2,
+     0
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11,
+     12
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     1,
+     1,
+     2,
+     2,
+     0
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     2
+    ],
+    "comp": 1,
+    "dim": 5,
+    "zero": [
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     2
+    ],
+    "comp": 2,
+    "dim": 5,
+    "zero": [
+     2,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     2
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     2
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CAINES"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     2
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     2,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     0,
+     0,
+     2
+    ],
+    "comp": 6,
+    "dim": 4,
+    "zero": [
+     2,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     10
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 3,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     9
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 4,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     10
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 5,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "comp": 6,
+    "dim": 4,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "86": {
+  "status": "TIMEOUT",
+  "combos": 5,
+  "combos_done": 3,
+  "components": [
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 3,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 4,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 5,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 6,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 3,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 4,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 5,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 6,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     2,
+     4,
+     7,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     7,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     5,
+     7,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "87": {
+  "status": "TIMEOUT",
+  "combos": 5,
+  "combos_done": 3,
+  "components": [
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 3,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 4,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 5,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     1,
+     2,
+     1,
+     2
+    ],
+    "comp": 6,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 1,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 2,
+    "dim": 3,
+    "zero": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 3,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 4,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 5,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "comp": 6,
+    "dim": 2,
+    "zero": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 1,
+    "dim": 4,
+    "zero": [
+     2,
+     4,
+     7,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "OPEN"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 2,
+    "dim": 4,
+    "zero": [
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 3,
+    "dim": 3,
+    "zero": [
+     2,
+     3,
+     4,
+     7,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 4,
+    "dim": 3,
+    "zero": [
+     2,
+     4,
+     5,
+     7,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 5,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 6,
+    "dim": 3,
+    "zero": [
+     1,
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 7,
+    "dim": 3,
+    "zero": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   },
+   {
+    "combo": [
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "comp": 8,
+    "dim": 3,
+    "zero": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verdict": "DEAD_CASCADE"
+   }
+  ]
+ },
+ "88": {
+  "status": "DONE",
+  "combos": 1,
+  "combos_done": 1,
+  "components": []
+ },
+ "89": {
+  "status": "TIMEOUT",
+  "combos": 4,
+  "combos_done": 1,
+  "components": []
+ },
+ "90": {
+  "status": "TIMEOUT",
+  "combos": 2,
+  "combos_done": 0,
+  "components": []
+ },
+ "91": {
+  "status": "TIMEOUT",
+  "combos": 2,
+  "combos_done": 0,
+  "components": []
+ },
+ "92": {
+  "status": "TIMEOUT",
+  "combos": 2,
+  "combos_done": 0,
+  "components": []
+ },
+ "93": {
+  "status": "TIMEOUT",
+  "combos": 2,
+  "combos_done": 0,
+  "components": []
+ },
+ "94": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "95": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "96": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "97": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "98": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "99": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "100": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "101": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "102": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "103": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "104": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "105": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "106": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "107": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "108": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "109": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "110": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "111": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "112": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "113": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "114": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "115": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "116": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "117": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "118": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "119": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "120": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "121": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "122": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "123": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "124": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "125": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "126": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "127": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "128": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "129": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "130": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "131": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "132": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "133": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "134": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "135": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ },
+ "136": {
+  "status": "NOT_RUN",
+  "combos": null,
+  "combos_done": 0,
+  "components": []
+ }
+}

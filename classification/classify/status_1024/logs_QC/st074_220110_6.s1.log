@@ -1,0 +1,44 @@
+Magma V2.25-7     Thu Oct  8 2026 13:26:10 on ottawa   [Seed = 3631570978]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st074_220110_6.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 74 220110 6 CANDIDATE method=RATIONAL dims=[] (4.0E-2s)
+REL 74 220110 6 x1*x2 + z*$.1/$.3*x3*x4
+REL 74 220110 6 x1*x3 + $.1/$.2*x2*x4
+REL 74 220110 6 x1*x4 + z*x4*x1
+REL 74 220110 6 x2*x1 + -z*s1*$.1/$.3*x4*x3
+REL 74 220110 6 x2^2 + $.2/$.3*x3^2
+REL 74 220110 6 x3*x1 + s1*$.1/$.2*x4*x2
+MODULI 74 220110 6 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=1
+DONE 74 220110 6 (6.0E-2s)
+KOSZUL 74 220110 6 dual_relations=10
+KOSZUL 74 220110 6 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 74 220110 6 NOT_PBW no quadratic GB in 48 orders (0.5s, total 0.6s)
+RTEST_D 74 220110 6 FAIL initial_spaces=12 pbw=2 pbw_wrong_dual_hilbert=2 (2.3s)
+RTEST_O 74 220110 6 FAIL x1:projections_rank_3_3_5 x2:xi^2_term x3:xi^2_term x4:projections_rank_3_3_5 x1op:projections_rank_3_3_5 x2op:xi^2_term x3op:xi^2_term x4op:projections_rank_3_3_5 (2.3s)
+RVERDICT 74 220110 6 NOT_PBW_NO_CERTIFICATE (2.3s, total 2.9s)
+QCTEST 74 220110 6 not_mu_symmetric_pairs=12,13,24,34
+QCVERDICT 74 220110 6 QC_FAIL (1.0E-2s, total 2.9s)
+
+Total time: 2.680 seconds, Total memory usage: 32.09MB

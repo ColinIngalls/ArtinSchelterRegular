@@ -1,0 +1,6 @@
+Magma V2.25-7     Wed Sep 30 2026 19:58:42 on ottawa   [Seed = 533256181]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st118_c330.m"
+STRATUM 118 NC=22 blocks=[ 5x6, 6x5, 5x5 ] ONLY combo=[ 3, 3, 0 ] combos=1
+bash: line 1: 45767 Terminated              nice -n 5 magma st118_c330.m

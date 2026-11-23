@@ -1,0 +1,83 @@
+Magma V2.25-7     Thu Oct  8 2026 14:55:40 on ottawa   [Seed = 3681965615]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "CentExtTypeB__132.m"
+
+In file "CentExtTypeB__132.m", line 32, column 20:
+>>   <"st132_24_3", [ R | cc[1]*cc[3] - cc[4]^2 + cc[6]^2, cc[1]*cc[7] - cc[2]
+                      ^
+User error: Identifier 'R' has not been declared or assigned
+KNOWN CentExtTypeB rank_R=6 dim_omega=1 (0.1s)
+KNOWN CentExtTypeB eta [
+1,
+-1,
+-1,
+-1
+] (file: [ -1, 1, 1, 1 ])
+
+In file "CentExtTypeB__132.m", line 128, column 24:
+>>         for ci in [1..#Cands] do
+                          ^
+User error: Identifier 'Cands' has not been declared or assigned
+KRESULT CentExtTypeB stratum 132 twisted=false members_of [] (0.2s)
+KWHY CentExtTypeB {* *}
+KSUPPORT CentExtTypeB [
+[ 1, 1, 2, 4 ],
+[ 1, 1, 3, 4 ],
+[ 1, 1, 4, 2 ],
+[ 1, 1, 4, 3 ],
+[ 1, 2, 1, 4 ],
+[ 1, 2, 4, 1 ],
+[ 1, 3, 1, 4 ],
+[ 1, 3, 4, 1 ],
+[ 1, 4, 1, 2 ],
+[ 1, 4, 1, 3 ],
+[ 1, 4, 2, 1 ],
+[ 1, 4, 3, 1 ],
+[ 2, 1, 1, 4 ],
+[ 2, 1, 4, 1 ],
+[ 2, 2, 3, 4 ],
+[ 2, 2, 4, 3 ],
+[ 2, 3, 2, 4 ],
+[ 2, 3, 3, 4 ],
+[ 2, 3, 4, 2 ],
+[ 2, 3, 4, 3 ],
+[ 2, 4, 1, 1 ],
+[ 2, 4, 2, 3 ],
+[ 2, 4, 2, 4 ],
+[ 2, 4, 3, 2 ],
+[ 2, 4, 3, 3 ],
+[ 2, 4, 3, 4 ],
+[ 3, 1, 1, 4 ],
+[ 3, 1, 4, 1 ],
+[ 3, 2, 2, 4 ],
+[ 3, 2, 3, 4 ],
+[ 3, 2, 4, 2 ],
+[ 3, 2, 4, 3 ],
+[ 3, 3, 2, 4 ],
+[ 3, 3, 4, 2 ],
+[ 3, 4, 1, 1 ],
+[ 3, 4, 2, 2 ],
+[ 3, 4, 2, 3 ],
+[ 3, 4, 2, 4 ],
+[ 3, 4, 3, 2 ],
+[ 3, 4, 3, 4 ],
+[ 4, 1, 1, 2 ],
+[ 4, 1, 1, 3 ],
+[ 4, 1, 2, 1 ],
+[ 4, 1, 3, 1 ],
+[ 4, 2, 1, 1 ],
+[ 4, 2, 2, 3 ],
+[ 4, 2, 3, 2 ],
+[ 4, 2, 3, 3 ],
+[ 4, 2, 4, 2 ],
+[ 4, 2, 4, 3 ],
+[ 4, 3, 1, 1 ],
+[ 4, 3, 2, 2 ],
+[ 4, 3, 2, 3 ],
+[ 4, 3, 3, 2 ],
+[ 4, 3, 4, 2 ],
+[ 4, 3, 4, 3 ]
+]
+
+Total time: 0.570 seconds, Total memory usage: 32.09MB

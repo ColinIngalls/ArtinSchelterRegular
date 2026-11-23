@@ -1,0 +1,32 @@
+Magma V2.25-7     Sun Nov 22 2026 17:16:48 on ottawa   [Seed = 2697503341]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/item3/ptjobs/st110_2220_6.pt.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+POINT 110 2220 6 field_degree_over_K=2 tangent_dim=6 dimQ=6 smooth=true
+VERDICT 110 2220 6 DEAD_TWO_GENERATOR method=POINT pair=[ 1, 2 ] confined_relations=2 (0.9s)
+HILB 110 2220 6 degree 3 dim 22 expected 20 (1.0s)
+VERDICT 110 2220 6 DEAD_HILBERT method=POINT dims=[ <3, 22, 20> ] (1.0s)
+
+Total time: 1.179 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,8 @@
+F69 FIELD 103 1212 29 r : $.1^2 + z^3 = 0 over Cyclotomic Field of order 8 and degree 4
+F69 METHOD 103 1212 29 BINOMIAL
+F69 RELN 103 1212 29 x1^2 + -z^3*r*p2/p4*x2*x4 + r*p2/p4*x4*x2
+F69 RELN 103 1212 29 x1*x2 + -z^3*r*x2*x1 + z^3*r*p1/p2*x4*x3
+F69 RELN 103 1212 29 x1*x3 + -z*x3*x1 + p3/p4*x4^2
+F69 RELN 103 1212 29 x1*x4 + z^2*r*x4*x1
+F69 RELN 103 1212 29 x2*x3 + z*r*x3*x2 + -z^2*r*p3/p2*x4*x1
+F69 RELN 103 1212 29 x3*x4 + -z^3*r*x4*x3

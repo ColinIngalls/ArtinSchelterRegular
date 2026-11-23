@@ -1,0 +1,28 @@
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st048.m < /dev/null > st048.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st049.m < /dev/null > st049.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st066.m < /dev/null > st066.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st073.m < /dev/null > st073.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st076.m < /dev/null > st076.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st080.m < /dev/null > st080.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st081.m < /dev/null > st081.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st086.m < /dev/null > st086.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st087.m < /dev/null > st087.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st089.m < /dev/null > st089.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st090.m < /dev/null > st090.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st091.m < /dev/null > st091.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st092.m < /dev/null > st092.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st093.m < /dev/null > st093.log 2>&1

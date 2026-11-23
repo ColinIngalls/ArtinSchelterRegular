@@ -1,0 +1,7 @@
+F36 METHOD 77 21111 2 RATIONAL
+F36 RELN 77 21111 2 x1^2 + p3/p4*x2*x3 + z^7*p3/p4*x3*x2
+F36 RELN 77 21111 2 x1*x2 + (z^7 - z^5 + z^3 - z)*x2*x1 + z^2*p1/p3*x4^2
+F36 RELN 77 21111 2 x1*x3 + -z*x3*x1 + -z^4*p2/p3*x4*x2
+F36 RELN 77 21111 2 x1*x4 + z^7*x4*x1
+F36 RELN 77 21111 2 x2^2 + p1/p2*x3*x4 + z*p1/p2*x4*x3
+F36 RELN 77 21111 2 x2*x4 + -z^3*x4*x2

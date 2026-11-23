@@ -1,0 +1,58 @@
+Magma V2.25-7     Sun Oct 11 2026 12:17:28 on ottawa   [Seed = 1690679521]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st117_222_29__056.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [117 222 29] toric-solving...
+    ToricSolver: 9 equations, 15 variables, rank 5, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [117 222 29] STUCK after toric solve (56 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [117 222 29] t-space round 1: relation 1 of 56 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [117 222 29] t-space round 2: relation 1 of 54 is linear in t7 -- eliminating (8 toric parameter(s) remain after this).
+  [117 222 29] t-space round 3: relation 1 of 50 is linear in t4 -- eliminating (7 toric parameter(s) remain after this).
+  [117 222 29] t-space round 4: relation 2 of 24 is linear in t1 -- eliminating (6 toric parameter(s) remain after this).
+  [117 222 29] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+VERDICT 117 222 29 CANDIDATE method=TORIC_LINEAR dims=[] (15.6s)
+REL 117 222 29 x1*x2 + (z^2*$.1^2*$.6^3 + (-2*z^4 - 2*z^2 + 2)*$.1*$.2*$.4*$.6^2 + (2*z^4 - 2)*$.2^2*$.4^2*$.6)/($.1^2*$.5^2*$.6 - 2*$.1*$.2*$.3*$.5*$.6 - 2*z^6*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (2*z^6 - 2)*$.2^2*$.3*$.4*$.5)*x2*x1 + (-$.1^2*$.2*$.6^2 + (2*z^6 + 2)*$.1*$.2^2*$.4*$.6 - 2*z^6*$.2^3*$.4^2)/($.1^2*$.5^2*$.6 - 2*$.1*$.2*$.3*$.5*$.6 - 2*z^6*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (2*z^6 - 2)*$.2^2*$.3*$.4*$.5)*x3*x4 + (-z^6*$.1^2*$.2*$.6^2 + (2*z^6 - 2)*$.1*$.2^2*$.4*$.6 + 2*$.2^3*$.4^2)/($.1^2*$.5^2*$.6 - 2*$.1*$.2*$.3*$.5*$.6 - 2*z^6*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (2*z^6 - 2)*$.2^2*$.3*$.4*$.5)*x4*x3 + (-$.1^3*$.6^2 + (2*z^6 + 2)*$.1^2*$.2*$.4*$.6 - 2*z^6*$.1*$.2^2*$.4^2)/($.1^2*$.5^2*$.6 - 2*$.1*$.2*$.3*$.5*$.6 - 2*z^6*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (2*z^6 - 2)*$.2^2*$.3*$.4*$.5)*x4^2
+REL 117 222 29 x1*x3 + (-z^6*$.1^2*$.5*$.6 - 2*$.1*$.2*$.4*$.5 + 2*z^6*$.2^2*$.3*$.4)/($.1^2*$.6^2 + (-2*z^6 - 2)*$.1*$.2*$.4*$.6 + 2*z^6*$.2^2*$.4^2)*x3*x1 + (-z^6*$.1^3*$.5*$.6^2 + z^6*$.1^2*$.2*$.3*$.6^2 - 3*$.1^2*$.2*$.4*$.5*$.6 + 2*$.1*$.2^2*$.3*$.4*$.6 + 2*z^6*$.1*$.2^2*$.4^2*$.5)/($.1^2*$.2*$.6^3 + (-2*z^6 - 2)*$.1*$.2^2*$.4*$.6^2 + 2*z^6*$.2^3*$.4^2*$.6)*x4*x1
+REL 117 222 29 x1*x4 + (2*z^6*$.1*$.2*$.5*$.6 - 2*z^6*$.2^2*$.3*$.6 + 2*$.2^2*$.4*$.5)/($.1^2*$.6^2 + (-2*z^6 - 2)*$.1*$.2*$.4*$.6 + 2*z^6*$.2^2*$.4^2)*x3*x1 + (z^6*$.1^2*$.5*$.6^2 - 2*z^6*$.1*$.2*$.3*$.6^2 + (2*z^6 + 2)*$.1*$.2*$.4*$.5*$.6 - 2*$.2^2*$.3*$.4*$.6 + (-2*z^6 + 2)*$.2^2*$.4^2*$.5)/($.1^2*$.6^3 + (-2*z^6 - 2)*$.1*$.2*$.4*$.6^2 + 2*z^6*$.2^2*$.4^2*$.6)*x4*x1
+REL 117 222 29 x2*x3 + ($.1^2*$.5*$.6^2 + (-2*z^6 - 2)*$.1*$.2*$.4*$.5*$.6 + 2*$.2^2*$.3*$.4*$.6 + (2*z^6 - 2)*$.2^2*$.4^2*$.5)/($.1^2*$.5^2*$.6 - 2*$.1*$.2*$.3*$.5*$.6 - 2*z^6*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (2*z^6 - 2)*$.2^2*$.3*$.4*$.5)*x3*x2 + ($.1^2*$.3*$.6^2 - $.1^2*$.4*$.5*$.6 - 2*z^6*$.1*$.2*$.3*$.4*$.6 + 2*z^6*$.1*$.2*$.4^2*$.5)/($.1^2*$.5^2*$.6 - 2*$.1*$.2*$.3*$.5*$.6 - 2*z^6*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (2*z^6 - 2)*$.2^2*$.3*$.4*$.5)*x4*x2
+REL 117 222 29 x2*x4 + (-2*$.2^2*$.3*$.6^2 + 2*$.2^2*$.4*$.5*$.6)/($.1^2*$.5^2*$.6 - 2*$.1*$.2*$.3*$.5*$.6 - 2*z^6*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (2*z^6 - 2)*$.2^2*$.3*$.4*$.5)*x3*x2 + ($.1^2*$.5*$.6^2 - 2*$.1*$.2*$.3*$.6^2 - 2*z^6*$.1*$.2*$.4*$.5*$.6 + 2*z^6*$.2^2*$.3*$.4*$.6)/($.1^2*$.5^2*$.6 - 2*$.1*$.2*$.3*$.5*$.6 - 2*z^6*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (2*z^6 - 2)*$.2^2*$.3*$.4*$.5)*x4*x2
+REL 117 222 29 x3^2 + ($.1*$.6 - z^6*$.2*$.4)/($.2*$.6)*x3*x4 + $.4/$.6*x4*x3 + (1/2*$.1^2*$.6 - z^6*$.1*$.2*$.4)/($.2^2*$.6)*x4^2
+MODULI 117 222 29 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+DONE 117 222 29 (16.4s)
+
+In file "st117_222_29__056.m", line 355, column 13:
+>>     ov := [ KK!0 : k in [1..D^4] ]; ovr := ov;
+               ^
+User error: Identifier 'KK' has not been declared or assigned
+
+In file "st117_222_29__056.m", line 363, column 54:
+>>     if assigned UFIELD then UF := UFIELD; else UF := KK; end if;
+                                                        ^
+User error: Identifier 'KK' has not been declared or assigned
+URESULT 117 222 29 target_stratum 56 hits [] reasons { support } (8.0E-2s)
+UDONE 117 222 29
+
+Total time: 10.210 seconds, Total memory usage: 32.09MB

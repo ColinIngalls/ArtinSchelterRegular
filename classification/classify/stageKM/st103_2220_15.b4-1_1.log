@@ -1,0 +1,62 @@
+Magma V2.25-7     Sat Oct 24 2026 22:03:39 on ottawa   [Seed = 2127132614]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageKM/st103_2220_15.b4-1_1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (6.0E-2s)
+REL 103 2220 15 x1^2 + 1/2*z^2*$.1^4*$.3/($.2^3*$.4^2)*x3^2 + 1/2*(z^3 + z)*$.1^3*$.3/($.2^2*$.4^2)*x4*x2
+REL 103 2220 15 x1*x2 + 1/2*(-z^3 + z)*$.1^2/($.2*$.4)*x3*x4
+REL 103 2220 15 x1*x3 + -z^3*x3*x1 + z^2*$.1/$.4*x4^2
+REL 103 2220 15 x2*x1 + 1/2*(z^3 - z)*$.1^2/($.2*$.4)*x4*x3
+REL 103 2220 15 x2^2 + (-z^3 + z)*$.2*$.4/($.1*$.3)*x3*x1 + z^2*$.2/$.3*x4^2
+REL 103 2220 15 x2*x4 + $.1/$.2*x3^2 + z*x4*x2
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+DONE 103 2220 15 (6.0E-2s)
+KMDUAL 103 2220 15 [ 4, 6, 4, 1 ] seed=1
+KMORDER 103 2220 15 [ 1, 2, 3, 4 ] complete=false i=1 maxdeg=11 (599.7s)
+KMORDER 103 2220 15 [ 2, 3, 4, 1 ] complete=false i=1 maxdeg=11 (607.2s)
+KMORDER 103 2220 15 [ 4, 1, 2, 3 ] complete=false i=1 maxdeg=11 (620.5s)
+KMORDER 103 2220 15 [ 3, 4, 1, 2 ] complete=false i=1 maxdeg=11 (634.1s)
+KMORDER 103 2220 15 [ 1, 3, 2, 4 ] complete=false i=1 maxdeg=11 (1349.3s)
+KMORDER 103 2220 15 [ 2, 4, 3, 1 ] complete=false i=1 maxdeg=11 (1393.2s)
+KMORDER 103 2220 15 [ 4, 2, 1, 3 ] complete=false i=1 maxdeg=11 (1410.7s)
+KMORDER 103 2220 15 [ 3, 1, 4, 2 ] complete=false i=1 maxdeg=11 (1410.9s)
+KMORDER 103 2220 15 [ 1, 4, 2, 3 ] complete=false i=1 maxdeg=11 (1434.5s)
+KMORDER 103 2220 15 [ 2, 1, 3, 4 ] complete=false i=1 maxdeg=11 (2181.0s)
+KMORDER 103 2220 15 [ 4, 3, 1, 2 ] complete=false i=1 maxdeg=11 (2201.9s)
+KMORDER 103 2220 15 [ 3, 2, 4, 1 ] complete=false i=1 maxdeg=11 (2202.4s)
+KMORDER 103 2220 15 [ 1, 2, 4, 3 ] complete=false i=1 maxdeg=11 (2229.5s)
+KMORDER 103 2220 15 [ 2, 3, 1, 4 ] complete=false i=1 maxdeg=11 (3169.7s)
+KMORDER 103 2220 15 [ 4, 1, 3, 2 ] complete=false i=1 maxdeg=11 (3170.0s)
+KMORDER 103 2220 15 [ 3, 4, 2, 1 ] complete=false i=1 maxdeg=11 (3185.8s)
+KMORDER 103 2220 15 [ 1, 3, 4, 2 ] complete=false i=1 maxdeg=11 (3604.1s)
+KMORDER 103 2220 15 [ 2, 4, 1, 3 ] complete=false i=1 maxdeg=11 (3619.6s)
+KMORDER 103 2220 15 [ 4, 2, 3, 1 ] complete=false i=1 maxdeg=11 (3619.7s)
+KMORDER 103 2220 15 [ 3, 1, 2, 4 ] complete=false i=1 maxdeg=11 (3659.6s)
+KMORDER 103 2220 15 [ 1, 4, 3, 2 ] complete=false i=1 maxdeg=11 (4233.1s)
+KMORDER 103 2220 15 [ 2, 1, 4, 3 ] complete=false i=1 maxdeg=11 (4246.6s)
+KMORDER 103 2220 15 [ 4, 3, 2, 1 ] complete=false i=1 maxdeg=11 (4247.8s)
+KMORDER 103 2220 15 [ 3, 2, 1, 4 ] complete=false i=1 maxdeg=11 (4287.0s)
+KMVERDICT 103 2220 15 NO_FINITE_GB seed=1 (4287.0s)
+
+Total time: 4286.119 seconds, Total memory usage: 580.59MB

@@ -1,0 +1,43 @@
+Magma V2.25-7     Tue Oct  6 2026 20:14:02 on ottawa   [Seed = 579716636]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st102_2211_46.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 102 2211 46 CANDIDATE method=RATIONAL dims=[] (5.0E-2s)
+REL 102 2211 46 x1^2 + z^2*$.2/$.3*x4^2
+REL 102 2211 46 x1*x2 + z^7*x2*x1
+REL 102 2211 46 x1*x4 + -z*$.1/$.2*x3^2 + -1*x4*x1
+REL 102 2211 46 x2*x3 + -z*x3*x2
+REL 102 2211 46 x2*x4 + -z*x4*x2
+REL 102 2211 46 x3*x4 + -z^4*x4*x3
+MODULI 102 2211 46 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=0
+DONE 102 2211 46 (6.0E-2s)
+KOSZUL 102 2211 46 dual_relations=10
+KOSZUL 102 2211 46 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (9.0E-2s)
+KVERDICT 102 2211 46 NOT_PBW no quadratic GB in 48 orders (0.3s, total 0.3s)
+RTEST_D 102 2211 46 FAIL initial_spaces=8 pbw=6 pbw_wrong_dual_hilbert=6 (2.5s)
+RTEST_O 102 2211 46 CERTIFIED x2 op=false ore[delta0=true B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (2.6s)
+RVERDICT 102 2211 46 CERTIFIED_REGULAR_BY_ORE (2.6s, total 3.0s)
+
+Total time: 2.509 seconds, Total memory usage: 32.09MB

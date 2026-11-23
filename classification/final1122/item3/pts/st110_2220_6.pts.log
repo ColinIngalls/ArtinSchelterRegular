@@ -1,0 +1,13 @@
+Magma V2.25-7     Sun Nov 22 2026 15:11:17 on ottawa   [Seed = 4237613995]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st110_2220_6.pts.m"
+
+In file "st110_2220_6.pts.m", line 1, column 1:
+>> load "SolvePipeline.m";
+   ^
+User error: Could not open file "SolvePipeline.m" (No such file or directory)
+PTS st110_2220_6 dimQ=6 codim=11 zero=[ 1, 2, 3, 6 ]
+PTDONE st110_2220_6 found=0 min_fibre_deg=2 (27.8s)
+
+Total time: 28.109 seconds, Total memory usage: 32.09MB

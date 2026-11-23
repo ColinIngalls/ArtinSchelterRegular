@@ -1,0 +1,152 @@
+Magma V2.25-7     Sat Oct 24 2026 13:38:25 on ottawa   [Seed = 1424151346]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st117_222_1__021.ub2.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 117 222 1 CANDIDATE method=RATIONAL dims=[] (1.8s)
+REL 117 222 1 x1^2 + (1/2*(-z^3 + 1)*$.1*$.4*$.5 - 1/2*$.2*$.3*$.5)/($.1*$.4*$.7)*x2*x4 + (1/2*(z^3 - z^2 - z)*$.2*$.5 + 1/2*(z^3 + 1)*$.2*$.6)/($.1*$.7)*x3*x2 + (1/2*(z^3 - z^2 - z)*$.1*$.4*$.5 + $.1*$.4*$.6 + 1/2*(z^3 - z)*$.2*$.3*$.5)/($.1*$.4*$.7)*x4*x2
+REL 117 222 1 x1*x2 + (-z^2*$.5 + (z^3 + 1)*$.6)/$.5*x2*x1 + 1/2*(z^3 - 1)*$.2*$.3/($.4*$.5)*x3*x4 + 1/2*(-z^3 - 1)*$.2*$.3/($.4*$.5)*x4*x3 + (z^3 - 1)*$.1*$.3/($.4*$.5)*x4^2
+REL 117 222 1 x1*x3 + (-z^2 + z + 1)*$.1*$.3^2/($.1*$.4*$.5 + (z^2 - z - 1)*$.1*$.4*$.6 + 1/2*(-z^3 - 1)*$.2*$.3*$.5 + z*$.2*$.3*$.6)*x2^2 + (-z*$.1*$.4*$.5 + (-z^3 + z^2 + z)*$.1*$.4*$.6 + 1/2*(-z^2 + z + 1)*$.2*$.3*$.5)/($.1*$.4*$.5 + (z^2 - z - 1)*$.1*$.4*$.6 + 1/2*(-z^3 - 1)*$.2*$.3*$.5 + z*$.2*$.3*$.6)*x3*x1 + ((-z^2 - z + 1)*$.1*$.3*$.5 + (-z^3 + z^2 + z)*$.1*$.3*$.6)/($.1*$.4*$.5 + (z^2 - z - 1)*$.1*$.4*$.6 + 1/2*(-z^3 - 1)*$.2*$.3*$.5 + z*$.2*$.3*$.6)*x4*x1
+REL 117 222 1 x1*x4 + (z^2 - z - 1)*$.1*$.3*$.4/($.1*$.4*$.5 + (z^2 - z - 1)*$.1*$.4*$.6 + 1/2*(-z^3 - 1)*$.2*$.3*$.5 + z*$.2*$.3*$.6)*x2^2 + ((z^2 - 1)*$.2*$.4*$.5 - z^2*$.2*$.4*$.6)/($.1*$.4*$.5 + (z^2 - z - 1)*$.1*$.4*$.6 + 1/2*(-z^3 - 1)*$.2*$.3*$.5 + z*$.2*$.3*$.6)*x3*x1 + ((z^2 - 1)*$.1*$.4*$.5 + 1/2*(z^2 + z - 1)*$.2*$.3*$.5 - z^2*$.2*$.3*$.6)/($.1*$.4*$.5 + (z^2 - z - 1)*$.1*$.4*$.6 + 1/2*(-z^3 - 1)*$.2*$.3*$.5 + z*$.2*$.3*$.6)*x4*x1
+REL 117 222 1 x2*x3 + $.3/$.4*x2*x4 + (-z^3 + z)*x3*x2 + (-z^3 + z)*$.3/$.4*x4*x2
+REL 117 222 1 x3^2 + ($.1*$.4 + 1/2*(-z^3 + 1)*$.2*$.3)/($.2*$.4)*x3*x4 + (-z^3*$.1*$.4 + 1/2*(z^3 + 1)*$.2*$.3)/($.2*$.4)*x4*x3 + (-z^3 + 1)*$.1*$.3/($.2*$.4)*x4^2
+MODULI 117 222 1 fibre_dim=6 centraliser_dim=6 orbit_dim=4 moduli=2 family_dim=2
+DONE 117 222 1 (1.9s)
+OB2POINT 117 222 1 dimA3=20 syz=4 dimZ=17 dimB=14 homRR=36 HH2=3 (expected HH2=3 KSrank=2) (0.4s)
+OB2DIMS 117 222 1 dimZ=17 dimB=14 KSrank=2 HH2=3 extra=1 (dim H incl Hom=52)
+OB2NAK 117 222 1 dim W4 = 1
+OB2NAK 117 222 1 sigma0 = [
+z^3 - z,
+0,
+0,
+0,
+0,
+z,
+0,
+0,
+0,
+0,
+-z^3,
+0,
+0,
+0,
+0,
+-z^3
+] (diagonal: true)
+OB2NAK 117 222 1 e1 sigma1 = [
+1/836*(-23*z^2 + 23),
+0,
+0,
+0,
+0,
+-23/836,
+0,
+0,
+0,
+0,
+1/418616132*(-26373824*z^3 + 20886231*z^2 + 26373824*z),
+1/5508107*(573344*z^3 - 1205154*z^2 - 573344*z),
+0,
+0,
+1/104654033*(-3990776*z^3 + 1417720*z^2 + 3990776*z),
+1/418616132*(26373824*z^3 - 43920133*z^2 - 26373824*z)
+]
+OB2NAKBLOCK 117 222 1 e1 eigenvalue z^3 - z indices [ 1 ]: block [
+1/836*(-23*z^2 + 23)
+] -> scalar (eigenvalue moves)
+OB2NAKMU 117 222 1 e1 lambda=z^3 - z idx=[ 1 ] charpoly=[
+1/836*(23*z^2 - 23),
+1
+] roots=[
+<1/836*(-23*z^2 + 23), 1>
+]
+OB2NAKBLOCK 117 222 1 e1 eigenvalue z indices [ 2 ]: block [
+-23/836
+] -> scalar (eigenvalue moves)
+OB2NAKMU 117 222 1 e1 lambda=z idx=[ 2 ] charpoly=[
+23/836,
+1
+] roots=[
+<-23/836, 1>
+]
+OB2NAKBLOCK 117 222 1 e1 eigenvalue -z^3 indices [ 3, 4 ]: block [
+1/418616132*(-26373824*z^3 + 20886231*z^2 + 26373824*z),
+1/5508107*(573344*z^3 - 1205154*z^2 - 573344*z),
+1/104654033*(-3990776*z^3 + 1417720*z^2 + 3990776*z),
+1/418616132*(26373824*z^3 - 43920133*z^2 - 26373824*z)
+] -> non-scalar (eigenvalues split)
+OB2NAKMU 117 222 1 e1 lambda=-z^3 idx=[ 3, 4 ] charpoly=[
+1/698896*(-1587*z^2 + 1587),
+23/418*z^2,
+1
+] roots=[
+<-69/836*z^2, 1>,
+<23/836*z^2, 1>
+]
+OB2ATOMS 117 222 1 e1 surviving 4 of 11: [
+[ 0, 0, 3, 1 ],
+[ 0, 3, 0, 1 ],
+[ 1, 1, 1, 1 ],
+[ 3, 0, 0, 1 ]
+]
+OB2ATOMS 117 222 1 e1 surviving 4 of 11: [
+[ 0, 0, 1, 3 ],
+[ 0, 3, 1, 0 ],
+[ 1, 1, 1, 1 ],
+[ 3, 0, 1, 0 ]
+]
+OB2UBASIS 117 222 1 e1 [
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1/500737*(286672*z^3 - 101840),
+1/500737*(-473632*z^3 + 995562),
+0,
+0,
+1/500737*(-286672*z^3 + 602577),
+1/500737*(473632*z^3 - 995562)
+] (absolute field degree 4)
+UDIAG omega vs w0: proportional true, reversed proportional false, supports equal true
+UBASIS applied: 36 words
+UDIAG 117 222 1 omega words 36, allowed words in B 32; best permutation [ 1, 2, 3, 4 ] leaves 8 words outside: [
+[ 2, 2, 2, 3 ],
+[ 1, 1, 3, 1 ],
+[ 3, 1, 1, 1 ],
+[ 2, 3, 2, 2 ],
+[ 2, 2, 3, 2 ],
+[ 1, 3, 1, 1 ],
+[ 1, 1, 1, 3 ],
+[ 3, 2, 2, 2 ]
+]
+URESULT 117 222 1 target_stratum 21 hits [] reasons { support } (0.1s)
+UDONE 117 222 1
+
+Total time: 6.080 seconds, Total memory usage: 32.09MB

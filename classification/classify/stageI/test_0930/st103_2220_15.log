@@ -1,0 +1,91 @@
+Magma V2.25-7     Wed Sep 30 2026 10:38:55 on ottawa   [Seed = 955206836]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st103_2220_15.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (7.0E-2s)
+REL 103 2220 15 x1^2 + 1/2*z^2*$.1^4*$.3/($.2^3*$.4^2)*x3^2 + 1/2*(z^3 + z)*$.1^3*$.3/($.2^2*$.4^2)*x4*x2
+REL 103 2220 15 x1*x2 + 1/2*(-z^3 + z)*$.1^2/($.2*$.4)*x3*x4
+REL 103 2220 15 x1*x3 + -z^3*x3*x1 + z^2*$.1/$.4*x4^2
+REL 103 2220 15 x2*x1 + 1/2*(z^3 - z)*$.1^2/($.2*$.4)*x4*x3
+REL 103 2220 15 x2^2 + (-z^3 + z)*$.2*$.4/($.1*$.3)*x3*x1 + z^2*$.2/$.3*x4^2
+REL 103 2220 15 x2*x4 + $.1/$.2*x3^2 + z*x4*x2
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+DONE 103 2220 15 (8.0E-2s)
+ISUPPORT 103 2220 15 [ 2, 3, 5, 6, 9, 11, 15, 16 ]
+IETA 103 2220 15 [
+z^3,
+-z,
+-z^3,
+z
+]
+ISTAB 103 2220 15 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 2, 3, 4, 1 ],
+[ 4, 1, 2, 3 ],
+[ 3, 4, 1, 2 ],
+[ 1, 4, 3, 2 ],
+[ 2, 1, 4, 3 ],
+[ 4, 3, 2, 1 ],
+[ 3, 2, 1, 4 ]
+], galois [ 1, 3, 5, 7 ], dimQ 4, others [ st103_2022_1, st103_2220_15 ] dims [ 4, 4 ]
+ISAME 103 2220 15 id st103_2220_15 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 103 2220 15 id st103_2220_15 pi=[ 3, 4, 1, 2 ] k=5
+ISAME 103 2220 15 id st103_2220_15 pi=[ 2, 1, 4, 3 ] k=7
+ISAME 103 2220 15 id st103_2220_15 pi=[ 4, 3, 2, 1 ] k=3
+IFAMILY 103 2220 15 matches [ st103_2220_15 ] (6.0E-2s)
+ITWIST 103 2220 15 G finite: invariants [ 1, 1, 4 ], order 4 (mod scalars: /gcd with 4), exponent 4, K has mu_8
+ISAME 103 2220 15 tw[ 1, 2, 3 ] st103_2220_15 pi=[ 1, 2, 3, 4 ] k=5
+ISAME 103 2220 15 tw[ 1, 2, 3 ] st103_2220_15 pi=[ 3, 4, 1, 2 ] k=1
+ISAME 103 2220 15 tw[ 1, 2, 3 ] st103_2220_15 pi=[ 2, 1, 4, 3 ] k=3
+ISAME 103 2220 15 tw[ 1, 2, 3 ] st103_2220_15 pi=[ 4, 3, 2, 1 ] k=7
+ITWISTED 103 2220 15 t=zeta_4^[ 1, 2, 3 ] eta_ratio=[
+-1,
+-1,
+-1,
+-1
+] matches [ st103_2220_15 ]
+ISAME 103 2220 15 tw[ 2, 0, 2 ] st103_2220_15 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 103 2220 15 tw[ 2, 0, 2 ] st103_2220_15 pi=[ 3, 4, 1, 2 ] k=5
+ISAME 103 2220 15 tw[ 2, 0, 2 ] st103_2220_15 pi=[ 2, 1, 4, 3 ] k=7
+ISAME 103 2220 15 tw[ 2, 0, 2 ] st103_2220_15 pi=[ 4, 3, 2, 1 ] k=3
+ITWISTED 103 2220 15 t=zeta_4^[ 2, 0, 2 ] eta_ratio=[
+1,
+1,
+1,
+1
+] matches [ st103_2220_15 ]
+ISAME 103 2220 15 tw[ 3, 2, 1 ] st103_2220_15 pi=[ 1, 2, 3, 4 ] k=5
+ISAME 103 2220 15 tw[ 3, 2, 1 ] st103_2220_15 pi=[ 3, 4, 1, 2 ] k=1
+ISAME 103 2220 15 tw[ 3, 2, 1 ] st103_2220_15 pi=[ 2, 1, 4, 3 ] k=3
+ISAME 103 2220 15 tw[ 3, 2, 1 ] st103_2220_15 pi=[ 4, 3, 2, 1 ] k=7
+ITWISTED 103 2220 15 t=zeta_4^[ 3, 2, 1 ] eta_ratio=[
+-1,
+-1,
+-1,
+-1
+] matches [ st103_2220_15 ]
+ILAMBDA 103 2220 15 rank_Lambda=4 jacobian_rank_wrt_Ft_vars=0 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 103 2220 15 (0.2s)
+
+Total time: 1.300 seconds, Total memory usage: 32.09MB

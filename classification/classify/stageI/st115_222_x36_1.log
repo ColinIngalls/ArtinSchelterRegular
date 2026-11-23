@@ -1,0 +1,76 @@
+Magma V2.25-7     Sun Oct 11 2026 12:15:49 on ottawa   [Seed = 2587575970]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st115_222_x36_1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 115 222 x36_1 CANDIDATE method=RATIONAL dims=[] (2.8s)
+REL 115 222 x36_1 x1^2 + ((z^8 + z)*$.2 + (-z^6 - z^5 + 1)*$.3)/$.5*x3*x2 + (1/3*(-z^11 + z^10 + z^9 + 2*z^8 - z^7 + z^6 - z^5 + z^4 - 2*z^3 - z^2 - z + 1)*$.1*$.2 + 1/3*(z^11 + z^10 + 2*z^9 + 2*z^8 + z^7 + z^6 + z^5 - 2*z^4 - z^3 - z^2 + z - 2)*$.1*$.3)/($.2*$.5 + 1/3*(z^11 + z^10 + 2*z^9 + 2*z^8 + z^7 + z^6 + z^5 - 2*z^4 - z^3 - z^2 + z - 2)*$.3*$.5)*x3*x4 + (1/3*(-2*z^11 + z^10 - z^9 - z^8 - 2*z^7 + z^6 + z^5 + z^4 + 2*z^3 + 2*z^2 + z + 1)*$.1*$.2 + 1/3*(2*z^11 + z^10 + z^9 + 2*z^8 - z^7 + z^6 - z^5 + z^4 - 2*z^3 - z^2 - z - 2)*$.1*$.3)/($.2*$.5 + 1/3*(z^11 + z^10 + 2*z^9 + 2*z^8 + z^7 + z^6 + z^5 - 2*z^4 - z^3 - z^2 + z - 2)*$.3*$.5)*x4*x3
+REL 115 222 x36_1 x1*x2 + ((-z^11 + z^10 + z^8 - z^7 + z^5 - z^2)*$.2 + (z^11 + z^9 - z^8 - z^3 + 1)*$.3)/($.2 + (z^9 - z^3)*$.3)*x2*x1 + (-z^10 + 2*z^9 - z^8 - 2*z^6 + z^5 + z^4 - z^3 - z + 2)*$.1*$.4/($.2*$.5 + (z^9 - z^3)*$.3*$.5)*x3^2 + (2*z^11 - z^10 - z^8 + z^7 + z^6 - 2*z^5 - z^3 + 2*z^2 - z)*$.1/($.2 + (z^9 - z^3)*$.3)*x4*x1
+REL 115 222 x36_1 x1*x3 + (1/3*(2*z^10 + z^8 - z^6 - z^4 + z^2 + 2)*$.2^2 + 1/3*(z^11 + z^10 + 2*z^9 - z^8 - 2*z^7 - 2*z^6 - 2*z^5 - 2*z^4 - z^3 + 2*z^2 + z + 1)*$.2*$.3 + 1/3*(2*z^11 + z^9 - z^7 - z^5 + z^3 + 2*z)*$.3^2)/($.2*$.4 + 1/3*(z^11 + z^10 + 2*z^9 + 2*z^8 + z^7 + z^6 + z^5 - 2*z^4 - z^3 - z^2 + z - 2)*$.3*$.4)*x2*x4 + z^8*x3*x1 + (1/3*(-z^11 + z^9 - z^7 - z^5 + z^3 + 2*z)*$.2^2 + 1/3*(z^11 + 2*z^10 + 2*z^9 + z^8 - 2*z^7 - z^6 - 2*z^5 - z^4 - z^3 + z^2 + z - 1)*$.2*$.3 + 1/3*(z^10 - z^8 - 2*z^6 + z^4 + 2*z^2 + 1)*$.3^2)/($.2*$.4 + 1/3*(z^11 + z^10 + 2*z^9 + 2*z^8 + z^7 + z^6 + z^5 - 2*z^4 - z^3 - z^2 + z - 2)*$.3*$.4)*x4*x2 + (1/3*(-2*z^10 - z^8 + z^6 + z^4 + 2*z^2 + 1)*$.1*$.2 + 1/3*(2*z^11 + z^9 + 2*z^7 - z^5 - 2*z^3 - z)*$.1*$.3)/($.2*$.4 + 1/3*(z^11 + z^10 + 2*z^9 + 2*z^8 + z^7 + z^6 + z^5 - 2*z^4 - z^3 - z^2 + z - 2)*$.3*$.4)*x4^2
+REL 115 222 x36_1 x1*x4 + ((z^11 - z^9 - z^8 - z^7 + 2*z^4 + z^3 - z - 1)*$.2^2 + (z^11 - z^10 - 2*z^9 - 4*z^8 + 2*z^6 + 3*z^5 + 2*z^4 + 2*z^3 - 2*z - 2)*$.2*$.3 + (-z^10 - 2*z^9 + 2*z^6 + z^5 + z^4 - z^2 - z - 2)*$.3^2)/($.1*$.2 + (z^9 - z^3)*$.1*$.3)*x2*x1 + ((-z^11 + z^9 - z^6 + z^5 - z^2 + 1)*$.2*$.4 + (z^10 + z^8 - z^7 + z^6 - z^3 + z)*$.3*$.4)/($.2*$.5 + (z^9 - z^3)*$.3*$.5)*x3^2 + ((z^11 - z^8 + z^7 - z^4 + z^2)*$.2 + (-z^11 - z^9 + z^8 - z^7 + z^3 - z^2 + z - 1)*$.3)/($.2 + (z^9 - z^3)*$.3)*x4*x1
+REL 115 222 x36_1 x2^2 + (1/3*(-4*z^10 + 3*z^9 - 2*z^8 + 2*z^6 - 3*z^5 + 2*z^4 - 2*z^2 + 3*z - 4)*$.1*$.2 + 1/3*(-2*z^11 + 5*z^10 - 4*z^9 + 4*z^8 + z^7 - z^6 + 4*z^5 - z^4 + 2*z^3 + z^2 - 2*z + 2)*$.1*$.3)/($.2^2 + 1/3*(z^11 + z^10 + 2*z^9 + 2*z^8 + z^7 + z^6 + z^5 - 5*z^4 - z^3 - z^2 + z - 2)*$.2*$.3 + 1/3*(-z^11 - z^10 - 2*z^9 + z^8 - z^7 - z^6 - z^5 + 2*z^4 + z^3 + z^2 + 2*z + 2)*$.3^2)*x2*x4 + (1/3*(2*z^11 - 2*z^9 + 3*z^8 + 2*z^7 - 3*z^6 + 2*z^5 - 3*z^4 + 4*z^3 - 4*z + 3)*$.1*$.2 + 1/3*(-2*z^10 + 3*z^9 + 2*z^8 - 3*z^7 + 4*z^6 - 3*z^5 + 4*z^4 - 4*z^2 + 3*z - 2)*$.1*$.3)/($.2^2 + 1/3*(z^11 + z^10 + 2*z^9 + 2*z^8 + z^7 + z^6 + z^5 - 5*z^4 - z^3 - z^2 + z - 2)*$.2*$.3 + 1/3*(-z^11 - z^10 - 2*z^9 + z^8 - z^7 - z^6 - z^5 + 2*z^4 + z^3 + z^2 + 2*z + 2)*$.3^2)*x4*x2 + 1/3*(4*z^10 + 2*z^8 - 3*z^7 + 4*z^6 - 2*z^4 - 4*z^2 + 3*z - 2)*$.1^2/($.2^2 + 1/3*(z^11 + z^10 + 2*z^9 + 2*z^8 + z^7 + z^6 + z^5 - 5*z^4 - z^3 - z^2 + z - 2)*$.2*$.3 + 1/3*(-z^11 - z^10 - 2*z^9 + z^8 - z^7 - z^6 - z^5 + 2*z^4 + z^3 + z^2 + 2*z + 2)*$.3^2)*x4^2
+REL 115 222 x36_1 x2*x3 + -z*x3*x2 + 1/3*(z^11 - z^10 - z^9 - 2*z^8 + z^7 - z^6 + z^5 - z^4 + 2*z^3 + z^2 + z + 2)*$.1/($.2 + 1/3*(z^11 + z^10 + 2*z^9 + 2*z^8 + z^7 + z^6 + z^5 - 2*z^4 - z^3 - z^2 + z - 2)*$.3)*x3*x4 + 1/3*(2*z^11 - z^10 + z^9 + z^8 + 2*z^7 - z^6 - z^5 - z^4 + z^3 - 2*z^2 - z - 1)*$.1/($.2 + 1/3*(z^11 + z^10 + 2*z^9 + 2*z^8 + z^7 + z^6 + z^5 - 2*z^4 - z^3 - z^2 + z - 2)*$.3)*x4*x3
+MODULI 115 222 x36_1 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 115 222 x36_1 (3.1s)
+ISUPPORT 115 222 x36_1 [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 ]
+IETA 115 222 x36_1 [
+z^9 - z^3,
+z^3,
+-z^9,
+z^3
+]
+ISTAB 115 222 x36_1 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 1, 4, 3, 2 ]
+], galois [ 1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35 ], dimQ 5, others [ st115_222_x36_1, st115_222_x36_2, st115_222_x36_3, st115_222_x36_4, st115_222_x36_5, st115_222_x36_6 ] dims [ 5, 5, 5, 5, 5, 5 ]
+ISAME 115 222 x36_1 id st115_222_x36_1 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 115 222 x36_1 id st115_222_x36_1 pi=[ 1, 4, 3, 2 ] k=1
+ISAME 115 222 x36_1 id st115_222_x36_2 pi=[ 1, 2, 3, 4 ] k=25
+ISAME 115 222 x36_1 id st115_222_x36_2 pi=[ 1, 4, 3, 2 ] k=25
+ISAME 115 222 x36_1 id st115_222_x36_3 pi=[ 1, 2, 3, 4 ] k=13
+ISAME 115 222 x36_1 id st115_222_x36_3 pi=[ 1, 4, 3, 2 ] k=13
+IFAMILY 115 222 x36_1 matches [ st115_222_x36_1, st115_222_x36_2, st115_222_x36_3 ] (1.2s)
+ITWIST 115 222 x36_1 G finite: invariants [ 1, 1, 3 ], order 3 (mod scalars: /gcd with 4), exponent 3, K has mu_36
+ISAME 115 222 x36_1 tw[ 1, 0, 2 ] st115_222_x36_4 pi=[ 1, 2, 3, 4 ] k=5
+ISAME 115 222 x36_1 tw[ 1, 0, 2 ] st115_222_x36_4 pi=[ 1, 4, 3, 2 ] k=5
+ISAME 115 222 x36_1 tw[ 1, 0, 2 ] st115_222_x36_5 pi=[ 1, 2, 3, 4 ] k=17
+ISAME 115 222 x36_1 tw[ 1, 0, 2 ] st115_222_x36_5 pi=[ 1, 4, 3, 2 ] k=17
+ISAME 115 222 x36_1 tw[ 1, 0, 2 ] st115_222_x36_6 pi=[ 1, 2, 3, 4 ] k=29
+ISAME 115 222 x36_1 tw[ 1, 0, 2 ] st115_222_x36_6 pi=[ 1, 4, 3, 2 ] k=29
+ITWISTED 115 222 x36_1 t=zeta_3^[ 1, 0, 2 ] eta_ratio=[
+-z^6,
+z^6 - 1,
+1,
+z^6 - 1
+] matches [ st115_222_x36_5, st115_222_x36_6, st115_222_x36_4 ]
+ITWISTED 115 222 x36_1 t=zeta_3^[ 2, 0, 1 ] eta_ratio=[
+z^6 - 1,
+-z^6,
+1,
+-z^6
+] matches []
+ILAMBDA 115 222 x36_1 rank_Lambda=15 jacobian_rank_wrt_Ft_vars=1 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 115 222 x36_1 (2.2s)
+
+Total time: 5.629 seconds, Total memory usage: 32.09MB

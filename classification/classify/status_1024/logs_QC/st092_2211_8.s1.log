@@ -1,0 +1,45 @@
+Magma V2.25-7     Thu Oct  8 2026 13:27:09 on ottawa   [Seed = 3930542659]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st092_2211_8.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 92 2211 8 CANDIDATE method=RATIONAL dims=[] (0.5s)
+REL 92 2211 8 x1^2 + (z*$.1^2*$.5 + (z^3 + z^2 + z + 1)*$.2^2*$.5)/($.1*$.4^2 + z^3*$.1*$.5^2 - 2*z^3*$.2*$.4*$.5)*x1*x3 + (z*$.1^2*$.5 + (z^3 + z^2 + z + 1)*$.2^2*$.5)/($.1*$.4^2 + z^3*$.1*$.5^2 - 2*z^3*$.2*$.4*$.5)*x3*x1 + ((-z^3 - z^2 - z - 1)*$.1^3 - z^2*$.1*$.2^2)/($.1*$.4^2 + z^3*$.1*$.5^2 - 2*z^3*$.2*$.4*$.5)*x3^2
+REL 92 2211 8 x1*x2 + ($.1*$.4 - z^3*$.2*$.5)/($.4^2 - z^3*$.5^2)*x2*x3 + (-z*$.1*$.5 + z*$.2*$.4)/($.4^2 - z^3*$.5^2)*x3*x2
+REL 92 2211 8 x1*x4 + (-z^2*$.1 + z*$.2)/($.4 + (z^3 + z^2 + z + 1)*$.5)*x3*x4 + -z*x4*x1 + (z^3*$.1 - z^2*$.2)/($.4 + (z^3 + z^2 + z + 1)*$.5)*x4*x3
+REL 92 2211 8 x2*x1 + (-z*$.1*$.5 + z*$.2*$.4)/($.4^2 - z^3*$.5^2)*x2*x3 + ((-z^3 - z^2 - z - 1)*$.1*$.4 - z^2*$.2*$.5)/($.4^2 - z^3*$.5^2)*x3*x2
+REL 92 2211 8 x2^2 + (z*$.1*$.4 + (z^3 + z^2 + z + 1)*$.2*$.5)/($.3*$.4 + (z^3 + z^2 + z + 1)*$.3*$.5)*x3*x4 + ($.4 + (-z^3 - z^2 - z - 1)*$.5)/$.3*x4*x1 + (-z*$.1*$.5 + z*$.2*$.4)/($.3*$.4 + (z^3 + z^2 + z + 1)*$.3*$.5)*x4*x3
+REL 92 2211 8 x2*x4 + z^3*x4*x2
+MODULI 92 2211 8 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 92 2211 8 (0.6s)
+KOSZUL 92 2211 8 dual_relations=10
+KOSZUL 92 2211 8 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.2s)
+KVERDICT 92 2211 8 NOT_PBW no quadratic GB in 48 orders (2.2s, total 2.8s)
+RTEST_D 92 2211 8 FAIL initial_spaces=8 pbw=6 pbw_wrong_dual_hilbert=6 (5.1s)
+RTEST_O 92 2211 8 CERTIFIED x4 op=false ore[delta0=false B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (5.9s)
+RVERDICT 92 2211 8 CERTIFIED_REGULAR_BY_ORE (5.9s, total 8.7s)
+QCTEST 92 2211 8 not_mu_symmetric_pairs=12,14,23,34
+QCVERDICT 92 2211 8 QC_FAIL (4.0E-2s, total 8.7s)
+
+Total time: 8.880 seconds, Total memory usage: 32.09MB

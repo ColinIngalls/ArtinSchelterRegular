@@ -1,0 +1,37 @@
+10-05_04:05:19 done (33073, 1) [3] [] direct 22 s DONE 3 direct 21.1294
+10-05_04:05:19 done (33073, 1) [0] [] direct 23 s DONE 3 direct 21.4758
+10-05_04:05:19 done (33073, 1) [1] [] direct 23 s DONE 3 direct 21.4581
+10-05_04:05:20 done (33073, 1) [6] [] direct 23 s DONE 3 direct 21.8256
+10-05_04:05:20 done (33073, 1) [5] [] direct 23 s DONE 3 direct 22.1016
+10-05_04:05:21 done (33073, 1) [2] [] direct 25 s DONE 4 direct 23.7097
+10-05_04:05:21 done (33073, 1) [4] [] direct 25 s DONE 3 direct 23.9821
+10-05_04:05:22 done (33073, 1) [] [] torus 25 s DONE 0 torus 23.0646
+10-05_04:05:43 done (33073, 1) [8] [] direct 23 s DONE 3 direct 22.0427
+10-05_04:05:43 done (33073, 1) [10] [] direct 23 s DONE 3 direct 22.332
+10-05_04:05:44 done (33073, 1) [11] [] direct 23 s DONE 3 direct 22.5462
+10-05_04:05:44 done (33073, 1) [7] [] direct 24 s DONE 3 direct 22.7218
+10-05_04:05:44 done (33073, 1) [13] [] direct 22 s DONE 3 direct 21.4529
+10-05_04:05:44 done (33073, 1) [12] [] direct 22 s DONE 3 direct 21.6338
+10-05_04:05:46 done (33073, 1) [9] [] direct 26 s DONE 4 direct 25.3729
+10-05_04:05:46 done (33073, 1) [14] [] direct 24 s DONE 3 direct 22.3356
+10-05_04:06:06 done (33073, 1) [15] [] direct 23 s DONE 3 direct 21.796
+10-05_04:06:08 done (33073, 3) [0] [] direct 23 s DONE 3 direct 22.5501
+10-05_04:06:08 done (33073, 3) [] [] torus 24 s DONE 0 torus 22.8494
+10-05_04:06:08 done (33073, 3) [1] [] direct 24 s DONE 3 direct 22.3363
+10-05_04:06:08 done (33073, 3) [3] [] direct 23 s DONE 3 direct 22.147
+10-05_04:06:10 done (33073, 3) [5] [] direct 23 s DONE 3 direct 22.1861
+10-05_04:06:10 done (33073, 3) [2] [] direct 26 s DONE 4 direct 24.8506
+10-05_04:06:13 done (33073, 3) [4] [] direct 27 s DONE 3 direct 25.0712
+10-05_04:06:29 TREE DONE (33073, 1) DONE 3 3 step-1 comps, step 2 mod p; assembled from 17 nodes
+10-05_04:06:33 done (33073, 3) [8] [] direct 24 s DONE 3 direct 22.8165
+10-05_04:06:33 done (33073, 3) [7] [] direct 25 s DONE 3 direct 23.0293
+10-05_04:06:33 done (33073, 3) [6] [] direct 25 s DONE 3 direct 23.3187
+10-05_04:06:35 done (33073, 3) [10] [] direct 24 s DONE 3 direct 23.0403
+10-05_04:06:35 done (33073, 3) [11] [] direct 24 s DONE 3 direct 22.6734
+10-05_04:06:35 done (33073, 3) [9] [] direct 27 s DONE 4 direct 25.2717
+10-05_04:06:36 done (33073, 3) [12] [] direct 22 s DONE 3 direct 20.6297
+10-05_04:06:44 done (33073, 3) [13] [] direct 15 s DONE 3 direct 14.286
+10-05_04:06:46 done (33073, 3) [15] [] direct 13 s DONE 3 direct 11.7885
+10-05_04:06:46 done (33073, 3) [14] [] direct 13 s DONE 3 direct 12.0846
+10-05_04:06:54 TREE DONE (33073, 3) DONE 3 3 step-1 comps, step 2 mod p; assembled from 17 nodes
+10-05_04:06:54 ALL TREES DONE

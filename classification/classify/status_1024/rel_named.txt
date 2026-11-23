@@ -1,0 +1,670 @@
+F10 METHOD 21 111111 4 RATIONAL
+F10 RELN 21 111111 4 x1*x2 + s1^9*p4/p3*x2*x1 + s1^2*p1/p3*x4^2
+F10 RELN 21 111111 4 x1*x3 + s1*x3*x1
+F10 RELN 21 111111 4 x1*x4 + 1/s1^10*p2/p4*x3^2 + 1/s1^3*p3/p4*x4*x1
+F10 RELN 21 111111 4 x2*x3 + 1/s1^3*x3*x2
+F10 RELN 21 111111 4 x2*x4 + s1^3*p4/p3*x4*x2
+F10 RELN 21 111111 4 x3*x4 + s1*x4*x3
+F11 SIMG 42 21111 3 s1 = u1^2
+F11 SIMG 42 21111 3 s2 = u2^2
+F11 FIELD 42 21111 3 r : $.1^2 + 1 = 0 over Cyclotomic Field of order 1 and degree 1
+F11 METHOD 42 21111 3 BINOMIAL
+F11 RELN 42 21111 3 x1*x2 + r*p1/(u1^2*u2*p2)*x2*x1 + u2^2*p4/p2*x4*x3
+F11 RELN 42 21111 3 x1*x3 + -p3/p1*x3*x1
+F11 RELN 42 21111 3 x1*x4 + r*u2*p2/p3*x4*x1
+F11 RELN 42 21111 3 x2*x3 + r*p1/(u2*p3)*x3*x2
+F11 RELN 42 21111 3 x2*x4 + p3/p2*x4*x2
+F11 RELN 42 21111 3 x3*x4 + -r*u2*x4*x3
+F12 SIMG 44 21111 5 s1 = u1^4
+F12 FIELD 44 21111 5 r : $.1^4 + 1 = 0 over Cyclotomic Field of order 2 and degree 1
+F12 METHOD 44 21111 5 BINOMIAL
+F12 RELN 44 21111 5 x1*x2 + -r^2*p3/(u1^2*p2)*x3^2 + -r^3*p1/(u1*p2)*x4^2
+F12 RELN 44 21111 5 x1*x3 + r^3/u1*x3*x1
+F12 RELN 44 21111 5 x1*x4 + -r^3/u1*x4*x1
+F12 RELN 44 21111 5 x2*x1 + p3/p2*x3^2 + r*u1*p1/p2*x4^2
+F12 RELN 44 21111 5 x2*x3 + r*u1*x3*x2
+F12 RELN 44 21111 5 x2*x4 + r*u1*x4*x2
+F13 SIMG 45 111111 1 s1 = u1^3
+F13 FIELD 45 111111 1 r : $.1^3 + z + 1 = 0 over Cyclotomic Field of order 3 and degree 2
+F13 METHOD 45 111111 1 BINOMIAL
+F13 RELN 45 111111 1 x1^2 + u1^3*p1/p3*x3*x4 + r^2*u1^3*p1/p3*x4*x3
+F13 RELN 45 111111 1 x1*x2 + (-z - 1)*r^2/u1^3*x2*x1
+F13 RELN 45 111111 1 x1*x3 + (-z - 1)*r^2*x3*x1 + (-z - 1)*r^2*u1^6*p1/p2*x4^2
+F13 RELN 45 111111 1 x1*x4 + z*r^2*p2/(u1^3*p3)*x3^2 + r*x4*x1
+F13 RELN 45 111111 1 x2*x3 + r*u1^3*x3*x2
+F13 RELN 45 111111 1 x2*x4 + z*r*u1^3*x4*x2
+F14 SIMG 45 111111 2 s1 = u1^3
+F14 FIELD 45 111111 2 r : $.1^3 - z = 0 over Cyclotomic Field of order 3 and degree 2
+F14 METHOD 45 111111 2 BINOMIAL
+F14 RELN 45 111111 2 x1^2 + z*u1^3*p1/p3*x3*x4 + r^2*u1^3*p1/p3*x4*x3
+F14 RELN 45 111111 2 x1*x2 + (-z - 1)*r^2/u1^3*x2*x1
+F14 RELN 45 111111 2 x1*x3 + r^2*x3*x1 + r^2*u1^6*p1/p2*x4^2
+F14 RELN 45 111111 2 x1*x4 + (-z - 1)*r^2*p2/(u1^3*p3)*x3^2 + z*r*x4*x1
+F14 RELN 45 111111 2 x2*x3 + r*u1^3*x3*x2
+F14 RELN 45 111111 2 x2*x4 + r*u1^3*x4*x2
+F15 METHOD 46 111111 1 RATIONAL
+F15 RELN 46 111111 1 x1^2 + s1*p3/p5*x2*x4 + (-z - 1)*s1^2*p4/p5*x4*x2
+F15 RELN 46 111111 1 x1*x2 + (-z - 1)*s1*p4/p3*x2*x1 + s1^2*p1/p3*x4^2
+F15 RELN 46 111111 1 x1*x3 + (-z - 1)/s1*x3*x1
+F15 RELN 46 111111 1 x1*x4 + z/s1^2*p2/p4*x2^2 + z/s1*p3/p4*x4*x1
+F15 RELN 46 111111 1 x2*x3 + z/s1*x3*x2
+F15 RELN 46 111111 1 x3*x4 + s1*x4*x3
+F16 METHOD 48 111111 8 RATIONAL
+F16 RELN 48 111111 8 x1*x2 + -z^11*x2*x1 + z^2*p1/p4*x4^2
+F16 RELN 48 111111 8 x1*x3 + z^3*p3/p4*x2^2 + z*x3*x1
+F16 RELN 48 111111 8 x1*x4 + z^2*p2/p4*x3^2 + z^9*x4*x1
+F16 RELN 48 111111 8 x2*x3 + -z^11*x3*x2
+F16 RELN 48 111111 8 x2*x4 + -z^5*x4*x2
+F16 RELN 48 111111 8 x3*x4 + z*x4*x3
+F17 METHOD 49 111111 8 RATIONAL
+F17 RELN 49 111111 8 x1*x2 + -z^8*x2*x1 + z^4*p1/p4*x4^2
+F17 RELN 49 111111 8 x1*x3 + z^6*p3/p4*x2^2 + z^2*x3*x1
+F17 RELN 49 111111 8 x1*x4 + z^4*p2/p4*x3^2 + -z^4*x4*x1
+F17 RELN 49 111111 8 x2*x3 + -z^8*x3*x2
+F17 RELN 49 111111 8 x2*x4 + z^10*x4*x2
+F17 RELN 49 111111 8 x3*x4 + z^2*x4*x3
+F18 METHOD 50 111111 8 RATIONAL
+F18 RELN 50 111111 8 x1^2 + z^5*p2/p4*x2*x4 + z^4*p2/p4*x4*x2
+F18 RELN 50 111111 8 x1*x2 + z^4*x2*x1
+F18 RELN 50 111111 8 x1*x3 + z^5*x3*x1
+F18 RELN 50 111111 8 x1*x4 + z^5*p1/p2*x3^2 + z^3*x4*x1
+F18 RELN 50 111111 8 x2^2 + p2/p3*x3*x4 + z^5*p2/p3*x4*x3
+F18 RELN 50 111111 8 x2*x3 + z*x3*x2
+F19 METHOD 52 21111 1 RATIONAL
+F19 RELN 52 21111 1 x1*x2 + -1/s1*x2*x1 + s1^2*p1/p3*x4^2
+F19 RELN 52 21111 1 x1*x3 + 1/s1^2*p3/p4*x3*x1 + s1*p2/p4*x4*x2
+F19 RELN 52 21111 1 x1*x4 + p4/p3*x4*x1
+F19 RELN 52 21111 1 x2^2 + p1/p2*x3*x4 + s1*p1/p2*x4*x3
+F19 RELN 52 21111 1 x2*x3 + p4/p3*x3*x2
+F19 RELN 52 21111 1 x2*x4 + p3/p4*x4*x2
+F1 METHOD 1 111111 1 RATIONAL
+F1 RELN 1 111111 1 x1*x2 + s1*p4/p1*x2*x1
+F1 RELN 1 111111 1 x1*x3 + s2*p2/p3*x3*x1
+F1 RELN 1 111111 1 x1*x4 + s3*p1*p3/(p2*p4)*x4*x1
+F1 RELN 1 111111 1 x2*x3 + p3/p1*x3*x2
+F1 RELN 1 111111 1 x2*x4 + p4/p3*x4*x2
+F1 RELN 1 111111 1 x3*x4 + p2/p1*x4*x3
+F20 METHOD 66 21111 1 TORIC_LINEAR
+F20 RELN 66 21111 1 x1*x2 + 1/s1^2*p4/p3*x2*x1 + (s1^2*p1*p3^2*p4 + -s1*p1*p4^3)/(p3^4 + 1/s1*p3^2*p4^2)*x4*x3
+F20 RELN 66 21111 1 x1*x3 + 1/s1*x3*x1 + s1^3*p2/p3*x4^2
+F20 RELN 66 21111 1 x1*x4 + p3/p4*x4*x1
+F20 RELN 66 21111 1 x2*x3 + p4/p3*x3*x2
+F20 RELN 66 21111 1 x2*x4 + p1/p2*x3^2 + s1*x4*x2
+F20 RELN 66 21111 1 x3*x4 + p4/p3*x4*x3
+F21 SIMG 66 21111 7 s1 = u1^2
+F21 FIELD 66 21111 7 r : $.1^2 + 1 = 0 over Cyclotomic Field of order 1 and degree 1
+F21 METHOD 66 21111 7 BINOMIAL
+F21 RELN 66 21111 7 x1*x2 + r*p2/(u1^3*p1)*x3*x4 + r*p4/(u1^3*p1)*x4*x3
+F21 RELN 66 21111 7 x1*x3 + r*p4/(u1^3*p2)*x3*x1 + u1^6*p3/p2*x4^2
+F21 RELN 66 21111 7 x1*x4 + p2/p4*x4*x1
+F21 RELN 66 21111 7 x2*x1 + p2/p1*x3*x4 + p4/p1*x4*x3
+F21 RELN 66 21111 7 x2*x3 + -r*u1*x3*x2
+F21 RELN 66 21111 7 x2*x4 + u1^2*x4*x2
+F22 SIMG 66 21111 9 s1 = u1^2
+F22 FIELD 66 21111 9 r : $.1^2 + 1 = 0 over Cyclotomic Field of order 1 and degree 1
+F22 METHOD 66 21111 9 BINOMIAL
+F22 RELN 66 21111 9 x1*x2 + p4/(u1^6*p1)*x2*x1 + u1^2*p3/p1*x4*x3
+F22 RELN 66 21111 9 x1*x3 + 1/u1^2*x3*x1
+F22 RELN 66 21111 9 x1*x4 + u1^2*p1/p4*x4*x1
+F22 RELN 66 21111 9 x2*x3 + -r*u1*x3*x2
+F22 RELN 66 21111 9 x2*x4 + p2/p1*x3^2 + r*p4/(u1*p1)*x4*x2
+F22 RELN 66 21111 9 x3*x4 + -r*u1*x4*x3
+F23 SIMG 66 21111 11 s1 = u1^2
+F23 METHOD 66 21111 11 BINOMIAL
+F23 RELN 66 21111 11 x1*x2 + 1/2*u1^4*p2/p3*x3*x4 + 1/2*u1^5*p2/p3*x4*x3
+F23 RELN 66 21111 11 x1*x3 + 1/u1^2*x3*x1 + u1^3*p2/p1*x4^2
+F23 RELN 66 21111 11 x1*x4 + 1/u1*x4*x1
+F23 RELN 66 21111 11 x2*x1 + 1/2*u1^7*p2/p3*x3*x4 + 1/2*u1^8*p2/p3*x4*x3
+F23 RELN 66 21111 11 x2*x3 + u1*x3*x2
+F23 RELN 66 21111 11 x2*x4 + u1^3*p1/p3*x3^2 + u1^2*x4*x2
+F24 METHOD 69 21111 2 RATIONAL
+F24 RELN 69 21111 2 x1^2 + p1/p2*x2*x4 + (z - 1)*p1/p2*x4*x2
+F24 RELN 69 21111 2 x1*x2 + (z - 1)*x2*x1
+F24 RELN 69 21111 2 x1*x3 + z*x3*x1
+F24 RELN 69 21111 2 x1*x4 + -z*p1/p3*x2^2 + -z*x4*x1
+F24 RELN 69 21111 2 x2*x3 + (z - 1)*x3*x2
+F24 RELN 69 21111 2 x3^2 + p3/p4*x4^2
+F25 METHOD 69 21111 3 RATIONAL
+F25 RELN 69 21111 3 x1^2 + p1/p2*x2*x4 + (z - 1)*p1/p2*x4*x2
+F25 RELN 69 21111 3 x1*x2 + (z - 1)*x2*x1
+F25 RELN 69 21111 3 x1*x3 + -z*x3*x1
+F25 RELN 69 21111 3 x1*x4 + -z*p1/p3*x2^2 + -z*x4*x1
+F25 RELN 69 21111 3 x2*x3 + (-z + 1)*x3*x2
+F25 RELN 69 21111 3 x3^2 + p3/p4*x4^2
+F26 METHOD 70 21111 3 RATIONAL
+F26 RELN 70 21111 3 x1^2 + p3/p4*x2*x3 + -z*p3/p4*x3*x2
+F26 RELN 70 21111 3 x1*x2 + p3/p1*x3^2 + p2/p1*x4^2
+F26 RELN 70 21111 3 x1*x3 + (-z + 1)*x3*x1
+F26 RELN 70 21111 3 x1*x4 + (-z + 1)*x4*x1
+F26 RELN 70 21111 3 x2*x1 + (z - 1)*p3/p1*x3^2 + (z - 1)*p2/p1*x4^2
+F26 RELN 70 21111 3 x2*x4 + z*x4*x2
+F27 METHOD 70 21111 4 RATIONAL
+F27 RELN 70 21111 4 x1^2 + p3/p4*x2*x3 + -z*p3/p4*x3*x2
+F27 RELN 70 21111 4 x1*x2 + p3/p1*x3^2 + p2/p1*x4^2
+F27 RELN 70 21111 4 x1*x3 + (-z + 1)*x3*x1
+F27 RELN 70 21111 4 x1*x4 + (z - 1)*x4*x1
+F27 RELN 70 21111 4 x2*x1 + (z - 1)*p3/p1*x3^2 + (z - 1)*p2/p1*x4^2
+F27 RELN 70 21111 4 x2*x4 + -z*x4*x2
+F28 METHOD 70 21111 5 RATIONAL
+F28 RELN 70 21111 5 x1*x2 + p4/p2*x3^2 + p3/p2*x4^2
+F28 RELN 70 21111 5 x1*x3 + (-z + 1)*p1/p4*x2^2 + (z - 1)*x3*x1
+F28 RELN 70 21111 5 x1*x4 + (-z + 1)*x4*x1
+F28 RELN 70 21111 5 x2*x1 + (z - 1)*p4/p2*x3^2 + (z - 1)*p3/p2*x4^2
+F28 RELN 70 21111 5 x2*x3 + z*x3*x2
+F28 RELN 70 21111 5 x2*x4 + z*x4*x2
+F29 METHOD 70 21111 6 RATIONAL
+F29 RELN 70 21111 6 x1*x2 + p4/p2*x3^2 + p3/p2*x4^2
+F29 RELN 70 21111 6 x1*x3 + (-z + 1)*p1/p4*x2^2 + (z - 1)*x3*x1
+F29 RELN 70 21111 6 x1*x4 + (z - 1)*x4*x1
+F29 RELN 70 21111 6 x2*x1 + (z - 1)*p4/p2*x3^2 + (z - 1)*p3/p2*x4^2
+F29 RELN 70 21111 6 x2*x3 + z*x3*x2
+F29 RELN 70 21111 6 x2*x4 + -z*x4*x2
+F2 METHOD 3 111111 2 RATIONAL
+F2 RELN 3 111111 2 x1^2 + s2^2*p1/p3*x4^2
+F2 RELN 3 111111 2 x1*x2 + 1/s2*p2/p1*x2*x1
+F2 RELN 3 111111 2 x1*x3 + -1*p1/p2*x3*x1
+F2 RELN 3 111111 2 x2*x3 + s1*p2^2/p1^2*x3*x2
+F2 RELN 3 111111 2 x2*x4 + s2*p1/p2*x4*x2
+F2 RELN 3 111111 2 x3*x4 + p2/p1*x4*x3
+F30 METHOD 72 2211 4 RATIONAL
+F30 RELN 72 2211 4 x1^2 + (s2*p1*p3*p4 + -s2*p2^2*p4)/(p1*p5^2 + -2*p2*p4*p5 + p3*p4^2)*x1*x4 + (s2*p1*p3*p4 + -s2*p2^2*p4)/(p1*p5^2 + -2*p2*p4*p5 + p3*p4^2)*x4*x1 + (s2^2*p1^2*p3 + -s2^2*p1*p2^2)/(p1*p5^2 + -2*p2*p4*p5 + p3*p4^2)*x4^2
+F30 RELN 72 2211 4 x1*x2 + (p1*p3*p5 + -1*p2*p3*p4)/(p1*p5^2 + -1*p3*p4^2)*x2*x4 + (s2*p1*p2*p5 + -s2*p1*p3*p4)/(p1*p5^2 + -1*p3*p4^2)*x4*x2
+F30 RELN 72 2211 4 x1*x3 + (s2*p1^2*p5 + -s2*p1*p2*p4)/(p1*p5^2 + -1*p3*p4^2)*x3*x4 + (s2*p1*p2*p5 + -s2*p1*p3*p4)/(p1*p5^2 + -1*p3*p4^2)*x4*x3
+F30 RELN 72 2211 4 x2*x1 + (s2*p1*p2*p5 + -s2*p1*p3*p4)/(p1*p5^2 + -1*p3*p4^2)*x2*x4 + (s2^2*p1^2*p5 + -s2^2*p1*p2*p4)/(p1*p5^2 + -1*p3*p4^2)*x4*x2
+F30 RELN 72 2211 4 x2*x3 + s1*p3/p1*x3*x2
+F30 RELN 72 2211 4 x3*x1 + (s2*p1*p2*p5 + -s2*p1*p3*p4)/(p1*p5^2 + -1*p3*p4^2)*x3*x4 + (s2*p1*p3*p5 + -s2*p2*p3*p4)/(p1*p5^2 + -1*p3*p4^2)*x4*x3
+F31 SIMG 74 221001 8 s1 = u1^2
+F31 FIELD 74 221001 8 r : $.1^2 + z = 0 over Cyclotomic Field of order 4 and degree 2
+F31 METHOD 74 221001 8 BINOMIAL
+F31 RELN 74 221001 8 x1^2 + u1^2*p1/p3*x4^2
+F31 RELN 74 221001 8 x1*x2 + -z*r*u1*p1/p2*x3*x4 + z*u1^2*p1/p2*x4*x3
+F31 RELN 74 221001 8 x1*x3 + r/u1*x3*x1 + p2/p3*x4*x2
+F31 RELN 74 221001 8 x2*x1 + -u1^2*p1/p2*x3*x4 + z*r*u1^3*p1/p2*x4*x3
+F31 RELN 74 221001 8 x2*x3 + -1*x3*x2
+F31 RELN 74 221001 8 x2*x4 + -r*u1*x4*x2
+F32 SIMG 74 221001 9 s1 = u1^2
+F32 FIELD 74 221001 9 r : $.1^2 - z = 0 over Cyclotomic Field of order 4 and degree 2
+F32 METHOD 74 221001 9 BINOMIAL
+F32 RELN 74 221001 9 x1^2 + -u1^2*p1/p3*x4^2
+F32 RELN 74 221001 9 x1*x2 + -z*r*u1*p1/p2*x3*x4 + z*u1^2*p1/p2*x4*x3
+F32 RELN 74 221001 9 x1*x3 + -r/u1*x3*x1 + p2/p3*x4*x2
+F32 RELN 74 221001 9 x2*x1 + -u1^2*p1/p2*x3*x4 + -z*r*u1^3*p1/p2*x4*x3
+F32 RELN 74 221001 9 x2*x3 + x3*x2
+F32 RELN 74 221001 9 x2*x4 + -r*u1*x4*x2
+F33 METHOD 74 221001 12 RATIONAL
+F33 RELN 74 221001 12 x1^2 + z*s1^3*p1^2/(p2*p3)*x4^2
+F33 RELN 74 221001 12 x1*x2 + z*s1*p1/p3*x3*x4
+F33 RELN 74 221001 12 x1*x3 + s1*p1/p2*x2*x4
+F33 RELN 74 221001 12 x2*x1 + -s1^2*p1/p3*x4*x3
+F33 RELN 74 221001 12 x2*x3 + z*x3*x2
+F33 RELN 74 221001 12 x3*x1 + -z*s1^2*p1/p2*x4*x2
+F34 SIMG 75 221010 1 s1 = u1^2
+F34 FIELD 75 221010 1 r : $.1^2 - 2 = 0 over Number Field with defining polynomial $.1^2 + 1/2 over K
+F34 FIELD 75 221010 1 a : $.1^2 + 1/2 = 0 over Cyclotomic Field of order 2 and degree 1
+F34 METHOD 75 221010 1 BINOMIAL
+F34 RELN 75 221010 1 x1^2 + r*u1*p1^2/(p2*p3)*x4^2
+F34 RELN 75 221010 1 x1*x2 + 2*a*p1/(u1*p3)*x3*x4 - 2*a*r*p1/p3*x4*x3
+F34 RELN 75 221010 1 x1*x3 - a*r*p1/p2*x2*x4
+F34 RELN 75 221010 1 x2*x1 + 2*p1/p3*x3*x4 - r*u1*p1/p3*x4*x3
+F34 RELN 75 221010 1 x2^2 - 2*a*p2/(u1*p3)*x3^2
+F34 RELN 75 221010 1 x3*x1 - u1^2*p1/p2*x4*x2
+F35 SIMG 76 2211 2 s1 = s1
+F35 FIELD 76 2211 2 r : $.1^2 + 1/4 = 0 over Cyclotomic Field of order 2 and degree 1
+F35 METHOD 76 2211 2 ELIM_EXT[$.1^2 + 1/4;s=t^1]
+F35 RELN 76 2211 2 x1^2 + (2*r*s1^2*p1^2 - 1/2*r*s1*p2^2)/(p2*p5)*x4^2
+F35 RELN 76 2211 2 x1*x2 + p3/(s1*p4)*x2*x1 + (-s1*p4^2 + p3^2)/(s1*p4*p5)*x3*x1
+F35 RELN 76 2211 2 x1*x3 - p5/(s1*p4)*x2*x1 - p3/(s1*p4)*x3*x1
+F35 RELN 76 2211 2 x2^2 + p3/p5*x2*x3 + p3/p5*x3*x2 + (-s1*p4^2 + p3^2)/p5^2*x3^2
+F35 RELN 76 2211 2 x2*x4 + (-2*r*s1*p1^2*p3 - 2*r*s1*p1*p2*p4 - 1/2*r*p2^2*p3)/(s1*p1^2*p4 - 1/4*p2^2*p4)*x4*x2 + (-2*r*s1^2*p1^2*p4^2 - 2*r*s1*p1^2*p3^2 - 4*r*s1*p1*p2*p3*p4 - 1/2*r*s1*p2^2*p4^2 - 1/2*r*p2^2*p3^2)/(s1*p1^2*p4*p5 - 1/4*p2^2*p4*p5)*x4*x3
+F35 RELN 76 2211 2 x3*x4 + (2*r*s1*p1^2*p5 + 1/2*r*p2^2*p5)/(s1*p1^2*p4 - 1/4*p2^2*p4)*x4*x2 + (2*r*s1*p1^2*p3 + 2*r*s1*p1*p2*p4 + 1/2*r*p2^2*p3)/(s1*p1^2*p4 - 1/4*p2^2*p4)*x4*x3
+F36 METHOD 77 21111 2 RATIONAL
+F36 RELN 77 21111 2 x1^2 + p3/p4*x2*x3 + z^7*p3/p4*x3*x2
+F36 RELN 77 21111 2 x1*x2 + (z^7 - z^5 + z^3 - z)*x2*x1 + z^2*p1/p3*x4^2
+F36 RELN 77 21111 2 x1*x3 + -z*x3*x1 + -z^4*p2/p3*x4*x2
+F36 RELN 77 21111 2 x1*x4 + z^7*x4*x1
+F36 RELN 77 21111 2 x2^2 + p1/p2*x3*x4 + z*p1/p2*x4*x3
+F36 RELN 77 21111 2 x2*x4 + -z^3*x4*x2
+F37 METHOD 77 21111 3 RATIONAL
+F37 RELN 77 21111 3 x1*x2 + (z^7 - z^5 + z^3 - z)*x2*x1 + z^2*p1/p4*x4^2
+F37 RELN 77 21111 3 x1*x3 + z*x3*x1 + z^4*p3/p4*x4*x2
+F37 RELN 77 21111 3 x1*x4 + -p2/p4*x3^2 + -z^7*x4*x1
+F37 RELN 77 21111 3 x2^2 + p1/p3*x3*x4 + z*p1/p3*x4*x3
+F37 RELN 77 21111 3 x2*x3 + -z^7*x3*x2
+F37 RELN 77 21111 3 x2*x4 + z^3*x4*x2
+F38 METHOD 77 21111 5 RATIONAL
+F38 RELN 77 21111 5 x1^2 + p1/p4*x2*x3 + -z^7*p1/p4*x3*x2
+F38 RELN 77 21111 5 x1*x2 + (z^7 - z^5 + z^3 - z)*x2*x1
+F38 RELN 77 21111 5 x1*x3 + -z*x3*x1
+F38 RELN 77 21111 5 x1*x4 + p1/p2*x3^2 + z^7*x4*x1
+F38 RELN 77 21111 5 x2^2 + p2/p3*x3*x4 + -z*p2/p3*x4*x3
+F38 RELN 77 21111 5 x2*x4 + -p4/p2*x3*x1 + z^3*x4*x2
+F39 METHOD 77 21111 12 RATIONAL
+F39 RELN 77 21111 12 x1^2 + p2/p4*x2*x3 + -z^7*p2/p4*x3*x2
+F39 RELN 77 21111 12 x1*x2 + (-z^7 + z^5 - z^3 + z)*x2*x1 + z^2*p1/p3*x4^2
+F39 RELN 77 21111 12 x1*x3 + z*x3*x1
+F39 RELN 77 21111 12 x1*x4 + p2/p3*x3^2 + z^7*x4*x1
+F39 RELN 77 21111 12 x2*x4 + -p4/p3*x3*x1 + -z^3*x4*x2
+F39 RELN 77 21111 12 x3*x4 + z*x4*x3
+F3 METHOD 7 111111 2 RATIONAL
+F3 RELN 7 111111 2 x1*x2 + s2^2/s1*p4/p2*x2*x1 + s2^2*p1/p2*x4^2
+F3 RELN 7 111111 2 x1*x3 + 1/s2^2*p2/p3*x3*x1
+F3 RELN 7 111111 2 x1*x4 + p3/p4*x4*x1
+F3 RELN 7 111111 2 x2*x3 + p3/p2*x3*x2
+F3 RELN 7 111111 2 x2*x4 + p4/p3*x4*x2
+F3 RELN 7 111111 2 x3*x4 + s2*x4*x3
+F40 METHOD 80 2211 5 RATIONAL
+F40 RELN 80 2211 5 x1^2 + (p2^2*p4 + -s1^2*p3^2*p4)/(p2*p4^2 + s1^2*p2*p5^2 + -2*s1^2*p3*p4*p5)*x1*x2 + (p2^2*p4 + -s1^2*p3^2*p4)/(p2*p4^2 + s1^2*p2*p5^2 + -2*s1^2*p3*p4*p5)*x2*x1 + (p2^3 + -s1^2*p2*p3^2)/(p2*p4^2 + s1^2*p2*p5^2 + -2*s1^2*p3*p4*p5)*x2^2 + (s1^2*p1*p2^2 + -s1^4*p1*p3^2)/(p2*p4^2 + s1^2*p2*p5^2 + -2*s1^2*p3*p4*p5)*x4^2
+F40 RELN 80 2211 5 x1*x3 + (1/s1^2*p2*p4 + -1*p3*p5)/(p2*p5 + -1*p3*p4)*x3*x1 + (1/s1^2*p2^2 + -1*p3^2)/(p2*p5 + -1*p3*p4)*x3*x2
+F40 RELN 80 2211 5 x1*x4 + (-1/s1*p2*p4 + s1*p3*p5)/(p2*p5 + -1*p3*p4)*x4*x1 + (-1/s1*p2^2 + s1*p3^2)/(p2*p5 + -1*p3*p4)*x4*x2
+F40 RELN 80 2211 5 x2*x3 + (-1/s1^2*p4^2 + p5^2)/(p2*p5 + -1*p3*p4)*x3*x1 + (-1/s1^2*p2*p4 + p3*p5)/(p2*p5 + -1*p3*p4)*x3*x2
+F40 RELN 80 2211 5 x2*x4 + (1/s1*p4^2 + -s1*p5^2)/(p2*p5 + -1*p3*p4)*x4*x1 + (1/s1*p2*p4 + -s1*p3*p5)/(p2*p5 + -1*p3*p4)*x4*x2
+F40 RELN 80 2211 5 x3*x4 + s1*x4*x3
+F41 METHOD 86 21111 1 RATIONAL
+F41 RELN 86 21111 1 x1*x2 + -z^2*p5/p4*x2*x1 + -z^3*p1/p4*x4*x3
+F41 RELN 86 21111 1 x1*x3 + (-z^3 + z^2 - z + 1)*x3*x1
+F41 RELN 86 21111 1 x1*x4 + p2/p5*x2^2 + z*p4/p5*x4*x1
+F41 RELN 86 21111 1 x2*x3 + z^3*x3*x2
+F41 RELN 86 21111 1 x2*x4 + -z^2*p3/p4*x3^2 + -z^2*p5/p4*x4*x2
+F41 RELN 86 21111 1 x3*x4 + z^3*x4*x3
+F42 METHOD 86 21111 2 RATIONAL
+F42 RELN 86 21111 2 x1*x2 + p4/p3*x3*x4 + p5/p3*x4*x3
+F42 RELN 86 21111 2 x1*x3 + -z*p5/p4*x3*x1 + (-z^3 + z^2 - z + 1)*p1/p4*x4^2
+F42 RELN 86 21111 2 x1*x4 + (-z^3 + z^2 - z + 1)*p2/p5*x2^2 + p4/p5*x4*x1
+F42 RELN 86 21111 2 x2*x1 + (z^3 - z^2 + z - 1)*p4/p3*x3*x4 + (z^3 - z^2 + z - 1)*p5/p3*x4*x3
+F42 RELN 86 21111 2 x2*x3 + z^3*x3*x2
+F42 RELN 86 21111 2 x2*x4 + z*x4*x2
+F43 METHOD 86 21111 3 RATIONAL
+F43 RELN 86 21111 3 x1^2 + p3/p5*x2*x3 + p4/p5*x3*x2
+F43 RELN 86 21111 3 x1*x2 + p3/p2*x3*x4 + p4/p2*x4*x3
+F43 RELN 86 21111 3 x1*x3 + (-z^3 + z^2 - z + 1)*x3*x1
+F43 RELN 86 21111 3 x1*x4 + -z^2*x4*x1
+F43 RELN 86 21111 3 x2*x1 + (z^3 - z^2 + z - 1)*p3/p2*x3*x4 + (z^3 - z^2 + z - 1)*p4/p2*x4*x3
+F43 RELN 86 21111 3 x2*x4 + p1/p4*x3^2 + (z^3 - z^2 + z - 1)*p3/p4*x4*x2
+F44 METHOD 86 21111 4 RATIONAL
+F44 RELN 86 21111 4 x1^2 + p3/p5*x2*x3 + p4/p5*x3*x2
+F44 RELN 86 21111 4 x1*x2 + -z^3*p4/p3*x2*x1 + -z^3*p1/p3*x4*x3
+F44 RELN 86 21111 4 x1*x3 + z^2*p3/p4*x3*x1 + z^2*p2/p4*x4^2
+F44 RELN 86 21111 4 x1*x4 + -z^2*x4*x1
+F44 RELN 86 21111 4 x2*x4 + z*x4*x2
+F44 RELN 86 21111 4 x3*x4 + z^3*x4*x3
+F45 METHOD 86 21111 7 RATIONAL
+F45 RELN 86 21111 7 x1*x2 + z*x2*x1 + -z^3*p1/p4*x4*x3
+F45 RELN 86 21111 7 x1*x3 + (-z^3 + z^2 - z + 1)*x3*x1 + (-z^3 + z^2 - z + 1)*p2/p4*x4^2
+F45 RELN 86 21111 7 x1*x4 + -z*p3/p4*x2^2 + -z^2*x4*x1
+F45 RELN 86 21111 7 x2*x3 + z^3*x3*x2
+F45 RELN 86 21111 7 x2*x4 + z*x4*x2
+F45 RELN 86 21111 7 x3*x4 + z^3*x4*x3
+F46 METHOD 86 21111 12 RATIONAL
+F46 RELN 86 21111 12 x1*x2 + p4/p3*x3*x4 + z^3*p4/p3*x4*x3
+F46 RELN 86 21111 12 x1*x3 + (-z^3 + z^2 - z + 1)*x3*x1
+F46 RELN 86 21111 12 x1*x4 + z*p1/p4*x2^2 + z^2*x4*x1
+F46 RELN 86 21111 12 x2*x1 + (-z^3 + z^2 - z + 1)*p4/p3*x3*x4 + z^2*p4/p3*x4*x3
+F46 RELN 86 21111 12 x2*x3 + z^3*x3*x2
+F46 RELN 86 21111 12 x2*x4 + -z^2*p2/p4*x3^2 + -z*x4*x2
+F47 METHOD 86 21111 13 RATIONAL
+F47 RELN 86 21111 13 x1*x2 + p4/p3*x3*x4 + z^3*p4/p3*x4*x3
+F47 RELN 86 21111 13 x1*x3 + (-z^3 + z^2 - z + 1)*x3*x1
+F47 RELN 86 21111 13 x1*x4 + -z*p1/p4*x2^2 + -z^2*x4*x1
+F47 RELN 86 21111 13 x2*x1 + (z^3 - z^2 + z - 1)*p4/p3*x3*x4 + -z^2*p4/p3*x4*x3
+F47 RELN 86 21111 13 x2*x3 + z^3*x3*x2
+F47 RELN 86 21111 13 x2*x4 + -z^2*p2/p4*x3^2 + z*x4*x2
+F48 METHOD 86 21111 15 RATIONAL
+F48 RELN 86 21111 15 x1*x2 + z*x2*x1 + z^3*p1/p4*x4*x3
+F48 RELN 86 21111 15 x1*x3 + (z^3 - z^2 + z - 1)*x3*x1 + (-z^3 + z^2 - z + 1)*p2/p4*x4^2
+F48 RELN 86 21111 15 x1*x4 + z*p3/p4*x2^2 + z^2*x4*x1
+F48 RELN 86 21111 15 x2*x3 + z^3*x3*x2
+F48 RELN 86 21111 15 x2*x4 + z*x4*x2
+F48 RELN 86 21111 15 x3*x4 + -z^3*x4*x3
+F49 METHOD 86 21111 34 RATIONAL
+F49 RELN 86 21111 34 x1^2 + p3/p4*x2*x3 + z^3*p3/p4*x3*x2
+F49 RELN 86 21111 34 x1*x2 + z*x2*x1 + -z^3*p1/p3*x4*x3
+F49 RELN 86 21111 34 x1*x3 + (-z^3 + z^2 - z + 1)*x3*x1
+F49 RELN 86 21111 34 x1*x4 + -z^2*x4*x1
+F49 RELN 86 21111 34 x2*x4 + -z^2*p2/p3*x3^2 + z*x4*x2
+F49 RELN 86 21111 34 x3*x4 + z^3*x4*x3
+F4 METHOD 10 111111 3 RATIONAL
+F4 RELN 10 111111 3 x1^2 + 1/s1^4*p2/p3*x3^2
+F4 RELN 10 111111 3 x1*x2 + -s1^2*x2*x1
+F4 RELN 10 111111 3 x1*x4 + s1*x4*x1
+F4 RELN 10 111111 3 x2*x3 + 1/s1^2*x3*x2 + s1^2*p1/p2*x4^2
+F4 RELN 10 111111 3 x2*x4 + 1/s1*x4*x2
+F4 RELN 10 111111 3 x3*x4 + s1*x4*x3
+F50 METHOD 86 21111 35 RATIONAL
+F50 RELN 86 21111 35 x1^2 + p3/p4*x2*x3 + -z^3*p3/p4*x3*x2
+F50 RELN 86 21111 35 x1*x2 + z*x2*x1 + z^3*p1/p3*x4*x3
+F50 RELN 86 21111 35 x1*x3 + (-z^3 + z^2 - z + 1)*x3*x1
+F50 RELN 86 21111 35 x1*x4 + -z^2*x4*x1
+F50 RELN 86 21111 35 x2*x4 + z^2*p2/p3*x3^2 + -z*x4*x2
+F50 RELN 86 21111 35 x3*x4 + -z^3*x4*x3
+F51 METHOD 86 21111 36 RATIONAL
+F51 RELN 86 21111 36 x1^2 + p3/p4*x2*x3 + z^3*p3/p4*x3*x2
+F51 RELN 86 21111 36 x1*x2 + p3/p2*x3*x4 + z^3*p3/p2*x4*x3
+F51 RELN 86 21111 36 x1*x3 + (-z^3 + z^2 - z + 1)*x3*x1 + (-z^3 + z^2 - z + 1)*p1/p3*x4^2
+F51 RELN 86 21111 36 x1*x4 + -z^2*x4*x1
+F51 RELN 86 21111 36 x2*x1 + (z^3 - z^2 + z - 1)*p3/p2*x3*x4 + -z^2*p3/p2*x4*x3
+F51 RELN 86 21111 36 x2*x4 + z*x4*x2
+F52 METHOD 86 21111 38 RATIONAL
+F52 RELN 86 21111 38 x1^2 + p3/p4*x2*x3 + -z^3*p3/p4*x3*x2
+F52 RELN 86 21111 38 x1*x2 + p3/p2*x3*x4 + z^3*p3/p2*x4*x3
+F52 RELN 86 21111 38 x1*x3 + (z^3 - z^2 + z - 1)*x3*x1 + (z^3 - z^2 + z - 1)*p1/p3*x4^2
+F52 RELN 86 21111 38 x1*x4 + -z^2*x4*x1
+F52 RELN 86 21111 38 x2*x1 + (-z^3 + z^2 - z + 1)*p3/p2*x3*x4 + z^2*p3/p2*x4*x3
+F52 RELN 86 21111 38 x2*x4 + z*x4*x2
+F53 METHOD 87 21111 1 RATIONAL
+F53 RELN 87 21111 1 x1^2 + (z^3 - z^2 + z - 1)*p3/p5*x2*x3 + p3/p5*x3*x2
+F53 RELN 87 21111 1 x1*x2 + z^2*x2*x1
+F53 RELN 87 21111 1 x1*x3 + -z^3*x3*x1 + -z^3*p1/p4*x4^2
+F53 RELN 87 21111 1 x1*x4 + z^2*p1*p3/(p2*p4)*x2^2 + (z^3 - z^2 + z - 1)*x4*x1
+F53 RELN 87 21111 1 x2*x4 + (z^3 - z^2 + z - 1)*p1/p2*x3^2 + z^2*x4*x2
+F53 RELN 87 21111 1 x3*x4 + -z*x4*x3
+F54 METHOD 87 21111 2 RATIONAL
+F54 RELN 87 21111 2 x1^2 + (-1/2*z*p1*p2^2*p4 + 1/2*z^2*p2^3*p4)/(p3^2*p5^2)*x2*x3 + (1/2*z^2*p1*p2^2*p4 - 1/2*z^3*p2^3*p4)/(p3^2*p5^2)*x3*x2
+F54 RELN 87 21111 2 x1*x2 + z^2*x2*x1 + (z^2*p1*p2 - z^3*p2^2)/(p3*p5)*x4*x3
+F54 RELN 87 21111 2 x1*x3 + -z^3*x3*x1 + (z^3 - z^2 + z - 1)*p2/p5*x4^2
+F54 RELN 87 21111 2 x1*x4 + -z^3*p2*p4/(p3*p5)*x2^2 + (z^3 - z^2 + z - 1)*x4*x1
+F54 RELN 87 21111 2 x2*x4 + p2/p3*x3^2 + z^2*x4*x2
+F54 RELN 87 21111 2 x3*x4 + z*x4*x3
+F55 METHOD 87 21111 3 RATIONAL
+F55 RELN 87 21111 3 x1^2 + (-z^3 + z^2 - z + 1)*p1^3*p3/(p1^3*p5 - 2*p2^2*p4^2)*x2*x3 + -p1^3*p3/(p1^3*p5 - 2*p2^2*p4^2)*x3*x2
+F55 RELN 87 21111 3 x1*x2 + 1/2*p1^2/(p2*p4)*x3*x4 + -1/2*z*p1^2/(p2*p4)*x4*x3
+F55 RELN 87 21111 3 x1*x3 + -z^3*x3*x1 + -z^3*p1/p4*x4^2
+F55 RELN 87 21111 3 x1*x4 + z^2*p1*p3/(p2*p4)*x2^2 + (z^3 - z^2 + z - 1)*x4*x1
+F55 RELN 87 21111 3 x2*x1 + -1/2*z^3*p1^2/(p2*p4)*x3*x4 + 1/2*(z^3 - z^2 + z - 1)*p1^2/(p2*p4)*x4*x3
+F55 RELN 87 21111 3 x2*x4 + (z^3 - z^2 + z - 1)*p1/p2*x3^2 + z^2*x4*x2
+F56 FIELD 87 21111 9 r : $.1^2 + z^3 - z^2 + z - 1 = 0 over Cyclotomic Field of order 10 and degree 4
+F56 METHOD 87 21111 9 BINOMIAL
+F56 RELN 87 21111 9 x1*x2 + (z^3 - z^2 + z - 1)*r*p4/p2*x3*x4 + r*p4/p2*x4*x3
+F56 RELN 87 21111 9 x1*x3 + -z^3*x3*x1
+F56 RELN 87 21111 9 x1*x4 + -z*p3/p4*x2^2 + z^2*r*x4*x1
+F56 RELN 87 21111 9 x2*x1 + (z^3 - z^2 + z - 1)*p4/p2*x3*x4 + p4/p2*x4*x3
+F56 RELN 87 21111 9 x2*x3 + -z*x3*x2
+F56 RELN 87 21111 9 x2*x4 + z*r*p1/p4*x3^2 + -r*x4*x2
+F57 FIELD 87 21111 17 r : $.1^2 - z^3 = 0 over Cyclotomic Field of order 10 and degree 4
+F57 METHOD 87 21111 17 BINOMIAL
+F57 RELN 87 21111 17 x1*x2 + z^2*x2*x1 + p3/p4*x4*x3
+F57 RELN 87 21111 17 x1*x3 + (-z^3 + z^2 - z + 1)*r*x3*x1 + z^3*r*p2/p4*x4^2
+F57 RELN 87 21111 17 x1*x4 + -z*p1/p4*x2^2 + r*x4*x1
+F57 RELN 87 21111 17 x2*x3 + -z*x3*x2
+F57 RELN 87 21111 17 x2*x4 + z^2*x4*x2
+F57 RELN 87 21111 17 x3*x4 + -z^2*r*x4*x3
+F58 FIELD 87 21111 24 r : $.1^2 - z^3 = 0 over Cyclotomic Field of order 10 and degree 4
+F58 METHOD 87 21111 24 BINOMIAL
+F58 RELN 87 21111 24 x1^2 + z^2*r*p3/p4*x2*x3 + z^2*p3/p4*x3*x2
+F58 RELN 87 21111 24 x1*x2 + z^2*x2*x1 + p2/p3*x4*x3
+F58 RELN 87 21111 24 x1*x3 + -z^3*x3*x1
+F58 RELN 87 21111 24 x1*x4 + (z^3 - z^2 + z - 1)*x4*x1
+F58 RELN 87 21111 24 x2*x4 + -z^3*p1/p3*x3^2 + -z^3*r*x4*x2
+F58 RELN 87 21111 24 x3*x4 + -z^2*r*x4*x3
+F59 FIELD 87 21111 29 r : $.1^2 - z^3 = 0 over Cyclotomic Field of order 10 and degree 4
+F59 METHOD 87 21111 29 BINOMIAL
+F59 RELN 87 21111 29 x1^2 + z^2*r*p3/p4*x2*x3 + z^2*p3/p4*x3*x2
+F59 RELN 87 21111 29 x1*x2 + z^2*r*p3/p1*x3*x4 + -z^3*r*p3/p1*x4*x3
+F59 RELN 87 21111 29 x1*x3 + (z^3 - z^2 + z - 1)*r*x3*x1 + z^2*p2/p3*x4^2
+F59 RELN 87 21111 29 x1*x4 + (z^3 - z^2 + z - 1)*x4*x1
+F59 RELN 87 21111 29 x2*x1 + (z^3 - z^2 + z - 1)*p3/p1*x3*x4 + p3/p1*x4*x3
+F59 RELN 87 21111 29 x2*x4 + z^2*x4*x2
+F5 METHOD 10 111111 4 RATIONAL
+F5 RELN 10 111111 4 x1^2 + 1/s1^4*p2/p3*x3^2
+F5 RELN 10 111111 4 x1*x2 + s1^2*x2*x1
+F5 RELN 10 111111 4 x1*x4 + -s1*x4*x1
+F5 RELN 10 111111 4 x2*x3 + 1/s1^2*x3*x2 + s1^2*p1/p2*x4^2
+F5 RELN 10 111111 4 x2*x4 + 1/s1*x4*x2
+F5 RELN 10 111111 4 x3*x4 + s1*x4*x3
+F60 METHOD 90 2211 6 RATIONAL
+F60 RELN 90 2211 6 x1*x2 + (1/s1^2*p3*p6 + -1/s1^2*p5^2)/(p3*p6 + -1*p4*p5)*x2*x1 + (1/s1^2*p3*p4 + -1/s1^2*p3*p5)/(p3*p6 + -1*p4*p5)*x3*x1 + (-s1^2*p1*p5 + s1^2*p2*p3)/(p3*p6 + -1*p4*p5)*x4^2
+F60 RELN 90 2211 6 x1*x3 + (-1/s1^2*p4*p6 + 1/s1^2*p5*p6)/(p3*p6 + -1*p4*p5)*x2*x1 + (1/s1^2*p3*p6 + -1/s1^2*p4^2)/(p3*p6 + -1*p4*p5)*x3*x1 + (s1^2*p1*p6 + -s1^2*p2*p4)/(p3*p6 + -1*p4*p5)*x4^2
+F60 RELN 90 2211 6 x1*x4 + 1/s1*x4*x1
+F60 RELN 90 2211 6 x2^2 + p4/p6*x2*x3 + p5/p6*x3*x2 + p3/p6*x3^2
+F60 RELN 90 2211 6 x2*x4 + s1*x4*x2
+F60 RELN 90 2211 6 x3*x4 + s1*x4*x3
+F61 METHOD 90 2211 10 RATIONAL
+F61 RELN 90 2211 10 x1*x2 + (-1/s1^2*p1*p5 + 1/s1^3*p2*p4)/(p1*p5 + -1*p2*p3)*x2*x1 + (-1/s1^2*p1*p3 + 1/s1^3*p1*p4)/(p1*p5 + -1*p2*p3)*x3*x1 + (-s1^2*p1^2*p3 + s1*p1^2*p4)/(p1*p3*p5 + 1/s1*p1*p4*p5 + -1*p2*p3^2 + -1/s1*p2*p3*p4)*x4^2
+F61 RELN 90 2211 10 x1*x3 + (2/s1^2*p1*p2*p5 + -1/s1^2*p2^2*p3 + -1/s1^3*p2^2*p4)/(p1^2*p5 + -1*p1*p2*p3)*x2*x1 + (1/s1^2*p1*p5 + -1/s1^3*p2*p4)/(p1*p5 + -1*p2*p3)*x3*x1 + (2*s1^2*p1^2*p5 + -s1^2*p1*p2*p3 + -s1*p1*p2*p4)/(p1*p3*p5 + 1/s1*p1*p4*p5 + -1*p2*p3^2 + -1/s1*p2*p3*p4)*x4^2
+F61 RELN 90 2211 10 x1*x4 + 1/s1*x4*x1
+F61 RELN 90 2211 10 x2^2 + (1/2*p1^2*p3*p5 + -1/2/s1*p1^2*p4*p5)/(p1^2*p5^2 + -1*p1*p2*p3*p5 + -1/s1*p1*p2*p4*p5 + 1/2*p2^2*p3^2 + 1/2/s1*p2^2*p3*p4)*x2*x3 + (1/2*p1^2*p3*p5 + -1/2/s1*p1^2*p4*p5)/(p1^2*p5^2 + -1*p1*p2*p3*p5 + -1/s1*p1*p2*p4*p5 + 1/2*p2^2*p3^2 + 1/2/s1*p2^2*p3*p4)*x3*x2 + (1/2*p1^2*p3^2 + -1/2/s1*p1^2*p3*p4)/(p1^2*p5^2 + -1*p1*p2*p3*p5 + -1/s1*p1*p2*p4*p5 + 1/2*p2^2*p3^2 + 1/2/s1*p2^2*p3*p4)*x3^2
+F61 RELN 90 2211 10 x2*x4 + (-s1*p1*p5 + p2*p4)/(p1*p5 + -1*p2*p3)*x4*x2 + (-s1*p1*p3 + p1*p4)/(p1*p5 + -1*p2*p3)*x4*x3
+F61 RELN 90 2211 10 x3*x4 + (2*s1*p1*p2*p5 + -s1*p2^2*p3 + -1*p2^2*p4)/(p1^2*p5 + -1*p1*p2*p3)*x4*x2 + (s1*p1*p5 + -1*p2*p4)/(p1*p5 + -1*p2*p3)*x4*x3
+F62 METHOD 91 2211 1 RATIONAL
+F62 RELN 91 2211 1 x1^2 + (-s1*p2*p4 + s1*p3^2)/(p3*p6 + -1*p4*p5)*x2*x4 + (-s1*p2*p4 + s1*p3^2)/(p3*p6 + -1*p4*p5)*x4*x2 + (-s1^2*p1*p4 + s1^2*p2*p3)/(p3*p6 + -1*p4*p5)*x4^2
+F62 RELN 91 2211 1 x1*x2 + s1*p5/p6*x1*x4 + x2*x1 + s1*p5/p6*x4*x1
+F62 RELN 91 2211 1 x1*x3 + -1/s1*x3*x1
+F62 RELN 91 2211 1 x2^2 + (s1*p2*p6 + -s1*p3*p5)/(p3*p6 + -1*p4*p5)*x2*x4 + (s1*p2*p6 + -s1*p3*p5)/(p3*p6 + -1*p4*p5)*x4*x2 + (s1^2*p1*p6 + -s1^2*p2*p5)/(p3*p6 + -1*p4*p5)*x4^2
+F62 RELN 91 2211 1 x2*x3 + 1/s1*x3*x2
+F62 RELN 91 2211 1 x3*x4 + s1*x4*x3
+F63 METHOD 91 2211 2 RATIONAL
+F63 RELN 91 2211 2 x1^2 + (-s1*p2*p4 + s1*p3^2)/(p3*p6 + -1*p4*p5)*x2*x4 + (-s1*p2*p4 + s1*p3^2)/(p3*p6 + -1*p4*p5)*x4*x2 + (-s1^2*p1*p4 + s1^2*p2*p3)/(p3*p6 + -1*p4*p5)*x4^2
+F63 RELN 91 2211 2 x1*x2 + s1*p5/p6*x1*x4 + -1*x2*x1 + -s1*p5/p6*x4*x1
+F63 RELN 91 2211 2 x1*x3 + 1/s1*x3*x1
+F63 RELN 91 2211 2 x2^2 + (s1*p2*p6 + -s1*p3*p5)/(p3*p6 + -1*p4*p5)*x2*x4 + (s1*p2*p6 + -s1*p3*p5)/(p3*p6 + -1*p4*p5)*x4*x2 + (s1^2*p1*p6 + -s1^2*p2*p5)/(p3*p6 + -1*p4*p5)*x4^2
+F63 RELN 91 2211 2 x2*x3 + 1/s1*x3*x2
+F63 RELN 91 2211 2 x3*x4 + s1*x4*x3
+F64 METHOD 91 2211 5 RATIONAL
+F64 RELN 91 2211 5 x1^2 + p4/p5*x2^2 + (s1*p2 + p3)/p5*x4*x2 + s1^2*p1/p5*x4^2
+F64 RELN 91 2211 5 x1*x2 + s1*p1/p2*x1*x4 + x2*x1 + s1*p1/p2*x4*x1
+F64 RELN 91 2211 5 x1*x3 + -1/s1*x3*x1
+F64 RELN 91 2211 5 x2*x3 + (1/2*p1^2*p4 + -1/2/s1*p1*p2*p3)/(p1*p2*p4 + -1/2*p2^3 + -1/2/s1*p2^2*p3)*x3*x4 + (1/2*s1*p1^2*p4 + -1/2*s1*p1*p2^2)/(p1*p2*p4 + -1/2*p2^3 + -1/2/s1*p2^2*p3)*x4*x3
+F64 RELN 91 2211 5 x2*x4 + -1*x4*x2
+F64 RELN 91 2211 5 x3*x2 + (1/2*s1*p1^2*p4 + -1/2*s1*p1*p2^2)/(p1*p2*p4 + -1/2*p2^3 + -1/2/s1*p2^2*p3)*x3*x4 + (1/2*s1^2*p1^2*p4 + -1/2*s1*p1*p2*p3)/(p1*p2*p4 + -1/2*p2^3 + -1/2/s1*p2^2*p3)*x4*x3
+F65 METHOD 91 2211 6 RATIONAL
+F65 RELN 91 2211 6 x1^2 + p4/p5*x2^2 + (s1*p2 + p3)/p5*x4*x2 + s1^2*p1/p5*x4^2
+F65 RELN 91 2211 6 x1*x2 + s1*p1/p2*x1*x4 + -1*x2*x1 + -s1*p1/p2*x4*x1
+F65 RELN 91 2211 6 x1*x3 + 1/s1*x3*x1
+F65 RELN 91 2211 6 x2*x3 + (1/2*p1^2*p4 + -1/2/s1*p1*p2*p3)/(p1*p2*p4 + -1/2*p2^3 + -1/2/s1*p2^2*p3)*x3*x4 + (1/2*s1*p1^2*p4 + -1/2*s1*p1*p2^2)/(p1*p2*p4 + -1/2*p2^3 + -1/2/s1*p2^2*p3)*x4*x3
+F65 RELN 91 2211 6 x2*x4 + -1*x4*x2
+F65 RELN 91 2211 6 x3*x2 + (1/2*s1*p1^2*p4 + -1/2*s1*p1*p2^2)/(p1*p2*p4 + -1/2*p2^3 + -1/2/s1*p2^2*p3)*x3*x4 + (1/2*s1^2*p1^2*p4 + -1/2*s1*p1*p2*p3)/(p1*p2*p4 + -1/2*p2^3 + -1/2/s1*p2^2*p3)*x4*x3
+F66 SIMG 91 2211 7 s1 = s1
+F66 FIELD 91 2211 7 r : $.1^2 + 1 = 0 over Cyclotomic Field of order 2 and degree 1
+F66 METHOD 91 2211 7 ELIM_EXT[$.1^2 + 1;s=t^1]_SPLIT2
+F66 RELN 91 2211 7 x1^2 + (1/2*r*s1^2*p2 - 1/2*r*p1)/p5*x2*x4 + (-1/2*r*s1^2*p2 + 1/2*r*p1)/p5*x4*x2
+F66 RELN 91 2211 7 x1*x2 + -s1^2*p4/p5*x1*x4 + r*x2*x1 + -r*s1^2*p4/p5*x4*x1
+F66 RELN 91 2211 7 x1*x3 + r/s1*x3*x1
+F66 RELN 91 2211 7 x2^2 + (1/2*s1^2*p2 + 1/2*p1)/p3*x2*x4 + (1/2*s1^2*p2 + 1/2*p1)/p3*x4*x2 + (-1/2*s1^4*p2*p3*p4 + 1/2*s1^2*p1*p2*p5 + 1/2*s1^2*p1*p3*p4 + 1/2*p1^2*p5)/(p3^2*p5)*x4^2
+F66 RELN 91 2211 7 x2*x3 + (1/2*s1^2*p3*p4 + 1/2*p1*p5)/(s1*p3*p5)*x3*x4 + (-1/2*s1^2*p3*p4 + 1/2*p1*p5)/(p3*p5)*x4*x3
+F66 RELN 91 2211 7 x3*x2 + (-1/2*s1^2*p3*p4 + 1/2*p1*p5)/(p3*p5)*x3*x4 + (1/2*s1^3*p3*p4 + 1/2*s1*p1*p5)/(p3*p5)*x4*x3
+F67 FIELD 103 1212 4 r : $.1^2 - z^3 = 0 over Cyclotomic Field of order 8 and degree 4
+F67 METHOD 103 1212 4 BINOMIAL
+F67 RELN 103 1212 4 x1*x2 + -z*r*x2*x1 + z*r*p3/p4*x4*x3
+F67 RELN 103 1212 4 x1*x3 + r*p1/p4*x2^2 + -z^3*x3*x1
+F67 RELN 103 1212 4 x1*x4 + -z^3*p1*p2/p4^2*x3*x2 + -z^2*r*x4*x1
+F67 RELN 103 1212 4 x2*x3 + -z*r*x3*x2
+F67 RELN 103 1212 4 x2*x4 + r*p2/p4*x3^2 + z^3*x4*x2
+F67 RELN 103 1212 4 x3*x4 + -z*r*x4*x3
+F68 FIELD 103 1212 5 r : $.1^2 + z^3 = 0 over Cyclotomic Field of order 8 and degree 4
+F68 METHOD 103 1212 5 BINOMIAL
+F68 RELN 103 1212 5 x1*x2 + -p4/p2*x3*x4 + -z*r*p4/p2*x4*x3
+F68 RELN 103 1212 5 x1*x3 + -r*p3/p4*x2^2 + -z^3*x3*x1
+F68 RELN 103 1212 5 x1*x4 + z^3*p1*p3/p4^2*x3*x2 + -z^2*r*x4*x1
+F68 RELN 103 1212 5 x2*x1 + r*p4/p2*x3*x4 + p4/p2*x4*x3
+F68 RELN 103 1212 5 x2*x3 + z*r*x3*x2
+F68 RELN 103 1212 5 x2*x4 + -r*p1/p4*x3^2 + z^3*x4*x2
+F69 FIELD 103 1212 29 r : $.1^2 + z^3 = 0 over Cyclotomic Field of order 8 and degree 4
+F69 METHOD 103 1212 29 BINOMIAL
+F69 RELN 103 1212 29 x1^2 + -z^3*r*p2/p4*x2*x4 + r*p2/p4*x4*x2
+F69 RELN 103 1212 29 x1*x2 + -z^3*r*x2*x1 + z^3*r*p1/p2*x4*x3
+F69 RELN 103 1212 29 x1*x3 + -z*x3*x1 + p3/p4*x4^2
+F69 RELN 103 1212 29 x1*x4 + z^2*r*x4*x1
+F69 RELN 103 1212 29 x2*x3 + z*r*x3*x2 + -z^2*r*p3/p2*x4*x1
+F69 RELN 103 1212 29 x3*x4 + -z^3*r*x4*x3
+F6 METHOD 12 111111 2 RATIONAL
+F6 RELN 12 111111 2 x1^2 + s1*p2/p3*x2*x4 + s1*p2/p3*x4*x2
+F6 RELN 12 111111 2 x1*x2 + -1*x2*x1
+F6 RELN 12 111111 2 x1*x3 + z/s1*x3*x1
+F6 RELN 12 111111 2 x2^2 + s1^2*p1/p2*x4^2
+F6 RELN 12 111111 2 x2*x3 + -1/s1*x3*x2
+F6 RELN 12 111111 2 x3*x4 + s1*x4*x3
+F70 FIELD 103 1212 30 r : $.1^2 - z^3 = 0 over Cyclotomic Field of order 8 and degree 4
+F70 METHOD 103 1212 30 BINOMIAL
+F70 RELN 103 1212 30 x1^2 + -z^3*r*p2/p4*x2*x4 + r*p2/p4*x4*x2
+F70 RELN 103 1212 30 x1*x2 + -p2/p1*x3*x4 + -z^3*r*p2/p1*x4*x3
+F70 RELN 103 1212 30 x1*x3 + -z*x3*x1 + p3/p4*x4^2
+F70 RELN 103 1212 30 x1*x4 + z^2*r*x4*x1
+F70 RELN 103 1212 30 x2*x1 + z^2*r*p2/p1*x3*x4 + p2/p1*x4*x3
+F70 RELN 103 1212 30 x2*x3 + -z*r*x3*x2 + z^2*r*p3/p2*x4*x1
+F71 METHOD 103 2022 1 RATIONAL
+F71 RELN 103 2022 1 x1^2 + 1/2*p1*p2^4/(p3^3*p4^2)*x3^2 + 1/2*(z^3 - z)*p1*p2^3/(p3^2*p4^2)*x4*x2
+F71 RELN 103 2022 1 x1*x3 + -z*x3*x1 + -p1*p2/(p3*p4)*x4^2
+F71 RELN 103 2022 1 x1*x4 + 1/2*(z^2 - 1)*p2^2/(p3*p4)*x3*x2
+F71 RELN 103 2022 1 x2^2 + (-z^3 + z)*p4/p2*x3*x1 + p1/p3*x4^2
+F71 RELN 103 2022 1 x2*x3 + (-z^2 - 1)*p3*p4/p2^2*x4*x1
+F71 RELN 103 2022 1 x2*x4 + p2/p3*x3^2 + z^3*x4*x2
+F72 METHOD 103 2220 15 RATIONAL
+F72 RELN 103 2220 15 x1^2 + 1/2*z^2*p1^4*p3/(p2^3*p4^2)*x3^2 + 1/2*(z^3 + z)*p1^3*p3/(p2^2*p4^2)*x4*x2
+F72 RELN 103 2220 15 x1*x2 + 1/2*(-z^3 + z)*p1^2/(p2*p4)*x3*x4
+F72 RELN 103 2220 15 x1*x3 + -z^3*x3*x1 + z^2*p1/p4*x4^2
+F72 RELN 103 2220 15 x2*x1 + 1/2*(z^3 - z)*p1^2/(p2*p4)*x4*x3
+F72 RELN 103 2220 15 x2^2 + (-z^3 + z)*p2*p4/(p1*p3)*x3*x1 + z^2*p2/p3*x4^2
+F72 RELN 103 2220 15 x2*x4 + p1/p2*x3^2 + z*x4*x2
+F73 METHOD 105 2211 2 RATIONAL
+F73 RELN 105 2211 2 x1^2 + p2/p6*x3*x4 + -p2/p6*x4*x3
+F73 RELN 105 2211 2 x1*x2 + p5/p6*x1*x3 + -1*x2*x1 + -p5/p6*x3*x1
+F73 RELN 105 2211 2 x1*x4 + z*x4*x1
+F73 RELN 105 2211 2 x2^2 + p1/p4*x3*x2 + p3/p4*x3^2 + p2/p4*x4^2
+F73 RELN 105 2211 2 x2*x3 + -1*x3*x2
+F73 RELN 105 2211 2 x2*x4 + p5/p6*x3*x4 + -1*x4*x2 + -p5/p6*x4*x3
+F74 METHOD 105 2211 3 RATIONAL
+F74 RELN 105 2211 3 x1^2 + p2/p6*x3*x4 + -p2/p6*x4*x3
+F74 RELN 105 2211 3 x1*x2 + p5/p6*x1*x3 + x2*x1 + p5/p6*x3*x1
+F74 RELN 105 2211 3 x1*x4 + -z*x4*x1
+F74 RELN 105 2211 3 x2^2 + p1/p4*x3*x2 + p3/p4*x3^2 + p2/p4*x4^2
+F74 RELN 105 2211 3 x2*x3 + -1*x3*x2
+F74 RELN 105 2211 3 x2*x4 + p5/p6*x3*x4 + -1*x4*x2 + -p5/p6*x4*x3
+F75 METHOD 105 2211 4 RATIONAL
+F75 RELN 105 2211 4 x1^2 + -p2/p6*x3*x4 + -p2/p6*x4*x3
+F75 RELN 105 2211 4 x1*x2 + p5/p6*x1*x3 + z*x2*x1 + z*p5/p6*x3*x1
+F75 RELN 105 2211 4 x1*x4 + -1*x4*x1
+F75 RELN 105 2211 4 x2^2 + p1/p4*x3*x2 + p3/p4*x3^2 + p2/p4*x4^2
+F75 RELN 105 2211 4 x2*x3 + -1*x3*x2
+F75 RELN 105 2211 4 x2*x4 + p5/p6*x3*x4 + x4*x2 + p5/p6*x4*x3
+F76 METHOD 105 2211 5 RATIONAL
+F76 RELN 105 2211 5 x1^2 + -p2/p6*x3*x4 + -p2/p6*x4*x3
+F76 RELN 105 2211 5 x1*x2 + p5/p6*x1*x3 + -z*x2*x1 + -z*p5/p6*x3*x1
+F76 RELN 105 2211 5 x1*x4 + x4*x1
+F76 RELN 105 2211 5 x2^2 + p1/p4*x3*x2 + p3/p4*x3^2 + p2/p4*x4^2
+F76 RELN 105 2211 5 x2*x3 + -1*x3*x2
+F76 RELN 105 2211 5 x2*x4 + p5/p6*x3*x4 + x4*x2 + p5/p6*x4*x3
+F77 METHOD 108 2211 2 ELIM
+F77 RELN 108 2211 2 x1^2 + p3/p6*x2*x4 + -p4/p6*x3*x2 + (p3*p6 - p4*p5)/p6^2*x4*x2
+F77 RELN 108 2211 2 x1*x2 + -1*x2*x1
+F77 RELN 108 2211 2 x1*x3 + p5/p6*x1*x4 + z*x3*x1 + z*p5/p6*x4*x1
+F77 RELN 108 2211 2 x2^2 + (p1*p3*p6 - p1*p4*p5 + p2*p4*p6)/(p4^2*p6)*x3*x4 + (p1*p3*p6 - p1*p4*p5 + p2*p4*p6)/(p4^2*p6)*x4*x3 + (-p1*p3^2*p6^2 + 4*p1*p3*p4*p5*p6 - 2*p1*p4^2*p5^2 - 2*p2*p3*p4*p6^2 + 2*p2*p4^2*p5*p6)/(p4^3*p6^2)*x4^2
+F77 RELN 108 2211 2 x2*x3 + p5/p6*x2*x4 + -1*x3*x2 + -p5/p6*x4*x2
+F77 RELN 108 2211 2 x3^2 + (-p3*p6 + p4*p5)/(p4*p6)*x3*x4 + (-p3*p6 + p4*p5)/(p4*p6)*x4*x3 + (-2*p3*p5*p6 + p4*p5^2)/(p4*p6^2)*x4^2
+F78 METHOD 108 2211 3 ELIM
+F78 RELN 108 2211 3 x1^2 + -p3/p6*x2*x4 + p4/p6*x3*x2 + (-p3*p6 + p4*p5)/p6^2*x4*x2
+F78 RELN 108 2211 3 x1*x2 + x2*x1
+F78 RELN 108 2211 3 x1*x3 + p5/p6*x1*x4 + -z*x3*x1 + -z*p5/p6*x4*x1
+F78 RELN 108 2211 3 x2^2 + (p1*p3*p6 - p1*p4*p5 + p2*p4*p6)/(p4^2*p6)*x3*x4 + (p1*p3*p6 - p1*p4*p5 + p2*p4*p6)/(p4^2*p6)*x4*x3 + (-p1*p3^2*p6^2 + 4*p1*p3*p4*p5*p6 - 2*p1*p4^2*p5^2 - 2*p2*p3*p4*p6^2 + 2*p2*p4^2*p5*p6)/(p4^3*p6^2)*x4^2
+F78 RELN 108 2211 3 x2*x3 + p5/p6*x2*x4 + -1*x3*x2 + -p5/p6*x4*x2
+F78 RELN 108 2211 3 x3^2 + (-p3*p6 + p4*p5)/(p4*p6)*x3*x4 + (-p3*p6 + p4*p5)/(p4*p6)*x4*x3 + (-2*p3*p5*p6 + p4*p5^2)/(p4*p6^2)*x4^2
+F79 METHOD 108 2211 4 ELIM
+F79 RELN 108 2211 4 x1^2 + z*p3/p6*x2*x4 + -z*p4/p6*x3*x2 + (-z*p3*p6 - z*p4*p5)/p6^2*x4*x2
+F79 RELN 108 2211 4 x1*x2 + -z*x2*x1
+F79 RELN 108 2211 4 x1*x3 + p5/p6*x1*x4 + x3*x1 + p5/p6*x4*x1
+F79 RELN 108 2211 4 x2^2 + (-p1*p3*p6 - p1*p4*p5 + p2*p4*p6)/(p4^2*p6)*x3*x4 + (-p1*p3*p6 - p1*p4*p5 + p2*p4*p6)/(p4^2*p6)*x4*x3 + (-p1*p3^2*p6^2 - 4*p1*p3*p4*p5*p6 - 2*p1*p4^2*p5^2 + 2*p2*p3*p4*p6^2 + 2*p2*p4^2*p5*p6)/(p4^3*p6^2)*x4^2
+F79 RELN 108 2211 4 x2*x3 + p5/p6*x2*x4 + x3*x2 + p5/p6*x4*x2
+F79 RELN 108 2211 4 x3^2 + (p3*p6 + p4*p5)/(p4*p6)*x3*x4 + (p3*p6 + p4*p5)/(p4*p6)*x4*x3 + (2*p3*p5*p6 + p4*p5^2)/(p4*p6^2)*x4^2
+F7 METHOD 12 111111 3 RATIONAL
+F7 RELN 12 111111 3 x1^2 + s1*p2/p3*x2*x4 + s1*p2/p3*x4*x2
+F7 RELN 12 111111 3 x1*x2 + x2*x1
+F7 RELN 12 111111 3 x1*x3 + -z/s1*x3*x1
+F7 RELN 12 111111 3 x2^2 + s1^2*p1/p2*x4^2
+F7 RELN 12 111111 3 x2*x3 + -1/s1*x3*x2
+F7 RELN 12 111111 3 x3*x4 + s1*x4*x3
+F80 METHOD 108 2211 5 ELIM
+F80 RELN 108 2211 5 x1^2 + -z*p3/p6*x2*x4 + z*p4/p6*x3*x2 + (z*p3*p6 + z*p4*p5)/p6^2*x4*x2
+F80 RELN 108 2211 5 x1*x2 + z*x2*x1
+F80 RELN 108 2211 5 x1*x3 + p5/p6*x1*x4 + -1*x3*x1 + -p5/p6*x4*x1
+F80 RELN 108 2211 5 x2^2 + (-p1*p3*p6 - p1*p4*p5 + p2*p4*p6)/(p4^2*p6)*x3*x4 + (-p1*p3*p6 - p1*p4*p5 + p2*p4*p6)/(p4^2*p6)*x4*x3 + (-p1*p3^2*p6^2 - 4*p1*p3*p4*p5*p6 - 2*p1*p4^2*p5^2 + 2*p2*p3*p4*p6^2 + 2*p2*p4^2*p5*p6)/(p4^3*p6^2)*x4^2
+F80 RELN 108 2211 5 x2*x3 + p5/p6*x2*x4 + x3*x2 + p5/p6*x4*x2
+F80 RELN 108 2211 5 x3^2 + (p3*p6 + p4*p5)/(p4*p6)*x3*x4 + (p3*p6 + p4*p5)/(p4*p6)*x4*x3 + (2*p3*p5*p6 + p4*p5^2)/(p4*p6^2)*x4^2
+F81 METHOD 112 222 1 RATIONAL
+F81 RELN 112 222 1 x1*x2 + 1/s1*p7/p5*x2*x1 + p3/p5*x3^2 + p1/p5*x4*x3 + p2/p5*x4^2
+F81 RELN 112 222 1 x1*x3 + -1*p8/p7*x3*x1 + -1*p4/p7*x4*x1
+F81 RELN 112 222 1 x1*x4 + (p5*p7 + p6*p8)/(p4*p7)*x3*x1 + p6/p7*x4*x1
+F81 RELN 112 222 1 x2*x3 + p6/p5*x3*x2 + p4/p5*x4*x2
+F81 RELN 112 222 1 x2*x4 + (-1*p5*p7 + -1*p6*p8)/(p4*p5)*x3*x2 + -1*p8/p5*x4*x2
+F81 RELN 112 222 1 x3*x4 + -1*x4*x3
+F82 METHOD 112 222 6 TORIC_LINEAR
+F82 RELN 112 222 6 x1*x2 + 1/s1*p6/p4*x2*x1 + (p1*p4*p6^2 + -1*p1*p5^2*p6)/(p2^2*p4*p6 + -2*p2*p3*p4*p5 + p3^2*p4^2)*x3*x4 + (-1*p1*p4*p6^2 + p1*p5^2*p6)/(p2^2*p4*p6 + -2*p2*p3*p4*p5 + p3^2*p4^2)*x4*x3
+F82 RELN 112 222 6 x1*x3 + (-1*p2*p5 + p3*p4)/(p2*p6 + -1*p3*p5)*x3*x1 + (-1*p2^2*p6 + p3^2*p4)/(p2*p6^2 + -1*p3*p5*p6)*x4*x1
+F82 RELN 112 222 6 x1*x4 + (-1*p4*p6 + p5^2)/(p2*p6 + -1*p3*p5)*x3*x1 + (p2*p5 + -1*p3*p4)/(p2*p6 + -1*p3*p5)*x4*x1
+F82 RELN 112 222 6 x2*x3 + (p2*p5*p6 + -1*p3*p4*p6)/(p2*p4*p6 + -1*p3*p4*p5)*x3*x2 + (p2^2*p6 + -1*p3^2*p4)/(p2*p4*p6 + -1*p3*p4*p5)*x4*x2
+F82 RELN 112 222 6 x2*x4 + (p4*p6^2 + -1*p5^2*p6)/(p2*p4*p6 + -1*p3*p4*p5)*x3*x2 + (-1*p2*p5*p6 + p3*p4*p6)/(p2*p4*p6 + -1*p3*p4*p5)*x4*x2
+F82 RELN 112 222 6 x3^2 + p3/p6*x3*x4 + p3/p6*x4*x3 + (p2^2*p6 + -2*p2*p3*p5 + p3^2*p4)/(p4*p6^2 + -1*p5^2*p6)*x4^2
+F83 METHOD 112 222 8g1 TORIC_LINEAR
+F83 RELN 112 222 8g1 x1*x2 + (-z*s1*p1*p5^2*p6 + p1*p6^3)/(p2^2*p3*p5 + z/s1*p2^2*p4*p6 + -1*p2*p3^2*p6 + -z/s1*p2*p4^2*p6 + p3^2*p4*p6 + -1*p3*p4^2*p5)*x3^2 + (-z*s1*p1*p4*p5^2 + p1*p4*p6^2)/(p2^2*p3*p5 + z/s1*p2^2*p4*p6 + -1*p2*p3^2*p6 + -z/s1*p2*p4^2*p6 + p3^2*p4*p6 + -1*p3*p4^2*p5)*x3*x4 + (-z*s1*p1*p2*p5^2 + p1*p2*p6^2)/(p2^2*p3*p5 + z/s1*p2^2*p4*p6 + -1*p2*p3^2*p6 + -z/s1*p2*p4^2*p6 + p3^2*p4*p6 + -1*p3*p4^2*p5)*x4*x3 + -z*s1*p1/(p2 + -1*p4)*x4^2
+F83 RELN 112 222 8g1 x1*x3 + (-1*p3*p5 + -z/s1*p4*p6)/(p3*p6 + -1*p4*p5)*x3*x1 + (-1*p3^2 + -z/s1*p4^2)/(p3*p6 + -1*p4*p5)*x4*x1
+F83 RELN 112 222 8g1 x1*x4 + (p5^2 + z/s1*p6^2)/(p3*p6 + -1*p4*p5)*x3*x1 + (p3*p5 + z/s1*p4*p6)/(p3*p6 + -1*p4*p5)*x4*x1
+F83 RELN 112 222 8g1 x2*x1 + (s1^2*p1*p5^2*p6 + z*s1*p1*p6^3)/(p2^2*p3*p5 + z/s1*p2^2*p4*p6 + -1*p2*p3^2*p6 + -z/s1*p2*p4^2*p6 + p3^2*p4*p6 + -1*p3*p4^2*p5)*x3^2 + (s1^2*p1*p2*p5^2 + z*s1*p1*p2*p6^2)/(p2^2*p3*p5 + z/s1*p2^2*p4*p6 + -1*p2*p3^2*p6 + -z/s1*p2*p4^2*p6 + p3^2*p4*p6 + -1*p3*p4^2*p5)*x3*x4 + (s1^2*p1*p4*p5^2 + z*s1*p1*p4*p6^2)/(p2^2*p3*p5 + z/s1*p2^2*p4*p6 + -1*p2*p3^2*p6 + -z/s1*p2*p4^2*p6 + p3^2*p4*p6 + -1*p3*p4^2*p5)*x4*x3 + s1^2*p1/(p2 + -1*p4)*x4^2
+F83 RELN 112 222 8g1 x2*x3 + (p2*p6 + -z*s1*p3*p5)/(p2*p5 + -1*p3*p6)*x3*x2 + (p2^2 + -z*s1*p3^2)/(p2*p5 + -1*p3*p6)*x4*x2
+F83 RELN 112 222 8g1 x2*x4 + (z*s1*p5^2 + -1*p6^2)/(p2*p5 + -1*p3*p6)*x3*x2 + (-1*p2*p6 + z*s1*p3*p5)/(p2*p5 + -1*p3*p6)*x4*x2
+F84 METHOD 112 222 8g2 TORIC_LINEAR
+F84 RELN 112 222 8g2 x1*x2 + (z*s1*p1*p5^2*p6 + p1*p6^3)/(p2^2*p3*p5 + -z/s1*p2^2*p4*p6 + -1*p2*p3^2*p6 + z/s1*p2*p4^2*p6 + p3^2*p4*p6 + -1*p3*p4^2*p5)*x3^2 + (z*s1*p1*p4*p5^2 + p1*p4*p6^2)/(p2^2*p3*p5 + -z/s1*p2^2*p4*p6 + -1*p2*p3^2*p6 + z/s1*p2*p4^2*p6 + p3^2*p4*p6 + -1*p3*p4^2*p5)*x3*x4 + (z*s1*p1*p2*p5^2 + p1*p2*p6^2)/(p2^2*p3*p5 + -z/s1*p2^2*p4*p6 + -1*p2*p3^2*p6 + z/s1*p2*p4^2*p6 + p3^2*p4*p6 + -1*p3*p4^2*p5)*x4*x3 + z*s1*p1/(p2 + -1*p4)*x4^2
+F84 RELN 112 222 8g2 x1*x3 + (-1*p3*p5 + z/s1*p4*p6)/(p3*p6 + -1*p4*p5)*x3*x1 + (-1*p3^2 + z/s1*p4^2)/(p3*p6 + -1*p4*p5)*x4*x1
+F84 RELN 112 222 8g2 x1*x4 + (p5^2 + -z/s1*p6^2)/(p3*p6 + -1*p4*p5)*x3*x1 + (p3*p5 + -z/s1*p4*p6)/(p3*p6 + -1*p4*p5)*x4*x1
+F84 RELN 112 222 8g2 x2*x1 + (s1^2*p1*p5^2*p6 + -z*s1*p1*p6^3)/(p2^2*p3*p5 + -z/s1*p2^2*p4*p6 + -1*p2*p3^2*p6 + z/s1*p2*p4^2*p6 + p3^2*p4*p6 + -1*p3*p4^2*p5)*x3^2 + (s1^2*p1*p2*p5^2 + -z*s1*p1*p2*p6^2)/(p2^2*p3*p5 + -z/s1*p2^2*p4*p6 + -1*p2*p3^2*p6 + z/s1*p2*p4^2*p6 + p3^2*p4*p6 + -1*p3*p4^2*p5)*x3*x4 + (s1^2*p1*p4*p5^2 + -z*s1*p1*p4*p6^2)/(p2^2*p3*p5 + -z/s1*p2^2*p4*p6 + -1*p2*p3^2*p6 + z/s1*p2*p4^2*p6 + p3^2*p4*p6 + -1*p3*p4^2*p5)*x4*x3 + s1^2*p1/(p2 + -1*p4)*x4^2
+F84 RELN 112 222 8g2 x2*x3 + (p2*p6 + z*s1*p3*p5)/(p2*p5 + -1*p3*p6)*x3*x2 + (p2^2 + z*s1*p3^2)/(p2*p5 + -1*p3*p6)*x4*x2
+F84 RELN 112 222 8g2 x2*x4 + (-z*s1*p5^2 + -1*p6^2)/(p2*p5 + -1*p3*p6)*x3*x2 + (-1*p2*p6 + -z*s1*p3*p5)/(p2*p5 + -1*p3*p6)*x4*x2
+F85 METHOD 114 222 5 TORIC_LINEAR
+F85 RELN 114 222 5 x1*x2 + (-1/s1*p1*p5^3*p7 + -1/s1*p2*p5*p7^3 + 2/s1*p3*p5^2*p7^2)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x2*x1 + (p1^2*p5^3 + p1*p2*p5*p7^2 + -3*p1*p3*p5^2*p7 + -1*p2*p3*p7^3 + 2*p3^2*p5*p7^2)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x3*x4 + (p1^2*p5^3 + p1*p2*p5*p7^2 + -3*p1*p3*p5^2*p7 + -1*p2*p3*p7^3 + 2*p3^2*p5*p7^2)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x4*x3 + (-2*p1^2*p2*p5^3*p7 + p1^2*p3*p5^4 + -2*p1*p2^2*p5*p7^3 + 6*p1*p2*p3*p5^2*p7^2 + -2*p1*p3^2*p5^3*p7 + p2^2*p3*p7^4 + -2*p2*p3^2*p5*p7^3)/(p1^2*p4^2*p5^2*p7 + -2*p1^2*p4*p5^3*p6 + -1*p1*p2*p5^2*p6^2*p7 + -2*p1*p3*p4^2*p5*p7^2 + 4*p1*p3*p4*p5^2*p6*p7 + p1*p3*p5^3*p6^2 + p2*p3*p5*p6^2*p7^2 + p3^2*p4^2*p7^3 + -2*p3^2*p4*p5*p6*p7^2 + -1*p3^2*p5^2*p6^2*p7)*x4^2
+F85 RELN 114 222 5 x1*x3 + (p1*p4*p5 + p2*p6*p7 + -1*p3*p4*p7 + -1*p3*p5*p6)/(p1*p5^2 + p2*p7^2 + -2*p3*p5*p7)*x3*x1 + (-1*p2*p4*p7^2 + p2*p5*p6*p7 + p3*p4*p5*p7 + -1*p3*p5^2*p6)/(p1*p5^2*p7 + p2*p7^3 + -2*p3*p5*p7^2)*x4*x1
+F85 RELN 114 222 5 x1*x4 + (-1*p1*p4*p5*p7 + p1*p5^2*p6 + p3*p4*p7^2 + -1*p3*p5*p6*p7)/(p1*p5^3 + p2*p5*p7^2 + -2*p3*p5^2*p7)*x3*x1 + (-1*p1*p4*p5*p7 + 2*p1*p5^2*p6 + p2*p6*p7^2 + p3*p4*p7^2 + -3*p3*p5*p6*p7)/(p1*p5^2*p7 + p2*p7^3 + -2*p3*p5*p7^2)*x4*x1
+F85 RELN 114 222 5 x2*x3 + (p1*p4*p5^2*p7 + -2*p1*p5^3*p6 + -1*p2*p5*p6*p7^2 + -1*p3*p4*p5*p7^2 + 3*p3*p5^2*p6*p7)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x3*x2 + (-1*p2*p4*p5*p7^2 + p2*p5^2*p6*p7 + p3*p4*p5^2*p7 + -1*p3*p5^3*p6)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x4*x2
+F85 RELN 114 222 5 x2*x4 + (-1*p1*p4*p5*p7^2 + p1*p5^2*p6*p7 + p3*p4*p7^3 + -1*p3*p5*p6*p7^2)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x3*x2 + (-1*p1*p4*p5^2*p7 + -1*p2*p5*p6*p7^2 + p3*p4*p5*p7^2 + p3*p5^2*p6*p7)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x4*x2
+F85 RELN 114 222 5 x3^2 + p5/p7*x3*x4 + p5/p7*x4*x3 + (-1*p2*p5*p7 + p3*p5^2)/(p1*p5*p7 + -1*p3*p7^2)*x4^2
+F86 METHOD 120 222 1 RATIONAL
+F86 RELN 120 222 1 x1^2 + -p4*p7/(p5*p9)*x2*x4 + ((z - 1)*p7 + p8)/p9*x3*x2 + ((z - 1)*p4*p7 + p5*p6)/(p5*p9)*x4*x2
+F86 RELN 120 222 1 x1*x2 + (p4*p8 - p5*p6)/(p4*p7)*x2*x1 + p3/p7*x3^2 + p1/p7*x4*x3 + p2/p7*x4^2
+F86 RELN 120 222 1 x1*x3 + p4^2/(p4*p8 - p5*p6)*x2^2 + (p4*p7 - z*p5*p6)/(p4*p8 - p5*p6)*x3*x1 + -z*p4*p6/(p4*p8 - p5*p6)*x4*x1
+F86 RELN 120 222 1 x1*x4 + -p4*p5/(p4*p8 - p5*p6)*x2^2 + (-p5*p7 + z*p5*p8)/(p4*p8 - p5*p6)*x3*x1 + z*p4*p8/(p4*p8 - p5*p6)*x4*x1
+F86 RELN 120 222 1 x2*x3 + p4/p5*x2*x4 + (-z + 1)*x3*x2 + (-z + 1)*p4/p5*x4*x2
+F86 RELN 120 222 1 x3*x4 + -1*x4*x3
+F87 METHOD 120 222 3 RATIONAL
+F87 RELN 120 222 3 x1^2 + (-1/2*p1*p4*p7^2 - 1/2*p2^2*p4*p6 + p2*p5*p7^2)/(p2*p5*p7*p8)*x2*x4 + (1/2*(z - 1)*p1^2*p4*p5*p7^2 + 1/2*(z - 1)*p1*p2^2*p4*p5*p6 + (-z + 1)*p1*p2*p5^2*p7^2 + (-z + 1)*p1*p3*p4^2*p7^2 + (-z + 1)*p2^2*p3*p4^2*p6 + (2*z - 2)*p2*p3*p4*p5*p7^2)/(p1*p2*p4*p5*p7*p8 - p2^2*p5^2*p7*p8 - p2*p3*p4^2*p7*p8)*x3*x2 + (1/2*(z - 1)*p1*p2*p4*p5^2*p7^2 + 1/2*(-z + 1)*p1*p3*p4^3*p7^2 + 1/2*(z - 1)*p2^3*p4*p5^2*p6 + 1/2*(-z + 1)*p2^2*p3*p4^3*p6 + (-z + 1)*p2^2*p5^3*p7^2 + (z - 1)*p2*p3*p4^2*p5*p7^2)/(p1*p2*p4*p5^2*p7*p8 - p2^2*p5^3*p7*p8 - p2*p3*p4^2*p5*p7*p8)*x4*x2
+F87 RELN 120 222 3 x1*x2 + p3*p7/(p2*p6)*x3^2 + (1/2*p1*p7^2 + 1/2*p2^2*p6)/(p2*p6*p7)*x3*x4 + (1/2*p1*p7^2 - 1/2*p2^2*p6)/(p2*p6*p7)*x4*x3 + p7/p6*x4^2
+F87 RELN 120 222 3 x1*x3 + (2*z*p1*p2*p4*p7^3 + 2*z*p2^3*p4*p6*p7 - 4*z*p2^2*p5*p7^3)/(p1^2*p7^4 - p2^4*p6^2 - 4*p2*p3*p7^4)*x2^2 + (z*p1^2*p2*p5^2*p7^4 - z*p1^2*p3*p4^2*p7^4 - 2*z*p1*p2^3*p5^2*p6*p7^2 - 2*z*p1*p2^2*p3*p4^2*p6*p7^2 + z*p2^5*p5^2*p6^2 - z*p2^4*p3*p4^2*p6^2 + 8*z*p2^3*p3*p4*p5*p6*p7^2 - 4*z*p2^2*p3*p5^2*p7^4 + 4*z*p2*p3^2*p4^2*p7^4)/(p1^3*p4*p5*p7^4 - p1^2*p2*p5^2*p7^4 - p1^2*p3*p4^2*p7^4 - p1*p2^4*p4*p5*p6^2 - 4*p1*p2*p3*p4*p5*p7^4 + p2^5*p5^2*p6^2 + p2^4*p3*p4^2*p6^2 + 4*p2^2*p3*p5^2*p7^4 + 4*p2*p3^2*p4^2*p7^4)*x3*x1 + (-z*p1^3*p4^2*p7^4 - 2*z*p1^2*p2^2*p4^2*p6*p7^2 + 2*z*p1^2*p2*p4*p5*p7^4 - z*p1*p2^4*p4^2*p6^2 + 4*z*p1*p2^3*p4*p5*p6*p7^2 + 4*z*p1*p2*p3*p4^2*p7^4 + 2*z*p2^5*p4*p5*p6^2 - 4*z*p2^4*p5^2*p6*p7^2 + 4*z*p2^3*p3*p4^2*p6*p7^2 - 8*z*p2^2*p3*p4*p5*p7^4)/(p1^3*p4*p5*p7^4 - p1^2*p2*p5^2*p7^4 - p1^2*p3*p4^2*p7^4 - p1*p2^4*p4*p5*p6^2 - 4*p1*p2*p3*p4*p5*p7^4 + p2^5*p5^2*p6^2 + p2^4*p3*p4^2*p6^2 + 4*p2^2*p3*p5^2*p7^4 + 4*p2*p3^2*p4^2*p7^4)*x4*x1
+F87 RELN 120 222 3 x1*x4 + (2*z*p1*p2*p5*p7^3 - 2*z*p2^3*p5*p6*p7 - 4*z*p2*p3*p4*p7^3)/(p1^2*p7^4 - p2^4*p6^2 - 4*p2*p3*p7^4)*x2^2 + (-z*p1^3*p5^2*p7^4 + 2*z*p1^2*p2^2*p5^2*p6*p7^2 + 2*z*p1^2*p3*p4*p5*p7^4 - z*p1*p2^4*p5^2*p6^2 - 4*z*p1*p2^2*p3*p4*p5*p6*p7^2 + 4*z*p1*p2*p3*p5^2*p7^4 + 2*z*p2^4*p3*p4*p5*p6^2 - 4*z*p2^3*p3*p5^2*p6*p7^2 + 4*z*p2^2*p3^2*p4^2*p6*p7^2 - 8*z*p2*p3^2*p4*p5*p7^4)/(p1^3*p4*p5*p7^4 - p1^2*p2*p5^2*p7^4 - p1^2*p3*p4^2*p7^4 - p1*p2^4*p4*p5*p6^2 - 4*p1*p2*p3*p4*p5*p7^4 + p2^5*p5^2*p6^2 + p2^4*p3*p4^2*p6^2 + 4*p2^2*p3*p5^2*p7^4 + 4*p2*p3^2*p4^2*p7^4)*x3*x1 + (-z*p1^2*p2*p5^2*p7^4 + z*p1^2*p3*p4^2*p7^4 + 2*z*p1*p2^3*p5^2*p6*p7^2 + 2*z*p1*p2^2*p3*p4^2*p6*p7^2 - z*p2^5*p5^2*p6^2 + z*p2^4*p3*p4^2*p6^2 - 8*z*p2^3*p3*p4*p5*p6*p7^2 + 4*z*p2^2*p3*p5^2*p7^4 - 4*z*p2*p3^2*p4^2*p7^4)/(p1^3*p4*p5*p7^4 - p1^2*p2*p5^2*p7^4 - p1^2*p3*p4^2*p7^4 - p1*p2^4*p4*p5*p6^2 - 4*p1*p2*p3*p4*p5*p7^4 + p2^5*p5^2*p6^2 + p2^4*p3*p4^2*p6^2 + 4*p2^2*p3*p5^2*p7^4 + 4*p2*p3^2*p4^2*p7^4)*x4*x1
+F87 RELN 120 222 3 x2*x1 + -z*p3*p7/(p2*p6)*x3^2 + (-1/2*z*p1*p7^2 + 1/2*z*p2^2*p6)/(p2*p6*p7)*x3*x4 + (-1/2*z*p1*p7^2 - 1/2*z*p2^2*p6)/(p2*p6*p7)*x4*x3 + -z*p7/p6*x4^2
+F87 RELN 120 222 3 x2*x3 + p4/p5*x2*x4 + (-z + 1)*x3*x2 + (-z + 1)*p4/p5*x4*x2
+F88 METHOD 120 222 4 RATIONAL
+F88 RELN 120 222 4 x1*x2 + p7/p3*x3^2 + p5/p3*x3*x4 + p6/p3*x4*x3 + p4/p3*x4^2
+F88 RELN 120 222 4 x1*x3 + (-z*p1*p6 + z*p2*p4)/(p4*p7 - p5*p6)*x2^2 + (-z*p4*p7 + z*p6^2)/(p4*p7 - p5*p6)*x3*x1 + (-z*p4*p5 + z*p4*p6)/(p4*p7 - p5*p6)*x4*x1
+F88 RELN 120 222 4 x1*x4 + (z*p1*p7 - z*p2*p5)/(p4*p7 - p5*p6)*x2^2 + (z*p5*p7 - z*p6*p7)/(p4*p7 - p5*p6)*x3*x1 + (-z*p4*p7 + z*p5^2)/(p4*p7 - p5*p6)*x4*x1
+F88 RELN 120 222 4 x2*x1 + -z*p7/p3*x3^2 + -z*p5/p3*x3*x4 + -z*p6/p3*x4*x3 + -z*p4/p3*x4^2
+F88 RELN 120 222 4 x2*x3 + (-z + 1)*x3*x2
+F88 RELN 120 222 4 x2*x4 + (-z + 1)*x4*x2
+F89 METHOD 120 222 5 RATIONAL
+F89 RELN 120 222 5 x1^2 + (-p2*p5 + p3*p4)/(p3*p7 - p5*p6)*x2*x4 + ((z - 1)*p3*p5 + (-z + 1)*p4*p5)/(p3*p7 - p5*p6)*x3*x2 + ((-z + 1)*p2*p5 + (z - 1)*p3^2)/(p3*p7 - p5*p6)*x4*x2
+F89 RELN 120 222 5 x1*x2 + p5/p1*x3^2 + p3/p1*x3*x4 + p4/p1*x4*x3 + p2/p1*x4^2
+F89 RELN 120 222 5 x1*x3 + z*x3*x1
+F89 RELN 120 222 5 x1*x4 + z*x4*x1
+F89 RELN 120 222 5 x2*x1 + -z*p5/p1*x3^2 + -z*p3/p1*x3*x4 + -z*p4/p1*x4*x3 + -z*p2/p1*x4^2
+F89 RELN 120 222 5 x2*x3 + (p2*p7 - p4*p6)/(p3*p7 - p5*p6)*x2*x4 + ((z - 1)*p4*p7 + (-z + 1)*p5*p6)/(p3*p7 - p5*p6)*x3*x2 + ((z - 1)*p2*p7 + (-z + 1)*p3*p6)/(p3*p7 - p5*p6)*x4*x2
+F8 METHOD 12 111111 4 RATIONAL
+F8 RELN 12 111111 4 x1^2 + -s1*p2/p3*x2*x4 + s1*p2/p3*x4*x2
+F8 RELN 12 111111 4 x1*x2 + z*x2*x1
+F8 RELN 12 111111 4 x1*x3 + -1/s1*x3*x1
+F8 RELN 12 111111 4 x2^2 + s1^2*p1/p2*x4^2
+F8 RELN 12 111111 4 x2*x3 + 1/s1*x3*x2
+F8 RELN 12 111111 4 x3*x4 + s1*x4*x3
+F90 METHOD 120 222 12 RATIONAL
+F90 RELN 120 222 12 x1*x2 + (-z + 1)*x2*x1 + p2/p6*x3*x4 + -p2/p6*x4*x3
+F90 RELN 120 222 12 x1*x3 + (2*z*p1*p2*p4 - 4*z*p2^2*p5)/(p1^2*p6 - 4*p2*p3*p6)*x2^2 + -z*x3*x1
+F90 RELN 120 222 12 x1*x4 + (2*z*p1*p2*p5 - 4*z*p2*p3*p4)/(p1^2*p6 - 4*p2*p3*p6)*x2^2 + -z*x4*x1
+F90 RELN 120 222 12 x2*x3 + (-z + 1)*x3*x2
+F90 RELN 120 222 12 x2*x4 + (-z + 1)*x4*x2
+F90 RELN 120 222 12 x3^2 + 1/2*p1/p3*x3*x4 + 1/2*p1/p3*x4*x3 + p2/p3*x4^2
+F91 METHOD 120 222 13 RATIONAL
+F91 RELN 120 222 13 x1^2 + (1/2*p1^2*p4 - 2*p2*p3*p4)/(p1*p2*p6 - 2*p2*p3*p5)*x2*x4 + (1/2*(z - 1)*p1^2*p4 + (-2*z + 2)*p2*p3*p4)/(p1*p2*p6 - 2*p2*p3*p5)*x4*x2
+F91 RELN 120 222 13 x1*x2 + (-z + 1)*x2*x1 + p2/p4*x3*x4 + -p2/p4*x4*x3
+F91 RELN 120 222 13 x1*x3 + z*x3*x1
+F91 RELN 120 222 13 x1*x4 + z*x4*x1
+F91 RELN 120 222 13 x2*x3 + (-p1*p5 + 2*p2*p6)/(p1*p6 - 2*p3*p5)*x2*x4 + (z - 1)*x3*x2 + ((-z + 1)*p1*p5 + (2*z - 2)*p2*p6)/(p1*p6 - 2*p3*p5)*x4*x2
+F91 RELN 120 222 13 x3^2 + 1/2*p1/p3*x3*x4 + 1/2*p1/p3*x4*x3 + p2/p3*x4^2
+F9 METHOD 12 111111 5 RATIONAL
+F9 RELN 12 111111 5 x1^2 + -s1*p2/p3*x2*x4 + s1*p2/p3*x4*x2
+F9 RELN 12 111111 5 x1*x2 + -z*x2*x1
+F9 RELN 12 111111 5 x1*x3 + 1/s1*x3*x1
+F9 RELN 12 111111 5 x2^2 + s1^2*p1/p2*x4^2
+F9 RELN 12 111111 5 x2*x3 + 1/s1*x3*x2
+F9 RELN 12 111111 5 x3*x4 + s1*x4*x3

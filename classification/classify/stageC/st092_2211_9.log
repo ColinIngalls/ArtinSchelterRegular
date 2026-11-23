@@ -1,0 +1,30 @@
+Magma V2.25-7     Sun Oct  4 2026 23:45:28 on ottawa   [Seed = 1340487716]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st092_2211_9.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+HILB 92 2211 9 degree 3 dim 24 expected 20 (0.3s)
+VERDICT 92 2211 9 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (0.3s)
+
+Total time: 0.530 seconds, Total memory usage: 32.09MB

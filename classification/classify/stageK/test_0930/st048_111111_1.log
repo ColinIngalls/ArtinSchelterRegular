@@ -1,0 +1,39 @@
+Magma V2.25-7     Wed Sep 30 2026 07:36:10 on ottawa   [Seed = 3306380050]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st048_111111_1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 48 111111 1 CANDIDATE method=RATIONAL dims=[] (4.0E-2s)
+REL 48 111111 1 x1*x2 + z^9*$.4/$.1*x2*x1
+REL 48 111111 1 x1*x3 + -z^11*$.2/$.3*x3*x1
+REL 48 111111 1 x1*x4 + z*$.1*$.3/($.2*$.4)*x4*x1
+REL 48 111111 1 x2*x3 + $.3/$.1*x3*x2
+REL 48 111111 1 x2*x4 + $.4/$.3*x4*x2
+REL 48 111111 1 x3*x4 + $.2/$.1*x4*x3
+MODULI 48 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+DONE 48 111111 1 (5.0E-2s)
+KOSZUL 48 111111 1 dual_relations=10
+KOSZUL 48 111111 1 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 48 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (0.2s, total 0.2s)
+
+Total time: 0.640 seconds, Total memory usage: 32.09MB

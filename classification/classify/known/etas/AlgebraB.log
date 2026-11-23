@@ -1,0 +1,40 @@
+Magma V2.25-7     Wed Sep 30 2026 11:11:51 on ottawa   [Seed = 553086126]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "AlgebraB.m"
+KNOWN AlgebraB rank_R=6 dim_omega=1 (3.0E-2s)
+KETA AlgebraB [
+h^2,
+h^2,
+1/h^2,
+1/h^2
+] (file: [
+-1/h^2,
+-1/h^2,
+-h^2,
+-h^2
+])
+KATOMS AlgebraB [
+[ 0, 1, 0, 1 ],
+[ 0, 1, 1, 0 ],
+[ 0, 2, 0, 2 ],
+[ 0, 2, 1, 1 ],
+[ 0, 2, 2, 0 ],
+[ 1, 0, 0, 1 ],
+[ 1, 0, 1, 0 ],
+[ 1, 1, 0, 2 ],
+[ 1, 1, 1, 1 ],
+[ 1, 1, 2, 0 ],
+[ 2, 0, 0, 2 ],
+[ 2, 0, 1, 1 ],
+[ 2, 0, 2, 0 ]
+]
+KSUPP AlgebraB [
+[ 0, 2, 0, 2 ],
+[ 0, 2, 2, 0 ],
+[ 1, 1, 1, 1 ],
+[ 2, 0, 0, 2 ],
+[ 2, 0, 2, 0 ]
+]
+
+Total time: 1.100 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,40 @@
+Magma V2.25-7     Tue Oct  6 2026 08:40:10 on ottawa   [Seed = 3328721081]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st114_222_2.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [114 222 2] toric-solving...
+    ToricSolver: 3 equations, 14 variables, rank 3, nullity 11
+      all invariant factors are 1 -- no roots needed
+  [114 222 2] STUCK after toric solve (41 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [114 222 2] t-space round 1: relation 1 of 41 is linear in t5 -- eliminating (10 toric parameter(s) remain after this).
+  [114 222 2] t-space round 2: relation 1 of 40 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [114 222 2] t-space round 3: relation 1 of 37 is linear in t4 -- eliminating (8 toric parameter(s) remain after this).
+  [114 222 2] t-space round 4: skipped 4 linear choice(s) whose coefficient vanishes on the component
+  [114 222 2] t-space round 4: relation 17 of 30 is linear in t2 -- eliminating (7 toric parameter(s) remain after this).
+  [114 222 2] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+HILB 114 222 2 degree 3 dim 21 expected 20 (27.0s)
+VERDICT 114 222 2 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 21, 20> ] (27.0s)
+
+Total time: 26.789 seconds, Total memory usage: 32.09MB

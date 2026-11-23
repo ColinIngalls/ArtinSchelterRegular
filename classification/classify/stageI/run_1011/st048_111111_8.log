@@ -1,0 +1,106 @@
+Magma V2.25-7     Wed Sep 30 2026 10:38:36 on ottawa   [Seed = 2058161900]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st048_111111_8.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 48 111111 8 CANDIDATE method=RATIONAL dims=[] (2.0E-2s)
+REL 48 111111 8 x1*x2 + -z^11*x2*x1 + z^2*$.1/$.4*x4^2
+REL 48 111111 8 x1*x3 + z^3*$.3/$.4*x2^2 + z*x3*x1
+REL 48 111111 8 x1*x4 + z^2*$.2/$.4*x3^2 + z^9*x4*x1
+REL 48 111111 8 x2*x3 + -z^11*x3*x2
+REL 48 111111 8 x2*x4 + -z^5*x4*x2
+REL 48 111111 8 x3*x4 + z*x4*x3
+MODULI 48 111111 8 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+DONE 48 111111 8 (3.0E-2s)
+ISUPPORT 48 111111 8 [ 1, 2, 3, 4, 5, 6, 7, 8, 9 ]
+IETA 48 111111 8 [
+-z^7,
+z^9,
+-z^11,
+z
+]
+ISTAB 48 111111 8 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 1, 4, 2, 3 ],
+[ 1, 3, 4, 2 ]
+], galois [ 1, 3, 5, 9, 11, 13, 15, 17, 19, 23, 25, 27 ], dimQ 4, others [ st048_111111_1, st048_111111_2, st048_111111_3, st048_111111_4, st048_111111_5, st048_111111_6, st048_111111_7, st048_111111_8 ] dims [ 4, 4, 4, 4, 4, 4, 4, 4 ]
+ISAME 48 111111 8 id st048_111111_8 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 48 111111 8 id st048_111111_8 pi=[ 1, 4, 2, 3 ] k=9
+ISAME 48 111111 8 id st048_111111_8 pi=[ 1, 3, 4, 2 ] k=25
+IFAMILY 48 111111 8 matches [ st048_111111_8 ] (0.1s)
+ITWIST 48 111111 8 G finite: invariants [ 1, 1, 7 ], order 7 (mod scalars: /gcd with 4), exponent 7, K has mu_28
+ISAME 48 111111 8 tw[ 1, 6, 4 ] st048_111111_8 pi=[ 1, 2, 3, 4 ] k=13
+ISAME 48 111111 8 tw[ 1, 6, 4 ] st048_111111_8 pi=[ 1, 4, 2, 3 ] k=5
+ISAME 48 111111 8 tw[ 1, 6, 4 ] st048_111111_8 pi=[ 1, 3, 4, 2 ] k=17
+ITWISTED 48 111111 8 t=zeta_7^[ 1, 6, 4 ] eta_ratio=[
+1,
+-z^10,
+-z^6,
+z^10 - z^8 + z^6 - z^4 + z^2 - 1
+] matches [ st048_111111_8 ]
+ISAME 48 111111 8 tw[ 2, 5, 1 ] st048_111111_8 pi=[ 1, 2, 3, 4 ] k=25
+ISAME 48 111111 8 tw[ 2, 5, 1 ] st048_111111_8 pi=[ 1, 4, 2, 3 ] k=1
+ISAME 48 111111 8 tw[ 2, 5, 1 ] st048_111111_8 pi=[ 1, 3, 4, 2 ] k=9
+ITWISTED 48 111111 8 t=zeta_7^[ 2, 5, 1 ] eta_ratio=[
+1,
+-z^6,
+z^10 - z^8 + z^6 - z^4 + z^2 - 1,
+-z^10
+] matches [ st048_111111_8 ]
+ISAME 48 111111 8 tw[ 3, 4, 5 ] st048_111111_8 pi=[ 1, 2, 3, 4 ] k=9
+ISAME 48 111111 8 tw[ 3, 4, 5 ] st048_111111_8 pi=[ 1, 4, 2, 3 ] k=25
+ISAME 48 111111 8 tw[ 3, 4, 5 ] st048_111111_8 pi=[ 1, 3, 4, 2 ] k=1
+ITWISTED 48 111111 8 t=zeta_7^[ 3, 4, 5 ] eta_ratio=[
+1,
+-z^2,
+z^4,
+z^8
+] matches [ st048_111111_8 ]
+ITWISTED 48 111111 8 t=zeta_7^[ 4, 3, 2 ] eta_ratio=[
+1,
+z^10 - z^8 + z^6 - z^4 + z^2 - 1,
+-z^10,
+-z^6
+] matches []
+ISAME 48 111111 8 tw[ 5, 2, 6 ] st048_111111_8 pi=[ 1, 2, 3, 4 ] k=5
+ISAME 48 111111 8 tw[ 5, 2, 6 ] st048_111111_8 pi=[ 1, 4, 2, 3 ] k=17
+ISAME 48 111111 8 tw[ 5, 2, 6 ] st048_111111_8 pi=[ 1, 3, 4, 2 ] k=13
+ITWISTED 48 111111 8 t=zeta_7^[ 5, 2, 6 ] eta_ratio=[
+1,
+z^8,
+-z^2,
+z^4
+] matches [ st048_111111_8 ]
+ISAME 48 111111 8 tw[ 6, 1, 3 ] st048_111111_8 pi=[ 1, 2, 3, 4 ] k=17
+ISAME 48 111111 8 tw[ 6, 1, 3 ] st048_111111_8 pi=[ 1, 4, 2, 3 ] k=13
+ISAME 48 111111 8 tw[ 6, 1, 3 ] st048_111111_8 pi=[ 1, 3, 4, 2 ] k=5
+ITWISTED 48 111111 8 t=zeta_7^[ 6, 1, 3 ] eta_ratio=[
+1,
+z^4,
+z^8,
+-z^2
+] matches [ st048_111111_8 ]
+ILAMBDA 48 111111 8 rank_Lambda=5 jacobian_rank_wrt_Ft_vars=0 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 48 111111 8 (0.6s)
+
+Total time: 1.280 seconds, Total memory usage: 32.09MB

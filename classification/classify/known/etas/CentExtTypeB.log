@@ -1,0 +1,46 @@
+Magma V2.25-7     Wed Sep 30 2026 11:11:59 on ottawa   [Seed = 533222290]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "CentExtTypeB.m"
+KNOWN CentExtTypeB rank_R=6 dim_omega=1 (0.2s)
+KETA CentExtTypeB [
+1,
+-1,
+-1,
+-1
+] (file: [ -1, 1, 1, 1 ])
+KATOMS CentExtTypeB [
+[ 0, 0, 1, 1 ],
+[ 0, 0, 1, 3 ],
+[ 0, 0, 2, 2 ],
+[ 0, 0, 3, 1 ],
+[ 0, 1, 0, 1 ],
+[ 0, 1, 0, 3 ],
+[ 0, 1, 1, 0 ],
+[ 0, 1, 1, 2 ],
+[ 0, 1, 2, 1 ],
+[ 0, 1, 3, 0 ],
+[ 0, 2, 0, 2 ],
+[ 0, 2, 1, 1 ],
+[ 0, 2, 2, 0 ],
+[ 0, 3, 0, 1 ],
+[ 0, 3, 1, 0 ],
+[ 1, 0, 0, 0 ],
+[ 2, 0, 0, 2 ],
+[ 2, 0, 1, 1 ],
+[ 2, 0, 2, 0 ],
+[ 2, 1, 0, 1 ],
+[ 2, 1, 1, 0 ],
+[ 2, 2, 0, 0 ]
+]
+KSUPP CentExtTypeB [
+[ 0, 0, 2, 2 ],
+[ 0, 1, 1, 2 ],
+[ 0, 1, 2, 1 ],
+[ 0, 2, 0, 2 ],
+[ 0, 2, 1, 1 ],
+[ 2, 0, 1, 1 ],
+[ 2, 1, 0, 1 ]
+]
+
+Total time: 1.110 seconds, Total memory usage: 32.09MB

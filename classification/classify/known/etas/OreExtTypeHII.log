@@ -1,0 +1,28 @@
+Magma V2.25-7     Wed Sep 30 2026 11:12:01 on ottawa   [Seed = 2321401464]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "OreExtTypeHII.m"
+KNOWN OreExtTypeHII rank_R=6 dim_omega=1 (3.0E-2s)
+KETA OreExtTypeHII [
+d,
+-d,
+zeta_4*d,
+-1/d^3
+] (file: [
+-1/d,
+1/d,
+zeta_4/d,
+d^3
+])
+KATOMS OreExtTypeHII [
+[ 0, 3, 0, 1 ],
+[ 1, 0, 2, 1 ],
+[ 2, 1, 0, 1 ]
+]
+KSUPP OreExtTypeHII [
+[ 0, 3, 0, 1 ],
+[ 1, 0, 2, 1 ],
+[ 2, 1, 0, 1 ]
+]
+
+Total time: 0.850 seconds, Total memory usage: 32.09MB

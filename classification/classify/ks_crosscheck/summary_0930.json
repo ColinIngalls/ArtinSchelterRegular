@@ -1,0 +1,1941 @@
+{
+ "st001_111111_1": {
+  "HH2": 6,
+  "KSrank": 6,
+  "family_dim": 6,
+  "known": [
+   "AlgebraTetrahedron"
+  ],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 3
+ },
+ "st002_111111_1": {
+  "HH2": 6,
+  "KSrank": 5,
+  "family_dim": 5,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st003_111111_1": {
+  "HH2": 3,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [
+   "AlgebraK"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 1
+ },
+ "st003_111111_2": {
+  "HH2": 3,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [
+   "AlgebraK"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 1
+ },
+ "st004_111111_1": {
+  "HH2": 6,
+  "KSrank": 5,
+  "family_dim": 5,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st005_111111_1": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st005_111111_2": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st006_111111_1": {
+  "HH2": 6,
+  "KSrank": 4,
+  "family_dim": 4,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st007_111111_1": {
+  "HH2": 6,
+  "KSrank": 5,
+  "family_dim": 5,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st007_111111_2": {
+  "HH2": 4,
+  "KSrank": 4,
+  "family_dim": 4,
+  "known": [
+   "AlgebraF1",
+   "OreExtTypeS1dash"
+  ],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 2
+ },
+ "st008_111111_1": {
+  "HH2": 6,
+  "KSrank": 4,
+  "family_dim": 4,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st008_111111_2": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st009_111111_1": {
+  "HH2": 6,
+  "KSrank": 4,
+  "family_dim": 4,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st009_111111_2": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st010_111111_1": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st010_111111_2": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st010_111111_3": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st010_111111_4": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st012_111111_2": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraA5",
+   "OreExtTypeHII"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st012_111111_3": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraA5",
+   "OreExtTypeHII"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st012_111111_4": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraA5",
+   "OreExtTypeHII"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st012_111111_5": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraA5",
+   "OreExtTypeHII"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st013_111111_2": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st013_111111_3": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st013_111111_4": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st013_111111_5": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st015_111111_1": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st015_111111_2": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st015_111111_3": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st015_111111_4": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st021_111111_1": {
+  "HH2": 6,
+  "KSrank": 4,
+  "family_dim": 4,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st021_111111_2": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st021_111111_3": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st021_111111_4": {
+  "HH2": 2,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [
+   "AlgebraF5"
+  ],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 1
+ },
+ "st022_111111_1": {
+  "HH2": 6,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st022_111111_2": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st022_111111_3": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st022_111111_4": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st023_111111_3": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st023_111111_4": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st023_111111_5": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st023_111111_6": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st024_111111_1": {
+  "HH2": 6,
+  "KSrank": 4,
+  "family_dim": 4,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st024_111111_2": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st024_111111_3": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st025_111111_1": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st025_111111_2": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st028_111111_1": {
+  "HH2": 6,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st028_111111_2": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st028_111111_3": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st029_111111_1": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st029_111111_2": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st042_21111_1": {
+  "HH2": 6,
+  "KSrank": 5,
+  "family_dim": 5,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st042_21111_2": {
+  "HH2": 4,
+  "KSrank": 4,
+  "family_dim": 4,
+  "known": [
+   "AlgebraF2",
+   "AlgebraVancliff",
+   "AlgebraVancliffTwist"
+  ],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 2
+ },
+ "st042_21111_3": {
+  "HH2": 4,
+  "KSrank": 4,
+  "family_dim": 4,
+  "known": [
+   "AlgebraF2",
+   "AlgebraVancliff",
+   "AlgebraVancliffTwist"
+  ],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 2
+ },
+ "st043_211110_1": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st043_211110_2": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st044_21111_2": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st044_21111_3": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st044_21111_4": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st044_21111_5": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st045_111111_1": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "OreExtTypeE1"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st045_111111_2": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "OreExtTypeE1"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st046_111111_2": {
+  "HH2": 6,
+  "KSrank": 4,
+  "family_dim": 4,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st046_111111_3": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st046_111111_4": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st046_111111_5": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st047_111111_10": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st047_111111_11": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st047_111111_5": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st047_111111_6": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st047_111111_7": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st047_111111_8": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st048_111111_1": {
+  "HH2": 6,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st048_111111_2": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st048_111111_3": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st048_111111_4": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st048_111111_5": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st048_111111_6": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st048_111111_7": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st048_111111_8": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st050_111111_1": {
+  "HH2": 6,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st050_111111_2": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st050_111111_3": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st050_111111_4": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st050_111111_5": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st050_111111_6": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st050_111111_7": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st050_111111_8": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st052_21111_1": {
+  "HH2": 2,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 1
+ },
+ "st052_21111_2": {
+  "HH2": 6,
+  "KSrank": 4,
+  "family_dim": 4,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st052_21111_3": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st052_21111_4": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st053_21111_1": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st053_21111_2": {
+  "HH2": 6,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st053_21111_3": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st053_21111_4": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st055_111111_1": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st055_111111_2": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st056_111111_2": {
+  "HH2": 6,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st056_111111_3": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st056_111111_4": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st056_111111_5": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st056_111111_6": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st056_111111_7": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st056_111111_8": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st057_111111_10": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st057_111111_5": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st057_111111_6": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st057_111111_7": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st057_111111_8": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st057_111111_9": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st066_21111_1": {
+  "HH2": 2,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 1
+ },
+ "st066_21111_10": {
+  "HH2": 2,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 1
+ },
+ "st066_21111_11": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st066_21111_2": {
+  "HH2": 6,
+  "KSrank": 4,
+  "family_dim": 4,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st066_21111_3": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st066_21111_4": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st066_21111_5": {
+  "HH2": 2,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 1
+ },
+ "st066_21111_6": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st066_21111_7": {
+  "HH2": 2,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 1
+ },
+ "st066_21111_8": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st066_21111_9": {
+  "HH2": 2,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 1
+ },
+ "st067_211110_3": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st067_211110_4": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st067_211110_5": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st067_211110_6": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st067_211110_7": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st067_211110_8": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st069_21111_10": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st069_21111_11": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st069_21111_2": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st069_21111_3": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st069_21111_8": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st069_21111_9": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st070_21111_10": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st070_21111_3": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st070_21111_4": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st070_21111_5": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st070_21111_6": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st070_21111_7": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st070_21111_8": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st070_21111_9": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st072_2211_4": {
+  "HH2": 3,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [
+   "AlgebraL",
+   "OreExtTypeS2"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 1
+ },
+ "st074_220110_10": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraQ",
+   "AlgebraV"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st074_220110_11": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraQ",
+   "AlgebraV"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st074_220110_12": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraQ",
+   "AlgebraV"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st074_220110_5": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraE",
+   "AlgebraJ"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st074_220110_6": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraE",
+   "AlgebraJ"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st074_220110_7": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st074_220110_8": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st074_220110_9": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraQ",
+   "AlgebraV"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st074_221001_10": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraQ",
+   "AlgebraV"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st074_221001_11": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraE",
+   "AlgebraJ"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st074_221001_12": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraE",
+   "AlgebraJ"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st074_221001_5": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st074_221001_6": {
+  "HH2": 3,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st074_221001_7": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraQ",
+   "AlgebraV"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st074_221001_8": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraQ",
+   "AlgebraV"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st074_221001_9": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraQ",
+   "AlgebraV"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st075_220101_1": {
+  "HH2": 6,
+  "KSrank": 4,
+  "family_dim": 4,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st075_220101_2": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st075_220101_3": {
+  "HH2": 4,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st075_221010_1": {
+  "HH2": 1,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [
+   "AlgebraR"
+  ],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st077_21111_1": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st077_21111_10": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st077_21111_11": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st077_21111_12": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st077_21111_13": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st077_21111_14": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st077_21111_15": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st077_21111_2": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st077_21111_3": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st077_21111_4": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st077_21111_5": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st077_21111_6": {
+  "HH2": 6,
+  "KSrank": 3,
+  "family_dim": 3,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 3
+ },
+ "st077_21111_7": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st077_21111_8": {
+  "HH2": 4,
+  "KSrank": 2,
+  "family_dim": 2,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 2
+ },
+ "st077_21111_9": {
+  "HH2": 2,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "CERTIFIED_REGULAR",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st101_0222_10": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_0222_11": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st101_0222_12": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st101_0222_13": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_0222_14": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_0222_15": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_0222_16": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_0222_17": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_0222_18": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_0222_9": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_2022_10": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_2022_11": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_2022_12": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_2022_13": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_2022_14": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_2022_15": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_2022_16": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_2022_5": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st101_2022_6": {
+  "HH2": 3,
+  "KSrank": 1,
+  "family_dim": 1,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 1
+ },
+ "st101_2022_7": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_2022_8": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st101_2022_9": {
+  "HH2": 1,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "NOT_COMPONENT_TANGENT",
+  "moduli": 0
+ },
+ "st103_2022_1": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st103_2220_15": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st105_2211_2": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st105_2211_3": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st105_2211_4": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ },
+ "st105_2211_5": {
+  "HH2": 0,
+  "KSrank": 0,
+  "family_dim": 0,
+  "known": [],
+  "koszul": "NOT_PBW",
+  "ks": "COMPONENT",
+  "moduli": 0
+ }
+}

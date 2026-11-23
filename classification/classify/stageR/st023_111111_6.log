@@ -1,0 +1,42 @@
+Magma V2.25-7     Wed Sep 30 2026 09:14:10 on ottawa   [Seed = 2454057899]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st023_111111_6.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 23 111111 6 CANDIDATE method=RATIONAL dims=[] (2.0E-2s)
+REL 23 111111 6 x1^2 + $.2/$.3*x2^2
+REL 23 111111 6 x1*x2 + -1*x2*x1 + -$.1/$.2*x3^2
+REL 23 111111 6 x1*x4 + z^11*x4*x1
+REL 23 111111 6 x2*x3 + -z^8*x3*x2
+REL 23 111111 6 x2*x4 + z^11*x4*x2
+REL 23 111111 6 x3*x4 + -z^11*x4*x3
+MODULI 23 111111 6 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=0
+DONE 23 111111 6 (3.0E-2s)
+KOSZUL 23 111111 6 dual_relations=10
+KOSZUL 23 111111 6 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (8.0E-2s)
+KVERDICT 23 111111 6 NOT_PBW no quadratic GB in 48 orders (0.2s, total 0.2s)
+RTEST_D 23 111111 6 FAIL initial_spaces=8 pbw=6 pbw_wrong_dual_hilbert=6 (1.1s)
+RTEST_O 23 111111 6 CERTIFIED x4 op=false ore[delta0=true B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (1.2s)
+RVERDICT 23 111111 6 CERTIFIED_REGULAR_BY_ORE (1.2s, total 1.4s)
+
+Total time: 2.270 seconds, Total memory usage: 32.09MB

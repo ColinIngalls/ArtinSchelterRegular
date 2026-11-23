@@ -1,0 +1,8 @@
+F59 FIELD 87 21111 29 r : $.1^2 - z^3 = 0 over Cyclotomic Field of order 10 and degree 4
+F59 METHOD 87 21111 29 BINOMIAL
+F59 RELN 87 21111 29 x1^2 + z^2*r*p3/p4*x2*x3 + z^2*p3/p4*x3*x2
+F59 RELN 87 21111 29 x1*x2 + z^2*r*p3/p1*x3*x4 + -z^3*r*p3/p1*x4*x3
+F59 RELN 87 21111 29 x1*x3 + (z^3 - z^2 + z - 1)*r*x3*x1 + z^2*p2/p3*x4^2
+F59 RELN 87 21111 29 x1*x4 + (z^3 - z^2 + z - 1)*x4*x1
+F59 RELN 87 21111 29 x2*x1 + (z^3 - z^2 + z - 1)*p3/p1*x3*x4 + p3/p1*x4*x3
+F59 RELN 87 21111 29 x2*x4 + z^2*x4*x2

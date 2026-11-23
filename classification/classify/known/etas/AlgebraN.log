@@ -1,0 +1,42 @@
+Magma V2.25-7     Wed Sep 30 2026 11:11:54 on ottawa   [Seed = 1973565936]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "AlgebraN.m"
+KNOWN AlgebraN rank_R=6 dim_omega=1 (7.0E-2s)
+KETA AlgebraN [
+-h^2*g^2 + h^2*f^2,
+-h^2*g^2 + h^2*f^2,
+-1/h^2/(g^2 - f^2),
+-1/h^2/(g^2 - f^2)
+] (file: [
+1/h^2/(g^2 - f^2),
+1/h^2/(g^2 - f^2),
+h^2*g^2 - h^2*f^2,
+h^2*g^2 - h^2*f^2
+])
+KATOMS AlgebraN [
+[ 0, 1, 0, 1 ],
+[ 0, 1, 1, 0 ],
+[ 0, 2, 0, 2 ],
+[ 0, 2, 1, 1 ],
+[ 0, 2, 2, 0 ],
+[ 1, 0, 0, 1 ],
+[ 1, 0, 1, 0 ],
+[ 1, 1, 0, 2 ],
+[ 1, 1, 1, 1 ],
+[ 1, 1, 2, 0 ],
+[ 2, 0, 0, 2 ],
+[ 2, 0, 1, 1 ],
+[ 2, 0, 2, 0 ]
+]
+KSUPP AlgebraN [
+[ 0, 2, 0, 2 ],
+[ 0, 2, 1, 1 ],
+[ 0, 2, 2, 0 ],
+[ 1, 1, 1, 1 ],
+[ 2, 0, 0, 2 ],
+[ 2, 0, 1, 1 ],
+[ 2, 0, 2, 0 ]
+]
+
+Total time: 0.820 seconds, Total memory usage: 32.09MB

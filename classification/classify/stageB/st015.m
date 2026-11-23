@@ -1,0 +1,73 @@
+// stratum 15: rank 4, T = [[0, 0, 0, 1], [0, 1, 2, 1], [0, 3, 1, 0], [2, 1, 0, 1]], contains ref R2
+StratumId := 15; N := 10; E := [1, 8, 6, 0]; P := [];
+NC := 7;
+Entries := [<8,11,1,[0, 0, 0, 0]>,<15,7,1,[0, 0, 0, 1]>,<11,14,1,[0, 0, 1, 1]>,<10,12,1,[0, 0, 2, 1]>,<7,12,2,[0, 0, 0, 0]>,<12,7,2,[0, 0, 1, 0]>,<15,10,2,[0, 0, 1, 1]>,<10,15,2,[0, 0, 2, 1]>,<7,15,3,[0, 0, 0, 0]>,<11,8,3,[0, 0, 1, 0]>,<12,10,3,[0, 0, 2, 0]>,<14,11,3,[0, 0, 2, 1]>,<7,6,4,[0, 0, 0, 0]>,<10,6,4,[0, 0, 1, 0]>,<6,10,4,[0, 1, 1, 0]>,<6,7,4,[0, 2, 1, 0]>,<4,2,5,[0, 0, 0, 0]>,<14,1,5,[0, 0, 0, 1]>,<5,13,5,[0, 1, 0, 1]>,<1,8,5,[1, 1, 0, 1]>,<2,4,6,[0, 0, 0, 0]>,<8,1,6,[0, 1, 0, 0]>,<13,5,6,[0, 1, 0, 1]>,<1,14,6,[1, 1, 0, 1]>,<4,5,7,[0, 0, 0, 0]>,<13,2,7,[0, 0, 0, 1]>,<2,13,7,[1, 0, 0, 1]>,<5,4,7,[1, 1, 0, 1]>];
+Blocks := [<[6, 12, 15],[7, 10]>,<[7, 10],[6, 12, 15]>,<[1, 11],[8, 14]>,<[2, 5],[4, 13]>,<[4, 13],[2, 5]>,<[8, 14],[1, 11]>];
+DualPairs := [<1,2>,<3,6>,<4,5>];
+// Stage B: fibre of KAS -> G_m^4 over the generic point of one stratum.
+// Data header (prepended) defines: StratumId, N, E, P (list of free exponent
+// vectors), NC, Entries (<row, col, k, eta-exponent>), Blocks (<rows, cols>),
+// DualPairs (proven equal-rank block pairs).
+// For each block-rank combination (sum 6, r_i <= generic rank, r_i <= #cols-1,
+// dual blocks equal) it decomposes
+//   I = <c_k of rank-0 blocks> + (r_i+1)-minors of each block + 2x2 minors of
+//       the relations confined to two generators (two-generator lemma)
+// and prints every prime component on which each block has rank exactly r_i.
+// Output is printed combination by combination, so a timeout keeps what finished.
+SetColumns(0);
+t0 := Realtime();
+K<z> := CyclotomicField(N);
+m := #P;
+if m gt 0 then
+    F := RationalFunctionField(K, m);
+    AssignNames(~F, [ Sprintf("s%o", j) : j in [1..m] ]);
+    eta := [ F!(z^E[i]) * &*[ F | F.j^P[j][i] : j in [1..m] ] : i in [1..4] ];
+else
+    F := K;
+    eta := [ z^E[i] : i in [1..4] ];
+end if;
+R<[c]> := PolynomialRing(F, NC);
+M := ZeroMatrix(R, 16, 16);
+for t in Entries do M[t[1], t[2]] +:= c[t[3]] * &*[ eta[i]^t[4][i] : i in [1..4] ]; end for;
+Bs := [* Submatrix(M, b[1], b[2]) : b in Blocks *];
+FF := FieldOfFractions(R);
+gr := [ Rank(ChangeRing(B, FF)) : B in Bs ];
+caps := [ Min(gr[i], #Blocks[i][2] - 1) : i in [1..#Blocks] ];
+for pr in DualPairs do
+    caps[pr[1]] := Min(caps[pr[1]], caps[pr[2]]); caps[pr[2]] := caps[pr[1]];
+end for;
+combos := [ [ r[i] : i in [1..#caps] ] : r in CartesianProduct([ [0..cp] : cp in caps ]) |
+            &+[ r[i] : i in [1..#caps] ] eq 6 and forall{pr : pr in DualPairs | r[pr[1]] eq r[pr[2]]} ];
+printf "STRATUM %o NC=%o blocks=%o granks=%o caps=%o combos=%o\n", StratumId, NC,
+    [ Sprintf("%ox%o", #b[1], #b[2]) : b in Blocks ], gr, caps, #combos;
+mid := func< a, b | 4*(a-1) + b >;
+two := [];
+for a in [1..4], b in [a+1..4] do
+    W := [ mid(x,y) : x in [a,b], y in [a,b] ];
+    conf := [ i : i in [1..16] | not IsZero(M[i]) and forall{j : j in [1..16] | j in W or IsZero(M[i,j])} ];
+    if #conf ge 2 then two cat:= Minors(Submatrix(M, conf, W), 2); end if;
+end for;
+for r in combos do
+    t1 := Realtime();
+    gens := two;
+    for i in [1..#Bs] do
+        if r[i] + 1 le Min(Nrows(Bs[i]), Ncols(Bs[i])) then gens cat:= Minors(Bs[i], r[i] + 1); end if;
+        if r[i] eq 0 then gens cat:= [ c[k] : k in [1..NC] | exists{e : e in Eltseq(Bs[i]) | Degree(e, c[k]) gt 0} ]; end if;
+    end for;
+    comps := RadicalDecomposition(ideal< R | [ g : g in gens | g ne 0 ] >);
+    nkeep := 0;
+    for ci in [1..#comps] do
+        Q := comps[ci];
+        if Dimension(Q) le 0 then continue; end if;          // only the zero potential
+        low := exists{i : i in [1..#Bs] | r[i] gt 0 and
+                      forall{mm : mm in Minors(Bs[i], r[i]) | NormalForm(mm, Q) eq 0}};
+        if low then continue; end if;
+        zero := [ k : k in [1..NC] | NormalForm(c[k], Q) eq 0 ];
+        nkeep +:= 1;
+        printf "COMP %o %o %o dim=%o zero=%o\n", StratumId, r, ci, Dimension(Q), zero;
+        for g in GroebnerBasis(Q) do printf "GEN %o %o %o %o\n", StratumId, r, ci, g; end for;
+    end for;
+    printf "COMBO %o %o components=%o kept=%o (%.1os)\n", StratumId, r, #comps, nkeep, Realtime(t1);
+end for;
+printf "STRATUM %o DONE (%.1os)\n", StratumId, Realtime(t0);
+quit;

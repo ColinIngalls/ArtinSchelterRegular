@@ -1,0 +1,199 @@
+Magma V2.25-7     Sat Nov 21 2026 16:54:16 on ottawa   [Seed = 1177501235]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st117_222_20__021.ug.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 117 222 20 CANDIDATE method=RATIONAL dims=[] (1.2s)
+REL 117 222 20 x1^2 + ((z^3 - 1)*$.1*$.5 + $.2*$.3)/($.2*$.6)*x2*x4 + ((-z^3 - z^2 + z)*$.1*$.3*$.5 + (-z^3 + 1)*$.1*$.4*$.5 + 1/2*(z^3 + z^2 - z)*$.2*$.3^2 + 1/2*(z^3 - 1)*$.2*$.3*$.4)/($.1*$.3*$.6)*x3*x2 + ((-z^3 - z^2 + z)*$.1*$.5 + $.2*$.4)/($.2*$.6)*x4*x2
+REL 117 222 20 x1*x2 + (z^2*$.3 + (z^3 - 1)*$.4)/$.3*x2*x1 + -1/2*$.1*$.2/($.1*$.5 - 1/2*$.2*$.3)*x3*x4 + -1/2*z^3*$.1*$.2/($.1*$.5 - 1/2*$.2*$.3)*x4*x3 + -$.1^2/($.1*$.5 - 1/2*$.2*$.3)*x4^2
+REL 117 222 20 x1*x3 + ((-z^2 + 1)*$.1*$.3*$.5 + (z^2 - 1)*$.2*$.3^2 + 1/2*(z^3 - z^2 - z)*$.2*$.3*$.4)/($.1*$.3*$.5 + (z^2 + z - 1)*$.1*$.4*$.5 + 1/2*(-z^3 - 1)*$.2*$.3^2 + (-z^2 + 1)*$.2*$.3*$.4)*x3*x1 + (z*$.1*$.3^2 + (z^3 - z)*$.1*$.3*$.4)/($.1*$.3*$.5 + (z^2 + z - 1)*$.1*$.4*$.5 + 1/2*(-z^3 - 1)*$.2*$.3^2 + (-z^2 + 1)*$.2*$.3*$.4)*x4*x1
+REL 117 222 20 x1*x4 + (-z*$.1*$.2*$.3*$.5 + (-z^3 + z)*$.1*$.2*$.4*$.5 + 1/2*z*$.2^2*$.3^2 + 1/2*(z^3 - z)*$.2^2*$.3*$.4)/($.1^2*$.3*$.5 + (z^2 + z - 1)*$.1^2*$.4*$.5 + 1/2*(-z^3 - 1)*$.1*$.2*$.3^2 + (-z^2 + 1)*$.1*$.2*$.3*$.4)*x3*x1 + (-z*$.1*$.3*$.5 + (-z^3 - z^2 + z)*$.1*$.4*$.5 + 1/2*(z^3 + z^2 - z)*$.2*$.3*$.4)/($.1*$.3*$.5 + (z^2 + z - 1)*$.1*$.4*$.5 + 1/2*(-z^3 - 1)*$.2*$.3^2 + (-z^2 + 1)*$.2*$.3*$.4)*x4*x1
+REL 117 222 20 x2*x3 + (-z^3 + 1)*$.1/$.2*x2*x4 + (z^3 - z)*x3*x2 + (z^3 + z^2 - z)*$.1/$.2*x4*x2
+REL 117 222 20 x3^2 + $.1^2*$.5/($.1*$.2*$.5 - 1/2*$.2^2*$.3)*x3*x4 + (-z^3*$.1^2*$.5 + z^3*$.1*$.2*$.3)/($.1*$.2*$.5 - 1/2*$.2^2*$.3)*x4*x3 + $.1^2*$.3/($.1*$.2*$.5 - 1/2*$.2^2*$.3)*x4^2
+MODULI 117 222 20 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 117 222 20 (1.3s)
+UGBLOCKS 117 222 20 eta blocks [
+[ 3, 4 ]
+] (unknowns 4 + det inverse)
+UGSOURCE 117 222 20 field Multivariate rational function field of rank 6 over K
+Variables: $.1, $.2, $.3, $.4, $.5, $.6
+UGSOURCE 117 222 20 eta [
+z^3 - z,
+z,
+-z^3,
+-z^3
+]
+UGTARGET 117 222 20 stratum 21 N=1 E=[ 0, 0, 0, 0 ] P=[
+[ -7, 9, -3, 1 ]
+] words [
+[ 3, 4, 4, 4 ],
+[ 2, 3, 3, 3 ],
+[ 1, 2, 3, 4 ],
+[ 1, 2, 4, 3 ],
+[ 1, 3, 2, 4 ],
+[ 1, 3, 4, 2 ],
+[ 1, 4, 2, 3 ],
+[ 1, 4, 3, 2 ]
+]
+UGCLOSURE 117 222 20 st021_111111_1 in K[s_1..s_1, c_1..c_8] (saturated by the denominators and the s_j): [
+$.2,
+$.3,
+$.4*$.9 - $.6*$.8,
+$.5*$.7 - $.6*$.8
+]
+UGCLOSURE 117 222 20 st021_111111_2 in K[s_1..s_1, c_1..c_8] (saturated by the denominators and the s_j): [
+$.2,
+-$.1^3*$.6 + $.4,
+-$.1^3*$.6*$.9 + $.5*$.7,
+-$.1^3*$.9 + $.8
+]
+UGCLOSURE 117 222 20 st021_111111_3 in K[s_1..s_1, c_1..c_8] (saturated by the denominators and the s_j): [
+-$.1*$.4*$.7 + $.6*$.8,
+-$.1*$.4 + $.5,
+-$.1*$.7 + $.9,
+$.3
+]
+UGCLOSURE 117 222 20 st021_111111_4 in K[s_1..s_1, c_1..c_8] (saturated by the denominators and the s_j): [
+-$.1^3*$.6 + $.4,
+-$.1^4*$.6 + $.5,
+$.1*$.7 - $.9,
+-$.1^3*$.9 + $.8
+]
+UGTEST 117 222 20 st021_111111_1 pi=[ 4, 1, 2, 3 ] k=1 equations 40 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 4, 1, 2, 3 ] k=1 equations 41 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 4, 1, 2, 3 ] k=1 equations 41 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 4, 1, 2, 3 ] k=1 equations 41 GB 3 proper true (2.0E-2s)
+UGCONTAINED 117 222 20 st021_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=1 dim=2
+UGGB 117 222 20 st021_111111_4 [
+$.1 + (-z^3 + 1)*$.1/$.2*$.2,
+$.2*$.4*$.5 + (1/2*(z^3 + 1)*$.1*$.2*$.5 + 1/4*(-z^3 - 1)*$.2^2*$.3)/($.1^2*$.5 + 1/2*(-z^3 - 1)*$.1*$.2*$.3),
+$.3 + 1/2*(z^3 + 1)*$.1*$.3/($.1*$.5 - 1/2*$.2*$.3)*$.4
+]
+UGTEST 117 222 20 st021_111111_1 pi=[ 4, 1, 2, 3 ] k=5 equations 40 GB 1 proper false (1.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 4, 1, 2, 3 ] k=5 equations 41 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 4, 1, 2, 3 ] k=5 equations 41 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 4, 1, 2, 3 ] k=5 equations 41 GB 3 proper true (2.0E-2s)
+UGCONTAINED 117 222 20 st021_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=5 dim=2
+UGGB 117 222 20 st021_111111_4 [
+$.1 + (-z^3 + 1)*$.1/$.2*$.2,
+$.2*$.4*$.5 + (1/2*(z^3 + 1)*$.1*$.2*$.5 + 1/4*(-z^3 - 1)*$.2^2*$.3)/($.1^2*$.5 + 1/2*(-z^3 - 1)*$.1*$.2*$.3),
+$.3 + 1/2*(z^3 + 1)*$.1*$.3/($.1*$.5 - 1/2*$.2*$.3)*$.4
+]
+UGTEST 117 222 20 st021_111111_1 pi=[ 4, 1, 2, 3 ] k=7 equations 40 GB 1 proper false (1.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 4, 1, 2, 3 ] k=7 equations 41 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 4, 1, 2, 3 ] k=7 equations 41 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 4, 1, 2, 3 ] k=7 equations 41 GB 3 proper true (4.0E-2s)
+UGCONTAINED 117 222 20 st021_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=7 dim=2
+UGGB 117 222 20 st021_111111_4 [
+$.1 + (-z^3 + 1)*$.1/$.2*$.2,
+$.2*$.4*$.5 + (1/2*(z^3 + 1)*$.1*$.2*$.5 + 1/4*(-z^3 - 1)*$.2^2*$.3)/($.1^2*$.5 + 1/2*(-z^3 - 1)*$.1*$.2*$.3),
+$.3 + 1/2*(z^3 + 1)*$.1*$.3/($.1*$.5 - 1/2*$.2*$.3)*$.4
+]
+UGTEST 117 222 20 st021_111111_1 pi=[ 4, 1, 2, 3 ] k=11 equations 40 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 4, 1, 2, 3 ] k=11 equations 41 GB 1 proper false (1.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 4, 1, 2, 3 ] k=11 equations 41 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 4, 1, 2, 3 ] k=11 equations 41 GB 3 proper true (2.0E-2s)
+UGCONTAINED 117 222 20 st021_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=11 dim=2
+UGGB 117 222 20 st021_111111_4 [
+$.1 + (-z^3 + 1)*$.1/$.2*$.2,
+$.2*$.4*$.5 + (1/2*(z^3 + 1)*$.1*$.2*$.5 + 1/4*(-z^3 - 1)*$.2^2*$.3)/($.1^2*$.5 + 1/2*(-z^3 - 1)*$.1*$.2*$.3),
+$.3 + 1/2*(z^3 + 1)*$.1*$.3/($.1*$.5 - 1/2*$.2*$.3)*$.4
+]
+UGTEST 117 222 20 st021_111111_1 pi=[ 1, 4, 2, 3 ] k=1 equations 43 GB 1 proper false (1.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 1, 4, 2, 3 ] k=1 equations 44 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 1, 4, 2, 3 ] k=1 equations 45 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 1, 4, 2, 3 ] k=1 equations 45 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_1 pi=[ 1, 4, 2, 3 ] k=5 equations 43 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 1, 4, 2, 3 ] k=5 equations 44 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 1, 4, 2, 3 ] k=5 equations 45 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 1, 4, 2, 3 ] k=5 equations 45 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_1 pi=[ 1, 4, 2, 3 ] k=7 equations 43 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 1, 4, 2, 3 ] k=7 equations 44 GB 1 proper false (1.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 1, 4, 2, 3 ] k=7 equations 45 GB 1 proper false (1.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 1, 4, 2, 3 ] k=7 equations 45 GB 1 proper false (1.0E-2s)
+UGTEST 117 222 20 st021_111111_1 pi=[ 1, 4, 2, 3 ] k=11 equations 43 GB 1 proper false (1.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 1, 4, 2, 3 ] k=11 equations 44 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 1, 4, 2, 3 ] k=11 equations 45 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 1, 4, 2, 3 ] k=11 equations 45 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_1 pi=[ 4, 1, 3, 2 ] k=1 equations 40 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 4, 1, 3, 2 ] k=1 equations 41 GB 1 proper false (1.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 4, 1, 3, 2 ] k=1 equations 41 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 4, 1, 3, 2 ] k=1 equations 41 GB 3 proper true (2.0E-2s)
+UGCONTAINED 117 222 20 st021_111111_4 CANDIDATE pi=[ 4, 1, 3, 2 ] k=1 dim=2
+UGGB 117 222 20 st021_111111_4 [
+$.1 + 1/2*(z^3 + 1)*$.1*$.3/($.1*$.5 - 1/2*$.2*$.3)*$.2,
+$.2*$.4*$.5 + (1/2*(-z^3 - 1)*$.1*$.2*$.5 + 1/4*(z^3 + 1)*$.2^2*$.3)/($.1^2*$.5 + 1/2*(-z^3 - 1)*$.1*$.2*$.3),
+$.3 + (-z^3 + 1)*$.1/$.2*$.4
+]
+UGTEST 117 222 20 st021_111111_1 pi=[ 4, 1, 3, 2 ] k=5 equations 40 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 4, 1, 3, 2 ] k=5 equations 41 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 4, 1, 3, 2 ] k=5 equations 41 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 4, 1, 3, 2 ] k=5 equations 41 GB 3 proper true (1.0E-2s)
+UGCONTAINED 117 222 20 st021_111111_4 CANDIDATE pi=[ 4, 1, 3, 2 ] k=5 dim=2
+UGGB 117 222 20 st021_111111_4 [
+$.1 + 1/2*(z^3 + 1)*$.1*$.3/($.1*$.5 - 1/2*$.2*$.3)*$.2,
+$.2*$.4*$.5 + (1/2*(-z^3 - 1)*$.1*$.2*$.5 + 1/4*(z^3 + 1)*$.2^2*$.3)/($.1^2*$.5 + 1/2*(-z^3 - 1)*$.1*$.2*$.3),
+$.3 + (-z^3 + 1)*$.1/$.2*$.4
+]
+UGTEST 117 222 20 st021_111111_1 pi=[ 4, 1, 3, 2 ] k=7 equations 40 GB 1 proper false (1.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 4, 1, 3, 2 ] k=7 equations 41 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 4, 1, 3, 2 ] k=7 equations 41 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 4, 1, 3, 2 ] k=7 equations 41 GB 3 proper true (1.0E-2s)
+UGCONTAINED 117 222 20 st021_111111_4 CANDIDATE pi=[ 4, 1, 3, 2 ] k=7 dim=2
+UGGB 117 222 20 st021_111111_4 [
+$.1 + 1/2*(z^3 + 1)*$.1*$.3/($.1*$.5 - 1/2*$.2*$.3)*$.2,
+$.2*$.4*$.5 + (1/2*(-z^3 - 1)*$.1*$.2*$.5 + 1/4*(z^3 + 1)*$.2^2*$.3)/($.1^2*$.5 + 1/2*(-z^3 - 1)*$.1*$.2*$.3),
+$.3 + (-z^3 + 1)*$.1/$.2*$.4
+]
+UGTEST 117 222 20 st021_111111_1 pi=[ 4, 1, 3, 2 ] k=11 equations 40 GB 1 proper false (1.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 4, 1, 3, 2 ] k=11 equations 41 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 4, 1, 3, 2 ] k=11 equations 41 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 4, 1, 3, 2 ] k=11 equations 41 GB 3 proper true (3.0E-2s)
+UGCONTAINED 117 222 20 st021_111111_4 CANDIDATE pi=[ 4, 1, 3, 2 ] k=11 dim=2
+UGGB 117 222 20 st021_111111_4 [
+$.1 + 1/2*(z^3 + 1)*$.1*$.3/($.1*$.5 - 1/2*$.2*$.3)*$.2,
+$.2*$.4*$.5 + (1/2*(-z^3 - 1)*$.1*$.2*$.5 + 1/4*(z^3 + 1)*$.2^2*$.3)/($.1^2*$.5 + 1/2*(-z^3 - 1)*$.1*$.2*$.3),
+$.3 + (-z^3 + 1)*$.1/$.2*$.4
+]
+UGTEST 117 222 20 st021_111111_1 pi=[ 1, 4, 3, 2 ] k=1 equations 43 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 1, 4, 3, 2 ] k=1 equations 44 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 1, 4, 3, 2 ] k=1 equations 45 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 1, 4, 3, 2 ] k=1 equations 45 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_1 pi=[ 1, 4, 3, 2 ] k=5 equations 43 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 1, 4, 3, 2 ] k=5 equations 44 GB 1 proper false (4.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 1, 4, 3, 2 ] k=5 equations 45 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 1, 4, 3, 2 ] k=5 equations 45 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_1 pi=[ 1, 4, 3, 2 ] k=7 equations 43 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 1, 4, 3, 2 ] k=7 equations 44 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 1, 4, 3, 2 ] k=7 equations 45 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 1, 4, 3, 2 ] k=7 equations 45 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_1 pi=[ 1, 4, 3, 2 ] k=11 equations 43 GB 1 proper false (2.0E-2s)
+UGTEST 117 222 20 st021_111111_2 pi=[ 1, 4, 3, 2 ] k=11 equations 44 GB 1 proper false (3.0E-2s)
+UGTEST 117 222 20 st021_111111_3 pi=[ 1, 4, 3, 2 ] k=11 equations 45 GB 1 proper false (4.0E-2s)
+UGTEST 117 222 20 st021_111111_4 pi=[ 1, 4, 3, 2 ] k=11 equations 45 GB 1 proper false (3.0E-2s)
+UGRESULT 117 222 20 target_stratum 21 hits [ st021_111111_4 ] reasons { CONTAINED, eta_off_stratum, not_contained } field Multivariate rational function field of rank 6 over K
+Variables: $.1, $.2, $.3, $.4, $.5, $.6 (1.7s)
+UGDONE 117 222 20
+
+Total time: 3.610 seconds, Total memory usage: 32.09MB

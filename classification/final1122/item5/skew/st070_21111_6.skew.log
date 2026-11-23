@@ -1,0 +1,44 @@
+Magma V2.25-7     Sun Nov 22 2026 16:34:58 on ottawa   [Seed = 3151212798]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/item5/skew/st070_21111_6.skew.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 70 21111 6 CANDIDATE method=RATIONAL dims=[] (5.0E-2s)
+REL 70 21111 6 x1*x2 + $.4/$.2*x3^2 + $.3/$.2*x4^2
+REL 70 21111 6 x1*x3 + (-z + 1)*$.1/$.4*x2^2 + (z - 1)*x3*x1
+REL 70 21111 6 x1*x4 + (z - 1)*x4*x1
+REL 70 21111 6 x2*x1 + (z - 1)*$.4/$.2*x3^2 + (z - 1)*$.3/$.2*x4^2
+REL 70 21111 6 x2*x3 + z*x3*x2
+REL 70 21111 6 x2*x4 + -z*x4*x2
+MODULI 70 21111 6 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+DONE 70 21111 6 (6.0E-2s)
+KOSZUL 70 21111 6 dual_relations=10
+KOSZUL 70 21111 6 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (9.0E-2s)
+KVERDICT 70 21111 6 NOT_PBW no quadratic GB in 48 orders (0.3s, total 0.3s)
+RTEST_D 70 21111 6 FAIL initial_spaces=20 pbw=10 pbw_wrong_dual_hilbert=10 (2.2s)
+RTEST_O 70 21111 6 FAIL x1:projections_rank_3_3_4 x2:xi^2_term x3:xi^2_term x4:xi^2_term x1op:projections_rank_3_3_4 x2op:xi^2_term x3op:xi^2_term x4op:xi^2_term (2.2s)
+RVERDICT 70 21111 6 NOT_PBW_NO_CERTIFICATE (2.3s, total 2.6s)
+DOMGEN 70 21111 6 initial_spaces_tried=21 skewpoly=false
+DOMGENVERDICT 70 21111 6 DOM_FAIL  (1.9s)
+
+Total time: 4.129 seconds, Total memory usage: 32.09MB

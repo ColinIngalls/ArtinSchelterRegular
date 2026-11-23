@@ -1,0 +1,28 @@
+Magma V2.25-7     Wed Sep 30 2026 11:11:59 on ottawa   [Seed = 1923432191]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "CentExtTypeE.m"
+KNOWN CentExtTypeE rank_R=6 dim_omega=1 (4.0E-2s)
+KETA CentExtTypeE [
+-1,
+zeta_9^5 + zeta_9^2,
+-zeta_9^2,
+-zeta_9^5
+] (file: [
+1,
+zeta_9,
+-zeta_9^4 - zeta_9,
+zeta_9^4
+])
+KATOMS CentExtTypeE [
+[ 1, 0, 2, 1 ],
+[ 1, 1, 0, 2 ],
+[ 1, 2, 1, 0 ]
+]
+KSUPP CentExtTypeE [
+[ 1, 0, 2, 1 ],
+[ 1, 1, 0, 2 ],
+[ 1, 2, 1, 0 ]
+]
+
+Total time: 1.030 seconds, Total memory usage: 32.09MB

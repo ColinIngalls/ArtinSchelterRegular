@@ -1,0 +1,42 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [93 2211 8] toric-solving...
+    ToricSolver: 9 equations, 14 variables, rank 7, nullity 7
+      invariant factors > 1: [ 2 ]
+[93 2211 8] ELIM: U2 needs a root: adjoin $.1^2 - 4*z, Ls -> 1; restarting
+[93 2211 8] ELIM: 9 steps (9 eliminations, transforms [ S2 ]), 5 free
+HILB 93 2211 8 degree 3 dim 20 expected 20 (0.9s)
+HILB 93 2211 8 degree 4 dim 35 expected 35 (1.1s)
+HILB 93 2211 8 degree 5 dim 56 expected 56 (1.2s)
+HILB 93 2211 8 degree 6 dim 84 expected 84 (1.8s)
+HILB 93 2211 8 degree 7 dim 120 expected 120 (3.7s)
+HILB 93 2211 8 degree 8 dim 165 expected 165 (9.0s)
+VERDICT 93 2211 8 CANDIDATE method=ELIM_EXT[$.1^2 - 4*z;s=t^1]_SPLIT2 dims=[ <3, 20, 20>, <4, 35, 35>, <5, 56, 56>, <6, 84, 84>, <7, 120, 120>, <8, 165, 165> ] (9.0s)
+REL 93 2211 8 x1^2 + (1/4*(-z + 1)*$.1*$.1 - 1/4*z*$.1*$.2)/$.5*x2*x3 + (1/4*(z - 1)*$.1*$.1 + 1/4*z*$.1*$.2)/$.5*x3*x2
+REL 93 2211 8 x1*x2 + $.4/$.5*x1*x3 + -1/2*z*$.1*x2*x1 + -1/2*z*$.1*$.4/$.5*x3*x1
+REL 93 2211 8 x1*x4 + 1/2*$.1*x4*x1
+REL 93 2211 8 x2^2 + (-1/2*z*$.1 + 1/2*$.2)/$.3*x2*x3 + (-1/2*z*$.1 + 1/2*$.2)/$.3*x3*x2 + (1/2*(z - 1)*$.1^2*$.5 - 1/2*z*$.1*$.2*$.5 + 1/2*z*$.1*$.3*$.4 + 1/2*$.2*$.3*$.4)/($.3^2*$.5)*x3^2
+REL 93 2211 8 x2*x4 + ((-z + 1)*$.1*$.5 + z*$.3*$.4)/($.1*$.5 + (-z + 1)*$.3*$.4)*x4*x2 + (-2*z + 2)*$.1*$.4/($.1*$.5 + (-z + 1)*$.3*$.4)*x4*x3
+REL 93 2211 8 x3*x4 + -2*z*$.3*$.5/($.1*$.5 + (-z + 1)*$.3*$.4)*x4*x2 + ((z - 1)*$.1*$.5 - z*$.3*$.4)/($.1*$.5 + (-z + 1)*$.3*$.4)*x4*x3
+MODULI 93 2211 8 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 93 2211 8 (13.1s)

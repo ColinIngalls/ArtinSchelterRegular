@@ -1,0 +1,107 @@
+Magma V2.25-7     Wed Oct  7 2026 13:17:31 on ottawa   [Seed = 514984674]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageOb2/st112_222_10g1.strat.nak.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 112 222 10g1 CANDIDATE method=RATIONAL dims=[] (0.9s)
+REL 112 222 10g1 x1*x2 + ($.2*$.4*$.5 + -z/s1*$.2*$.6^2 + z/s1*$.3*$.4*$.6 + z/s1*$.3*$.5*$.6)/($.1*$.2^2 + z/s1*$.1*$.3^2)*x3^2 + $.4/$.1*x3*x4 + $.5/$.1*x4*x3 + $.2/$.1*x4^2
+REL 112 222 10g1 x1*x3 + (-1*$.2^2*$.5 + z/s1*$.2*$.3*$.6 + -z/s1*$.3^2*$.4 + -z/s1*$.3^2*$.5)/($.2^2*$.6 + -1*$.2*$.3*$.4)*x3*x1 + (-1*$.2^2 + -z/s1*$.3^2)/($.2*$.6 + -1*$.3*$.4)*x4*x1
+REL 112 222 10g1 x1*x4 + ($.2*$.4*$.5 + -z/s1*$.2*$.6^2 + z/s1*$.3*$.4*$.6 + z/s1*$.3*$.5*$.6)/($.2^2*$.6 + -1*$.2*$.3*$.4)*x3*x1 + ($.2*$.4 + z/s1*$.3*$.6)/($.2*$.6 + -1*$.3*$.4)*x4*x1
+REL 112 222 10g1 x2*x1 + (z*s1*$.2*$.4*$.5 + $.2*$.6^2 + -1*$.3*$.4*$.6 + -1*$.3*$.5*$.6)/($.1*$.2^2 + z/s1*$.1*$.3^2)*x3^2 + z*s1*$.4/$.1*x3*x4 + z*s1*$.5/$.1*x4*x3 + z*s1*$.2/$.1*x4^2
+REL 112 222 10g1 x2*x3 + (-z*s1*$.2*$.5 + $.3*$.6)/($.2*$.6 + -1*$.3*$.5)*x3*x2 + (-z*s1*$.2^2 + $.3^2)/($.2*$.6 + -1*$.3*$.5)*x4*x2
+REL 112 222 10g1 x2*x4 + (z*s1*$.2*$.4*$.5 + $.2*$.6^2 + -1*$.3*$.4*$.6 + -1*$.3*$.5*$.6)/($.2^2*$.6 + -1*$.2*$.3*$.5)*x3*x2 + (z*s1*$.2^2*$.4 + $.2*$.3*$.6 + -1*$.3^2*$.4 + -1*$.3^2*$.5)/($.2^2*$.6 + -1*$.2*$.3*$.5)*x4*x2
+MODULI 112 222 10g1 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=3
+DONE 112 222 10g1 (1.0s)
+OB2POINT 112 222 10g1 dimA3=20 syz=4 dimZ=17 dimB=13 homRR=36 HH2=4 (expected HH2=4 KSrank=3) (1.1s)
+OB2DIMS 112 222 10g1 dimZ=17 dimB=13 KSrank=3 HH2=4 extra=1 (dim H incl Hom=52)
+OB2STRAT 112 222 10g1 dimZ(incl Hom)=53 dimH=52 dim(Z cap stratum)=52 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 58)
+OB2STRATDIR 112 222 10g1 e1 in stratum ambient: false
+OB2NAK 112 222 10g1 dim W4 = 1
+OB2NAK 112 222 10g1 sigma0 = [
+484,
+0,
+0,
+0,
+0,
+1/484,
+0,
+0,
+0,
+0,
+-1,
+0,
+0,
+0,
+0,
+-1
+] (diagonal: true)
+OB2NAK 112 222 10g1 e1 sigma1 = [
+1/43159119636161637381*(-134360917568843378600*z - 5450662271760268847946),
+0,
+0,
+0,
+0,
+1/5055141364744340263161768*(67180458784421689300*z + 2725331135880134423973),
+0,
+0,
+0,
+0,
+1/5996887741578599244694315*(16915706931592977448644*z + 716619894779598108349827),
+1/264929676391380*(-380000146086*z - 27714665996143),
+0,
+0,
+1/1755186656071785144788580*(5638568977197659149548*z + 238873298259866036116609),
+1/5996887741578599244694315*(-16915706931592977448644*z - 716619894779598108349827)
+]
+OB2NAKBLOCK 112 222 10g1 e1 eigenvalue 484 indices [ 1 ]: block [
+1/43159119636161637381*(-134360917568843378600*z - 5450662271760268847946)
+] -> scalar (eigenvalue moves)
+OB2NAKMU 112 222 10g1 e1 lambda=484 idx=[ 1 ] charpoly=[
+1/43159119636161637381*(134360917568843378600*z + 5450662271760268847946),
+1
+] roots=[
+<1/43159119636161637381*(-134360917568843378600*z - 5450662271760268847946), 1>
+]
+OB2NAKBLOCK 112 222 10g1 e1 eigenvalue 1/484 indices [ 2 ]: block [
+1/5055141364744340263161768*(67180458784421689300*z + 2725331135880134423973)
+] -> scalar (eigenvalue moves)
+OB2NAKMU 112 222 10g1 e1 lambda=1/484 idx=[ 2 ] charpoly=[
+1/5055141364744340263161768*(-67180458784421689300*z - 2725331135880134423973),
+1
+] roots=[
+<1/5055141364744340263161768*(67180458784421689300*z + 2725331135880134423973), 1>
+]
+OB2NAKBLOCK 112 222 10g1 e1 eigenvalue -1 indices [ 3, 4 ]: block [
+1/5996887741578599244694315*(16915706931592977448644*z + 716619894779598108349827),
+1/264929676391380*(-380000146086*z - 27714665996143),
+1/1755186656071785144788580*(5638568977197659149548*z + 238873298259866036116609),
+1/5996887741578599244694315*(-16915706931592977448644*z - 716619894779598108349827)
+] -> non-scalar (eigenvalues split)
+OB2NAKMU 112 222 10g1 e1 lambda=-1 idx=[ 3, 4 ] charpoly=[
+1/5178623412253776842340456612155375299873602237968400*(-739906238466441646741804933890129099993572692446*z - 204119276247274628034348608712154835717180041453),
+0,
+1
+] roots=[]
+
+Total time: 2.540 seconds, Total memory usage: 32.09MB

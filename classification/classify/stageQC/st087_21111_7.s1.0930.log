@@ -1,0 +1,42 @@
+Magma V2.25-7     Thu Oct  8 2026 13:01:29 on ottawa   [Seed = 4083045786]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st087_21111_7.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 87 21111 7 CANDIDATE method=RATIONAL dims=[] (4.0E-2s)
+REL 87 21111 7 x1*x2 + (z^3 - z^2 + z - 1)*$.4/$.3*x2*x1
+REL 87 21111 7 x1*x3 + -z^3*x3*x1
+REL 87 21111 7 x1*x4 + $.1/$.4*x2^2 + z^2*$.3/$.4*x4*x1
+REL 87 21111 7 x2*x3 + -z*x3*x2
+REL 87 21111 7 x2*x4 + (z^3 - z^2 + z - 1)*$.2/$.3*x3^2 + (z^3 - z^2 + z - 1)*$.4/$.3*x4*x2
+REL 87 21111 7 x3*x4 + -z*x4*x3
+MODULI 87 21111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+DONE 87 21111 7 (4.0E-2s)
+KOSZUL 87 21111 7 dual_relations=10
+KOSZUL 87 21111 7 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (6.0E-2s)
+KVERDICT 87 21111 7 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (8.0E-2s, total 0.1s)
+RVERDICT 87 21111 7 CERTIFIED_REGULAR (0.0s, total 0.1s)
+QCTEST 87 21111 7 mu_symmetric free_pairs=0 dualH_at_p=[ 1, 4, 6, 4, 1, 0 ] frob=true | free=[] normal_part_dim=2/4 classes=10 seq=[ 2 ]
+QCVERDICT 87 21111 7 QC_FAIL (8.0E-2s, total 0.2s)
+
+Total time: 0.420 seconds, Total memory usage: 32.09MB

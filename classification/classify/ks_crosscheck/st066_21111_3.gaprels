@@ -1,0 +1,14 @@
+rels:= [
+
+gapc(
+x: -1/261000*$.1
+)
+In file "exp_st066_21111_3.m", line 269, column 19:
+>>     cs := Eltseq(K!x);
+                     ^
+Runtime error in '!': Illegal coercion
+LHS: FldCyc
+RHS: FldNumElt
+
+Total time: 1.179 seconds, Total memory usage: 32.09MB
+N := 1

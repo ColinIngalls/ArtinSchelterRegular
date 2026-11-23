@@ -1,0 +1,40 @@
+Magma V2.25-7     Thu Oct  1 2026 17:06:24 on ottawa   [Seed = 2437230846]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st112_222_8g1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+  [112 222 8g1] toric-solving...
+    ToricSolver: 6 equations, 16 variables, rank 6, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [112 222 8g1] STUCK after toric solve (11 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [112 222 8g1] t-space round 1: relation 1 of 11 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [112 222 8g1] t-space round 2: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [112 222 8g1] t-space round 2: relation 1 of 10 is linear in t3 -- eliminating (8 toric parameter(s) remain after this).
+  [112 222 8g1] t-space round 3: relation 1 of 6 is linear in t1 -- eliminating (7 toric parameter(s) remain after this).
+  [112 222 8g1] t-space round 4: relation 1 of 3 is linear in t5 -- eliminating (6 toric parameter(s) remain after this).
+  [112 222 8g1] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+HILB 112 222 8g1 degree 3 dim 20 expected 20 (2.9s)
+HILB 112 222 8g1 degree 4 dim 35 expected 35 (5.1s)
+HILB 112 222 8g1 degree 5 dim 56 expected 56 (35.7s)
+HILB 112 222 8g1 degree 6 dim 84 expected 84 (2259.3s)
+bash: line 1: 21934 Killed                  nice -n 5 magma st112_222_8g1.m

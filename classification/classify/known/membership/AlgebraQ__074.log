@@ -1,0 +1,64 @@
+Magma V2.25-7     Thu Oct  8 2026 15:23:55 on ottawa   [Seed = 899199631]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "AlgebraQ__074.m"
+KNOWN AlgebraQ rank_R=6 dim_omega=1 (3.0E-2s)
+KNOWN AlgebraQ eta [
+1/alpha^4*r1,
+-1/alpha^4*r1,
+alpha^2,
+-alpha^2
+] (file: [
+r1,
+-r1,
+-1/alpha^2,
+1/alpha^2
+])
+KMATCH AlgebraQ st074_220110_10 pi=[ 2, 3, 4, 1 ] rho=-1/alpha^2*r1
+KMATCH AlgebraQ st074_221001_10 pi=[ 4, 1, 2, 3 ] rho=-1/alpha^2*r1
+KMATCH AlgebraQ st074_221001_9 pi=[ 1, 4, 3, 2 ] rho=-1/alpha^2*r1
+KMATCH AlgebraQ st074_220110_12 pi=[ 3, 2, 1, 4 ] rho=-1/alpha^2*r1
+KMATCH AlgebraQ st074_221001_10 pi=[ 1, 4, 2, 3 ] rho=1/alpha^2*r1
+KMATCH AlgebraQ st074_220110_10 pi=[ 3, 2, 4, 1 ] rho=1/alpha^2*r1
+KMATCH AlgebraQ st074_220110_12 pi=[ 2, 3, 1, 4 ] rho=1/alpha^2*r1
+KMATCH AlgebraQ st074_221001_9 pi=[ 4, 1, 3, 2 ] rho=1/alpha^2*r1
+KRESULT AlgebraQ stratum 74 twisted=false members_of [ st074_221001_10, 
+st074_220110_12, st074_221001_9, st074_220110_10 ] (0.3s)
+KWHY AlgebraQ {* eta^^8, ideal:st074_220110_10^^6, ideal:st074_220110_11^^8, 
+ideal:st074_220110_12^^6, ideal:st074_220110_5^^8, ideal:st074_220110_6^^8, 
+ideal:st074_220110_7^^8, ideal:st074_220110_8^^8, ideal:st074_220110_9^^8, 
+ideal:st074_221001_10^^6, ideal:st074_221001_11^^8, ideal:st074_221001_12^^8, 
+ideal:st074_221001_5^^8, ideal:st074_221001_6^^8, ideal:st074_221001_7^^8, 
+ideal:st074_221001_8^^8, ideal:st074_221001_9^^6, support^^32 *}
+KSUPPORT AlgebraQ [
+[ 1, 1, 3, 4 ],
+[ 1, 1, 4, 3 ],
+[ 1, 3, 1, 4 ],
+[ 1, 3, 4, 1 ],
+[ 1, 4, 1, 3 ],
+[ 1, 4, 2, 4 ],
+[ 1, 4, 3, 1 ],
+[ 2, 2, 3, 4 ],
+[ 2, 2, 4, 3 ],
+[ 2, 3, 2, 4 ],
+[ 2, 3, 4, 2 ],
+[ 2, 4, 1, 4 ],
+[ 2, 4, 2, 3 ],
+[ 2, 4, 3, 2 ],
+[ 3, 1, 1, 4 ],
+[ 3, 1, 4, 1 ],
+[ 3, 2, 2, 4 ],
+[ 3, 2, 4, 2 ],
+[ 3, 4, 1, 1 ],
+[ 3, 4, 2, 2 ],
+[ 4, 1, 1, 3 ],
+[ 4, 1, 3, 1 ],
+[ 4, 1, 4, 2 ],
+[ 4, 2, 2, 3 ],
+[ 4, 2, 3, 2 ],
+[ 4, 2, 4, 1 ],
+[ 4, 3, 1, 1 ],
+[ 4, 3, 2, 2 ]
+]
+
+Total time: 1.360 seconds, Total memory usage: 32.09MB

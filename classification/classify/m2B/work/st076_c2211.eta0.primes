@@ -1,0 +1,33 @@
+PRIME
+PG v_8
+PG v_7
+PG v_5
+PG v_3
+PG v_10*v_11-v_12^2-v_9*v_13
+PG v_2*v_4-v_6^2
+PRIME
+PG v_10-v_11
+PG v_5-v_7
+PG v_11^2-v_12^2-v_9*v_13
+PG v_8*v_11-v_7*v_13
+PG v_8*v_9-v_3*v_13
+PG v_7*v_9-v_3*v_11
+PG v_4*v_9-2*v_6*v_11+v_2*v_13
+PG v_3*v_4-2*v_6*v_7+v_2*v_8
+PG v_2*v_4-v_6^2-v_7^2+v_3*v_8
+PRIME
+PG v_10*v_11-v_12^2-v_9*v_13
+PG v_8*v_11-v_7*v_13
+PG v_8*v_10-v_5*v_13
+PG v_7*v_10-v_5*v_11
+PG v_4*v_10+v_4*v_11-2*v_6*v_13
+PG v_8*v_9-v_3*v_13
+PG v_7*v_9-v_3*v_11
+PG 2*v_6*v_9-v_2*v_10-v_2*v_11
+PG v_5*v_9-v_3*v_10
+PG v_4*v_9-v_2*v_13
+PG v_4*v_5+v_4*v_7-2*v_6*v_8
+PG v_2*v_5-2*v_3*v_6+v_2*v_7
+PG v_3*v_4-v_2*v_8
+PG v_2*v_4-v_6^2+v_5*v_7-v_3*v_8
+DONE 3 3 20.5414

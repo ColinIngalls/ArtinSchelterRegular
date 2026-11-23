@@ -1,0 +1,44 @@
+Magma V2.25-7     Sun Nov 22 2026 15:02:36 on ottawa   [Seed = 2683813611]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/item5/jobs/st070_21111_5.domgen.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 70 21111 5 CANDIDATE method=RATIONAL dims=[] (2.0E-2s)
+REL 70 21111 5 x1*x2 + $.4/$.2*x3^2 + $.3/$.2*x4^2
+REL 70 21111 5 x1*x3 + (-z + 1)*$.1/$.4*x2^2 + (z - 1)*x3*x1
+REL 70 21111 5 x1*x4 + (-z + 1)*x4*x1
+REL 70 21111 5 x2*x1 + (z - 1)*$.4/$.2*x3^2 + (z - 1)*$.3/$.2*x4^2
+REL 70 21111 5 x2*x3 + z*x3*x2
+REL 70 21111 5 x2*x4 + z*x4*x2
+MODULI 70 21111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+DONE 70 21111 5 (3.0E-2s)
+KOSZUL 70 21111 5 dual_relations=10
+KOSZUL 70 21111 5 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (5.0E-2s)
+KVERDICT 70 21111 5 NOT_PBW no quadratic GB in 48 orders (0.2s, total 0.2s)
+RTEST_D 70 21111 5 FAIL initial_spaces=20 pbw=10 pbw_wrong_dual_hilbert=10 (1.5s)
+RTEST_O 70 21111 5 FAIL x1:projections_rank_3_3_4 x2:xi^2_term x3:xi^2_term x4:xi^2_term x1op:projections_rank_3_3_4 x2op:xi^2_term x3op:xi^2_term x4op:xi^2_term (1.5s)
+RVERDICT 70 21111 5 NOT_PBW_NO_CERTIFICATE (1.5s, total 1.7s)
+DOMGEN 70 21111 5 initial_spaces_tried=5 skewpoly=false
+DOMGENVERDICT 70 21111 5 NOETHERIAN_DOMAIN_BY_ORE_DEGENERATION lam=[ 0, 1, 0, 0 ] x1 A ore[delta0=true B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (5.0E-2s)
+
+Total time: 2.720 seconds, Total memory usage: 32.09MB

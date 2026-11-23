@@ -1,0 +1,50 @@
+{
+ "strata": 136,
+ "strata_status": {
+  "COMPLETE": 114,
+  "COMPLETE_UNCERTIFIED": 3,
+  "EXCLUDED": 19
+ },
+ "components_stageB": 1517,
+ "final": {
+  "CANDIDATE": 464,
+  "DEAD_CASCADE": 380,
+  "DEAD_HILBERT": 371,
+  "DEAD_CAINES": 237,
+  "DEAD_TERM_RANK": 50,
+  "DEAD_TWO_GENERATOR": 24,
+  "SPLIT": 2,
+  "UNCLASSIFIED": 3
+ },
+ "candidate_components": 464,
+ "families": 439,
+ "maximal": 92,
+ "maximal_galois": 68,
+ "maximal_twist": 61,
+ "maximal_certified": 89,
+ "maximal_uncertified": [
+  "st103_2022_1",
+  "st103_2220_15",
+  "st117_222_2"
+ ],
+ "maximal_known": 19,
+ "maximal_domain": 79,
+ "maximal_domain_types": {
+  "Ore (skew polynomial)": 35,
+  "Ore": 26,
+  "Ore degeneration": 9,
+  "Ore degeneration (normal-element basis)": 9
+ },
+ "closure_links": 343,
+ "resolved": 435,
+ "unresolved": [
+  "st095_2211_9",
+  "st096_2211_20",
+  "st096_2211_21",
+  "st120_222_6"
+ ],
+ "unclassified_in_computed_strata": [],
+ "maximal_in_excluded_strata": [
+  "st114_222_5"
+ ]
+}

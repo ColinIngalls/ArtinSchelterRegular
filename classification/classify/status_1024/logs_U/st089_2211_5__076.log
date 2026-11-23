@@ -1,0 +1,55 @@
+Magma V2.25-7     Tue Oct  6 2026 20:14:25 on ottawa   [Seed = 1122870885]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st089_2211_5__076.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [89 2211 5] toric-solving...
+    ToricSolver: 8 equations, 12 variables, rank 4, nullity 8
+      all invariant factors are 1 -- no roots needed
+  [89 2211 5] STUCK after toric solve (25 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [89 2211 5] t-space round 1: relation 1 of 25 is linear in t4 -- eliminating (7 toric parameter(s) remain after this).
+  [89 2211 5] t-space round 2: relation 1 of 22 is linear in t2 -- eliminating (6 toric parameter(s) remain after this).
+  [89 2211 5] t-space elimination: STUCK after 2 round(s) -- no leftover relation is linear in any of the 6 remaining toric parameter(s) with a coefficient that is nonzero on the component (0 skipped).
+[89 2211 5] ELIM: 11 steps (9 eliminations, transforms [ A, B ]), 5 free
+VERDICT 89 2211 5 CANDIDATE method=ELIM dims=[] (4.0s)
+REL 89 2211 5 x1^2 + (1/2*z*$.1^2 + 1/2*z^2*$.2^2)/($.2*$.5)*x4^2
+REL 89 2211 5 x1*x2 + -z^3*$.3/$.4*x2*x1 + (-z^3*$.1^2*$.3*$.4 - z^3*$.1*$.2*$.3^2 - $.1*$.2*$.4^2 - $.2^2*$.3*$.4)/($.1*$.2*$.4*$.5)*x3*x1
+REL 89 2211 5 x1*x3 + z^3*$.5/$.4*x2*x1 + (z^3*$.1^2*$.4 + z^3*$.1*$.2*$.3 + $.2^2*$.4)/($.1*$.2*$.4)*x3*x1
+REL 89 2211 5 x2^2 + ($.1^2*$.4 + $.1*$.2*$.3 - z*$.2^2*$.4)/($.1*$.2*$.5)*x2*x3 + $.3/$.5*x3*x2 + ($.1^2*$.3*$.4 + $.1*$.2*$.3^2 - z*$.1*$.2*$.4^2 - z*$.2^2*$.3*$.4)/($.1*$.2*$.5^2)*x3^2
+REL 89 2211 5 x2*x4 + ($.1^4*$.4 + $.1^3*$.2*$.3 - z*$.1*$.2^3*$.3 + z^2*$.2^4*$.4)/($.1^3*$.2*$.4 + z*$.1*$.2^3*$.4)*x4*x2 + ($.1^4*$.3*$.4 + $.1^3*$.2*$.3^2 - z*$.1^3*$.2*$.4^2 - 2*z*$.1^2*$.2^2*$.3*$.4 - z*$.1*$.2^3*$.3^2 + z^2*$.1*$.2^3*$.4^2 + z^2*$.2^4*$.3*$.4)/($.1^3*$.2*$.4*$.5 + z*$.1*$.2^3*$.4*$.5)*x4*x3
+REL 89 2211 5 x3*x4 + (-$.1^2*$.5 + z*$.2^2*$.5)/($.1^2*$.4 + z*$.2^2*$.4)*x4*x2 + (-$.1^2*$.3 + 2*z*$.1*$.2*$.4 + z*$.2^2*$.3)/($.1^2*$.4 + z*$.2^2*$.4)*x4*x3
+MODULI 89 2211 5 fibre_dim=4 centraliser_dim=6 orbit_dim=3 moduli=1 family_dim=1
+DONE 89 2211 5 (4.1s)
+UCONTAINED 89 2211 5 st076_2211_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=1
+UCONTAINED 89 2211 5 st076_2211_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=3
+UCONTAINED 89 2211 5 st076_2211_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=5
+UCONTAINED 89 2211 5 st076_2211_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=7
+UCONTAINED 89 2211 5 st076_2211_3 CANDIDATE pi=[ 1, 3, 2, 4 ] k=1
+UCONTAINED 89 2211 5 st076_2211_3 CANDIDATE pi=[ 1, 3, 2, 4 ] k=3
+UCONTAINED 89 2211 5 st076_2211_3 CANDIDATE pi=[ 1, 3, 2, 4 ] k=5
+UCONTAINED 89 2211 5 st076_2211_3 CANDIDATE pi=[ 1, 3, 2, 4 ] k=7
+URESULT 89 2211 5 target_stratum 76 hits [ st076_2211_3:CANDIDATE ] reasons { support, CONTAINED, not_contained } (2.1s)
+UDONE 89 2211 5
+
+Total time: 5.940 seconds, Total memory usage: 32.09MB

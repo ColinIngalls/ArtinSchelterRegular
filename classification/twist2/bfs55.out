@@ -1,0 +1,6 @@
+n=5 d=5 atoms=126 perms=120
+level 1: 7 new (cumulative 7 reps)
+level 2: 125 new (cumulative 132 reps, 7426 sets), 875 closures, 0s
+level 3: 2092 new (cumulative 2224 reps, 201641 sets), 16352 closures, 6s
+level 4: 20903 new (cumulative 23127 reps, 2406476 sets), 272682 closures, 104s
+level 5: 69901 new (cumulative 93028 reps, 10089462 sets), 2804878 closures, 1128s

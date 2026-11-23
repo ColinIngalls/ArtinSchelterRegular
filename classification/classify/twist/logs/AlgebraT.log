@@ -1,0 +1,1448 @@
+Loading "Algebras.m"
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+-x*w + w*x,
+-y^2 - y*z + z*y,
+y*w - h*w*y,
+-h*x*y + y*x - h*w*z,
+z*w - h*w*z,
+2*h*x*y - h*x*z + z*x + h*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over N
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over N
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w - ii*w*x,
+-ii*y*z + z*y,
+-h*x*z + y*w,
+y*x - h*w*z,
+h*x*y + z*w,
+z*x - h*w*y
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over N
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over N
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+-ii*y*z + z*y,
+x*w - ii*w*x,
+(ii + 1)*h*x*y + ii*h*x*z + y*w + h*w*y - h*w*z,
+-h*x*y + ii*h*x*z + y*x + ii*h*w*y - h*w*z,
+(-2*ii - 2)*h*x*y + ii*h*x*z + z*w + ii*h*w*y - ii*h*w*z,
+(ii + 1)*h*x*y + h*x*z + z*x + ii*h*w*y - h*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: p, h, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+-p*y*z + z*y,
+y*w + p*h*w*y,
+p^2*h*x*y + y*x - h*w*z,
+z*w - p*h*w*z,
+-h*x*z + z*x - h*w*y
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over N
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over N
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+-ii*y*z + z*y,
+-h*x*z + y*w - h*w*z,
+h*x*z + y*x - h*w*z,
+-h*x*y + z*w + h*w*y,
+-h*x*y + z*x - h*w*y
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over N
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over N
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+-ii*y*z + z*y,
+ii*h*x*y + h*x*z + y*w + h*w*y - h*w*z,
+-h*x*y - h*x*z + y*x + ii*h*w*y - h*w*z,
+-ii*h*x*y - h*x*z + z*w + ii*h*w*y - ii*h*w*z,
+ii*h*x*y + ii*h*x*z + z*x + ii*h*w*y - h*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 3 over Rational Field
+Variables: p, h, f, Free associative algebra of rank 4 over Multivariate rational function field of rank 3 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w - w*x,
+-p*y*z + z*y,
+y*w - p*h*w*y,
+-p^2*h*x*y + y*x - p*h*w*y - h*w*z,
+z*w - p*h*w*z,
+-h*x*z + z*x - h*f*w*y + h*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: h, f, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w - w*x - w^2,
+y*z + z*y,
+y*w - h*w*z,
+-h*x*z + y*x - h*f*w*z,
+z*w - h*w*y,
+-h*x*y + z*x - h*f*w*y
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over N
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over N
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w - ii*w*x,
+y*z + z*y,
+ii*h*x*y + ii*h*x*z + y*w + ii*h*w*y - h*w*z,
+-h*x*y + ii*h*x*z + y*x - h*w*y - h*w*z,
+-ii*h*x*y + ii*h*x*z + z*w - h*w*y - ii*h*w*z,
+ii*h*x*y + h*x*z + z*x + h*w*y - h*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over N
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over N
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w - ii*w*x,
+y*z + z*y,
+-h*x*y - h*x*z + y*w,
+y*x + h*w*y - h*w*z,
+-h*x*y + h*x*z + z*w,
+z*x - h*w*y - h*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 3 over Rational Field
+Variables: h, f, q, Free associative algebra of rank 4 over Multivariate rational function field of rank 3 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w - q*w*x,
+y*z + z*y,
+y*w - h*w*y,
+-h*x*z + y*x,
+z*w - h*w*z,
+-h*f*x*y + z*x
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 3 over Rational Field
+Variables: h, f, q, Free associative algebra of rank 4 over Multivariate rational function field of rank 3 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w - q*w*x,
+y*z + z*y,
+y*w - h*f*w*z,
+-h*x*z + y*x,
+z*w - h*f*w*y,
+-h*x*y + z*x
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: h, f, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+y*z + z*y,
+-h*x*y + y*w - h*w*z,
+h*x*z + y*x - h*f*w*y,
+h*x*z + z*w - h*w*y,
+h*x*y + z*x + h*f*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 3 over Rational Field
+Variables: h, f, g, Free associative algebra of rank 4 over Multivariate rational function field of rank 3 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+y*z + z*y,
+h*g*x*y - h*f*x*z + y*w,
+y*x - h*g*w*y - h*f*w*z,
+-h*f*x*y + h*g*x*z + z*w,
+z*x - h*f*w*y - h*g*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: h, f, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+y*z + z*y,
+-h*f*x*z + y*w - h*w*y,
+h*x*y + y*x - h*w*z,
+-h*f*x*y + z*w + h*w*z,
+-h*x*z + z*x - h*w*y
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: h, f, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+y*z + z*y,
+-h*f*x*z + y*w - h*w*z,
+-h*x*z + y*x - h*w*z,
+h*f*x*y + z*w - h*w*y,
+-h*x*y + z*x + h*w*y
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+y*z + z*y,
+y*w - h*w*z,
+-h*x*y + y*x - h*w*y - h*w*z,
+z*w + h*w*y,
+-h*x*z + z*x - h*w*y + h*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+y*z + z*y,
+-h*x*y + y*w - h*w*y - h*w*z,
+y*x - h*w*z,
+-h*x*y + z*w,
+h*x*y - h*x*z + z*x + h*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+y*z + z*y,
+-h*x*y - h*x*z + y*w + h*w*y - h*w*z,
+h*x*y - h*x*z + y*x - h*w*y - h*w*z,
+-h*x*y - h*x*z + z*w - h*w*y + h*w*z,
+-h*x*y + h*x*z + z*x - h*w*y - h*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+y*z + z*y,
+-h*x*y - h*x*z + y*w + h*w*y - h*w*z,
+h*x*y - h*x*z + y*x - h*w*y - h*w*z,
+-h*x*y + h*x*z + z*w - h*w*y - h*w*z,
+-h*x*y - h*x*z + z*x - h*w*y + h*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+y*z + z*y,
+-h*x*y - h*x*z + y*w + h*w*y - h*w*z,
+-h*x*y + h*x*z + y*x - h*w*y - h*w*z,
+-h*x*y - h*x*z + z*w - h*w*y + h*w*z,
+h*x*y - h*x*z + z*x - h*w*y - h*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w - w*x,
+y*z + z*y,
+-h*x*y + y*w - h*w*z,
+-h*x*y + y*x,
+-h*x*y + z*w + h*w*y,
+-h*x*z + z*x
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: h, f, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w - w*x,
+y*z + z*y,
+-h*f*x*y + y*w - h*w*z,
+h*x*z + y*x - h*w*y,
+-h*f*x*z + z*w - h*w*y,
+h*x*y + z*x - h*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w - w*x,
+y*z + z*y,
+y*w - h*w*z,
+-h*x*z + y*x - h*w*z,
+z*w - h*w*y,
+-h*x*y + z*x - h*w*y
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: h, f, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w - w*x,
+y*z + z*y,
+y*w - h*w*y,
+h*x*y + y*x - h*f*w*y - h*w*z,
+z*w - h*w*z,
+h*x*z + z*x - h*w*y - h*f*w*z
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: h, f, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x, y, z, w, [
+x*w + w*x,
+-y*z + z*y,
+-h*x*z + y*w - h*w*y,
+-h*x*y + y*x - h*w*z,
+-h*f*x*y + z*w + h*w*z,
+h*x*z + z*x - h*f*w*y
+], [
+x,
+y,
+z,
+w
+]>
+<Multivariate rational function field of rank 12 over Rational Field
+Variables: a, b, c, alpha1, alpha2, alpha3, l11, l12, l13, l22, l23, l33, Free associative algebra of rank 4 over Multivariate rational function field of rank 12 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x4 - x4*x1,
+x2*x4 - x4*x2,
+x3*x4 - x4*x3,
+c*x1^2 + l11*x1*x4 + a*x2*x3 + l12*x2*x4 + b*x3*x2 + l13*x3*x4 + alpha1*x4^2,
+b*x1*x3 + l12*x1*x4 + c*x2^2 + l22*x2*x4 + a*x3*x1 + l23*x3*x4 + alpha2*x4^2,
+a*x1*x2 + l13*x1*x4 + b*x2*x1 + l23*x2*x4 + c*x3^2 + l33*x3*x4 + alpha3*x4^2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 5 over Rational Field
+Variables: q, b, c0, c1, c2, Free associative algebra of rank 4 over Multivariate rational function field of rank 5 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+q*x1*x2 + x2*x1 + c0*x3^2 + b*x4^2,
+b*x1^2 + q*x2*x4 + c1*x3^2 + x4*x2,
+x1*x4 + b*x2^2 + c2*x3^2 + q*x4*x1,
+x3*x4 + x4*x3,
+x1*x3 + x3*x1,
+x2*x3 + x3*x2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 3 over Rational Field
+Variables: p0, p1, lambda, Free associative algebra of rank 4 over Multivariate rational function field of rank 3 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-x0*x1 + x1*x0,
+-1/p0*x0*x2 + x2*x0,
+-p1*x1*x2 + x2*x1,
+(p0^2 + p0 - p1 - 1)*x0^2 + (p0*lambda - p1*lambda)*x0*x1 + (p0 - p1^2 - p1 + 1)*x1^2 - p1/p0*x2*x3 + x3*x2,
+-p0*x0*x3 + x3*x0,
+-1/p1*x1*x3 + x3*x1
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-5*x0^2 + x0*x1 - x1*x0,
+3/2*x0*x1 - 3*x0*x2 - x1^2 + x1*x2 - x2*x1,
+45/2*x0^2 - 5*x0*x1 + x0*x2 - x2*x0,
+-5*x0*x1 + 3*x0*x2 - 7*x0*x3 + 5/2*x1^2 - x1*x2 + x1*x3 - x3*x1,
+-195/2*x0^2 + 45/2*x0*x1 - 5*x0*x2 + x0*x3 - x3*x0,
+77/2*x0*x2 + 77/2*x0*x3 - 21/2*x1*x2 - 7*x1*x3 + 3*x2^2 + x2*x3 - x3*x2
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: alpha, beta, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+x0*x1 - x1*x0 - alpha*x2*x3 - alpha*x3*x2,
+x0*x2 - beta*x1*x3 - x2*x0 - beta*x3*x1,
+x0*x3 + (alpha + beta)/(alpha*beta + 1)*x1*x2 + (alpha + beta)/(alpha*beta + 1)*x2*x1 - x3*x0,
+x0*x1 + x1*x0 - x2*x3 + x3*x2,
+x0*x2 + x1*x3 + x2*x0 - x3*x1,
+x0*x3 - x1*x2 + x2*x1 + x3*x0
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: alpha, beta, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 - x2*x1 - alpha*x3*x4 + alpha*x4*x3,
+x1*x2 + x2*x1 - x3*x4 - x4*x3,
+x1*x3 + beta*x2*x4 - x3*x1 - beta*x4*x2,
+x1*x3 - x2*x4 + x3*x1 - x4*x2,
+x1*x4 + (-alpha - beta)/(alpha*beta + 1)*x2*x3 + (alpha + beta)/(alpha*beta + 1)*x3*x2 - x4*x1,
+x1*x4 + x2*x3 + x3*x2 + x4*x1
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 3 over Rational Field
+Variables: alpha, beta, lambda, Free associative algebra of rank 4 over Multivariate rational function field of rank 3 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-alpha*x1*x2 + x2*x1,
+-lambda*x1*x3 + x3*x1,
+-alpha*lambda*x1*x4 + x4*x1,
+-alpha*x3*x4 + x4*x3,
+-lambda*x2*x4 + x4*x2,
+(-alpha*beta + lambda)*x1*x4 - beta*x2*x3 + x3*x2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 3 over Rational Field
+Variables: alpha, beta, lambda, Free associative algebra of rank 4 over Multivariate rational function field of rank 3 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-alpha*x1*x2 + x2*x1,
+-lambda*x1*x3 + x3*x1,
+-alpha*lambda*x1*x4 + x4*x1,
+alpha*x3*x4 + x4*x3,
+lambda*x2*x4 + x4*x2,
+(-alpha*beta + lambda)*x1*x4 + beta*x2*x3 + x3*x2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Univariate rational function field over N
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over N
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-x1*x3 + x2^2 + x3*x1,
+x1*x4 + ii*x4*x1,
+-x2*x4 + x3^2 + x4*x2,
+x2*x3 + ii*x3*x2,
+x1^2 - x3^2,
+x2^2 - x4^2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: alpha, beta, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 - x2*x1 - alpha*x3*x4 - alpha*x4*x3,
+x1*x2 + x2*x1 - x3*x4 + x4*x3,
+x1*x3 - beta*x2*x4 - x3*x1 - beta*x4*x2,
+x1*x3 + x2*x4 + x3*x1 - x4*x2,
+-x1^2 + x2^2 + x3^2 + x4^2,
+x2^2 + (-alpha - 1)/(beta - 1)*x3^2 + (-alpha*beta - 1)/(beta - 1)*x4^2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: alpha, beta, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 - x2*x1 - alpha*x3*x4 + alpha*x4*x3,
+x1*x2 + x2*x1 - x3*x4 - x4*x3,
+x1*x3 + beta*x2*x4 - x3*x1 - beta*x4*x2,
+x1*x3 - x2*x4 + x3*x1 - x4*x2,
+-x1^2 + x2^2 + x3^2 - x4^2,
+x2^2 + (-alpha - 1)/(beta - 1)*x3^2 + (alpha*beta + 1)/(beta - 1)*x4^2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha, beta, d1, d2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-d1*x0^2 + (d1 + d2)*x1^2 + (-alpha*d2 + beta*d1 - d1 - d2)/(beta - 1)*x2^2 + (-alpha*beta*d2 + beta*d1 - d1 - d2)/(beta - 1)*x3^2,
+x0*x1 + x1*x0 - x2*x3 + x3*x2,
+x0*x2 - beta*x1*x3 - x2*x0 - beta*x3*x1,
+x0*x3 + (alpha + beta)/(alpha*beta + 1)*x1*x2 + (alpha + beta)/(alpha*beta + 1)*x2*x1 - x3*x0,
+x0*x2 + x1*x3 + x2*x0 - x3*x1,
+x0*x3 - x1*x2 + x2*x1 + x3*x0
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha, beta, d1, d2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-d1*x0^2 + (d1 + d2)*x1^2 + (-alpha*d2 + beta*d1 - d1 - d2)/(beta - 1)*x2^2 + (-alpha*beta*d2 + beta*d1 - d1 - d2)/(beta - 1)*x3^2,
+x0*x1 - x1*x0 - alpha*x2*x3 - alpha*x3*x2,
+x0*x2 - beta*x1*x3 - x2*x0 - beta*x3*x1,
+x0*x3 + (alpha + beta)/(alpha*beta + 1)*x1*x2 + (alpha + beta)/(alpha*beta + 1)*x2*x1 - x3*x0,
+x0*x2 + x1*x3 + x2*x0 - x3*x1,
+x0*x3 - x1*x2 + x2*x1 + x3*x0
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha, beta, d1, d2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-d1*x0^2 + (d1 + d2)*x1^2 + (-alpha*d2 + beta*d1 - d1 - d2)/(beta - 1)*x2^2 + (-alpha*beta*d2 + beta*d1 - d1 - d2)/(beta - 1)*x3^2,
+x0*x1 - x1*x0 - alpha*x2*x3 - alpha*x3*x2,
+x0*x1 + x1*x0 - x2*x3 + x3*x2,
+x0*x3 + (alpha + beta)/(alpha*beta + 1)*x1*x2 + (alpha + beta)/(alpha*beta + 1)*x2*x1 - x3*x0,
+x0*x2 + x1*x3 + x2*x0 - x3*x1,
+x0*x3 - x1*x2 + x2*x1 + x3*x0
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha, beta, d1, d2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-d1*x0^2 + (d1 + d2)*x1^2 + (-alpha*d2 + beta*d1 - d1 - d2)/(beta - 1)*x2^2 + (-alpha*beta*d2 + beta*d1 - d1 - d2)/(beta - 1)*x3^2,
+x0*x1 - x1*x0 - alpha*x2*x3 - alpha*x3*x2,
+x0*x2 - beta*x1*x3 - x2*x0 - beta*x3*x1,
+x0*x3 + (alpha + beta)/(alpha*beta + 1)*x1*x2 + (alpha + beta)/(alpha*beta + 1)*x2*x1 - x3*x0,
+x0*x1 + x1*x0 - x2*x3 + x3*x2,
+x0*x3 - x1*x2 + x2*x1 + x3*x0
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha, beta, d1, d2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-d1*x0^2 + (d1 + d2)*x1^2 + (-alpha*d2 + beta*d1 - d1 - d2)/(beta - 1)*x2^2 + (-alpha*beta*d2 + beta*d1 - d1 - d2)/(beta - 1)*x3^2,
+x0*x1 - x1*x0 - alpha*x2*x3 - alpha*x3*x2,
+x0*x2 - beta*x1*x3 - x2*x0 - beta*x3*x1,
+x0*x2 + x1*x3 + x2*x0 - x3*x1,
+x0*x1 + x1*x0 - x2*x3 + x3*x2,
+x0*x3 - x1*x2 + x2*x1 + x3*x0
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha, beta, d1, d2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-d1*x0^2 + (d1 + d2)*x1^2 + (-alpha*d2 + beta*d1 - d1 - d2)/(beta - 1)*x2^2 + (-alpha*beta*d2 + beta*d1 - d1 - d2)/(beta - 1)*x3^2,
+x0*x1 - x1*x0 - alpha*x2*x3 - alpha*x3*x2,
+x0*x2 - beta*x1*x3 - x2*x0 - beta*x3*x1,
+x0*x3 + (alpha + beta)/(alpha*beta + 1)*x1*x2 + (alpha + beta)/(alpha*beta + 1)*x2*x1 - x3*x0,
+x0*x1 + x1*x0 - x2*x3 + x3*x2,
+x0*x2 + x1*x3 + x2*x0 - x3*x1
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha, beta, d1, d2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-d1*x0^2 + (d1 + d2)*x1^2 + (-alpha*d2 + beta*d1 - d1 - d2)/(beta - 1)*x2^2 + (alpha*beta*d2 - beta*d1 + d1 + d2)/(beta - 1)*x3^2,
+x0*x1 + x1*x0 - x2*x3 - x3*x2,
+x0*x2 + beta*x1*x3 - x2*x0 - beta*x3*x1,
+x0*x3 + (-alpha - beta)/(alpha*beta + 1)*x1*x2 + (alpha + beta)/(alpha*beta + 1)*x2*x1 - x3*x0,
+x0*x2 - x1*x3 + x2*x0 - x3*x1,
+x0*x3 + x1*x2 + x2*x1 + x3*x0
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha, beta, d1, d2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-d1*x0^2 + (d1 + d2)*x1^2 + (-alpha*d2 + beta*d1 - d1 - d2)/(beta - 1)*x2^2 + (alpha*beta*d2 - beta*d1 + d1 + d2)/(beta - 1)*x3^2,
+x0*x1 - x1*x0 - alpha*x2*x3 + alpha*x3*x2,
+x0*x2 + beta*x1*x3 - x2*x0 - beta*x3*x1,
+x0*x3 + (-alpha - beta)/(alpha*beta + 1)*x1*x2 + (alpha + beta)/(alpha*beta + 1)*x2*x1 - x3*x0,
+x0*x2 - x1*x3 + x2*x0 - x3*x1,
+x0*x3 + x1*x2 + x2*x1 + x3*x0
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha, beta, d1, d2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-d1*x0^2 + (d1 + d2)*x1^2 + (-alpha*d2 + beta*d1 - d1 - d2)/(beta - 1)*x2^2 + (alpha*beta*d2 - beta*d1 + d1 + d2)/(beta - 1)*x3^2,
+x0*x1 - x1*x0 - alpha*x2*x3 + alpha*x3*x2,
+x0*x1 + x1*x0 - x2*x3 - x3*x2,
+x0*x3 + (-alpha - beta)/(alpha*beta + 1)*x1*x2 + (alpha + beta)/(alpha*beta + 1)*x2*x1 - x3*x0,
+x0*x2 - x1*x3 + x2*x0 - x3*x1,
+x0*x3 + x1*x2 + x2*x1 + x3*x0
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha, beta, d1, d2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-d1*x0^2 + (d1 + d2)*x1^2 + (-alpha*d2 + beta*d1 - d1 - d2)/(beta - 1)*x2^2 + (alpha*beta*d2 - beta*d1 + d1 + d2)/(beta - 1)*x3^2,
+x0*x1 - x1*x0 - alpha*x2*x3 + alpha*x3*x2,
+x0*x2 + beta*x1*x3 - x2*x0 - beta*x3*x1,
+x0*x3 + (-alpha - beta)/(alpha*beta + 1)*x1*x2 + (alpha + beta)/(alpha*beta + 1)*x2*x1 - x3*x0,
+x0*x1 + x1*x0 - x2*x3 - x3*x2,
+x0*x3 + x1*x2 + x2*x1 + x3*x0
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha, beta, d1, d2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-d1*x0^2 + (d1 + d2)*x1^2 + (-alpha*d2 + beta*d1 - d1 - d2)/(beta - 1)*x2^2 + (alpha*beta*d2 - beta*d1 + d1 + d2)/(beta - 1)*x3^2,
+x0*x1 - x1*x0 - alpha*x2*x3 + alpha*x3*x2,
+x0*x2 + beta*x1*x3 - x2*x0 - beta*x3*x1,
+x0*x1 + x1*x0 - x2*x3 - x3*x2,
+x0*x2 - x1*x3 + x2*x0 - x3*x1,
+x0*x3 + x1*x2 + x2*x1 + x3*x0
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha, beta, d1, d2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+-d1*x0^2 + (d1 + d2)*x1^2 + (-alpha*d2 + beta*d1 - d1 - d2)/(beta - 1)*x2^2 + (alpha*beta*d2 - beta*d1 + d1 + d2)/(beta - 1)*x3^2,
+x0*x1 - x1*x0 - alpha*x2*x3 + alpha*x3*x2,
+x0*x2 + beta*x1*x3 - x2*x0 - beta*x3*x1,
+x0*x3 + (-alpha - beta)/(alpha*beta + 1)*x1*x2 + (alpha + beta)/(alpha*beta + 1)*x2*x1 - x3*x0,
+x0*x2 - x1*x3 + x2*x0 - x3*x1,
+x0*x1 + x1*x0 - x2*x3 - x3*x2
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 - x2*x1,
+x1*x3 - x3*x1,
+x1*x4 - x4*x1,
+x2*x3 - x3*x2,
+x2*x4 - x4*x2,
+x3*x4 - x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 6 over Rational Field
+Variables: q12, q13, q14, q23, q24, q34, Free associative algebra of rank 4 over Multivariate rational function field of rank 6 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 - q12*x2*x1,
+x1*x3 - q13*x3*x1,
+x1*x4 - q14*x4*x1,
+x2*x3 - q23*x3*x2,
+x2*x4 - q24*x4*x2,
+x3*x4 - q34*x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+2*x1^2 + x1*x2 + x2*x1 + 3*x2^2 + 4*x3^2 + 5*x4^2,
+7*x1^2 + x1*x3 - 10*x2^2 + x3*x1 + 7*x3^2 + 8*x4^2,
+9*x1^2 + x1*x4 + 7*x2^2 - 3*x3^2 + x4*x1 - 2*x4^2,
+-x1^2 + 6*x2^2 + x2*x3 + x3*x2 + 8*x3^2 + 2*x4^2,
+x1^2 + x2^2 + x2*x4 + 6*x3^2 + x4*x2 + 3*x4^2,
+7*x1^2 - x2^2 + 4*x3^2 + x3*x4 + x4*x3 + 5*x4^2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 6 over Rational Field
+Variables: b1, b2, b3, d1, d2, d3, Free associative algebra of rank 4 over Multivariate rational function field of rank 6 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x0, x1, x2, x3, [
+x0*x1 - x1*x0 - x1^2 - b1*x1*x2 + (b2 + 2)*x1*x3 - d1*x2*x3,
+x0*x2 - x2*x0 + (b3 + 2)*x2*x1 - x2^2 - b2*x2*x3 - d2*x3*x1,
+x0*x3 - d3*x1*x2 - x3*x0 - b3*x3*x1 + (b1 + 2)*x3*x2 - x3^2,
+x2*x3 - x3*x2,
+-x1*x3 + x3*x1,
+x1*x2 - x2*x1
+], [
+x0,
+x1,
+x2,
+x3
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 + x2*x1,
+x1*x3 + x4*x2,
+x1*x4 - x3*x2,
+x2*x3 - x4*x1,
+x2*x4 + x3*x1,
+x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 - x3^2,
+x1*x3 - x2*x4,
+x1*x4 - x4*x2,
+x2*x3 - x3*x1,
+x3*x2 - x4*x1,
+x2*x1 - x4^2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Univariate rational function field over Rational Field
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 - x3^2,
+x1*x3 - x2*x4,
+x1*x4 + x4*x2,
+x2*x3 - x3*x1,
+x3*x2 - x4*x1,
+x2*x1 + x4^2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Univariate rational function field over N
+Variables: h, Free associative algebra of rank 4 over Univariate rational function field over N
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-ii*x1*x4 + x4*x1,
+ii*x2*x3 + x3*x2,
+-x1^2 + x3^2,
+-x2^2 + x4^2,
+-x1*x3 + x2^2 + x3*x1,
+-x1^2 - x2*x4 + x4*x2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: alpha1, alpha2, beta1, beta2, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x3 - beta2*x2^2 + x3*x1,
+x1*x4 - alpha2*x3^2 + x4*x1,
+x2*x3 - x3*x2,
+-x2^2 + x4^2,
+x2*x4 - x3^2 + x4*x2,
+-x1^2 + beta1*x2^2 + alpha1*x3^2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: u13, u14, u34, u24, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x3 + u13*x3*x1,
+x1*x4 + u14*x4*x1,
+x3*x4 + u34*x4*x3,
+-x2^2 + x4^2,
+x2*x3 + x3*x2 + x4^2,
+x1^2 + x2*x4 + u24*x4*x2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 4 over Qi
+Variables: a1, a4, a7, d, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Qi
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+d*x1*x4 + x4*x1,
+d*x2*x4 + -1*x4*x2,
+a1*x1^2 + a4*d^2*x2^2,
+d*x3*x4 + -i*x4*x3,
+a4*x1*x2 + a4*x2*x1 + -a7*x3^2,
+x2*x3 + x3*x2
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: a, b, c, d, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-a*x1*x2 - x3*x4 + x4*x3,
+x2*x4 - b*x3^2 + x4*x2,
+x1*x4 - c*x3^2 + x4*x1,
+-b^2*d/c^2*x1*x4 - x2*x3 + b*d/c*x2*x4 + x3*x2,
+-x1*x3 + b*d/c*x1*x4 - d*x2*x4 + x3*x1,
+x1*x2 + x2*x1
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 5 over Rational Field
+Variables: q14, q13, q23, q24, t, Free associative algebra of rank 4 over Multivariate rational function field of rank 5 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-q14^2/q13*x1*x2 + x2*x1,
+-q13*x1*x3 + x3*x1,
+-q14*x1*x4 + x4*x1,
+-q23*x2*x3 + x3*x2 - t*x4^2,
+-q24*x2*x4 + x4*x2,
+-1/q24*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 5 over Rational Field
+Variables: q12, t, q13, q14, q23, Free associative algebra of rank 4 over Multivariate rational function field of rank 5 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-q12*x1*x2 + x2*x1 - t*x3*x4,
+-q13*x1*x3 + x3*x1,
+-q14*x1*x4 + x4*x1,
+-q23*x2*x3 + x3*x2,
+-1/(q13*q14*q23)*x2*x4 + x4*x2,
+-1/(q13*q23)*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 5 over Rational Field
+Variables: q13, q23, t, s, q34, Free associative algebra of rank 4 over Multivariate rational function field of rank 5 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-1/q13*x1*x2 + x2*x1,
+-q13*x1*x3 + x3*x1,
+-x1*x4 + x4*x1,
+-s*x1^2 - q23*x2*x3 + x3*x2 - t*x4^2,
+-1/q34*x2*x4 + x4*x2,
+-q34*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: q12, q14, t, s, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-q12*x1*x2 + x2*x1,
+-q14^2/q12*x1*x3 + x3*x1 - t*x4^2,
+-q14*x1*x4 + x4*x1,
+-q12*q14^2*x2*x3 + x3*x2 - s*x4^2,
+-q14*x2*x4 + x4*x2,
+-1/q14*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: q12, t, q24, s, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-q12*x1*x2 + x2*x1 - t*x3^2,
+-1/(q12*q24^6)*x1*x3 + x3*x1,
+-1/q24^3*x1*x4 + x4*x1,
+-q12*q24^6*x2*x3 + x3*x2 - s*x4^2,
+-q24*x2*x4 + x4*x2,
+-1/q24*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Univariate rational function field over Rational Field
+Variables: a, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-x1*x4 + x4*x1 + 4*a*x4^2,
+(4*a + 4)*x1^2 + x1*x2 - x2*x1 + (-8*a^2 - 24*a - 16)*x4*x1 + (-4*a - 8)*x4*x2,
+-x2*x4 + 4*a*x4*x1 + x4*x2 + (8*a^2 - 8*a)*x4^2,
+(8*a^2 + 8*a)*x1^2 + (4*a + 4)*x1*x2 + x1*x3 - x3*x1 + (-64/3*a^3 - 64*a^2 - 128/3*a)*x4*x1 + (-16*a^2 - 48*a - 32)*x4*x2 + (-4*a - 12)*x4*x3,
+-x3*x4 + (8*a^2 - 8*a)*x4*x1 + 4*a*x4*x2 + x4*x3 + (32/3*a^3 - 32*a^2 + 64/3*a)*x4^2,
+(-8*a^2 - 40*a - 48)*x1*x2 + (-4*a - 12)*x1*x3 + (4*a + 8)*x2^2 + x2*x3 - x3*x2 + (32/3*a^3 + 96*a^2 + 832/3*a + 256)*x4*x2 + (8*a^2 + 56*a + 96)*x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 5 over Rational Field
+Variables: p0, p1, lambda, alpha, beta, Free associative algebra of rank 4 over Multivariate rational function field of rank 5 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-alpha*x1*x2 + alpha*x2*x1,
+-alpha/p0*x1*x3 + beta*x3*x1,
+-p0*alpha*x1*x4 + alpha^2/beta*x4*x1,
+-p1*alpha*x2*x3 + beta*x3*x2,
+-alpha/p1*x2*x4 + alpha^2/beta*x4*x2,
+(p0^2*alpha + p0*alpha - p1*alpha - alpha)*x1^2 + (p0*lambda*alpha - p1*lambda*alpha)*x1*x2 + (p0*alpha - p1^2*alpha - p1*alpha + alpha)*x2^2 - p1*beta/p0*x3*x4 + alpha^2/beta*x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 10 over Rational Field
+Variables: c1, c2, c3, d1, d2, d3, alpha, beta1, beta2, beta3, Free associative algebra of rank 4 over Multivariate rational function field of rank 10 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+(-alpha + beta1)*x1^2 + (c3*alpha + 2*alpha)*x1*x2 - c1*alpha*x1*x3 - alpha*x1*x4 + beta2*x2*x1 - d1*alpha*x2*x3 + beta3*x3*x1 + alpha*x4*x1,
+beta1*x1*x2 - c2*alpha*x2*x1 + (-alpha + beta2)*x2^2 + (c1*alpha + 2*alpha)*x2*x3 - alpha*x2*x4 - d2*alpha*x3*x1 + beta3*x3*x2 + alpha*x4*x2,
+-d3*alpha*x1*x2 + beta1*x1*x3 + beta2*x2*x3 + (c2*alpha + 2*alpha)*x3*x1 - c3*alpha*x3*x2 + (-alpha + beta3)*x3^2 - alpha*x3*x4 + alpha*x4*x3,
+x2*x3 - x3*x2,
+-x1*x3 + x3*x1,
+x1*x2 - x2*x1
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Univariate rational function field over Rational Field
+Variables: t, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+-x1*x4 + x2*x3 - x3*x2,
+x1*x2 - x2*x1,
+x1*x3 - x3*x1,
+x1*x4 - x4*x1,
+x2*x4 - x4*x2,
+x3*x4 - x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Univariate rational function field over Rational Field
+Variables: t, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 - x1*x4 - x2*x1,
+x1*x3 - x3*x1,
+x2*x3 - x3*x2,
+x1*x4 - x4*x1,
+x2*x4 - x4*x2,
+x3*x4 - x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Univariate rational function field over Rational Field
+Variables: alpha, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 - x2*x1,
+x1*x3 - x1*x4 - x3*x1,
+x2*x3 - alpha*x2*x4 - x3*x2,
+x1*x4 - x4*x1,
+x2*x4 - x4*x2,
+x3*x4 - x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Univariate rational function field over Rational Field
+Variables: beta, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 - x2*x1,
+x1*x3 - x1*x4 - beta*x2*x4 - x3*x1,
+x2*x3 - x2*x4 - x3*x2,
+x1*x4 - x4*x1,
+x2*x4 - x4*x2,
+x3*x4 - x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Univariate rational function field over Rational Field
+Variables: t, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x3 - 2*x1*x4 - x3*x1,
+x2*x3 + 2*x2*x4 - x3*x2,
+x1*x2 - x2*x1 - x3*x4,
+x1*x4 - x4*x1,
+x2*x4 - x4*x2,
+x3*x4 - x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 4 over Qp
+Variables: a, b, c, d, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Qp
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+c*x1^2 + a*x2*x3 + b*x3*x2,
+b*x1*x3 + c*x2^2 + a*x3*x1,
+a*x1*x2 + b*x2*x1 + c*x3^2,
+-d*x1*x4 + x4*x1,
+-p*d*x2*x4 + x4*x2,
+(p + 1)*d*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 4 over Qp
+Variables: a, b, c, d, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Qp
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+c*x1^2 + a*x2*x3 + b*x3*x2,
+b*x1*x3 + c*x2^2 + a*x3*x1,
+a*x1*x2 + b*x2*x1 + c*x3^2,
+-d*x2*x4 + x4*x1,
+-p*d*x3*x4 + x4*x2,
+(p + 1)*d*x1*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 4 over Qp
+Variables: a, b, c, d, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Qp
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+c*x1^2 + a*x2*x3 + b*x3*x2,
+b*x1*x3 + c*x2^2 + a*x3*x1,
+a*x1*x2 + b*x2*x1 + c*x3^2,
+-d*x3*x4 + x4*x1,
+-p*d*x1*x4 + x4*x2,
+(p + 1)*d*x2*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 3 over Rational Field
+Variables: a, d, alpha, Free associative algebra of rank 4 over Multivariate rational function field of rank 3 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 + x2*x1 + x2^2 - x3^2,
+x1^2 + x1*x2 + x2*x1 - a*x3^2,
+-x1*x3 - a*x2*x3 + x3*x1 + a*x3*x2,
+-d*x1*x4 + x4*x1,
+-d*x2*x4 + x4*x2,
+d*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Cyclotomic Field of order 9 and degree 6, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over K
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+(-zeta_9^5 - zeta_9^2)*x1*x3 + zeta_9^4*x2^2 + x3*x1,
+x1*x2 + zeta_9^5*x2*x1 + (-zeta_9^4 - zeta_9)*x3^2,
+zeta_9*x1^2 + x2*x3 + zeta_9^2*x3*x2,
+-d*x1*x4 + x4*x1,
+-d*x2*x4 + x4*x2,
+-d*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Cyclotomic Field of order 9 and degree 6, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over K
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+(-zeta_9^5 - zeta_9^2)*x1*x3 + zeta_9^4*x2^2 + x3*x1,
+x1*x2 + zeta_9^5*x2*x1 + (-zeta_9^4 - zeta_9)*x3^2,
+zeta_9*x1^2 + x2*x3 + zeta_9^2*x3*x2,
+-d*x1*x4 + x4*x1,
+-zeta_9^3*d*x2*x4 + x4*x2,
+(zeta_9^3 + 1)*d*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Cyclotomic Field of order 4 and degree 2, Free associative algebra of rank 4 over Univariate rational function field over K
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1^2 - x2^2,
+x1*x2 - x2*x1 - zeta_4*x3^2,
+x2*x3 + zeta_4*x3*x2,
+-d*x1*x4 + x4*x1,
+d*x2*x4 + x4*x2,
+-zeta_4*d*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Cyclotomic Field of order 4 and degree 2, Free associative algebra of rank 4 over Univariate rational function field over K
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1^2 - x2^2,
+x1*x2 - x2*x1 - zeta_4*x3^2,
+x2*x3 + zeta_4*x3*x2,
+-d*x1*x4 + x4*x1,
+-d*x2*x4 + x4*x2,
+d*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 5 over Rational Field
+Variables: a, b, c, d, alpha, Free associative algebra of rank 4 over Multivariate rational function field of rank 5 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x2*x3 + a/alpha*x3*x2,
+a*x1*x3 + alpha*x3*x1,
+x1*x2 + a*x2*x1 + x3^2,
+-b^2*d*x1*x4 + x4*x1,
+-c^2*d*x2*x4 + x4*x2,
+-b*c*d*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 3 over Rational Field
+Variables: a, d, alpha, Free associative algebra of rank 4 over Multivariate rational function field of rank 3 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+1/alpha*x1*x3 + x3*x1,
+-1/alpha*x2*x3 + x3*x2,
+x1^2 - x2^2,
+-a*d*x1*x4 + x4*x1,
+a*d*x2*x4 + x4*x2,
+-d*x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 4 over Rational Field
+Variables: a, l11, l12, l22, Free associative algebra of rank 4 over Multivariate rational function field of rank 4 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1*x2 + l11*x1*x4 + x2*x1 + x2^2 + l12*x2*x4 - x3^2,
+x1^2 + x1*x2 + l12*x1*x4 + x2*x1 + l22*x2*x4 - a*x3^2,
+-x1*x3 - a*x2*x3 + x3*x1 + a*x3*x2,
+-x1*x4 + x4*x1,
+-x2*x4 + x4*x2,
+-x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Cyclotomic Field of order 9 and degree 6, Free associative algebra of rank 4 over Univariate rational function field over K
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+(-zeta_9^5 - zeta_9^2)*x1*x3 + zeta_9^4*x2^2 + x3*x1,
+x1*x2 + zeta_9^5*x2*x1 + (-zeta_9^4 - zeta_9)*x3^2,
+zeta_9*x1^2 + x2*x3 + zeta_9^2*x3*x2,
+-x1*x4 + x4*x1,
+-x2*x4 + x4*x2,
+-x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Cyclotomic Field of order 4 and degree 2, Free associative algebra of rank 4 over Univariate rational function field over K
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x1^2 + x1*x4 - x2^2,
+x1*x2 - x2*x1 + zeta_4*x3^2,
+x2*x3 - zeta_4*x3*x2,
+-x1*x4 + x4*x1,
+-x2*x4 + x4*x2,
+-x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 3 over Rational Field
+Variables: a, alpha, beta, Free associative algebra of rank 4 over Multivariate rational function field of rank 3 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x2*x3 + a*beta*x3*x2,
+a*x1*x3 + alpha*x3*x1,
+x1*x2 + a*x2*x1,
+-x1*x4 + x4*x1,
+-x2*x4 + x4*x2,
+-x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Multivariate rational function field of rank 2 over Rational Field
+Variables: a, alpha, Free associative algebra of rank 4 over Multivariate rational function field of rank 2 over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+x2*x3 + a/alpha*x3*x2,
+a*x1*x3 + alpha*x3*x1,
+x1*x2 + a*x2*x1 + x3^2,
+-x1*x4 + x4*x1,
+-x2*x4 + x4*x2,
+-x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+<Univariate rational function field over Rational Field
+Variables: alpha, Free associative algebra of rank 4 over Univariate rational function field over Rational Field
+Order: Non-commutative Graded Lexicographical
+Variables: x1, x2, x3, x4, [
+1/alpha*x1*x3 + x3*x1,
+-1/alpha*x2*x3 + x3*x2,
+x1^2 - x2^2,
+-x1*x4 + x4*x1,
+-x2*x4 + x4*x2,
+-x3*x4 + x4*x3
+], [
+x1,
+x2,
+x3,
+x4
+]>
+Loading "NakayamaQuiet.m"
+Loading "alglist.m"
+TW AlgebraT field Univariate rational function field over Rational Field
+Variables: alpha, nakayama computed (0.7s)
+TW AlgebraT split: 3 eigenvalue(s), 0 extension(s) (0.7s)
+TW AlgebraT DIAGONAL (row convention) eta=[
+-1/4/alpha^2,
+1/4/alpha^2,
+-4*alpha^2,
+-4*alpha^2
+] (1.4s)
+TW AlgebraT DONE twisted=false spec=false exts=0 (1.4s)
+VERIFY AlgebraT diagonal_eta=true hilbert=[ 10, 20, 35 ] OK

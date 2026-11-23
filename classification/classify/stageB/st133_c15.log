@@ -1,0 +1,9 @@
+Magma V2.25-7     Sun Sep 27 2026 21:18:10 on ottawa   [Seed = 47294531]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st133_c15.m"
+STRATUM 133 NC=36 blocks=[ 10x10, 6x6 ] ONLY combo=[ 1, 5 ] combos=1
+COMBO 133 [ 1, 5 ] components=1 kept=0 (92.9s)
+STRATUM 133 DONE (92.9s)
+
+Total time: 87.170 seconds, Total memory usage: 73.81MB

@@ -1,0 +1,61 @@
+Magma V2.25-7     Thu Oct  8 2026 17:24:09 on ottawa   [Seed = 2751907773]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "AlgebraF3__112.m"
+KNOWN AlgebraF3 rank_R=6 dim_omega=1 (0.1s)
+KNOWN AlgebraF3 eta [
+-1/q13/q23*q34,
+-1,
+-1,
+-q13*q23/q34
+] (file: [
+q13*q23/q34,
+1,
+1,
+1/q13/q23*q34
+])
+KMATCH AlgebraF3 st112_222_1 pi=[ 2, 3, 4, 1 ] rho=-1
+KMATCH AlgebraF3 st112_222_1 pi=[ 2, 4, 3, 1 ] rho=-1
+KMATCH AlgebraF3 st112_222_1 pi=[ 1, 3, 4, 2 ] rho=-1
+KMATCH AlgebraF3 st112_222_1 pi=[ 1, 4, 3, 2 ] rho=-1
+KRESULT AlgebraF3 stratum 112 twisted=false members_of [ st112_222_1 ] (1.1s)
+KWHY AlgebraF3 {* ideal:st112_222_10g1^^4, ideal:st112_222_10g2^^4, 
+ideal:st112_222_6^^4, ideal:st112_222_7^^4, ideal:st112_222_8g1^^4, 
+ideal:st112_222_8g2^^4, ideal:st112_222_9^^4, ideal:st112_411_10^^4, support^^20
+*}
+KSUPPORT AlgebraF3 [
+[ 1, 2, 3, 4 ],
+[ 1, 2, 4, 3 ],
+[ 1, 3, 2, 4 ],
+[ 1, 3, 4, 2 ],
+[ 1, 4, 2, 3 ],
+[ 1, 4, 3, 2 ],
+[ 2, 1, 3, 4 ],
+[ 2, 1, 4, 3 ],
+[ 2, 2, 2, 3 ],
+[ 2, 2, 3, 2 ],
+[ 2, 3, 1, 4 ],
+[ 2, 3, 2, 2 ],
+[ 2, 3, 3, 3 ],
+[ 2, 3, 4, 1 ],
+[ 2, 4, 1, 3 ],
+[ 2, 4, 3, 1 ],
+[ 3, 1, 2, 4 ],
+[ 3, 1, 4, 2 ],
+[ 3, 2, 1, 4 ],
+[ 3, 2, 2, 2 ],
+[ 3, 2, 3, 3 ],
+[ 3, 2, 4, 1 ],
+[ 3, 3, 2, 3 ],
+[ 3, 3, 3, 2 ],
+[ 3, 4, 1, 2 ],
+[ 3, 4, 2, 1 ],
+[ 4, 1, 2, 3 ],
+[ 4, 1, 3, 2 ],
+[ 4, 2, 1, 3 ],
+[ 4, 2, 3, 1 ],
+[ 4, 3, 1, 2 ],
+[ 4, 3, 2, 1 ]
+]
+
+Total time: 3.129 seconds, Total memory usage: 126.31MB

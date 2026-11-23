@@ -1,0 +1,41 @@
+Magma V2.25-7     Thu Oct  1 2026 12:47:19 on ottawa   [Seed = 1055578742]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st103_1212_11.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 103 1212 11 CANDIDATE method=RATIONAL dims=[] (2.0E-2s)
+REL 103 1212 11 x1*x2 + -z*$.4/$.1*x2*x1
+REL 103 1212 11 x1*x3 + -z^3*$.2/$.3*x3*x1
+REL 103 1212 11 x1*x4 + z*$.1*$.3/($.2*$.4)*x4*x1
+REL 103 1212 11 x2*x3 + $.3/$.1*x3*x2
+REL 103 1212 11 x2*x4 + $.4/$.3*x4*x2
+REL 103 1212 11 x3*x4 + $.2/$.1*x4*x3
+MODULI 103 1212 11 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+DONE 103 1212 11 (3.0E-2s)
+KOSZUL 103 1212 11 dual_relations=10
+KOSZUL 103 1212 11 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (5.0E-2s)
+KVERDICT 103 1212 11 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (6.0E-2s, total 9.0E-2s)
+KS 103 1212 11 dimA3=20 syzygies=4 (2.0E-2s)
+KSVERDICT 103 1212 11 NOT_COMPONENT_TANGENT HH2=6 KSrank=3 params=4 dimZ=18 dimB=12 homRR=36 (0.1s)
+
+Total time: 0.840 seconds, Total memory usage: 32.09MB

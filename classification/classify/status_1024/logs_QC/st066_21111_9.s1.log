@@ -1,0 +1,42 @@
+Magma V2.25-7     Thu Oct  8 2026 13:26:00 on ottawa   [Seed = 2971404652]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st066_21111_9.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 66 21111 9 CANDIDATE method=BINOMIAL dims=[] (0.1s)
+REL 66 21111 9 x1*x2 + $.5/($.1^6*$.2)*x2*x1 + $.1^2*$.4/$.2*x4*x3
+REL 66 21111 9 x1*x3 + 1/$.1^2*x3*x1
+REL 66 21111 9 x1*x4 + $.1^2*$.2/$.5*x4*x1
+REL 66 21111 9 x2*x3 + -K1.1*$.1*x3*x2
+REL 66 21111 9 x2*x4 + $.3/$.2*x3^2 + K1.1*$.5/($.1*$.2)*x4*x2
+REL 66 21111 9 x3*x4 + -K1.1*$.1*x4*x3
+MODULI 66 21111 9 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+DONE 66 21111 9 (0.1s)
+KOSZUL 66 21111 9 dual_relations=10
+KOSZUL 66 21111 9 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.2s)
+KVERDICT 66 21111 9 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (0.2s, total 0.3s)
+RVERDICT 66 21111 9 CERTIFIED_REGULAR (0.0s, total 0.3s)
+QCTEST 66 21111 9 not_mu_symmetric_pairs=34
+QCVERDICT 66 21111 9 QC_FAIL (2.0E-2s, total 0.3s)
+
+Total time: 0.600 seconds, Total memory usage: 32.09MB

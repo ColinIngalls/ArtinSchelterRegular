@@ -1,0 +1,42 @@
+Magma V2.25-7     Thu Oct  8 2026 13:28:47 on ottawa   [Seed = 3748816834]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st103_1212_9.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 103 1212 9 CANDIDATE method=RATIONAL dims=[] (0.1s)
+REL 103 1212 9 x1*x2 + $.2*$.3/($.1*$.4)*x2*x1
+REL 103 1212 9 x1*x3 + $.1/$.3*x2^2 + -z^3*x3*x1
+REL 103 1212 9 x1*x4 + -$.1^2/($.2*$.3)*x3*x2 + -z^2*$.1*$.4/($.2*$.3)*x4*x1
+REL 103 1212 9 x2*x3 + $.2*$.3/($.1*$.4)*x3*x2
+REL 103 1212 9 x2*x4 + $.1/$.2*x3^2 + z^3*x4*x2
+REL 103 1212 9 x3*x4 + $.2*$.3/($.1*$.4)*x4*x3
+MODULI 103 1212 9 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+DONE 103 1212 9 (0.2s)
+KOSZUL 103 1212 9 dual_relations=10
+KOSZUL 103 1212 9 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 103 1212 9 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (0.1s, total 0.3s)
+RVERDICT 103 1212 9 CERTIFIED_REGULAR (0.0s, total 0.3s)
+QCTEST 103 1212 9 not_mu_symmetric_pairs=23
+QCVERDICT 103 1212 9 QC_FAIL (3.0E-2s, total 0.4s)
+
+Total time: 0.890 seconds, Total memory usage: 32.09MB

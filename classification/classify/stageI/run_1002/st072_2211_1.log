@@ -1,0 +1,57 @@
+Magma V2.25-7     Wed Sep 30 2026 10:47:14 on ottawa   [Seed = 3862015044]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st072_2211_1_I.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 72 2211 1 CANDIDATE method=RATIONAL dims=[] (0.5s)
+REL 72 2211 1 x1^2 + (-s1*s2^2*$.1^2*$.3*$.5 + -s2*$.1^2*$.3*$.6 + s1*s2^2*$.1*$.2^2*$.5 + s2*$.1*$.2^2*$.6 + s1*s2^2*$.1*$.2*$.3*$.4 + -s1*s2^2*$.2^3*$.4)/($.1*$.2*$.5*$.6 + -s1*s2*$.1*$.3*$.4*$.5 + -1*$.1*$.3*$.4*$.6 + s1*s2*$.2*$.3*$.4^2)*x1*x4 + (-s1*s2^2*$.1*$.2*$.3*$.4 + s1*s2^2*$.2^3*$.4)/($.1*$.2*$.5*$.6 + -s1*s2*$.1*$.3*$.4*$.5 + -1*$.1*$.3*$.4*$.6 + s1*s2*$.2*$.3*$.4^2)*x4*x1 + (-s1*s2^3*$.1^2*$.2*$.3 + s1*s2^3*$.1*$.2^3)/($.1*$.2*$.5*$.6 + -s1*s2*$.1*$.3*$.4*$.5 + -1*$.1*$.3*$.4*$.6 + s1*s2*$.2*$.3*$.4^2)*x4^2
+REL 72 2211 1 x1*x2 + (-s1*s2*$.1*$.2*$.3*$.5 + s1*s2*$.2^2*$.3*$.4)/($.1*$.2*$.5*$.6 + -s1*s2*$.1*$.3*$.4*$.5 + -1*$.1*$.3*$.4*$.6 + s1*s2*$.2*$.3*$.4^2)*x2*x4 + (-s1*s2^2*$.1^2*$.3*$.5 + -s2*$.1^2*$.3*$.6 + s2*$.1*$.2^2*$.6 + s1*s2^2*$.1*$.2*$.3*$.4)/($.1*$.2*$.5*$.6 + -s1*s2*$.1*$.3*$.4*$.5 + -1*$.1*$.3*$.4*$.6 + s1*s2*$.2*$.3*$.4^2)*x4*x2
+REL 72 2211 1 x1*x3 + (-s2*$.1^2*$.2*$.6 + s1*s2^2*$.1*$.2^2*$.4)/($.1*$.2*$.5*$.6 + -s1*s2*$.1*$.3*$.4*$.5 + -1*$.1*$.3*$.4*$.6 + s1*s2*$.2*$.3*$.4^2)*x3*x4 + (-s1*s2^2*$.1^2*$.3*$.5 + -s2*$.1^2*$.3*$.6 + s1*s2^2*$.1*$.2^2*$.5 + s1*s2^2*$.1*$.2*$.3*$.4)/($.1*$.2*$.5*$.6 + -s1*s2*$.1*$.3*$.4*$.5 + -1*$.1*$.3*$.4*$.6 + s1*s2*$.2*$.3*$.4^2)*x4*x3
+REL 72 2211 1 x2*x1 + (s1*s2^2*$.1*$.2^2*$.5 + -s1*s2^2*$.1*$.2*$.3*$.4)/($.1*$.2*$.5*$.6 + -s1*s2*$.1*$.3*$.4*$.5 + -1*$.1*$.3*$.4*$.6 + s1*s2*$.2*$.3*$.4^2)*x2*x4 + (s1*s2^3*$.1^2*$.2*$.5 + -s1*s2^3*$.1*$.2^2*$.4)/($.1*$.2*$.5*$.6 + -s1*s2*$.1*$.3*$.4*$.5 + -1*$.1*$.3*$.4*$.6 + s1*s2*$.2*$.3*$.4^2)*x4*x2
+REL 72 2211 1 x2*x3 + s1*$.3/$.1*x3*x2
+REL 72 2211 1 x3*x1 + (s2*$.1*$.2^2*$.6 + -s1*s2^2*$.1*$.2*$.3*$.4)/($.1*$.2*$.5*$.6 + -s1*s2*$.1*$.3*$.4*$.5 + -1*$.1*$.3*$.4*$.6 + s1*s2*$.2*$.3*$.4^2)*x3*x4 + (s2*$.1*$.2*$.3*$.6 + -s1*s2^2*$.2^2*$.3*$.4)/($.1*$.2*$.5*$.6 + -s1*s2*$.1*$.3*$.4*$.5 + -1*$.1*$.3*$.4*$.6 + s1*s2*$.2*$.3*$.4^2)*x4*x3
+MODULI 72 2211 1 fibre_dim=5 centraliser_dim=6 orbit_dim=2 moduli=3 family_dim=5
+DONE 72 2211 1 (0.7s)
+ISUPPORT 72 2211 1 [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 ]
+IETA 72 2211 1 [
+s2,
+1/(s1*s2^2),
+s1,
+s2
+]
+ISTAB 72 2211 1 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 1, 3, 2, 4 ],
+[ 4, 2, 3, 1 ],
+[ 4, 3, 2, 1 ]
+], galois [ 1 ], dimQ 6, others [ st072_2211_1, st072_2211_4 ] dims [ 6, 5 ]
+ISAME 72 2211 1 id st072_2211_1 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 72 2211 1 id st072_2211_1 pi=[ 1, 3, 2, 4 ] k=1
+ISAME 72 2211 1 id st072_2211_1 pi=[ 4, 2, 3, 1 ] k=1
+ISAME 72 2211 1 id st072_2211_1 pi=[ 4, 3, 2, 1 ] k=1
+IFAMILY 72 2211 1 matches [ st072_2211_1 ] (0.3s)
+ITWIST 72 2211 1 G positive-dimensional (rank L = 1)
+ILAMBDA 72 2211 1 rank_Lambda=10 jacobian_rank_wrt_Ft_vars=4 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 72 2211 1 (2.2s)
+
+Total time: 4.019 seconds, Total memory usage: 32.09MB

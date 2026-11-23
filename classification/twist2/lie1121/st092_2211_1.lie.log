@@ -1,0 +1,89 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 92 2211 1 CANDIDATE method=RATIONAL dims=[] (0.1s)
+REL 92 2211 1 x1^2 + z^2*$.3/$.6*x1*x3 + z*$.4/$.6*x3*x1 + (-z^3 - z^2 - z - 1)*$.1/$.6*x3^2
+REL 92 2211 1 x1*x2 + z^3*x2*x1
+REL 92 2211 1 x1*x4 + (-z^3*$.1*$.5 + z^2*$.2*$.3)/($.2*$.6 - $.4*$.5)*x3*x4 + (z*$.2*$.6 - z^2*$.3*$.5)/($.2*$.6 - $.4*$.5)*x4*x1 + ((z^3 + z^2 + z + 1)*$.1*$.5 + z^2*$.2*$.4)/($.2*$.6 - $.4*$.5)*x4*x3
+REL 92 2211 1 x2^2 + (z*$.1*$.6 - $.3*$.4)/($.2*$.6 - $.4*$.5)*x3*x4 + ($.3*$.6 + (z^3 + z^2 + z + 1)*$.4*$.6)/($.2*$.6 - $.4*$.5)*x4*x1 + (z^2*$.1*$.6 - $.4^2)/($.2*$.6 - $.4*$.5)*x4*x3
+REL 92 2211 1 x2*x3 + z^2*x3*x2
+REL 92 2211 1 x2*x4 + z^3*x4*x2
+LIE 92 2211 1 dim=2
+LIEBASIS 92 2211 1 [
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+-1
+]
+LIEBASIS 92 2211 1 [
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2
+]
+MINPOLY 92 2211 1 $.1^3 - 120*$.1^2 + 4271*$.1 - 42840 squarefree=true
+EIGENBASIS 92 2211 1 ok=true P=[
+1,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+1
+]
+OMEGA 92 2211 1 dim=1
+NEWSUPPORT 92 2211 1 [ 1134, 1143, 1234, 1243, 1314, 1324, 1333, 1341, 1342, 1413, 1423, 1431, 1432, 2134, 2143, 2234, 2243, 2314, 2324, 2333, 2341, 2342, 2413, 2423, 2431, 2432, 3114, 3124, 3133, 3141, 3142, 3214, 3224, 3233, 3241, 3242, 3313, 3323, 3331, 3332, 3411, 3412, 3421, 3422, 4113, 4123, 4131, 4132, 4213, 4223, 4231, 4232, 4311, 4312, 4321, 4322 ]
+OLDSUPPORT 92 2211 1 [ 1124, 1142, 1214, 1222, 1234, 1241, 1243, 1324, 1342, 1412, 1421, 1423, 1432, 2114, 2122, 2134, 2141, 2143, 2212, 2221, 2223, 2232, 2314, 2322, 2334, 2341, 2343, 2411, 2413, 2431, 2433, 3124, 3142, 3214, 3222, 3234, 3241, 3243, 3324, 3342, 3412, 3421, 3423, 3432, 4112, 4121, 4123, 4132, 4211, 4213, 4231, 4233, 4312, 4321, 4323, 4332 ]
+LIEDONE 92 2211 1

@@ -1,0 +1,9 @@
+Magma V2.25-7     Sun Sep 27 2026 15:18:27 on ottawa   [Seed = 2091874926]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st121_c600.m"
+STRATUM 121 NC=22 blocks=[ 8x8, 4x4, 4x4 ] ONLY combo=[ 6, 0, 0 ] combos=1
+COMBO 121 [ 6, 0, 0 ] components=1 kept=0 (20.5s)
+STRATUM 121 DONE (20.5s)
+
+Total time: 18.620 seconds, Total memory usage: 147.53MB

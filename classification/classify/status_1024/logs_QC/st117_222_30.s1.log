@@ -1,0 +1,45 @@
+Magma V2.25-7     Sun Oct 11 2026 12:20:43 on ottawa   [Seed = 915925891]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st117_222_30.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 117 222 30 CANDIDATE method=RATIONAL dims=[] (1.4s)
+REL 117 222 30 x1*x2 + (-z^3 + z)*x2*x1
+REL 117 222 30 x1*x3 + (-z*$.1^2*$.3 + z^2*$.1^2*$.4)/($.1*$.3*$.5 + z*$.1*$.4*$.5 - $.2*$.3^2 - z*$.2*$.3*$.4)*x2^2 + ((z^2 - 1)*$.1*$.5 + (-z^3 + z)*$.2*$.4)/($.1*$.5 - $.2*$.3)*x3*x1 + ((z^2 - 1)*$.1*$.3 + (-z^3 + z)*$.1*$.4)/($.1*$.5 - $.2*$.3)*x4*x1
+REL 117 222 30 x1*x4 + (2*z*$.1^2*$.5 - z*$.1*$.2*$.3 - z^2*$.1*$.2*$.4)/($.1*$.3*$.5 + z*$.1*$.4*$.5 - $.2*$.3^2 - z*$.2*$.3*$.4)*x2^2 + ((-2*z^2 + 2)*$.1*$.2*$.5 + (z^2 - 1)*$.2^2*$.3 + (z^3 - z)*$.2^2*$.4)/($.1^2*$.5 - $.1*$.2*$.3)*x3*x1 + ((-z^2 + 1)*$.1*$.5 + (z^3 - z)*$.2*$.4)/($.1*$.5 - $.2*$.3)*x4*x1
+REL 117 222 30 x2*x3 + ((z^3 - z)*$.1*$.5 + $.2*$.4)/($.1*$.5 - $.2*$.3)*x3*x2 + ((z^3 - z)*$.1*$.3 + $.1*$.4)/($.1*$.5 - $.2*$.3)*x4*x2
+REL 117 222 30 x2*x4 + ((-2*z^3 + 2*z)*$.1*$.2*$.5 + (z^3 - z)*$.2^2*$.3 - $.2^2*$.4)/($.1^2*$.5 - $.1*$.2*$.3)*x3*x2 + ((-z^3 + z)*$.1*$.5 - $.2*$.4)/($.1*$.5 - $.2*$.3)*x4*x2
+REL 117 222 30 x3^2 + (1/2*$.1^2*$.3*$.5 - 1/2*z*$.1^2*$.4*$.5)/($.1^2*$.5^2 - $.1*$.2*$.3*$.5 - z*$.1*$.2*$.4*$.5 + 1/2*$.2^2*$.3^2 + 1/2*z*$.2^2*$.3*$.4)*x3*x4 + (1/2*$.1^2*$.3*$.5 - 1/2*z*$.1^2*$.4*$.5)/($.1^2*$.5^2 - $.1*$.2*$.3*$.5 - z*$.1*$.2*$.4*$.5 + 1/2*$.2^2*$.3^2 + 1/2*z*$.2^2*$.3*$.4)*x4*x3 + (1/2*$.1^2*$.3^2 - 1/2*z*$.1^2*$.3*$.4)/($.1^2*$.5^2 - $.1*$.2*$.3*$.5 - z*$.1*$.2*$.4*$.5 + 1/2*$.2^2*$.3^2 + 1/2*z*$.2^2*$.3*$.4)*x4^2
+MODULI 117 222 30 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 117 222 30 (1.4s)
+KOSZUL 117 222 30 dual_relations=10
+KOSZUL 117 222 30 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (7.0E-2s)
+KVERDICT 117 222 30 NOT_PBW no quadratic GB in 48 orders (1.0s, total 2.4s)
+RTEST_D 117 222 30 FAIL initial_spaces=8 pbw=6 pbw_wrong_dual_hilbert=6 (2.9s)
+RTEST_O 117 222 30 CERTIFIED x1 op=false ore[delta0=false B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (3.3s)
+RVERDICT 117 222 30 CERTIFIED_REGULAR_BY_ORE (3.3s, total 5.7s)
+QCTEST 117 222 30 not_mu_symmetric_pairs=13,14,23,24
+QCVERDICT 117 222 30 QC_FAIL (3.0E-2s, total 5.7s)
+
+Total time: 6.940 seconds, Total memory usage: 32.09MB

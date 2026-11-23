@@ -1,0 +1,235 @@
+{
+ "components": {
+  "st096_2211_22": {
+   "final": "DEAD_HILBERT",
+   "note": "final1122 item3: dim A_3 = 22 at the generic point (gen/st096_2211_22.log)"
+  },
+  "st110_2220_6": {
+   "final": "DEAD_TWO_GENERATOR",
+   "note": "final1122 item3: >= 2 generic relations in k<x1,x2>, exact on the prime ideal (geom/gen2gen.m2)"
+  },
+  "st111_222_19": {
+   "final": "DEAD_TWO_GENERATOR",
+   "note": "final1122 item3: k<x2,x3>, exact on the prime ideal (geom/gen2gen.m2)"
+  },
+  "st111_222_21": {
+   "final": "DEAD_TWO_GENERATOR",
+   "note": "final1122 item3: k<x2,x3>, exact on the prime ideal (geom/gen2gen.m2)"
+  },
+  "st095_2211_9": {
+   "final": "CANDIDATE",
+   "family": "st095_2211_9"
+  },
+  "st096_2211_20": {
+   "final": "CANDIDATE",
+   "family": "st096_2211_20"
+  },
+  "st096_2211_21": {
+   "final": "CANDIDATE",
+   "family": "st096_2211_21"
+  },
+  "st117_222_2": {
+   "final": "CANDIDATE",
+   "family": "st117_222_2"
+  }
+ },
+ "new_families": {
+  "st095_2211_9": {
+   "C": "CANDIDATE",
+   "stratum": 95,
+   "rank": 4,
+   "N": 16,
+   "family_dim": 2,
+   "moduli": 2,
+   "HH2": 4,
+   "KSrank": 2,
+   "KS": "NOT_COMPONENT_TANGENT",
+   "K": "NOT_PBW",
+   "R": "CERTIFIED_REGULAR_BY_ORE",
+   "regular": true,
+   "closure_of": [],
+   "known": [],
+   "hilbert_deg": 8,
+   "note": "final1122 item3: generic point RATIONAL; Ore + NE; twist test COMPONENT_UP_TO_TWIST (2 seeds); order 2 UNOBSTRUCTED"
+  },
+  "st096_2211_20": {
+   "C": "CANDIDATE",
+   "stratum": 96,
+   "rank": 4,
+   "N": 16,
+   "family_dim": 1,
+   "moduli": 1,
+   "HH2": 3,
+   "KSrank": 1,
+   "KS": "NOT_COMPONENT_TANGENT",
+   "K": "NOT_PBW",
+   "R": "CERTIFIED_REGULAR_BY_ORE",
+   "regular": true,
+   "closure_of": [],
+   "known": [],
+   "hilbert_deg": 8,
+   "note": "final1122 item3: generic point RATIONAL; Ore + NE; COMPONENT_UP_TO_TWIST; order 2 UNOBSTRUCTED"
+  },
+  "st096_2211_21": {
+   "C": "CANDIDATE",
+   "stratum": 96,
+   "rank": 4,
+   "N": 16,
+   "family_dim": 1,
+   "moduli": 1,
+   "HH2": 3,
+   "KSrank": 1,
+   "KS": "NOT_COMPONENT_TANGENT",
+   "K": "NOT_PBW",
+   "R": "CERTIFIED_REGULAR_BY_ORE",
+   "regular": true,
+   "closure_of": [],
+   "known": [],
+   "hilbert_deg": 8,
+   "note": "final1122 item3: as st096_2211_20 (not a plain Galois conjugate of it: item8/gal096.m; stage-I iso test not run)"
+  },
+  "st117_222_2": {
+   "C": "CANDIDATE",
+   "stratum": 117,
+   "rank": 4,
+   "N": 12,
+   "family_dim": 1,
+   "moduli": 1,
+   "HH2": 1,
+   "KSrank": 1,
+   "KS": "COMPONENT",
+   "K": "NOT_PBW",
+   "R": "NOT_PBW_NO_CERTIFICATE",
+   "regular": false,
+   "closure_of": [],
+   "known": [],
+   "hilbert_deg": 8,
+   "note": "final1122 item3: KS COMPONENT at an exact smooth point (Prop 9.2); Hilbert to degree 8 at a random point mod p; no certificate"
+  }
+ },
+ "new_maximal": [
+  "st117_222_2"
+ ],
+ "unresolved": [
+  "st120_222_6",
+  "st095_2211_9",
+  "st096_2211_20",
+  "st096_2211_21"
+ ],
+ "family_certificate": {
+  "st120_222_6": "Ore degeneration",
+  "st120_222_48": "Ore degeneration",
+  "st117_222_28": "Ore degeneration"
+ },
+ "extra_parents": {
+  "st120_222_30": [
+   "st112_222_8g1",
+   "st112_222_8g2"
+  ],
+  "st120_222_16": [
+   "st112_222_10g1",
+   "st112_222_10g2"
+  ],
+  "st120_222_17": [
+   "st112_222_10g1",
+   "st112_222_10g2"
+  ]
+ },
+ "resolved": [
+  "st120_222_30"
+ ],
+ "domain": {
+  "st001_111111_1": "Ore (skew polynomial)",
+  "st003_111111_2": "Ore",
+  "st007_111111_2": "Ore (skew polynomial)",
+  "st010_111111_3": "Ore",
+  "st010_111111_4": "Ore",
+  "st012_111111_2": "Ore",
+  "st012_111111_3": "Ore",
+  "st012_111111_4": "Ore",
+  "st012_111111_5": "Ore",
+  "st021_111111_4": "Ore (skew polynomial)",
+  "st042_21111_3": "Ore (skew polynomial)",
+  "st044_21111_5": "Ore degeneration",
+  "st045_111111_1": "Ore",
+  "st045_111111_2": "Ore",
+  "st046_111111_1": "Ore",
+  "st048_111111_8": "Ore (skew polynomial)",
+  "st049_111111_8": "Ore (skew polynomial)",
+  "st050_111111_8": "Ore (skew polynomial)",
+  "st052_21111_1": "Ore (skew polynomial)",
+  "st066_21111_1": "Ore (skew polynomial)",
+  "st066_21111_11": "",
+  "st066_21111_7": "Ore (skew polynomial)",
+  "st066_21111_9": "Ore (skew polynomial)",
+  "st069_21111_2": "Ore degeneration",
+  "st069_21111_3": "Ore degeneration",
+  "st070_21111_3": "Ore degeneration",
+  "st070_21111_4": "Ore degeneration",
+  "st070_21111_5": "Ore degeneration",
+  "st070_21111_6": "Ore degeneration",
+  "st072_2211_4": "Ore",
+  "st074_221001_12": "",
+  "st074_221001_8": "Ore",
+  "st074_221001_9": "Ore",
+  "st075_221010_1": "",
+  "st076_2211_2": "",
+  "st077_21111_12": "Ore (skew polynomial)",
+  "st077_21111_2": "Ore (skew polynomial)",
+  "st077_21111_3": "Ore (skew polynomial)",
+  "st077_21111_5": "Ore (skew polynomial)",
+  "st080_2211_5": "Ore",
+  "st086_21111_1": "Ore (skew polynomial)",
+  "st086_21111_12": "Ore (skew polynomial)",
+  "st086_21111_13": "Ore (skew polynomial)",
+  "st086_21111_15": "Ore (skew polynomial)",
+  "st086_21111_2": "Ore (skew polynomial)",
+  "st086_21111_3": "Ore (skew polynomial)",
+  "st086_21111_34": "Ore (skew polynomial)",
+  "st086_21111_35": "Ore (skew polynomial)",
+  "st086_21111_36": "Ore (skew polynomial)",
+  "st086_21111_38": "Ore (skew polynomial)",
+  "st086_21111_4": "Ore (skew polynomial)",
+  "st086_21111_7": "Ore (skew polynomial)",
+  "st087_21111_1": "",
+  "st087_21111_17": "Ore (skew polynomial)",
+  "st087_21111_2": "",
+  "st087_21111_24": "Ore (skew polynomial)",
+  "st087_21111_29": "Ore (skew polynomial)",
+  "st087_21111_3": "",
+  "st087_21111_9": "Ore (skew polynomial)",
+  "st090_2211_10": "Ore",
+  "st090_2211_6": "Ore",
+  "st091_2211_1": "Ore",
+  "st091_2211_2": "Ore",
+  "st091_2211_5": "Ore",
+  "st091_2211_6": "Ore",
+  "st091_2211_7": "Ore",
+  "st103_1212_29": "Ore (skew polynomial)",
+  "st103_1212_30": "Ore (skew polynomial)",
+  "st103_1212_4": "Ore (skew polynomial)",
+  "st103_1212_5": "Ore (skew polynomial)",
+  "st103_2022_1": "",
+  "st103_2220_15": "",
+  "st105_2211_2": "Ore degeneration (normal-element basis)",
+  "st105_2211_3": "Ore degeneration (normal-element basis)",
+  "st105_2211_4": "Ore degeneration (normal-element basis)",
+  "st105_2211_5": "Ore degeneration (normal-element basis)",
+  "st108_2211_2": "Ore degeneration (normal-element basis)",
+  "st108_2211_3": "Ore degeneration (normal-element basis)",
+  "st108_2211_4": "Ore degeneration (normal-element basis)",
+  "st108_2211_5": "Ore degeneration (normal-element basis)",
+  "st112_222_1": "Ore",
+  "st112_222_6": "Ore",
+  "st112_222_8g1": "",
+  "st112_222_8g2": "",
+  "st114_222_5": "Ore",
+  "st120_222_1": "Ore degeneration (normal-element basis)",
+  "st120_222_12": "Ore",
+  "st120_222_13": "Ore",
+  "st120_222_3": "",
+  "st120_222_4": "Ore degeneration",
+  "st120_222_5": "Ore degeneration",
+  "st120_222_6": "Ore degeneration"
+ }
+}

@@ -1,0 +1,12 @@
+Magma V2.25-7     Fri Sep 25 2026 20:53:18 on ottawa   [Seed = 3256860622]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st002.m"
+STRATUM 2 NC=6 blocks=[ 2x2, 2x2, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+COMP 2 [ 1, 1, 1, 1, 1, 1 ] 1 dim=4 zero=[]
+GEN 2 [ 1, 1, 1, 1, 1, 1 ] 1 c[1]*c[6] + -1*c[3]*c[5]
+GEN 2 [ 1, 1, 1, 1, 1, 1 ] 1 c[2]*c[4] + -1*c[3]*c[5]
+COMBO 2 [ 1, 1, 1, 1, 1, 1 ] components=1 kept=1 (5.0E-2s)
+STRATUM 2 DONE (8.0E-2s)
+
+Total time: 0.470 seconds, Total memory usage: 32.09MB

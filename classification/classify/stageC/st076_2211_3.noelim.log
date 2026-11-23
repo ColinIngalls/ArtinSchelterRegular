@@ -1,0 +1,35 @@
+Magma V2.25-7     Wed Sep 30 2026 13:10:02 on ottawa   [Seed = 1335387918]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st076_2211_3.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+  [76 2211 3] toric-solving...
+    ToricSolver: 8 equations, 12 variables, rank 4, nullity 8
+      all invariant factors are 1 -- no roots needed
+  [76 2211 3] STUCK after toric solve (25 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [76 2211 3] t-space round 1: relation 1 of 25 is linear in t4 -- eliminating (7 toric parameter(s) remain after this).
+  [76 2211 3] t-space round 2: relation 1 of 22 is linear in t2 -- eliminating (6 toric parameter(s) remain after this).
+  [76 2211 3] t-space elimination: STUCK after 2 round(s) -- no leftover relation is linear in any of the 6 remaining toric parameter(s) with a coefficient that is nonzero on the component (0 skipped).
+VERDICT 76 2211 3 NO_POINT dim=5 (1.1s)
+
+Total time: 1.750 seconds, Total memory usage: 32.09MB

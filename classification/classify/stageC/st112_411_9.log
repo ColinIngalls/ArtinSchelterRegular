@@ -1,0 +1,33 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [112 411 9] toric-solving...
+    ToricSolver: 22 equations, 16 variables, rank 8, nullity 8
+      all invariant factors are 1 -- no roots needed
+  [112 411 9] STUCK after toric solve (33 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [112 411 9] t-space round 1: relation 3 of 33 is linear in t8 -- eliminating (7 toric parameter(s) remain after this).
+  [112 411 9] t-space elimination: STUCK after 1 round(s) -- no leftover relation is linear in any of the 7 remaining toric parameter(s) with a coefficient that is nonzero on the component (0 skipped).
+[112 411 9] ELIM: U2 needs a root: adjoin $.1^2 + 16, Ls -> 2; restarting
+[112 411 9] ELIM: 11 steps (11 eliminations, transforms [ S2 ]), 6 free
+HILB 112 411 9 degree 3 dim 20 expected 20 (37.4s)
+HILB 112 411 9 degree 4 dim 38 expected 35 (56.1s)
+VERDICT 112 411 9 DEAD_HILBERT method=ELIM_EXT[$.1^2 + 16;s=t^2]_SPLIT2 dims=[ <3, 20, 20>, <4, 38, 35> ] (56.1s)

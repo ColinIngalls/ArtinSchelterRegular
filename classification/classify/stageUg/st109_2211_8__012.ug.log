@@ -1,0 +1,106 @@
+Magma V2.25-7     Sat Nov 21 2026 16:53:35 on ottawa   [Seed = 2516380685]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st109_2211_8__012.ug.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 109 2211 8 CANDIDATE method=RATIONAL dims=[] (0.1s)
+REL 109 2211 8 x1^2 + (z + 1)*$.1*$.4/($.2*$.3)*x2*x1 + z*$.1^2*$.4^2/($.2^2*$.3^2)*x2^2 + (1/2*z*$.1^3*$.4^3 - 1/2*$.1^2*$.2^2*$.3*$.4)/($.2^3*$.3^2*$.5)*x3^2
+REL 109 2211 8 x1*x2 + -z*x2*x1 + (-z + 1)*$.1*$.4/($.2*$.3)*x2^2 + 1/2*(-z + 1)*$.1^2*$.4^2/($.2^2*$.3*$.5)*x3^2
+REL 109 2211 8 x1*x3 + (-z*$.1*$.4^2 - $.2^2*$.3)/($.1*$.4^2 - $.2^2*$.3)*x3*x1 + (-z - 1)*$.1*$.2*$.4/($.1*$.4^2 - $.2^2*$.3)*x3*x2 + -2*$.2^2*$.4/($.1*$.4^2 - $.2^2*$.3)*x4^2
+REL 109 2211 8 x1*x4 + $.2/$.4*x2*x4 + -1*x4*x1 + -$.2/$.4*x4*x2
+REL 109 2211 8 x2*x3 + (z + 1)*$.2*$.3*$.4/($.1*$.4^2 - $.2^2*$.3)*x3*x1 + ($.1*$.4^2 + z*$.2^2*$.3)/($.1*$.4^2 - $.2^2*$.3)*x3*x2 + 2*$.2*$.4^2/($.1*$.4^2 - $.2^2*$.3)*x4^2
+REL 109 2211 8 x3*x4 + -1*x4*x3
+MODULI 109 2211 8 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 109 2211 8 (0.2s)
+UGBLOCKS 109 2211 8 eta blocks [
+[ 1, 2 ]
+] (unknowns 4 + det inverse)
+UGSOURCE 109 2211 8 field Multivariate rational function field of rank 5 over K
+Variables: $.1, $.2, $.3, $.4, $.5
+UGSOURCE 109 2211 8 eta [
+z,
+z,
+-z,
+1
+]
+UGTARGET 109 2211 8 stratum 12 N=4 E=[ 1, 2, 0, 0 ] P=[
+[ 1, 1, -3, 1 ]
+] words [
+[ 3, 4, 4, 4 ],
+[ 2, 2, 3, 4 ],
+[ 2, 2, 4, 3 ],
+[ 2, 3, 2, 4 ],
+[ 1, 1, 2, 3 ],
+[ 1, 1, 3, 2 ],
+[ 1, 2, 1, 3 ]
+]
+UGCLOSURE 109 2211 8 st012_111111_2 in K[s_1..s_1, c_1..c_7] (saturated by the denominators and the s_j): [
+$.1*$.5 + $.3,
+$.1^2*$.5 + $.4,
+$.6 + $.8,
+$.1*$.7 - $.8
+]
+UGCLOSURE 109 2211 8 st012_111111_3 in K[s_1..s_1, c_1..c_7] (saturated by the denominators and the s_j): [
+$.1*$.5 + $.3,
+$.1^2*$.5 + $.4,
+$.6 - $.8,
+$.1*$.7 + $.8
+]
+UGCLOSURE 109 2211 8 st012_111111_4 in K[s_1..s_1, c_1..c_7] (saturated by the denominators and the s_j): [
+-$.1*$.5 + $.3,
+-$.1^2*$.5 + $.4,
+$.6 + z*$.8,
+$.1*$.7 + z*$.8
+]
+UGCLOSURE 109 2211 8 st012_111111_5 in K[s_1..s_1, c_1..c_7] (saturated by the denominators and the s_j): [
+-$.1*$.5 + $.3,
+-$.1^2*$.5 + $.4,
+$.6 - z*$.8,
+$.1*$.7 - z*$.8
+]
+UGTEST 109 2211 8 st012_111111_2 pi=[ 3, 4, 2, 1 ] k=3 equations 35 GB 3 proper true (1.0E-2s)
+UGCONTAINED 109 2211 8 st012_111111_2 CANDIDATE pi=[ 3, 4, 2, 1 ] k=3 dim=2
+UGGB 109 2211 8 st012_111111_2 [
+$.1 + $.1*$.4/($.2*$.3)*$.2,
+$.2*$.4*$.5 + $.2*$.3*$.4/($.1*$.4^2 - $.2^2*$.3),
+$.3 + $.2/$.4*$.4
+]
+UGTEST 109 2211 8 st012_111111_3 pi=[ 3, 4, 2, 1 ] k=3 equations 37 GB 1 proper false (0.0s)
+UGTEST 109 2211 8 st012_111111_4 pi=[ 3, 4, 2, 1 ] k=3 equations 37 GB 1 proper false (0.0s)
+UGTEST 109 2211 8 st012_111111_5 pi=[ 3, 4, 2, 1 ] k=3 equations 37 GB 1 proper false (0.0s)
+UGTEST 109 2211 8 st012_111111_2 pi=[ 4, 3, 2, 1 ] k=3 equations 35 GB 3 proper true (0.0s)
+UGCONTAINED 109 2211 8 st012_111111_2 CANDIDATE pi=[ 4, 3, 2, 1 ] k=3 dim=2
+UGGB 109 2211 8 st012_111111_2 [
+$.1 + $.2/$.4*$.2,
+$.2*$.4*$.5 + -$.2*$.3*$.4/($.1*$.4^2 - $.2^2*$.3),
+$.3 + $.1*$.4/($.2*$.3)*$.4
+]
+UGTEST 109 2211 8 st012_111111_3 pi=[ 4, 3, 2, 1 ] k=3 equations 37 GB 1 proper false (0.0s)
+UGTEST 109 2211 8 st012_111111_4 pi=[ 4, 3, 2, 1 ] k=3 equations 37 GB 1 proper false (0.0s)
+UGTEST 109 2211 8 st012_111111_5 pi=[ 4, 3, 2, 1 ] k=3 equations 37 GB 1 proper false (1.0E-2s)
+UGRESULT 109 2211 8 target_stratum 12 hits [ st012_111111_2 ] reasons { CONTAINED, eta_off_stratum, not_contained } field Multivariate rational function field of rank 5 over K
+Variables: $.1, $.2, $.3, $.4, $.5 (0.1s)
+UGDONE 109 2211 8
+
+Total time: 1.070 seconds, Total memory usage: 32.09MB

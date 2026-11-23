@@ -1,0 +1,35 @@
+Magma V2.25-7     Tue Oct  6 2026 08:40:10 on ottawa   [Seed = 1960505866]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st114_222_16.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [114 222 16] toric-solving...
+    ToricSolver: 48 equations, 19 variables, rank 12, nullity 7
+      invariant factors > 1: [ 2 ]
+[114 222 16] ELIM: U2 needs a root: adjoin $.1, Ls -> 2; restarting
+[114 222 16] ELIM: 14 steps (14 eliminations, transforms [ S2 ]), 5 free
+HILB 114 222 16 degree 3 dim 22 expected 20 (10.3s)
+VERDICT 114 222 16 DEAD_HILBERT method=ELIM_EXT[;s=t^2]_SPLIT2 dims=[ <3, 22, 20> ] (10.3s)
+
+Total time: 9.679 seconds, Total memory usage: 32.09MB

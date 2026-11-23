@@ -1,0 +1,42 @@
+Magma V2.25-7     Wed Sep 30 2026 09:14:19 on ottawa   [Seed = 432961579]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st044_21111_5.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 44 21111 5 CANDIDATE method=BINOMIAL dims=[] (9.0E-2s)
+REL 44 21111 5 x1*x2 + -K1.1^2*$.4/($.1^2*$.3)*x3^2 + -K1.1^3*$.2/($.1*$.3)*x4^2
+REL 44 21111 5 x1*x3 + K1.1^3/$.1*x3*x1
+REL 44 21111 5 x1*x4 + -K1.1^3/$.1*x4*x1
+REL 44 21111 5 x2*x1 + $.4/$.3*x3^2 + K1.1*$.1*$.2/$.3*x4^2
+REL 44 21111 5 x2*x3 + K1.1*$.1*x3*x2
+REL 44 21111 5 x2*x4 + K1.1*$.1*x4*x2
+MODULI 44 21111 5 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=1
+DONE 44 21111 5 (0.1s)
+KOSZUL 44 21111 5 dual_relations=10
+KOSZUL 44 21111 5 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (7.0E-2s)
+KVERDICT 44 21111 5 NOT_PBW no quadratic GB in 48 orders (0.4s, total 0.5s)
+RTEST_D 44 21111 5 FAIL initial_spaces=6 pbw=4 pbw_wrong_dual_hilbert=4 (1.7s)
+RTEST_O 44 21111 5 FAIL x1:projections_rank_3_3_4 x2:projections_rank_3_3_4 x3:xi^2_term x4:xi^2_term x1op:projections_rank_3_3_4 x2op:projections_rank_3_3_4 x3op:xi^2_term x4op:xi^2_term (1.7s)
+RVERDICT 44 21111 5 NOT_PBW_NO_CERTIFICATE (1.7s, total 2.2s)
+
+Total time: 3.210 seconds, Total memory usage: 32.09MB

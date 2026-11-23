@@ -1,0 +1,7 @@
+F47 METHOD 86 21111 13 RATIONAL
+F47 RELN 86 21111 13 x1*x2 + p4/p3*x3*x4 + z^3*p4/p3*x4*x3
+F47 RELN 86 21111 13 x1*x3 + (-z^3 + z^2 - z + 1)*x3*x1
+F47 RELN 86 21111 13 x1*x4 + -z*p1/p4*x2^2 + -z^2*x4*x1
+F47 RELN 86 21111 13 x2*x1 + (z^3 - z^2 + z - 1)*p4/p3*x3*x4 + -z^2*p4/p3*x4*x3
+F47 RELN 86 21111 13 x2*x3 + z^3*x3*x2
+F47 RELN 86 21111 13 x2*x4 + -z^2*p2/p4*x3^2 + z*x4*x2

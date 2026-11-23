@@ -1,0 +1,89 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 70 21111 3 CANDIDATE method=RATIONAL dims=[] (2.0E-2s)
+REL 70 21111 3 x1^2 + $.3/$.4*x2*x3 + -z*$.3/$.4*x3*x2
+REL 70 21111 3 x1*x2 + $.3/$.1*x3^2 + $.2/$.1*x4^2
+REL 70 21111 3 x1*x3 + (-z + 1)*x3*x1
+REL 70 21111 3 x1*x4 + (-z + 1)*x4*x1
+REL 70 21111 3 x2*x1 + (z - 1)*$.3/$.1*x3^2 + (z - 1)*$.2/$.1*x4^2
+REL 70 21111 3 x2*x4 + z*x4*x2
+LIE 70 21111 3 dim=1
+LIEBASIS 70 21111 3 [
+-1,
+0,
+0,
+0,
+0,
+-1,
+0,
+0,
+0,
+0,
+-1,
+0,
+0,
+0,
+0,
+-1
+]
+MINPOLY 70 21111 3 $.1 + 46 squarefree=true
+PARAM 70 21111 3 support_words=30 rank=4 finite_twists=6 free=[
+[ 1, 1, 1, 1 ]
+] MM2=6 nu=[ 4, 2, 0, 3 ]/6
+PFAM 70 21111 3 twist=[ 0, 0, 0, 0 ] nu'_const_order=0 nu'_s_exps=[
+[ 0 ],
+[ 0 ],
+[ 0 ],
+[ 0 ]
+] nondiag_pairs=0
+PFAM 70 21111 3 twist=[ 0, 0, 0, 1/2 ] nu'_const_order=0 nu'_s_exps=[
+[ 0 ],
+[ 0 ],
+[ 0 ],
+[ 0 ]
+] nondiag_pairs=0
+PFAM 70 21111 3 twist=[ 1/3, 0, 2/3, 1/6 ] nu'_const_order=0 nu'_s_exps=[
+[ 0 ],
+[ 0 ],
+[ 0 ],
+[ 0 ]
+] nondiag_pairs=0
+PFAM 70 21111 3 twist=[ 1/3, 0, 2/3, 2/3 ] nu'_const_order=0 nu'_s_exps=[
+[ 0 ],
+[ 0 ],
+[ 0 ],
+[ 0 ]
+] nondiag_pairs=0
+PFAM 70 21111 3 twist=[ 2/3, 0, 1/3, 1/3 ] nu'_const_order=0 nu'_s_exps=[
+[ 0 ],
+[ 0 ],
+[ 0 ],
+[ 0 ]
+] nondiag_pairs=0
+PFAM 70 21111 3 twist=[ 2/3, 0, 1/3, 5/6 ] nu'_const_order=0 nu'_s_exps=[
+[ 0 ],
+[ 0 ],
+[ 0 ],
+[ 0 ]
+] nondiag_pairs=0
+PARAMDONE 70 21111 3

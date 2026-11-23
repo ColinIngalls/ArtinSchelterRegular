@@ -1,0 +1,1151 @@
+{
+ "known": [
+  {
+   "name": "AlgebraA",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:5,d0:10 | d1:3",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraA5",
+   "diag": true,
+   "strata": [
+    12
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1",
+   "exact": [
+    "st012_111111_2",
+    "st012_111111_3",
+    "st012_111111_4",
+    "st012_111111_5"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraB",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:16 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraC",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:16 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraCassidyVancliff1",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraCassidyVancliff2",
+   "diag": true,
+   "strata": [
+    135
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 |  | ",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraCassidyVancliff3Spec",
+   "diag": true,
+   "strata": [
+    135
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d0:11 | d0:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraClifford",
+   "diag": true,
+   "strata": [
+    135
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 |  | ",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraColinBrent",
+   "diag": true,
+   "strata": [
+    135
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:3 | d1:3",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraD",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:4,d0:12 | d1:4",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraE",
+   "diag": true,
+   "strata": [
+    74
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:16 | d1:2",
+   "exact": [
+    "st074_220110_5",
+    "st074_220110_6",
+    "st074_221001_11",
+    "st074_221001_12"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraE3",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraF",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:17 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraF1",
+   "diag": true,
+   "strata": [
+    7
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:5,d0:5 | d1:5",
+   "exact": [
+    "st007_111111_2"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraF2",
+   "diag": true,
+   "strata": [
+    42
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:5,d0:8 | d1:5",
+   "exact": [
+    "st042_21111_2",
+    "st042_21111_3"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraF3",
+   "diag": true,
+   "strata": [
+    114
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraF4",
+   "diag": true,
+   "strata": [
+    90
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:3,d0:17 | d1:3",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraF5",
+   "diag": true,
+   "strata": [
+    21
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:3,d0:16 | d1:3",
+   "exact": [
+    "st021_111111_4"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraG",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:4,d0:12 | d1:4",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraH",
+   "diag": false,
+   "strata": [
+    121
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:3 | d2:1,d1:5 | d2:1,d1:1",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED (mu not diagonalisable)"
+  },
+  {
+   "name": "AlgebraI",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:17 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraJ",
+   "diag": true,
+   "strata": [
+    74
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:16 | d1:2",
+   "exact": [
+    "st074_220110_5",
+    "st074_220110_6",
+    "st074_221001_11",
+    "st074_221001_12"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraK",
+   "diag": true,
+   "strata": [
+    3
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:6 | d1:6",
+   "exact": [
+    "st003_111111_1",
+    "st003_111111_2"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraKirkmanR",
+   "diag": true,
+   "strata": [
+    135
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:16 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraKirkmanS",
+   "diag": true,
+   "strata": [
+    135
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d0:6 | d0:6",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraKirkmanT",
+   "diag": true,
+   "strata": [
+    135
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d0:2 | d0:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraL",
+   "diag": true,
+   "strata": [
+    72
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:6 | d1:6",
+   "exact": [
+    "st072_2211_4"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraL112",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraL112sigma",
+   "diag": true,
+   "strata": [
+    114
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraM",
+   "diag": true,
+   "strata": [
+    121
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:6 | d1:6",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraN",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:16 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraO",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:16 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraP",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:16 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraPolynomialRingDim4",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraQ",
+   "diag": true,
+   "strata": [
+    74
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:4,d0:12 | d1:4",
+   "exact": [
+    "st074_220110_10",
+    "st074_220110_11",
+    "st074_220110_12",
+    "st074_220110_9",
+    "st074_221001_10",
+    "st074_221001_7",
+    "st074_221001_8",
+    "st074_221001_9"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraR",
+   "diag": true,
+   "strata": [
+    75
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:16 | d1:2",
+   "exact": [
+    "st075_221010_1"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraR3a",
+   "diag": false,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:3 | d2:1,d1:6 | d2:1",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED (mu not diagonalisable)"
+  },
+  {
+   "name": "AlgebraS",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:18 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraS23sigma",
+   "diag": false,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED (mu not diagonalisable)"
+  },
+  {
+   "name": "AlgebraSInfinity",
+   "diag": true,
+   "strata": [
+    135
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 |  | ",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSInfinityTwist",
+   "diag": true,
+   "strata": [
+    135
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 |  | ",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSd1",
+   "diag": true,
+   "strata": [
+    129
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:5 | d1:5",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSd1Twist",
+   "diag": true,
+   "strata": [
+    135
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 |  | ",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSd2",
+   "diag": true,
+   "strata": [
+    129
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:5 | d1:5",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSd2Twist",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSd3",
+   "diag": true,
+   "strata": [
+    129
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:5 | d1:5",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSd3Twist",
+   "diag": true,
+   "strata": [
+    135
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 |  | ",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSd4",
+   "diag": true,
+   "strata": [
+    129
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:5 | d1:5",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSd4Twist",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSd5",
+   "diag": true,
+   "strata": [
+    129
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:5 | d1:5",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSd5Twist",
+   "diag": true,
+   "strata": [
+    135
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 |  | ",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSd6",
+   "diag": true,
+   "strata": [
+    129
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:5 | d1:5",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSd6Twist",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSheltonTingey",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSklyanin",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraSklyaninTwist",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraStwothree",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraT",
+   "diag": true,
+   "strata": [
+    76
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:17 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraTetrahedron",
+   "diag": true,
+   "strata": [
+    1
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:6 | d1:6",
+   "exact": [
+    "st001_111111_1"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraU",
+   "diag": true,
+   "strata": [
+    76
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:17 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraV",
+   "diag": true,
+   "strata": [
+    74
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:4,d0:12 | d1:4",
+   "exact": [
+    "st074_220110_10",
+    "st074_220110_11",
+    "st074_220110_12",
+    "st074_220110_9",
+    "st074_221001_10",
+    "st074_221001_7",
+    "st074_221001_8",
+    "st074_221001_9"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraVancliff",
+   "diag": true,
+   "strata": [
+    42
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:5,d0:8 | d1:5",
+   "exact": [
+    "st042_21111_2",
+    "st042_21111_3"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraVancliffTwist",
+   "diag": true,
+   "strata": [
+    42
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:5,d0:8 | d1:5",
+   "exact": [
+    "st042_21111_2",
+    "st042_21111_3"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "AlgebraW",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:16 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraX",
+   "diag": false,
+   "strata": [
+    121
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:3 | d2:1,d1:5 | d2:1,d1:1",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED (mu not diagonalisable)"
+  },
+  {
+   "name": "AlgebraY",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:4,d0:12 | d1:4",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "AlgebraZ",
+   "diag": true,
+   "strata": [
+    124
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:2,d0:16 | d1:2",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "CainesAlgebra",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "CentExtTypeB",
+   "diag": true,
+   "strata": [
+    133
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "CentExtTypeE",
+   "diag": true,
+   "strata": [
+    47
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "NO_MATCH"
+  },
+  {
+   "name": "CentExtTypeH",
+   "diag": true,
+   "strata": [
+    108
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "CentExtTypeS1",
+   "diag": true,
+   "strata": [
+    2
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "NO_MATCH"
+  },
+  {
+   "name": "CentExtTypeS1dash",
+   "diag": true,
+   "strata": [
+    114
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "CentExtTypeS2",
+   "diag": true,
+   "strata": [
+    5
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "NO_MATCH"
+  },
+  {
+   "name": "CentralExtensions",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "LieAlgebra1",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "LieAlgebra2",
+   "diag": false,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED (mu not diagonalisable)"
+  },
+  {
+   "name": "LieAlgebra3",
+   "diag": false,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED (mu not diagonalisable)"
+  },
+  {
+   "name": "LieAlgebra4",
+   "diag": false,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED (mu not diagonalisable)"
+  },
+  {
+   "name": "LieAlgebrasl2",
+   "diag": true,
+   "strata": [
+    136
+   ],
+   "consistent": true,
+   "x400": "zero",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "OreExtTypeA1",
+   "diag": true,
+   "strata": [
+    46
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1",
+   "exact": [],
+   "geom": [],
+   "status": "NO_MATCH_C_TIMEOUT_IN_STRATUM"
+  },
+  {
+   "name": "OreExtTypeA2",
+   "diag": true,
+   "strata": [
+    46
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1",
+   "exact": [],
+   "geom": [],
+   "status": "NO_MATCH_C_TIMEOUT_IN_STRATUM"
+  },
+  {
+   "name": "OreExtTypeA3",
+   "diag": true,
+   "strata": [
+    46
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1",
+   "exact": [],
+   "geom": [],
+   "status": "NO_MATCH_C_TIMEOUT_IN_STRATUM"
+  },
+  {
+   "name": "OreExtTypeB1",
+   "diag": true,
+   "strata": [
+    125
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "OreExtTypeE1",
+   "diag": true,
+   "strata": [
+    45
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1",
+   "exact": [
+    "st045_111111_1",
+    "st045_111111_2"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "OreExtTypeE2",
+   "diag": true,
+   "strata": [
+    125
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "OreExtTypeHI",
+   "diag": true,
+   "strata": [
+    91
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1",
+   "exact": [],
+   "geom": [],
+   "status": "STRATUM_UNFINISHED"
+  },
+  {
+   "name": "OreExtTypeHII",
+   "diag": true,
+   "strata": [
+    12
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1",
+   "exact": [
+    "st012_111111_2",
+    "st012_111111_3",
+    "st012_111111_4",
+    "st012_111111_5"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "OreExtTypeS1dash",
+   "diag": true,
+   "strata": [
+    7
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:5,d0:5 | d1:5",
+   "exact": [
+    "st007_111111_2"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  },
+  {
+   "name": "OreExtTypeS2",
+   "diag": true,
+   "strata": [
+    72
+   ],
+   "consistent": true,
+   "x400": "d2:4 | d2:4 | d1:6 | d1:6",
+   "exact": [
+    "st072_2211_4"
+   ],
+   "geom": [],
+   "status": "MATCH_EXACT"
+  }
+ ]
+}

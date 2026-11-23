@@ -1,0 +1,54 @@
+Magma V2.25-7     Tue Oct  6 2026 20:06:09 on ottawa   [Seed = 579716145]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st095_2211_1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 95 2211 1 CANDIDATE method=RATIONAL dims=[] (2.0E-2s)
+REL 95 2211 1 x1*x2 + (-z^6*$.3*$.6 + z^6*$.5^2)/($.3*$.6 - $.4*$.5)*x2*x1 + (-z^6*$.3*$.4 + z^6*$.3*$.5)/($.3*$.6 - $.4*$.5)*x3*x1 + (-z^2*$.1*$.5 + z^2*$.2*$.3)/($.3*$.6 - $.4*$.5)*x4^2
+REL 95 2211 1 x1*x3 + (z^6*$.4*$.6 - z^6*$.5*$.6)/($.3*$.6 - $.4*$.5)*x2*x1 + (-z^6*$.3*$.6 + z^6*$.4^2)/($.3*$.6 - $.4*$.5)*x3*x1 + (z^2*$.1*$.6 - z^2*$.2*$.4)/($.3*$.6 - $.4*$.5)*x4^2
+REL 95 2211 1 x1*x4 + -z^7*x4*x1
+REL 95 2211 1 x2^2 + $.4/$.6*x2*x3 + $.5/$.6*x3*x2 + $.3/$.6*x3^2
+REL 95 2211 1 x2*x4 + z*x4*x2
+REL 95 2211 1 x3*x4 + z*x4*x3
+MODULI 95 2211 1 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 95 2211 1 (5.0E-2s)
+ISUPPORT 95 2211 1 [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 ]
+IETA 95 2211 1 [
+z^5,
+-z^5,
+-z^5,
+z
+]
+ISTAB 95 2211 1 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 1, 3, 2, 4 ]
+], galois [ 1, 3, 5, 7, 9, 11, 13, 15 ], dimQ 6, others [ st095_2211_1, st095_2211_12, st095_2211_13, st095_2211_15, st095_2211_8 ] dims [ 6, 5, 5, 5, 6 ]
+ISAME 95 2211 1 id st095_2211_1 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 95 2211 1 id st095_2211_1 pi=[ 1, 3, 2, 4 ] k=1
+IFAMILY 95 2211 1 matches [ st095_2211_1 ] (7.0E-2s)
+ITWIST 95 2211 1 G positive-dimensional (rank L = 2)
+ILAMBDA 95 2211 1 rank_Lambda=11 jacobian_rank_wrt_Ft_vars=3 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 95 2211 1 (8.0E-2s)
+
+Total time: 0.700 seconds, Total memory usage: 32.09MB

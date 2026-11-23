@@ -1,0 +1,59 @@
+Magma V2.25-7     Fri Oct  2 2026 09:17:54 on ottawa   [Seed = 1940305469]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st091_2211_7.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [91 2211 7] toric-solving...
+    ToricSolver: 9 equations, 14 variables, rank 7, nullity 7
+      invariant factors > 1: [ 2 ]
+[91 2211 7] ELIM: U2 needs a root: adjoin $.1^2 + 1, Ls -> 1; restarting
+[91 2211 7] ELIM: 9 steps (9 eliminations, transforms [ S2 ]), 5 free
+VERDICT 91 2211 7 CANDIDATE method=ELIM_EXT[$.1^2 + 1;s=t^1]_SPLIT2 dims=[] (3.0s)
+REL 91 2211 7 x1^2 + (1/2*$.1*$.1^2*$.3 - 1/2*$.1*$.2)/$.6*x2*x4 + (-1/2*$.1*$.1^2*$.3 + 1/2*$.1*$.2)/$.6*x4*x2
+REL 91 2211 7 x1*x2 + -$.1^2*$.5/$.6*x1*x4 + $.1*x2*x1 + -$.1*$.1^2*$.5/$.6*x4*x1
+REL 91 2211 7 x1*x3 + $.1/$.1*x3*x1
+REL 91 2211 7 x2^2 + (1/2*$.1^2*$.3 + 1/2*$.2)/$.4*x2*x4 + (1/2*$.1^2*$.3 + 1/2*$.2)/$.4*x4*x2 + (-1/2*$.1^4*$.3*$.4*$.5 + 1/2*$.1^2*$.2*$.3*$.6 + 1/2*$.1^2*$.2*$.4*$.5 + 1/2*$.2^2*$.6)/($.4^2*$.6)*x4^2
+REL 91 2211 7 x2*x3 + (1/2*$.1^2*$.4*$.5 + 1/2*$.2*$.6)/($.1*$.4*$.6)*x3*x4 + (-1/2*$.1^2*$.4*$.5 + 1/2*$.2*$.6)/($.4*$.6)*x4*x3
+REL 91 2211 7 x3*x2 + (-1/2*$.1^2*$.4*$.5 + 1/2*$.2*$.6)/($.4*$.6)*x3*x4 + (1/2*$.1^3*$.4*$.5 + 1/2*$.1*$.2*$.6)/($.4*$.6)*x4*x3
+MODULI 91 2211 7 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=1
+DONE 91 2211 7 (3.3s)
+ISUPPORT 91 2211 7 [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 ]
+IETA 91 2211 7 [
+-$.1,
+$.1,
+1/$.1^3,
+$.1
+]
+ISTAB 91 2211 7 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 1, 4, 3, 2 ]
+], galois [ 1 ], dimQ 5, others [ st091_2211_1, st091_2211_10, st091_2211_11, st091_2211_2, st091_2211_5, st091_2211_6, st091_2211_7, st091_2211_7g1, st091_2211_7g2 ] dims [ 6, 5, 5, 6, 5, 5, 5, 5, 5 ]
+ISAME 91 2211 7 id st091_2211_7 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 91 2211 7 id st091_2211_7 pi=[ 1, 4, 3, 2 ] k=1
+IFAMILY 91 2211 7 matches [ st091_2211_7 ] (1.1s)
+ITWIST 91 2211 7 G positive-dimensional (rank L = 2)
+ILAMBDA 91 2211 7 rank_Lambda=11 jacobian_rank_wrt_Ft_vars=3 method=ELIM_EXT[$.1^2 + 1;s=t^1]_SPLIT2 (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 91 2211 7 (1.3s)
+
+Total time: 4.790 seconds, Total memory usage: 32.09MB

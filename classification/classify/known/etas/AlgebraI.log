@@ -1,0 +1,44 @@
+Magma V2.25-7     Wed Sep 30 2026 11:11:53 on ottawa   [Seed = 3161190459]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "AlgebraI.m"
+KNOWN AlgebraI rank_R=6 dim_omega=1 (5.0E-2s)
+KETA AlgebraI [
+-2*ii*h^2,
+-2*ii*h^2,
+1/2*ii/h^2,
+1/2*ii/h^2
+] (file: [
+-1/2*ii/h^2,
+-1/2*ii/h^2,
+2*ii*h^2,
+2*ii*h^2
+])
+KATOMS AlgebraI [
+[ 0, 1, 0, 1 ],
+[ 0, 1, 1, 0 ],
+[ 0, 2, 0, 2 ],
+[ 0, 2, 1, 1 ],
+[ 0, 2, 2, 0 ],
+[ 1, 0, 0, 1 ],
+[ 1, 0, 1, 0 ],
+[ 1, 1, 0, 2 ],
+[ 1, 1, 1, 1 ],
+[ 1, 1, 2, 0 ],
+[ 2, 0, 0, 2 ],
+[ 2, 0, 1, 1 ],
+[ 2, 0, 2, 0 ]
+]
+KSUPP AlgebraI [
+[ 0, 2, 0, 2 ],
+[ 0, 2, 1, 1 ],
+[ 0, 2, 2, 0 ],
+[ 1, 1, 0, 2 ],
+[ 1, 1, 1, 1 ],
+[ 1, 1, 2, 0 ],
+[ 2, 0, 0, 2 ],
+[ 2, 0, 1, 1 ],
+[ 2, 0, 2, 0 ]
+]
+
+Total time: 1.129 seconds, Total memory usage: 32.09MB

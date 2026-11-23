@@ -1,0 +1,25 @@
+Magma V2.25-7     Fri Sep 25 2026 20:53:20 on ottawa   [Seed = 2321020796]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st062.m"
+STRATUM 62 NC=10 blocks=[ 5x5, 4x2, 2x4 ] granks=[ 5, 2, 2 ] caps=[ 4, 1, 1 ] combos=1
+COMP 62 [ 4, 1, 1 ] 1 dim=6 zero=[]
+GEN 62 [ 4, 1, 1 ] 1 c[1]*c[2]*c[6] + -1*c[1]*c[10]^2 + -1*c[2]*c[7]^2 + -1/s1*c[2]*c[9]^2 + -1*c[3]^2*c[6] + 2*c[3]*c[7]*c[10] + -1/s1*c[5]^2*c[6] + 2/s1*c[5]*c[9]*c[10]
+GEN 62 [ 4, 1, 1 ] 1 c[3]*c[5] + -1*c[4]^2
+GEN 62 [ 4, 1, 1 ] 1 c[3]*c[8] + -1*c[4]*c[7]
+GEN 62 [ 4, 1, 1 ] 1 c[3]*c[9] + -1*c[5]*c[7]
+GEN 62 [ 4, 1, 1 ] 1 c[4]*c[8] + -1*c[5]*c[7]
+GEN 62 [ 4, 1, 1 ] 1 c[4]*c[9] + -1*c[5]*c[8]
+GEN 62 [ 4, 1, 1 ] 1 c[7]*c[9] + -1*c[8]^2
+COMP 62 [ 4, 1, 1 ] 2 dim=6 zero=[]
+GEN 62 [ 4, 1, 1 ] 2 c[2]*c[6] + -1*c[10]^2
+GEN 62 [ 4, 1, 1 ] 2 c[3]*c[5] + -1*c[4]^2
+GEN 62 [ 4, 1, 1 ] 2 c[3]*c[8] + -1*c[4]*c[7]
+GEN 62 [ 4, 1, 1 ] 2 c[3]*c[9] + -1*c[5]*c[7]
+GEN 62 [ 4, 1, 1 ] 2 c[4]*c[8] + -1*c[5]*c[7]
+GEN 62 [ 4, 1, 1 ] 2 c[4]*c[9] + -1*c[5]*c[8]
+GEN 62 [ 4, 1, 1 ] 2 c[7]*c[9] + -1*c[8]^2
+COMBO 62 [ 4, 1, 1 ] components=2 kept=2 (0.1s)
+STRATUM 62 DONE (0.2s)
+
+Total time: 0.680 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,46 @@
+Magma V2.25-7     Sat Nov 21 2026 10:51:06 on ottawa   [Seed = 343851745]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../relname/F35.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [76 2211 2] toric-solving...
+    ToricSolver: 5 equations, 12 variables, rank 4, nullity 8
+      all invariant factors are 1 -- no roots needed
+  [76 2211 2] STUCK after toric solve (10 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [76 2211 2] t-space round 1: relation 1 of 10 is linear in t2 -- eliminating (7 toric parameter(s) remain after this).
+  [76 2211 2] t-space round 2: relation 1 of 9 is linear in t7 -- eliminating (6 toric parameter(s) remain after this).
+  [76 2211 2] t-space elimination: STUCK after 2 round(s) -- no leftover relation is linear in any of the 6 remaining toric parameter(s) with a coefficient that is nonzero on the component (0 skipped).
+[76 2211 2] ELIM: B needs a root: adjoin $.1^2 + 1/4, Ls -> 1; restarting
+[76 2211 2] ELIM: 9 steps (7 eliminations, transforms [ A, B ]), 5 free
+SIMG 76 2211 2 s1 = s1
+FIELD 76 2211 2 r : $.1^2 + 1/4 = 0 over Cyclotomic Field of order 2 and degree 1
+METHOD 76 2211 2 ELIM_EXT[$.1^2 + 1/4;s=t^1]
+RELN 76 2211 2 x1^2 + (2*r*s1^2*p1^2 - 1/2*r*s1*p2^2)/(p2*p5)*x4^2
+RELN 76 2211 2 x1*x2 + p3/(s1*p4)*x2*x1 + (-s1*p4^2 + p3^2)/(s1*p4*p5)*x3*x1
+RELN 76 2211 2 x1*x3 - p5/(s1*p4)*x2*x1 - p3/(s1*p4)*x3*x1
+RELN 76 2211 2 x2^2 + p3/p5*x2*x3 + p3/p5*x3*x2 + (-s1*p4^2 + p3^2)/p5^2*x3^2
+RELN 76 2211 2 x2*x4 + (-2*r*s1*p1^2*p3 - 2*r*s1*p1*p2*p4 - 1/2*r*p2^2*p3)/(s1*p1^2*p4 - 1/4*p2^2*p4)*x4*x2 + (-2*r*s1^2*p1^2*p4^2 - 2*r*s1*p1^2*p3^2 - 4*r*s1*p1*p2*p3*p4 - 1/2*r*s1*p2^2*p4^2 - 1/2*r*p2^2*p3^2)/(s1*p1^2*p4*p5 - 1/4*p2^2*p4*p5)*x4*x3
+RELN 76 2211 2 x3*x4 + (2*r*s1*p1^2*p5 + 1/2*r*p2^2*p5)/(s1*p1^2*p4 - 1/4*p2^2*p4)*x4*x2 + (2*r*s1*p1^2*p3 + 2*r*s1*p1*p2*p4 + 1/2*r*p2^2*p3)/(s1*p1^2*p4 - 1/4*p2^2*p4)*x4*x3
+
+Total time: 1.850 seconds, Total memory usage: 32.09MB

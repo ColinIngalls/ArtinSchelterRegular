@@ -1,0 +1,63 @@
+Magma V2.25-7     Wed Sep 30 2026 12:45:21 on ottawa   [Seed = 3043156844]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st073_c2211_import.m"
+
+In file "st073_c2211_import.m", line 27, column 74:
+>>     eta := [ F!(z^E[i]) * &*[ F | F.j^P[j][i] : j in [1..m] ] : i in [1..D]
+                                                                            ^
+User error: Identifier 'D' has not been declared or assigned
+
+In file "st073_c2211_import.m", line 32, column 26:
+>> R<[c]> := PolynomialRing(F, NC);
+                            ^
+User error: Identifier 'F' has not been declared or assigned
+
+In file "st073_c2211_import.m", line 33, column 17:
+>> M := ZeroMatrix(R, NR, D^2);
+                   ^
+User error: Identifier 'R' has not been declared or assigned
+
+In file "st073_c2211_import.m", line 34, column 21:
+>> for t in Entries do M[t[1], t[2]] +:= c[t[3]] * &*[ eta[i]^t[4][i] : i in [
+                       ^
+User error: Identifier 'M' has not been declared or assigned
+
+In file "st073_c2211_import.m", line 35, column 20:
+>> Bs := [* Submatrix(M, b[1], b[2]) : b in Blocks *];
+                      ^
+User error: Identifier 'M' has not been declared or assigned
+
+In file "st073_c2211_import.m", line 42, column 28:
+>>     FF := FieldOfFractions(R);
+                              ^
+User error: Identifier 'R' has not been declared or assigned
+
+In file "st073_c2211_import.m", line 53, column 21:
+>> mid := func< a, b | D*(a-1) + b >;
+                       ^
+User error: Identifier 'D' has not been declared or assigned
+
+In file "st073_c2211_import.m", line 55, column 29:
+>> for a in [1..D], b in [a+1..D] do
+                               ^
+User error: Identifier 'D' has not been declared or assigned
+
+In file "st073_c2211_import.m", line 63, column 19:
+>> toR := hom< PR -> R | [ R!F.j : j in [1..m] ] cat [ c[k] : k in [1..NC] ] >
+                     ^
+User error: Identifier 'R' has not been declared or assigned
+
+In file "st073_c2211_import.m", line 70, column 17:
+>>     I := ideal< R | [ toR(g) : g in pg ] >;
+                   ^
+User error: Identifier 'R' has not been declared or assigned
+
+In file "st073_c2211_import.m", line 77, column 33:
+>>     low := exists{i : i in [1..#Bs] | r[i] gt 0 and
+                                   ^
+User error: Identifier 'Bs' has not been declared or assigned
+COMBO 73 [ 2, 2, 1, 1 ] components=0 kept=0 (1.0E-2s, via Macaulay2 minimalPrimes)
+STRATUM 73 DONE (1.0E-2s)
+
+Total time: 0.680 seconds, Total memory usage: 32.09MB

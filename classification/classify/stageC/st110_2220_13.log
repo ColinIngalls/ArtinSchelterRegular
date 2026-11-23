@@ -1,0 +1,42 @@
+Magma V2.25-7     Mon Oct  5 2026 02:34:39 on ottawa   [Seed = 2251270217]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st110_2220_13.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [110 2220 13] toric-solving...
+    ToricSolver: 13 equations, 15 variables, rank 7, nullity 8
+      all invariant factors are 1 -- no roots needed
+  [110 2220 13] STUCK after toric solve (23 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [110 2220 13] t-space round 1: relation 1 of 23 is linear in t2 -- eliminating (7 toric parameter(s) remain after this).
+  [110 2220 13] t-space round 2: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [110 2220 13] t-space round 2: relation 2 of 20 is linear in t2 -- eliminating (6 toric parameter(s) remain after this).
+  [110 2220 13] t-space elimination: STUCK after 2 round(s) -- no leftover relation is linear in any of the 6 remaining toric parameter(s) with a coefficient that is nonzero on the component (1 skipped).
+[110 2220 13] ELIM: U2 needs a root: adjoin $.1^2 + 2*z, Ls -> 1; restarting
+[110 2220 13] ELIM: 12 steps (12 eliminations, transforms [ S2 ]), 5 free
+HILB 110 2220 13 degree 3 dim 20 expected 20 (4.5s)
+HILB 110 2220 13 degree 4 dim 35 expected 35 (4.6s)
+HILB 110 2220 13 degree 5 dim 60 expected 56 (5.1s)
+VERDICT 110 2220 13 DEAD_HILBERT method=ELIM_EXT[$.1^2 + 2*z;s=t^1]_SPLIT2 dims=[ <3, 20, 20>, <4, 35, 35>, <5, 60, 56> ] (5.1s)
+
+Total time: 5.059 seconds, Total memory usage: 32.09MB

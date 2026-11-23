@@ -1,0 +1,43 @@
+Magma V2.25-7     Fri Oct  2 2026 09:39:20 on ottawa   [Seed = 2405061035]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st093_2211_1__091.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 93 2211 1 CANDIDATE method=RATIONAL dims=[] (4.0E-2s)
+REL 93 2211 1 x1^2 + (-$.2*$.4 + $.3^2)/($.3*$.6 - $.4*$.5)*x2*x3 + (-$.2*$.4 + $.3^2)/($.3*$.6 - $.4*$.5)*x3*x2 + (-$.1*$.4 + $.2*$.3)/($.3*$.6 - $.4*$.5)*x3^2
+REL 93 2211 1 x1*x2 + $.5/$.6*x1*x3 + x2*x1 + $.5/$.6*x3*x1
+REL 93 2211 1 x1*x4 + (-z + 1)*x4*x1
+REL 93 2211 1 x2^2 + ($.2*$.6 - $.3*$.5)/($.3*$.6 - $.4*$.5)*x2*x3 + ($.2*$.6 - $.3*$.5)/($.3*$.6 - $.4*$.5)*x3*x2 + ($.1*$.6 - $.2*$.5)/($.3*$.6 - $.4*$.5)*x3^2
+REL 93 2211 1 x2*x4 + (z - 1)*x4*x2
+REL 93 2211 1 x3*x4 + (z - 1)*x4*x3
+MODULI 93 2211 1 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 93 2211 1 (5.0E-2s)
+UCONTAINED 93 2211 1 st091_2211_1 CANDIDATE pi=[ 1, 4, 2, 3 ] k=1
+UCONTAINED 93 2211 1 st091_2211_1 CANDIDATE pi=[ 1, 4, 2, 3 ] k=5
+UCONTAINED 93 2211 1 st091_2211_1 CANDIDATE pi=[ 1, 2, 4, 3 ] k=1
+UCONTAINED 93 2211 1 st091_2211_1 CANDIDATE pi=[ 1, 2, 4, 3 ] k=5
+URESULT 93 2211 1 target_stratum 91 hits [ st091_2211_1:CANDIDATE ] reasons { support, CONTAINED, not_contained } (366.1s)
+UDONE 93 2211 1
+
+Total time: 304.910 seconds, Total memory usage: 187.56MB

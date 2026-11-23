@@ -1,0 +1,46 @@
+Magma V2.25-7     Tue Oct  6 2026 20:15:27 on ottawa   [Seed = 1340123704]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st102_2211_45__012.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 102 2211 45 CANDIDATE method=RATIONAL dims=[] (4.0E-2s)
+REL 102 2211 45 x1^2 + z^2*$.2/$.3*x4^2
+REL 102 2211 45 x1*x2 + z^7*x2*x1
+REL 102 2211 45 x1*x4 + -z*$.1/$.2*x3^2 + -1*x4*x1
+REL 102 2211 45 x2*x3 + z*x3*x2
+REL 102 2211 45 x2*x4 + -z*x4*x2
+REL 102 2211 45 x3*x4 + z^4*x4*x3
+MODULI 102 2211 45 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=0
+DONE 102 2211 45 (5.0E-2s)
+TTORUS 102 2211 45 dim 1 basis [
+(0 1 0)
+]
+TCONTAINED 102 2211 45 st012_111111_4 CANDIDATE pi=[ 4, 3, 1, 2 ] k=1
+TCONTAINED 102 2211 45 st012_111111_4 CANDIDATE pi=[ 4, 3, 1, 2 ] k=5
+TCONTAINED 102 2211 45 st012_111111_4 CANDIDATE pi=[ 4, 3, 1, 2 ] k=9
+TCONTAINED 102 2211 45 st012_111111_4 CANDIDATE pi=[ 4, 3, 1, 2 ] k=13
+TRESULT 102 2211 45 target_stratum 12 hits [ st012_111111_4:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (0.2s)
+TDONE 102 2211 45
+
+Total time: 1.020 seconds, Total memory usage: 32.09MB

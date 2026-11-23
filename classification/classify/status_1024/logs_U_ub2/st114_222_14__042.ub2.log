@@ -1,0 +1,148 @@
+Magma V2.25-7     Sun Oct 11 2026 12:25:37 on ottawa   [Seed = 562099033]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st114_222_14__042.ub2.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [114 222 14] toric-solving...
+    ToricSolver: 19 equations, 13 variables, rank 5, nullity 8
+      invariant factors > 1: [ 2 ]
+[114 222 14] ELIM: U2 needs a root: adjoin $.1^2 + 1, Ls -> 2; restarting
+[114 222 14] ELIM: 13 steps (13 eliminations, transforms [ S2 ]), 6 free
+VERDICT 114 222 14 CANDIDATE method=ELIM_EXT[$.1^2 + 1;s=t^2]_SPLIT2 dims=[] (5.7s)
+REL 114 222 14 x1*x2 + $.1*$.7/($.1*$.2)*x3^2 + $.1*$.3/($.1*$.2)*x3*x4 + $.1*$.5/($.1*$.2)*x4*x3 + ($.1*$.1*$.3*$.4*$.6 - $.1*$.1*$.4^2*$.7 + $.1*$.1*$.4*$.5*$.6 + $.3*$.5*$.7)/($.1^2*$.2*$.6^2 - $.1*$.1*$.2*$.7^2)*x4^2
+REL 114 222 14 x1*x3 + ($.1*$.4*$.6 - $.1*$.5*$.7)/($.1*$.4*$.7 - $.1*$.5*$.6)*x3*x1 + ($.1*$.3*$.4*$.6 - $.1*$.4^2*$.7 + $.1*$.4*$.5*$.6 - $.1*$.3*$.5*$.7)/($.1*$.4*$.7^2 - $.1*$.5*$.6*$.7)*x4*x1
+REL 114 222 14 x1*x4 + (-$.1*$.6^2 + $.1*$.7^2)/($.1*$.4*$.7 - $.1*$.5*$.6)*x3*x1 + (-$.1*$.3*$.6^2 + $.1*$.4*$.6*$.7 - $.1*$.5*$.6^2 + $.1*$.3*$.7^2)/($.1*$.4*$.7^2 - $.1*$.5*$.6*$.7)*x4*x1
+REL 114 222 14 x2*x1 + $.7/$.2*x3^2 + $.3/$.2*x3*x4 + $.5/$.2*x4*x3 + ($.1*$.3*$.4*$.6 - $.1*$.4^2*$.7 + $.1*$.4*$.5*$.6 - $.1*$.3*$.5*$.7)/($.1*$.2*$.6^2 - $.1*$.2*$.7^2)*x4^2
+REL 114 222 14 x2*x3 + (-$.1*$.1*$.3*$.6^2 + $.1*$.1*$.4*$.6*$.7 - $.1*$.1*$.5*$.6^2 - $.5*$.7^2)/($.3*$.6*$.7 - $.4*$.7^2)*x3*x2 + (-$.1*$.1*$.3*$.4*$.6 + $.1*$.1*$.4^2*$.7 - $.1*$.1*$.4*$.5*$.6 - $.3*$.5*$.7)/($.3*$.6*$.7 - $.4*$.7^2)*x4*x2
+REL 114 222 14 x2*x4 + ($.1*$.1*$.6^2 + $.7^2)/($.3*$.6 - $.4*$.7)*x3*x2 + ($.1*$.1*$.4*$.6 + $.3*$.7)/($.3*$.6 - $.4*$.7)*x4*x2
+MODULI 114 222 14 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=3
+DONE 114 222 14 (5.8s)
+OB2POINT 114 222 14 dimA3=20 syz=4 dimZ=17 dimB=13 homRR=36 HH2=4 (expected HH2=4 KSrank=3) (0.3s)
+OB2DIMS 114 222 14 dimZ=17 dimB=13 KSrank=3 HH2=4 extra=1 (dim H incl Hom=52)
+OB2NAK 114 222 14 dim W4 = 1
+OB2NAK 114 222 14 sigma0 = [
+64,
+0,
+0,
+0,
+0,
+1/64,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1
+] (diagonal: true)
+OB2NAK 114 222 14 e1 sigma1 = [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+-161691713816125528/1697822876332685*KK.1 - 7224041151704696/1697822876332685,
+374443968837343328/5093468628998055*KK.1 + 16729358456579296/5093468628998055,
+0,
+0,
+-601412784504607024/5093468628998055*KK.1 - 27027934284734768/5093468628998055,
+161691713816125528/1697822876332685*KK.1 + 7224041151704696/1697822876332685
+]
+OB2NAKBLOCK 114 222 14 e1 eigenvalue 1 indices [ 3, 4 ]: block [
+-161691713816125528/1697822876332685*KK.1 - 7224041151704696/1697822876332685,
+374443968837343328/5093468628998055*KK.1 + 16729358456579296/5093468628998055,
+-601412784504607024/5093468628998055*KK.1 - 27027934284734768/5093468628998055,
+161691713816125528/1697822876332685*KK.1 + 7224041151704696/1697822876332685
+] -> non-scalar (eigenvalues split)
+OB2NAKMU 114 222 14 e1 lambda=1 idx=[ 3, 4 ] charpoly=[
+-843519665554254072285170206427776/25943422674587326048033193783025*KK.1 + 3361660659225363555427822365088256/8647807558195775349344397927675,
+0,
+1
+] roots=[]
+OB2NAKBLOCK 114 222 14 e1 eigenvalue 1/64 indices [ 2 ]: block [
+0
+] -> zero
+OB2NAKMU 114 222 14 e1 lambda=1/64 idx=[ 2 ] charpoly=[
+0,
+1
+] roots=[
+<0, 1>
+]
+OB2NAKBLOCK 114 222 14 e1 eigenvalue 64 indices [ 1 ]: block [
+0
+] -> zero
+OB2NAKMU 114 222 14 e1 lambda=64 idx=[ 1 ] charpoly=[
+0,
+1
+] roots=[
+<0, 1>
+]
+OB2ATOMS 114 222 14 e1 surviving 5 of 11: [
+[ 0, 0, 1, 1 ],
+[ 0, 0, 2, 2 ],
+[ 1, 1, 0, 0 ],
+[ 1, 1, 1, 1 ],
+[ 2, 2, 0, 0 ]
+]
+OB2UBASIS 114 222 14 e1 [
+0,
+0,
+1/13484754864388926954683707180762688255387210015641600*(-50638969982574607031867028848610936916457629327575*L.1^3 - 19620964675710680650744645028735554629592220165854848*L.1 + 6742377432194463477341853590381344127693605007820800),
+1/306471701463384703515538799562788369440618409446400*(888402982150431702313456646466858542393993496975*L.1^3 + 344227450451064572820081491732202712799863511681664*L.1),
+0,
+0,
+1/13484754864388926954683707180762688255387210015641600*(50638969982574607031867028848610936916457629327575*L.1^3 + 19620964675710680650744645028735554629592220165854848*L.1 + 6742377432194463477341853590381344127693605007820800),
+1/306471701463384703515538799562788369440618409446400*(-888402982150431702313456646466858542393993496975*L.1^3 - 344227450451064572820081491732202712799863511681664*L.1),
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0
+] (absolute field degree 4)
+UDIAG omega vs w0: proportional true, reversed proportional false, supports equal true
+UBASIS applied: 26 words
+UDIAG 114 222 14 omega words 26, allowed words in B 28; best permutation [ 1, 2, 3, 4 ] leaves 0 words outside: []
+UCONTAINED 114 222 14 st042_21111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=1
+UCONTAINED 114 222 14 st042_21111_2 CANDIDATE pi=[ 3, 4, 1, 2 ] k=1
+UCONTAINED 114 222 14 st042_21111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=1
+UCONTAINED 114 222 14 st042_21111_2 CANDIDATE pi=[ 4, 3, 1, 2 ] k=1
+UCONTAINED 114 222 14 st042_21111_3 CANDIDATE pi=[ 1, 2, 4, 3 ] k=1
+UCONTAINED 114 222 14 st042_21111_2 CANDIDATE pi=[ 3, 4, 2, 1 ] k=1
+UCONTAINED 114 222 14 st042_21111_3 CANDIDATE pi=[ 2, 1, 4, 3 ] k=1
+UCONTAINED 114 222 14 st042_21111_2 CANDIDATE pi=[ 4, 3, 2, 1 ] k=1
+URESULT 114 222 14 target_stratum 42 hits [ st042_21111_3:CANDIDATE, st042_21111_2:CANDIDATE ] reasons { support, CONTAINED, not_contained } (0.1s)
+UDONE 114 222 14
+
+Total time: 8.210 seconds, Total memory usage: 32.09MB

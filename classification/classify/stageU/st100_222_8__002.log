@@ -1,0 +1,48 @@
+Magma V2.25-7     Fri Oct  2 2026 10:17:12 on ottawa   [Seed = 3946724838]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st100_222_8__002.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [100 222 8] toric-solving...
+    ToricSolver: 8 equations, 15 variables, rank 5, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [100 222 8] STUCK after toric solve (68 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [100 222 8] t-space round 1: relation 1 of 68 is linear in t1 -- eliminating (9 toric parameter(s) remain after this).
+  [100 222 8] t-space round 2: relation 1 of 64 is linear in t3 -- eliminating (8 toric parameter(s) remain after this).
+  [100 222 8] t-space round 3: relation 1 of 58 is linear in t5 -- eliminating (7 toric parameter(s) remain after this).
+  [100 222 8] t-space round 4: relation 1 of 31 is linear in t1 -- eliminating (6 toric parameter(s) remain after this).
+  [100 222 8] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+VERDICT 100 222 8 CANDIDATE method=TORIC_LINEAR dims=[] (18.1s)
+REL 100 222 8 x1^2 + z*$.5/$.6*x2*x1 + -1/2*$.5^2/$.6^2*x2^2 + -$.3/$.6*x3*x4 + (1/2*$.1^2*$.2*$.3*$.5^2*$.6^2 - 1/2*$.1^2*$.3^2*$.5^3*$.6 + 1/2*$.1*$.2*$.3*$.4*$.5^3*$.6 + 1/4*(z - 1)*$.1*$.3^2*$.4*$.5^4 + 1/4*$.2*$.3*$.4^2*$.5^4)/($.2^3*$.6^5 + (-z - 2)*$.2^2*$.3*$.5*$.6^4 + 1/2*(3*z + 2)*$.2*$.3^2*$.5^2*$.6^3 - 1/2*z*$.3^3*$.5^3*$.6^2)*x4*x3
+REL 100 222 8 x1*x2 + -z*x2*x1 + $.5/$.6*x2^2 + (-2*$.2*$.6 + 2*$.3*$.5)/$.5^2*x3*x4 + ($.1^2*$.2*$.6^2 - $.1^2*$.3*$.5*$.6 + $.1*$.2*$.4*$.5*$.6 + 1/2*(z - 1)*$.1*$.3*$.4*$.5^2 + 1/2*$.2*$.4^2*$.5^2)/($.2^2*$.6^3 + (-z - 1)*$.2*$.3*$.5*$.6^2 + 1/2*z*$.3^2*$.5^2*$.6)*x4*x3
+REL 100 222 8 x1*x3 + (-1/2*z*$.1*$.3*$.5^2 - 1/2*$.2*$.4*$.5^2)/($.2^2*$.6^2 + (-z - 1)*$.2*$.3*$.5*$.6 + 1/2*z*$.3^2*$.5^2)*x3*x1 + (-1/2*z*$.1*$.2^2*$.5^2*$.6^2 + 1/2*z*$.1*$.2*$.3*$.5^3*$.6 - 1/2*z*$.2^2*$.4*$.5^3*$.6 + 1/4*z*$.2*$.3*$.4*$.5^4)/($.2^3*$.6^4 + (-z - 2)*$.2^2*$.3*$.5*$.6^3 + 1/2*(3*z + 2)*$.2*$.3^2*$.5^2*$.6^2 - 1/2*z*$.3^3*$.5^3*$.6)*x3*x2
+REL 100 222 8 x1*x4 + ($.1*$.2*$.3*$.6^2 - $.1*$.3^2*$.5*$.6 + z*$.2^2*$.4*$.6^2 + (-z + 1)*$.2*$.3*$.4*$.5*$.6 + 1/2*(z - 1)*$.3^2*$.4*$.5^2)/($.1^2*$.2*$.6^2 - $.1^2*$.3*$.5*$.6 + $.1*$.2*$.4*$.5*$.6 + 1/2*(z - 1)*$.1*$.3*$.4*$.5^2 + 1/2*$.2*$.4^2*$.5^2)*x4*x1 + ($.1*$.2^2*$.6^2 - $.1*$.2*$.3*$.5*$.6 + 1/2*z*$.2*$.3*$.4*$.5^2)/($.1^2*$.2*$.6^2 - $.1^2*$.3*$.5*$.6 + $.1*$.2*$.4*$.5*$.6 + 1/2*(z - 1)*$.1*$.3*$.4*$.5^2 + 1/2*$.2*$.4^2*$.5^2)*x4*x2
+REL 100 222 8 x2*x3 + (-z*$.1*$.2*$.6^2 + z*$.1*$.3*$.5*$.6 - z*$.2*$.4*$.5*$.6 + 1/2*z*$.3*$.4*$.5^2)/($.2^2*$.6^2 + (-z - 1)*$.2*$.3*$.5*$.6 + 1/2*z*$.3^2*$.5^2)*x3*x1 + ($.1*$.2^2*$.5*$.6^3 - 3/2*$.1*$.2*$.3*$.5^2*$.6^2 + 1/2*$.1*$.3^2*$.5^3*$.6 + 1/2*$.2^2*$.4*$.5^2*$.6^2 + 1/2*(z - 1)*$.2*$.3*$.4*$.5^3*$.6 + 1/4*(-z + 1)*$.3^2*$.4*$.5^4)/($.2^3*$.6^4 + (-z - 2)*$.2^2*$.3*$.5*$.6^3 + 1/2*(3*z + 2)*$.2*$.3^2*$.5^2*$.6^2 - 1/2*z*$.3^3*$.5^3*$.6)*x3*x2
+REL 100 222 8 x2*x4 + (2*$.1*$.2^2*$.6^4 - 4*$.1*$.2*$.3*$.5*$.6^3 + 2*$.1*$.3^2*$.5^2*$.6^2 + z*$.2*$.3*$.4*$.5^2*$.6^2 - z*$.3^2*$.4*$.5^3*$.6)/($.1^2*$.2*$.5^2*$.6^2 - $.1^2*$.3*$.5^3*$.6 + $.1*$.2*$.4*$.5^3*$.6 + 1/2*(z - 1)*$.1*$.3*$.4*$.5^4 + 1/2*$.2*$.4^2*$.5^4)*x4*x1 + (2*z*$.1*$.2^2*$.6^3 - 3*z*$.1*$.2*$.3*$.5*$.6^2 + z*$.1*$.3^2*$.5^2*$.6 + z*$.2^2*$.4*$.5*$.6^2 - z*$.2*$.3*$.4*$.5^2*$.6)/($.1^2*$.2*$.5*$.6^2 - $.1^2*$.3*$.5^2*$.6 + $.1*$.2*$.4*$.5^2*$.6 + 1/2*(z - 1)*$.1*$.3*$.4*$.5^3 + 1/2*$.2*$.4^2*$.5^3)*x4*x2
+MODULI 100 222 8 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+DONE 100 222 8 (18.2s)
+URESULT 100 222 8 target_stratum 2 hits [] reasons { support } (1.0E-2s)
+UDONE 100 222 8
+
+Total time: 14.679 seconds, Total memory usage: 32.09MB

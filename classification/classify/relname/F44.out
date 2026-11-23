@@ -1,0 +1,7 @@
+F44 METHOD 86 21111 4 RATIONAL
+F44 RELN 86 21111 4 x1^2 + p3/p5*x2*x3 + p4/p5*x3*x2
+F44 RELN 86 21111 4 x1*x2 + -z^3*p4/p3*x2*x1 + -z^3*p1/p3*x4*x3
+F44 RELN 86 21111 4 x1*x3 + z^2*p3/p4*x3*x1 + z^2*p2/p4*x4^2
+F44 RELN 86 21111 4 x1*x4 + -z^2*x4*x1
+F44 RELN 86 21111 4 x2*x4 + z*x4*x2
+F44 RELN 86 21111 4 x3*x4 + z^3*x4*x3

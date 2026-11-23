@@ -1,0 +1,36 @@
+Magma V2.25-7     Sun Nov 22 2026 15:11:17 on ottawa   [Seed = 3800745397]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st111_222_19.pts.m"
+
+In file "st111_222_19.pts.m", line 1, column 1:
+>> load "SolvePipeline.m";
+   ^
+User error: Could not open file "SolvePipeline.m" (No such file or directory)
+PTS st111_222_19 dimQ=6 codim=11 zero=[ 16, 17 ]
+PTCAND st111_222_19 try=66 fix=[ <6, 8>, <9, 5>, <13, -6>, <10, 5>, <2, -9>, <15, 1> ] fibre_deg=6 vanish=true jacrank=11/11 nonzero=false
+PTCAND st111_222_19 try=87 fix=[ <8, -2>, <4, -8>, <14, 8>, <9, -6>, <10, -6>, <6, 1> ] fibre_deg=2 vanish=true jacrank=11/11 nonzero=false
+PTCAND st111_222_19 try=108 fix=[ <10, 1>, <7, 8>, <12, -8>, <5, -9>, <4, -3>, <9, -1> ] fibre_deg=1 vanish=true jacrank=11/11 nonzero=true
+PTFOUND st111_222_19 [
+1/7434666814536196*(-417989277324288*z^3 - 1790216551514304*z^2 - 7413334582032900*z - 16632720227594889),
+1/59477334516289568*(148951389999777489*z^3 - 6944510698610688*z^2 - 29291210442798336*z - 96289291642909236),
+1/43112257*(11943936*z^3 - 60466176*z^2 + 306110016*z + 2359296),
+-3,
+-9,
+1/4*(-4*z - 81),
+8,
+1/14869333629072392*(171295453790208*z^3 + 577535088199680*z^2 + 1457427641781312*z + 1813528945114753),
+-1,
+1,
+1/81*(32*z + 81),
+-8,
+1/3492092817*(859963392*z^3 - 4353564672*z^2 + 11003183360*z - 27766873224),
+1/81*(-256*z + 648),
+1/150552002994357969*(591395930316472320*z^3 - 1492405905184063488*z^2 + 3760328344318773248*z - 9459921646957737024),
+0,
+0
+]
+PTCAND st111_222_19 try=261 fix=[ <14, -2>, <4, -4>, <13, -2>, <9, -3>, <2, 2>, <7, -2> ] fibre_deg=8 vanish=true jacrank=11/11 nonzero=false
+PTDONE st111_222_19 found=1 min_fibre_deg=1 (93.3s)
+
+Total time: 93.900 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,5 @@
+Magma V2.25-7     Thu Oct  1 2026 20:09:30 on ottawa   [Seed = 2371424695]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st128_c33.m"
+STRATUM 128 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 3, 3 ] combos=1

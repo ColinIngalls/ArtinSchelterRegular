@@ -1,0 +1,44 @@
+Magma V2.25-7     Sun Nov 22 2026 07:59:16 on ottawa   [Seed = 659467261]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageNE/st087_21111_17.wit3.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 87 21111 17 CANDIDATE method=BINOMIAL dims=[] (3.0E-2s)
+REL 87 21111 17 x1*x2 + z^2*x2*x1 + $.3/$.4*x4*x3
+REL 87 21111 17 x1*x3 + (-z^3 + z^2 - z + 1)*K1.1*x3*x1 + z^3*K1.1*$.2/$.4*x4^2
+REL 87 21111 17 x1*x4 + -z*$.1/$.4*x2^2 + K1.1*x4*x1
+REL 87 21111 17 x2*x3 + -z*x3*x2
+REL 87 21111 17 x2*x4 + z^2*x4*x2
+REL 87 21111 17 x3*x4 + -z^2*K1.1*x4*x3
+MODULI 87 21111 17 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+DONE 87 21111 17 (5.0E-2s)
+KOSZUL 87 21111 17 dual_relations=10
+KOSZUL 87 21111 17 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (7.0E-2s)
+KVERDICT 87 21111 17 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (0.1s, total 0.2s)
+RVERDICT 87 21111 17 CERTIFIED_REGULAR (0.0s, total 0.2s)
+NE 87 21111 17 point 23,35,51,13; normal-element ideal: 891 generators (1.0s)
+NE 87 21111 17 components (projdim:GB degrees): 
+NETEST 87 21111 17 no_normal_element_of_degree_1
+NEVERDICT 87 21111 17 NE_FAIL (1.3s, total 1.4s)
+
+Total time: 1.899 seconds, Total memory usage: 32.09MB

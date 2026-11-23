@@ -1,0 +1,63 @@
+Magma V2.25-7     Fri Oct  2 2026 09:35:40 on ottawa   [Seed = 4280952487]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st049_111111_2__021.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 49 111111 2 CANDIDATE method=RATIONAL dims=[] (0.1s)
+REL 49 111111 2 x1*x2 + -z^4*$.4/$.2*x2*x1 + z^4*$.1/$.2*x4^2
+REL 49 111111 2 x1*x3 + -z^10*$.2/$.3*x3*x1
+REL 49 111111 2 x1*x4 + $.3/$.4*x4*x1
+REL 49 111111 2 x2*x3 + $.3/$.2*x3*x2
+REL 49 111111 2 x2*x4 + $.4/$.3*x4*x2
+REL 49 111111 2 x3*x4 + z^2*x4*x3
+MODULI 49 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+DONE 49 111111 2 (0.2s)
+UCONTAINED 49 111111 2 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=1
+UCONTAINED 49 111111 2 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=3
+UCONTAINED 49 111111 2 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=5
+UCONTAINED 49 111111 2 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=9
+UCONTAINED 49 111111 2 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=11
+UCONTAINED 49 111111 2 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=13
+UCONTAINED 49 111111 2 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=15
+UCONTAINED 49 111111 2 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=17
+UCONTAINED 49 111111 2 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=19
+UCONTAINED 49 111111 2 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=23
+UCONTAINED 49 111111 2 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=25
+UCONTAINED 49 111111 2 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=27
+UCONTAINED 49 111111 2 st021_111111_2 CANDIDATE pi=[ 1, 4, 2, 3 ] k=1
+UCONTAINED 49 111111 2 st021_111111_2 CANDIDATE pi=[ 1, 4, 2, 3 ] k=3
+UCONTAINED 49 111111 2 st021_111111_2 CANDIDATE pi=[ 1, 4, 2, 3 ] k=5
+UCONTAINED 49 111111 2 st021_111111_2 CANDIDATE pi=[ 1, 4, 2, 3 ] k=9
+UCONTAINED 49 111111 2 st021_111111_2 CANDIDATE pi=[ 1, 4, 2, 3 ] k=11
+UCONTAINED 49 111111 2 st021_111111_2 CANDIDATE pi=[ 1, 4, 2, 3 ] k=13
+UCONTAINED 49 111111 2 st021_111111_2 CANDIDATE pi=[ 1, 4, 2, 3 ] k=15
+UCONTAINED 49 111111 2 st021_111111_2 CANDIDATE pi=[ 1, 4, 2, 3 ] k=17
+UCONTAINED 49 111111 2 st021_111111_2 CANDIDATE pi=[ 1, 4, 2, 3 ] k=19
+UCONTAINED 49 111111 2 st021_111111_2 CANDIDATE pi=[ 1, 4, 2, 3 ] k=23
+UCONTAINED 49 111111 2 st021_111111_2 CANDIDATE pi=[ 1, 4, 2, 3 ] k=25
+UCONTAINED 49 111111 2 st021_111111_2 CANDIDATE pi=[ 1, 4, 2, 3 ] k=27
+URESULT 49 111111 2 target_stratum 21 hits [ st021_111111_3:CANDIDATE, st021_111111_2:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (0.3s)
+UDONE 49 111111 2
+
+Total time: 0.640 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,31 @@
+10-04_22:42 start st102_c2211 svar
+10-04_22:42 start st096_c2211 svar
+10-04_22:42 start st095_c2211 svar
+10-04_22:42 start st092_c2211 svar
+10-04_22:42 start st110_c2220 svar
+10-04_22:42 start st110_c2211 svar
+10-04_22:42 start st089_c2211 svar
+10-04_22:44 end st089_c2211 DONE 5 5 CERTIFIED interp {32801, 32833} wall 118 
+10-04_22:45 end st110_c2211  m2b_interp.m2:207:87:(3):[6]: error: twins do not split over K: T^2-zz
+10-04_22:49 end st092_c2211 DONE 10 10 CERTIFIED interp {32771, 32801} wall 437 
+10-04_22:49 end st110_c2220  m2b_interp.m2:207:87:(3):[6]: error: twins do not split over K: T^2+zz^3
+10-04_22:51 end st095_c2211 DONE 15 15 CERTIFIED interp {32801, 32833} wall 573 
+10-04_22:53 end st102_c2211 DONE 46 46 CERTIFIED interp {32801, 32833} wall 656 
+10-04_22:57 start st110_c2211 svar (v3)
+10-04_22:57 start st110_c2220 svar (v3)
+10-04_23:05 end st110_c2211 DONE 9 9 CERTIFIED interp {32969, 33049} wall 469 
+10-04_23:14 ALL DONE
+10-04_23:14 start FINAL st110_c2220 svar
+10-04_23:14 start FINAL st096_c2211 svar
+10-04_23:14 start FINAL st102_c2211 svar
+10-04_23:14 start FINAL st092_c2211 svar
+10-04_23:14 start FINAL st110_c2211 svar
+10-04_23:14 start FINAL st095_c2211 svar
+10-04_23:14 end st096_c2211  
+10-04_23:21 end FINAL st092_c2211 DONE 10 10 CERTIFIED FINAL interp {32771, 32801} wall 437 
+10-04_23:22 end FINAL st110_c2211 DONE 9 9 CERTIFIED FINAL interp {32969, 33049} wall 480 
+10-04_23:23 end FINAL st095_c2211 DONE 15 15 CERTIFIED FINAL interp {33073, 33329} wall 579 
+10-04_23:24 end FINAL st102_c2211 DONE 46 46 CERTIFIED FINAL interp {33073, 33329} wall 623 
+10-05_00:08 end FINAL st096_c2211 DONE 22 22 CERTIFIED FINAL interp {33073, 33329} wall 3262 
+10-05_00:23 end FINAL st110_c2220 DONE 13 13 CERTIFIED FINAL interp {32969, 33049} wall 4178 
+10-05_00:23 FINAL ALL DONE

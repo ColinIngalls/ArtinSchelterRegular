@@ -1,0 +1,35 @@
+Magma V2.25-7     Wed Sep 30 2026 11:11:53 on ottawa   [Seed = 820477110]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "AlgebraL112sigma.m"
+KNOWN AlgebraL112sigma rank_R=6 dim_omega=1 (0.1s)
+KETA AlgebraL112sigma [
+-1/alpha^4*beta^4,
+-1,
+-1,
+-alpha^4/beta^4
+] (file: [
+alpha^4/beta^4,
+1,
+1,
+1/alpha^4*beta^4
+])
+KATOMS AlgebraL112sigma [
+[ 0, 1, 1, 0 ],
+[ 0, 1, 3, 0 ],
+[ 0, 2, 2, 0 ],
+[ 0, 3, 1, 0 ],
+[ 1, 0, 0, 1 ],
+[ 1, 0, 2, 1 ],
+[ 1, 1, 1, 1 ],
+[ 1, 2, 0, 1 ],
+[ 2, 0, 0, 2 ]
+]
+KSUPP AlgebraL112sigma [
+[ 0, 1, 3, 0 ],
+[ 0, 2, 2, 0 ],
+[ 0, 3, 1, 0 ],
+[ 1, 1, 1, 1 ]
+]
+
+Total time: 1.000 seconds, Total memory usage: 32.09MB

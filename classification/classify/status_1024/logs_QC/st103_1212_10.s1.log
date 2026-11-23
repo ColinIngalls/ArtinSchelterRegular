@@ -1,0 +1,42 @@
+Magma V2.25-7     Thu Oct  8 2026 13:28:41 on ottawa   [Seed = 3479336922]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st103_1212_10.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 103 1212 10 CANDIDATE method=BINOMIAL dims=[] (8.0E-2s)
+REL 103 1212 10 x1*x2 + K1.1*$.3/$.2*x3*x4 + K1.1*$.4/$.2*x4*x3
+REL 103 1212 10 x1*x3 + -z^3*x3*x1
+REL 103 1212 10 x1*x4 + z*K1.1*x4*x1
+REL 103 1212 10 x2*x1 + $.3/$.2*x3*x4 + $.4/$.2*x4*x3
+REL 103 1212 10 x2*x3 + $.4/$.3*x3*x2
+REL 103 1212 10 x2*x4 + -z^3*K1.1*$.1/$.4*x3^2 + -z^3*K1.1*$.3/$.4*x4*x2
+MODULI 103 1212 10 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+DONE 103 1212 10 (0.1s)
+KOSZUL 103 1212 10 dual_relations=10
+KOSZUL 103 1212 10 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (8.0E-2s)
+KVERDICT 103 1212 10 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (0.1s, total 0.2s)
+RVERDICT 103 1212 10 CERTIFIED_REGULAR (1.0E-2s, total 0.2s)
+QCTEST 103 1212 10 not_mu_symmetric_pairs=12
+QCVERDICT 103 1212 10 QC_FAIL (1.0E-2s, total 0.2s)
+
+Total time: 0.630 seconds, Total memory usage: 32.09MB

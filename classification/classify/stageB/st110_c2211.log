@@ -1,0 +1,9 @@
+Magma V2.25-7     Sun Oct  4 2026 23:25:07 on ottawa   [Seed = 2902777706]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st110_c2211_importfin_svar.m"
+STRATUM 110 NC=17 blocks=[ 5x5, 5x5, 4x4, 2x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+COMBO 110 [ 2, 2, 1, 1 ] components=9 kept=0 (0.2s, via Macaulay2 minimalPrimes + M2 step 2)
+STRATUM 110 DONE (0.2s)
+
+Total time: 1.320 seconds, Total memory usage: 32.09MB

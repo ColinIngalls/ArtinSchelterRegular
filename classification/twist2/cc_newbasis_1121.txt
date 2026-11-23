@@ -1,0 +1,156 @@
+st073_2211_4 order [1, 2, 3, 4] support rank 2 atoms [(1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st080_2211_6 order [1, 2, 3, 4] support rank 2 atoms [(0, 2, 1, 1), (1, 1, 1, 1), (2, 0, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st072_2211_4 order [1, 2, 3, 4] support rank 2 atoms [(0, 1, 2, 1), (1, 1, 1, 1), (2, 1, 0, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st090_2211_6 order [1, 2, 3, 4] support rank 3 atoms [(0, 1, 3, 0), (0, 2, 1, 1), (1, 0, 3, 0), (1, 1, 1, 1), (2, 0, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st073_2211_3 order [1, 2, 3, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st090_2211_8 order [1, 2, 3, 4] support rank 2 atoms [(1, 0, 2, 1), (1, 1, 1, 1), (1, 2, 0, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st072_2211_1 order [1, 2, 3, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st092_2211_8 order [1, 3, 2, 4] support rank 3 atoms [(0, 1, 3, 0), (0, 2, 1, 1), (1, 0, 3, 0), (1, 1, 1, 1), (2, 0, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st080_2211_4 order [1, 2, 3, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st081_2211_3 order [1, 2, 3, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st095_2211_15 order [1, 2, 3, 4] support rank 2 atoms [(1, 0, 2, 1), (1, 1, 1, 1), (1, 2, 0, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st090_2211_10 order [1, 2, 3, 4] support rank 3 atoms [(0, 3, 0, 1), (0, 3, 1, 0), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st099_222_7 order [1, 2, 3, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st081_2211_6 order [1, 2, 3, 4] support rank 2 atoms [(0, 2, 1, 1), (1, 1, 1, 1), (2, 0, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st090_2211_5 order [1, 2, 3, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st092_2211_10 order [1, 3, 2, 4] support rank 2 atoms [(0, 2, 1, 1), (1, 1, 1, 1), (2, 0, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st100_222_3 order [1, 2, 3, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st090_2211_7 order [1, 2, 3, 4] support rank 2 atoms [(1, 0, 3, 0), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st092_2211_1 order [1, 3, 2, 4] support rank 3 atoms [(0, 1, 3, 0), (0, 2, 1, 1), (1, 0, 3, 0), (1, 1, 1, 1), (2, 0, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st092_2211_6 order [1, 3, 2, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st095_2211_1 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 1, 3), (0, 1, 0, 3), (1, 0, 2, 1), (1, 1, 1, 1), (1, 2, 0, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st111_222_25 order [1, 2, 3, 4] support rank 3 atoms [(0, 1, 1, 2), (1, 2, 1, 0), (3, 0, 1, 0)] 
+    min order 4 canonical (2, (0, 0, 1, 2)) classes 1 MAY_COLLIDE
+st112_222_10g2 order [1, 2, 3, 4] support rank 2 atoms [(1, 1, 0, 0), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st095_2211_13 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 1, 3), (0, 1, 0, 3), (1, 0, 2, 1), (1, 1, 1, 1), (1, 2, 0, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st092_2211_7 order [1, 3, 2, 4] support rank 2 atoms [(0, 1, 3, 0), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st095_2211_7 order [1, 2, 3, 4] support rank 3 atoms [(0, 1, 0, 3), (1, 1, 1, 1), (3, 0, 0, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st095_2211_4 order [1, 2, 3, 4] support rank 2 atoms [(1, 1, 1, 1), (3, 0, 0, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st114_222_12 order [1, 2, 3, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st099_222_9 order [1, 2, 3, 4] support rank 2 atoms [(1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st112_222_8g2 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 1, 1), (0, 0, 1, 3), (0, 0, 3, 1), (1, 1, 0, 0), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st100_222_9 order [1, 2, 3, 4] support rank 2 atoms [(0, 2, 1, 1), (1, 1, 1, 1), (2, 0, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st095_2211_8 order [1, 2, 3, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st111_222_23 order [1, 2, 3, 4] support rank 3 atoms [(0, 1, 1, 2), (1, 2, 1, 0), (3, 0, 1, 0)] 
+    min order 4 canonical (2, (0, 0, 1, 2)) classes 1 MAY_COLLIDE
+st112_222_10g1 order [1, 2, 3, 4] support rank 2 atoms [(1, 1, 0, 0), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st112_222_1 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 1, 1), (0, 0, 1, 3), (0, 0, 3, 1), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st111_222_22 order [1, 2, 3, 4] support rank 3 atoms [(0, 1, 1, 2), (1, 2, 1, 0), (3, 0, 1, 0)] 
+    min order 4 canonical (2, (0, 0, 1, 2)) classes 1 MAY_COLLIDE
+st111_222_24 order [1, 2, 3, 4] support rank 3 atoms [(0, 1, 1, 2), (1, 2, 1, 0), (3, 0, 1, 0)] 
+    min order 4 canonical (2, (0, 0, 1, 2)) classes 1 MAY_COLLIDE
+st115_222_x36_4 order [1, 2, 4, 3] support rank 3 atoms [(0, 2, 1, 1), (1, 0, 1, 2), (2, 1, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 MAY_COLLIDE
+st112_222_9 order [1, 2, 3, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st115_222_x36_6 order [1, 2, 4, 3] support rank 3 atoms [(0, 2, 1, 1), (1, 0, 1, 2), (2, 1, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 MAY_COLLIDE
+st112_222_6 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 1, 1), (0, 0, 1, 3), (0, 0, 3, 1), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st112_222_7 order [1, 2, 3, 4] support rank 2 atoms [(0, 0, 1, 1), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st114_222_14 order [1, 2, 3, 4] support rank 2 atoms [(1, 1, 0, 0), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st115_222_x36_5 order [1, 2, 4, 3] support rank 3 atoms [(0, 2, 1, 1), (1, 0, 1, 2), (2, 1, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 MAY_COLLIDE
+st115_222_x36_1 order [1, 2, 4, 3] support rank 3 atoms [(0, 2, 1, 1), (1, 0, 1, 2), (2, 1, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 MAY_COLLIDE
+st117_222_26 order [1, 2, 3, 4] support rank 2 atoms [(0, 3, 0, 1), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st115_222_x36_2 order [1, 2, 4, 3] support rank 3 atoms [(0, 2, 1, 1), (1, 0, 1, 2), (2, 1, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 MAY_COLLIDE
+st117_222_19 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 3, 1), (0, 3, 1, 0), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st117_222_27 order [1, 2, 3, 4] support rank 2 atoms [(1, 1, 1, 1), (3, 0, 0, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st117_222_1 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 3, 1), (0, 3, 0, 1), (1, 1, 1, 1), (3, 0, 0, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 MAY_COLLIDE
+st117_222_29 order [1, 2, 3, 4] support rank 2 atoms [(0, 0, 3, 1), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st117_222_20 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 3, 1), (1, 1, 1, 1), (3, 0, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st117_222_4 order [1, 2, 3, 4] support rank 3 atoms [(1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0), (3, 0, 0, 1), (3, 0, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st112_222_8g1 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 1, 1), (0, 0, 1, 3), (0, 0, 3, 1), (1, 1, 0, 0), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st117_222_30 order [1, 2, 3, 4] support rank 3 atoms [(0, 3, 0, 1), (0, 3, 1, 0), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st117_222_31 order [1, 2, 3, 4] support rank 3 atoms [(1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0), (3, 0, 0, 1), (3, 0, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st117_222_32 order [1, 2, 3, 4] support rank 2 atoms [(1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st120_222_23 order [1, 2, 3, 4] support rank 3 atoms [(1, 1, 0, 0), (1, 1, 1, 1), (3, 0, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st120_222_13 order [1, 2, 3, 4] support rank 4 atoms [(0, 0, 1, 1), (0, 0, 1, 3), (0, 0, 3, 1), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0), (3, 0, 0, 1), (3, 0, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 REPEATED_ALWAYS
+st120_222_17 order [1, 2, 3, 4] support rank 2 atoms [(1, 1, 0, 0), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st120_222_12 order [1, 2, 3, 4] support rank 4 atoms [(0, 0, 1, 1), (0, 0, 1, 3), (0, 0, 3, 1), (0, 3, 0, 1), (0, 3, 1, 0), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 REPEATED_ALWAYS
+st120_222_16 order [1, 2, 3, 4] support rank 2 atoms [(1, 1, 0, 0), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st120_222_1 order [1, 2, 3, 4] support rank 4 atoms [(0, 0, 1, 1), (0, 0, 1, 3), (0, 0, 3, 1), (0, 3, 0, 1), (0, 3, 1, 0), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0), (3, 0, 0, 1), (3, 0, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 REPEATED_ALWAYS
+st120_222_45 order [1, 2, 3, 4] support rank 2 atoms [(0, 0, 1, 1), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st115_222_x36_3 order [1, 2, 4, 3] support rank 3 atoms [(0, 2, 1, 1), (1, 0, 1, 2), (2, 1, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 MAY_COLLIDE
+st120_222_39 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 1, 1), (0, 0, 1, 3), (0, 0, 3, 1), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st120_222_2 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 1, 1), (0, 0, 1, 3), (0, 0, 3, 1), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st120_222_31 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 1, 1), (0, 3, 1, 0), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st120_222_32 order [1, 2, 3, 4] support rank 3 atoms [(0, 0, 1, 1), (1, 1, 1, 1), (3, 0, 0, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st120_222_3 order [1, 2, 3, 4] support rank 4 atoms [(0, 0, 1, 1), (0, 0, 1, 3), (0, 0, 3, 1), (0, 3, 0, 1), (0, 3, 1, 0), (1, 1, 0, 0), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0), (3, 0, 0, 1), (3, 0, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 REPEATED_ALWAYS
+st117_222_25 order [1, 2, 3, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st120_222_5 order [1, 2, 3, 4] support rank 4 atoms [(1, 1, 0, 0), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0), (3, 0, 0, 1), (3, 0, 1, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 REPEATED_ALWAYS
+st120_222_47 order [1, 2, 3, 4] support rank 2 atoms [(1, 1, 1, 1), (3, 0, 0, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st120_222_22 order [1, 2, 3, 4] support rank 3 atoms [(0, 3, 0, 1), (1, 1, 0, 0), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st120_222_4 order [1, 2, 3, 4] support rank 4 atoms [(0, 3, 0, 1), (0, 3, 1, 0), (1, 1, 0, 0), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 3 REPEATED_ALWAYS
+st120_222_46 order [1, 2, 3, 4] support rank 2 atoms [(0, 3, 0, 1), (1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st117_222_3 order [1, 2, 3, 4] support rank 3 atoms [(0, 3, 0, 1), (0, 3, 1, 0), (1, 1, 0, 2), (1, 1, 1, 1), (1, 1, 2, 0)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE
+st120_222_40 order [1, 2, 3, 4] support rank 1 atoms [(1, 1, 1, 1)] 
+    min order 1 canonical (0, (0, 0, 0, 0)) classes 1 MAY_COLLIDE

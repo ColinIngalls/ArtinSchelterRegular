@@ -1,0 +1,6 @@
+m2b_primes_eta0.m2:34:37:(3):[5]: error: EOF in string beginning here
+/usr/share/Macaulay2/Core/startup.m2:80:23:(0):[5]: --backtrace: parse error--
+/usr/share/Macaulay2/Core/Core.m2:126:61:(1):[4]: --back trace--
+/usr/share/Macaulay2/Core/Core.m2:138:29:(1):[2]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:547:66:(0):[1]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:635:41:(2): --back trace--

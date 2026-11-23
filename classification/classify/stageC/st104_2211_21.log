@@ -1,0 +1,43 @@
+Magma V2.25-7     Tue Oct  6 2026 20:12:53 on ottawa   [Seed = 646562397]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st104_2211_21.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+HILB 104 2211 21 degree 3 dim 20 expected 20 (4.1s)
+HILB 104 2211 21 degree 4 dim 35 expected 35 (4.2s)
+HILB 104 2211 21 degree 5 dim 56 expected 56 (4.3s)
+HILB 104 2211 21 degree 6 dim 84 expected 84 (4.7s)
+HILB 104 2211 21 degree 7 dim 120 expected 120 (6.0s)
+HILB 104 2211 21 degree 8 dim 165 expected 165 (11.2s)
+VERDICT 104 2211 21 CANDIDATE method=RATIONAL dims=[ <3, 20, 20>, <4, 35, 35>, <5, 56, 56>, <6, 84, 84>, <7, 120, 120>, <8, 165, 165> ] (11.2s)
+REL 104 2211 21 x1^2 + z^2*$.1/$.5*x4^2
+REL 104 2211 21 x1*x2 + ($.1*$.4 + (-z^7 - z^5 - 1)*$.2*$.3)/($.1*$.4 - $.2*$.3)*x2*x1 + (-z^7 - z^5)*$.1*$.3/($.1*$.4 - $.2*$.3)*x3*x1
+REL 104 2211 21 x1*x3 + ((z^7 - 1)*$.1*$.2*$.4 + (z^5 + 1)*$.2^2*$.3)/($.1^2*$.4 - $.1*$.2*$.3)*x2*x1 + (z^7*$.1*$.4 + z^5*$.2*$.3)/($.1*$.4 - $.2*$.3)*x3*x1
+REL 104 2211 21 x1*x4 + (1/2*(-z^7 + 6*z^6 + 6*z^5 - z^4 - 7*z^3 - 4*z^2 + 4*z + 7)*$.1^2*$.4^2 + 1/2*(-z^7 - 14*z^6 - 11*z^5 + 6*z^4 + 15*z^3 + 6*z^2 - 11*z - 14)*$.1*$.2*$.3*$.4 + 1/2*(2*z^7 + 8*z^6 + 5*z^5 - 5*z^4 - 8*z^3 - 2*z^2 + 7*z + 7)*$.2^2*$.3^2)/($.1*$.2*$.3*$.5)*x2*x3 + (1/2*(-z^7 - 7*z^6 - 4*z^5 + 4*z^4 + 7*z^3 + z^2 - 6*z - 6)*$.1^2*$.4^2 + 1/2*(6*z^7 + 15*z^6 + 6*z^5 - 11*z^4 - 14*z^3 + z^2 + 14*z + 11)*$.1*$.2*$.3*$.4 + 1/2*(-5*z^7 - 8*z^6 - 2*z^5 + 7*z^4 + 7*z^3 - 2*z^2 - 8*z - 5)*$.2^2*$.3^2)/($.1*$.2*$.3*$.5)*x3*x2 + (1/2*(z^7 - z^6 - z^5 + z^4 + z^3 + z^2 - z - 1)*$.1*$.4 + 1/2*(-z^7 + z^6 + z^5 - z^4 - z^3 - z^2 + z + 1)*$.2*$.3)/($.2*$.5)*x3^2 + x4*x1
+REL 104 2211 21 x2^2 + (1/2*(z^7 + z^6 - z^5 - z^4 - z^3 + z^2 + z + 1)*$.1^2*$.4 + 1/2*(-z^7 - z^6 - z^5 + 3*z^4 - z^3 + z^2 - 3*z + 1)*$.1*$.2*$.3)/($.1*$.2*$.4 + (-z^5 + z^4 - z^3 + z^2 - z)*$.2^2*$.3)*x2*x3 + (1/2*(-z^7 - z^6 + z^5 + z^4 + z^3 - z^2 - z + 1)*$.1^2*$.4 + 1/2*(z^7 + z^6 - 3*z^5 + z^4 - 3*z^3 + 3*z^2 - z + 1)*$.1*$.2*$.3)/($.1*$.2*$.4 + (-z^5 + z^4 - z^3 + z^2 - z)*$.2^2*$.3)*x3*x2 + (-z^5 + z^4 - z^3 + z^2 - z + 1)*$.1^2*$.3/($.1*$.2*$.4 + (-z^5 + z^4 - z^3 + z^2 - z)*$.2^2*$.3)*x3^2
+REL 104 2211 21 x2*x4 + $.1/$.2*x3*x4 + z*x4*x2 + z*$.1/$.2*x4*x3
+MODULI 104 2211 21 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 104 2211 21 (11.7s)
+
+Total time: 12.169 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,115 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [76 2211 3] toric-solving...
+    ToricSolver: 8 equations, 12 variables, rank 4, nullity 8
+      all invariant factors are 1 -- no roots needed
+  [76 2211 3] STUCK after toric solve (25 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [76 2211 3] t-space round 1: relation 1 of 25 is linear in t4 -- eliminating (7 toric parameter(s) remain after this).
+  [76 2211 3] t-space round 2: relation 1 of 22 is linear in t2 -- eliminating (6 toric parameter(s) remain after this).
+  [76 2211 3] t-space elimination: STUCK after 2 round(s) -- no leftover relation is linear in any of the 6 remaining toric parameter(s) with a coefficient that is nonzero on the component (0 skipped).
+[76 2211 3] ELIM: 9 steps (7 eliminations, transforms [ A, B ]), 5 free
+VERDICT 76 2211 3 CANDIDATE method=ELIM dims=[] (2.0s)
+REL 76 2211 3 x1^2 + (1/2*$.1^2*$.3^2 + 1/2*$.1*$.2^2)/($.3*$.6)*x4^2
+REL 76 2211 3 x1*x2 + $.4/($.1*$.5)*x2*x1 + (-$.1*$.2*$.3*$.5^2 + $.1*$.3^2*$.4*$.5 - $.2^2*$.4*$.5 + $.2*$.3*$.4^2)/($.1*$.2*$.3*$.5*$.6)*x3*x1
+REL 76 2211 3 x1*x3 + -$.6/($.1*$.5)*x2*x1 + (-$.1*$.3^2*$.5 + $.2^2*$.5 - $.2*$.3*$.4)/($.1*$.2*$.3*$.5)*x3*x1
+REL 76 2211 3 x2^2 + ($.1*$.3^2*$.5 - $.2^2*$.5 + $.2*$.3*$.4)/($.2*$.3*$.6)*x2*x3 + $.4/$.6*x3*x2 + (-$.1*$.2*$.3*$.5^2 + $.1*$.3^2*$.4*$.5 - $.2^2*$.4*$.5 + $.2*$.3*$.4^2)/($.2*$.3*$.6^2)*x3^2
+REL 76 2211 3 x2*x4 + ($.1^2*$.3^4*$.5 + $.1*$.2*$.3^3*$.4 + $.2^4*$.5 - $.2^3*$.3*$.4)/($.1*$.2*$.3^3*$.5 + $.2^3*$.3*$.5)*x4*x2 + (-$.1^2*$.2*$.3^3*$.5^2 + $.1^2*$.3^4*$.4*$.5 + $.1*$.2^3*$.3*$.5^2 - 2*$.1*$.2^2*$.3^2*$.4*$.5 + $.1*$.2*$.3^3*$.4^2 + $.2^4*$.4*$.5 - $.2^3*$.3*$.4^2)/($.1*$.2*$.3^3*$.5*$.6 + $.2^3*$.3*$.5*$.6)*x4*x3
+REL 76 2211 3 x3*x4 + (-$.1*$.3^2*$.6 + $.2^2*$.6)/($.1*$.3^2*$.5 + $.2^2*$.5)*x4*x2 + (2*$.1*$.2*$.3*$.5 - $.1*$.3^2*$.4 + $.2^2*$.4)/($.1*$.3^2*$.5 + $.2^2*$.5)*x4*x3
+LIE 76 2211 3 dim=3
+LIEBASIS 76 2211 3 [
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1
+]
+LIEBASIS 76 2211 3 [
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0
+]
+LIEBASIS 76 2211 3 [
+0,
+0,
+0,
+0,
+0,
+0,
+27104/101043,
+0,
+0,
+1,
+156794/101043,
+0,
+0,
+0,
+0,
+0
+]
+MINPOLY 76 2211 3 $.1^3 - 15059045/101043*$.1^2 + 174936778/33681*$.1 - 3920280832/101043 squarefree=true
+EIGENBASIS 76 2211 3 ok=true P=[
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+-103/176,
+0,
+981/154,
+0,
+0,
+1,
+0
+]
+OMEGA 76 2211 3 dim=1
+NEWSUPPORT 76 2211 3 [ 1124, 1142, 1214, 1241, 1412, 1421, 2114, 2141, 2334, 2343, 2411, 2433, 3234, 3243, 3324, 3342, 3423, 3432, 4112, 4121, 4211, 4233, 4323, 4332 ]
+OLDSUPPORT 76 2211 3 [ 1122, 1123, 1132, 1133, 1213, 1221, 1231, 1312, 1321, 1331, 2112, 2113, 2131, 2211, 2244, 2311, 2344, 2424, 2434, 2442, 2443, 3112, 3113, 3121, 3211, 3244, 3311, 3344, 3424, 3434, 3442, 3443, 4224, 4234, 4242, 4243, 4324, 4334, 4342, 4343, 4422, 4423, 4432, 4433 ]
+LIEDONE 76 2211 3

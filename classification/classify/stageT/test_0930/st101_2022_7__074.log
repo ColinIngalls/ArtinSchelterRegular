@@ -1,0 +1,49 @@
+Magma V2.25-7     Wed Sep 30 2026 10:44:32 on ottawa   [Seed = 3523582174]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st101_2022_7__074.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 101 2022 7 CANDIDATE method=RATIONAL dims=[] (4.0E-2s)
+REL 101 2022 7 x1^2 + $.1^2/($.2*$.3)*x2^2
+REL 101 2022 7 x1*x3 + $.1/$.3*x4*x2
+REL 101 2022 7 x1*x4 + -z*$.1/$.2*x3*x2
+REL 101 2022 7 x2*x3 + -z*$.2/$.1*x4*x1
+REL 101 2022 7 x2*x4 + $.3/$.1*x3*x1
+REL 101 2022 7 x3*x4 + z*x4*x3
+MODULI 101 2022 7 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=0
+DONE 101 2022 7 (5.0E-2s)
+TTORUS 101 2022 7 dim 1 basis [
+(1 1 0)
+]
+TCONTAINED 101 2022 7 st074_220110_5 CANDIDATE pi=[ 2, 3, 4, 1 ] k=1
+TCONTAINED 101 2022 7 st074_221001_12 CANDIDATE pi=[ 4, 1, 2, 3 ] k=1
+TCONTAINED 101 2022 7 st074_221001_11 CANDIDATE pi=[ 1, 4, 2, 3 ] k=3
+TCONTAINED 101 2022 7 st074_220110_6 CANDIDATE pi=[ 3, 2, 4, 1 ] k=3
+TCONTAINED 101 2022 7 st074_220110_5 CANDIDATE pi=[ 2, 3, 1, 4 ] k=3
+TCONTAINED 101 2022 7 st074_221001_12 CANDIDATE pi=[ 4, 1, 3, 2 ] k=3
+TCONTAINED 101 2022 7 st074_221001_11 CANDIDATE pi=[ 1, 4, 3, 2 ] k=1
+TCONTAINED 101 2022 7 st074_220110_6 CANDIDATE pi=[ 3, 2, 1, 4 ] k=1
+TRESULT 101 2022 7 target_stratum 74 hits [ st074_221001_11:CANDIDATE, st074_220110_6:CANDIDATE, st074_220110_5:CANDIDATE, st074_221001_12:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (0.4s)
+TDONE 101 2022 7
+
+Total time: 1.399 seconds, Total memory usage: 32.09MB

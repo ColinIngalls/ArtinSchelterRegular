@@ -1,0 +1,11 @@
+R = QQ[zz, v_1..v_16, y_1..y_3];
+B = matrix{{v_15, v_10, v_8, v_9, v_6, -zz^2*v_16},{v_12, v_7, v_4, v_5, v_3, -zz^2*v_13},{zz^7*v_16, zz^7*v_10, zz^7*v_7, zz^7*v_8, zz^7*v_4, -zz^6*v_14},{zz^7*v_13, zz^7*v_9, zz^7*v_5, zz^7*v_6, zz^7*v_3, -zz^6*v_11}};
+Z = ideal(zz^8+1, v_1, v_2, v_11, v_12, v_14, v_15);
+K = matrix{{1_R},{y_1},{y_2},{y_3}};
+I = Z + ideal flatten entries (transpose(K)*B);
+t = cpuTime(); J = trim I; stderr << "step " << cpuTime()-t << endl;
+stderr << toString J << endl;
+t = cpuTime(); P = minimalPrimes J; stderr << "step " << cpuTime()-t << endl;
+stderr << #P << endl;
+t = cpuTime(); Pd = minimalPrimes(Z + minors(4, B)); stderr << "step " << cpuTime()-t << endl;
+stderr << #Pd << endl;

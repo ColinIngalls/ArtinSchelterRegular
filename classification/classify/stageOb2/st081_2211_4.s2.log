@@ -1,0 +1,47 @@
+Magma V2.25-7     Wed Oct  7 2026 12:57:15 on ottawa   [Seed = 2902572600]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageOb2/st081_2211_4.s2.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 81 2211 4 CANDIDATE method=RATIONAL dims=[] (0.5s)
+REL 81 2211 4 x1^2 + ((-z + 1)*$.2^2*$.4 + (z - 1)*$.3^2*$.4)/($.2*$.4*$.6 + (-z + 1)*$.2*$.5^2 + (z - 1)*$.3*$.4*$.5 - $.3*$.5*$.6)*x1*x2 + ($.2^2*$.6 - $.3^2*$.6)/($.2*$.4*$.6 + (-z + 1)*$.2*$.5^2 + (z - 1)*$.3*$.4*$.5 - $.3*$.5*$.6)*x2*x1 + ((-z + 1)*$.2^3 + (z - 1)*$.2*$.3^2)/($.2*$.4*$.6 + (-z + 1)*$.2*$.5^2 + (z - 1)*$.3*$.4*$.5 - $.3*$.5*$.6)*x2^2 + ((-z + 1)*$.1*$.2^2 + (z - 1)*$.1*$.3^2)/($.2*$.4*$.6 + (-z + 1)*$.2*$.5^2 + (z - 1)*$.3*$.4*$.5 - $.3*$.5*$.6)*x3^2
+REL 81 2211 4 x1*x3 + ($.2^2*$.4 + $.2*$.3*$.5 - $.3^2*$.4 - z*$.3^2*$.6)/($.2^2*$.5 - z*$.2*$.3*$.6)*x3*x1 + ($.2^2 - $.3^2)/($.2*$.5 - z*$.3*$.6)*x3*x2
+REL 81 2211 4 x1*x4 + ((z - 1)*$.2*$.4 + (-z + 1)*$.3*$.5)/($.2*$.5 - $.3*$.4)*x4*x1 + ((z - 1)*$.2^2 + (-z + 1)*$.3^2)/($.2*$.5 - $.3*$.4)*x4*x2
+REL 81 2211 4 x2*x3 + (-z*$.2*$.4*$.6 - $.2*$.5^2 + $.3*$.4*$.5 + z*$.3*$.5*$.6)/($.2^2*$.5 - z*$.2*$.3*$.6)*x3*x1 + (-z*$.2*$.6 + $.3*$.5)/($.2*$.5 - z*$.3*$.6)*x3*x2
+REL 81 2211 4 x2*x4 + ($.2*$.4*$.6 + (-z + 1)*$.2*$.5^2 + (z - 1)*$.3*$.4*$.5 - $.3*$.5*$.6)/($.2^2*$.5 - $.2*$.3*$.4)*x4*x1 + ($.2^2*$.6 + (-z + 1)*$.2*$.3*$.5 + (z - 1)*$.3^2*$.4 - $.3^2*$.6)/($.2^2*$.5 - $.2*$.3*$.4)*x4*x2
+REL 81 2211 4 x3*x4 + (z - 1)*x4*x3
+MODULI 81 2211 4 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+DONE 81 2211 4 (0.5s)
+OB2POINT 81 2211 4 dimA3=20 syz=4 dimZ=17 dimB=13 homRR=36 HH2=4 (expected HH2=4 KSrank=2) (0.5s)
+OB2DIMS 81 2211 4 dimZ=17 dimB=13 KSrank=2 HH2=4 extra=2 (dim H incl Hom=51)
+OB2CHECK 81 2211 4 ob(random k in H)=0: true
+OB2CHECK 81 2211 4 ob(random k in H)=0: true
+OB2DIR 81 2211 4 e1: UNOBSTRUCTED_ORDER2
+OB2DIR 81 2211 4 e2: UNOBSTRUCTED_ORDER2
+OB2DIR 81 2211 4 rand1: UNOBSTRUCTED_ORDER2
+OB2DIR 81 2211 4 rand2: UNOBSTRUCTED_ORDER2
+OB2DIR 81 2211 4 rand3: UNOBSTRUCTED_ORDER2
+OB2DIR 81 2211 4 rand4: UNOBSTRUCTED_ORDER2
+OB2VERDICT 81 2211 4 UNOBSTRUCTED_ORDER2 extra=2 HH2=4 KSrank=2 (24.6s)
+
+Total time: 11.589 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,50 @@
+Magma V2.25-7     Sun Nov 22 2026 19:51:58 on ottawa   [Seed = 1160618159]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/hopf/jobs/st103_2022_1.s1.gl.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 103 2022 1 CANDIDATE method=RATIONAL dims=[] (4.0E-2s)
+REL 103 2022 1 x1^2 + 1/2*$.1*$.2^4/($.3^3*$.4^2)*x3^2 + 1/2*(z^3 - z)*$.1*$.2^3/($.3^2*$.4^2)*x4*x2
+REL 103 2022 1 x1*x3 + -z*x3*x1 + -$.1*$.2/($.3*$.4)*x4^2
+REL 103 2022 1 x1*x4 + 1/2*(z^2 - 1)*$.2^2/($.3*$.4)*x3*x2
+REL 103 2022 1 x2^2 + (-z^3 + z)*$.4/$.2*x3*x1 + $.1/$.3*x4^2
+REL 103 2022 1 x2*x3 + (-z^2 - 1)*$.3*$.4/$.2^2*x4*x1
+REL 103 2022 1 x2*x4 + $.2/$.3*x3^2 + z^3*x4*x2
+MODULI 103 2022 1 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+DONE 103 2022 1 (5.0E-2s)
+SPECPOINT 103 2022 1 [*
+[
+9,
+49,
+27,
+45
+]
+*]
+Loading "../final1122/hopf/glmef_lib.m"
+GLPOT 103 2022 1 p=10009 dim(R V V cap V R V cap V V R)=1
+GLPOT 103 2022 1 nondegenerate=true rank(d^2 f)=6 d^2f=R:true #terms=32
+  HOPF degree 5: GB size 6817 (3065.210s)
+  HOPF degree 6: GB size 28873 (3821.040s)
+GLVERDICT 103 2022 1 NO_1_UP_TO_DEGREE field=GF(10009) degree=6 #GB=28873 time=3821.040s
+
+Total time: 3821.929 seconds, Total memory usage: 4579.47MB

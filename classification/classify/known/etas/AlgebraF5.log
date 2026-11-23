@@ -1,0 +1,28 @@
+Magma V2.25-7     Wed Sep 30 2026 11:11:52 on ottawa   [Seed = 198985613]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "AlgebraF5.m"
+KNOWN AlgebraF5 rank_R=6 dim_omega=1 (6.0E-2s)
+KETA AlgebraF5 [
+-q24^7,
+-q24^3,
+-1/q24,
+-1/q24^9
+] (file: [
+1/q24^7,
+1/q24^3,
+q24,
+q24^9
+])
+KATOMS AlgebraF5 [
+[ 0, 1, 3, 0 ],
+[ 0, 3, 0, 1 ],
+[ 1, 1, 1, 1 ]
+]
+KSUPP AlgebraF5 [
+[ 0, 1, 3, 0 ],
+[ 0, 3, 0, 1 ],
+[ 1, 1, 1, 1 ]
+]
+
+Total time: 0.860 seconds, Total memory usage: 32.09MB

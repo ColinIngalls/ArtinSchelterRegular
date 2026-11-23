@@ -1,0 +1,42 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 105 2211 2 CANDIDATE method=RATIONAL dims=[] (8.0E-2s)
+REL 105 2211 2 x1^2 + $.2/$.6*x3*x4 + -$.2/$.6*x4*x3
+REL 105 2211 2 x1*x2 + $.5/$.6*x1*x3 + -1*x2*x1 + -$.5/$.6*x3*x1
+REL 105 2211 2 x1*x4 + z*x4*x1
+REL 105 2211 2 x2^2 + $.1/$.4*x3*x2 + $.3/$.4*x3^2 + $.2/$.4*x4^2
+REL 105 2211 2 x2*x3 + -1*x3*x2
+REL 105 2211 2 x2*x4 + $.5/$.6*x3*x4 + -1*x4*x2 + -$.5/$.6*x4*x3
+AUTSPEC 105 2211 2 vals=[
+50,
+10,
+16,
+12,
+11,
+42
+] tries=1 field_degree=2
+AUTTWIST 105 2211 2 twist=[ 0, 0, 0, 0 ] nu'=[ 3, 0, 0, 2 ]/4 dimAut=1 offdiag_allowed=2 nondiagonal=[ <3, 2>, <2, 3> ]
+AUTTWIST 105 2211 2 twist=[ 1, 2, 2, 0 ] nu'=[ 3, 0, 0, 2 ]/4 dimAut=1 offdiag_allowed=2 nondiagonal=[ <3, 2>, <2, 3> ]
+AUTTWIST 105 2211 2 twist=[ 2, 0, 0, 0 ] nu'=[ 3, 0, 0, 2 ]/4 dimAut=1 offdiag_allowed=2 nondiagonal=[ <3, 2>, <2, 3> ]
+AUTTWIST 105 2211 2 twist=[ 3, 2, 2, 0 ] nu'=[ 3, 0, 0, 2 ]/4 dimAut=1 offdiag_allowed=2 nondiagonal=[ <3, 2>, <2, 3> ]
+AUTDONE 105 2211 2

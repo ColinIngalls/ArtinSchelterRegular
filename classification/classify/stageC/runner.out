@@ -1,0 +1,6 @@
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st046_111111_1.m < /dev/null > st046_111111_1.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st056_111111_1.m < /dev/null > st056_111111_1.log 2>&1
+parallel: Warning: This job was killed because it timed out:
+parallel: Warning: nice -n 5 magma st072_2211_1.m < /dev/null > st072_2211_1.log 2>&1

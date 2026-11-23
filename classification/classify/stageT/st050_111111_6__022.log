@@ -1,0 +1,41 @@
+Magma V2.25-7     Wed Sep 30 2026 10:44:06 on ottawa   [Seed = 2655638763]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st050_111111_6__022.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 50 111111 6 CANDIDATE method=RATIONAL dims=[] (5.0E-2s)
+REL 50 111111 6 x1^2 + (-z^24 - z^3)*$.2/$.4*x2*x4 + (z^33 - z^27 + z^24 - z^18 + z^12 - z^9 + z^3 - 1)*$.3/$.4*x4*x2
+REL 50 111111 6 x1*x2 + (z^33 - z^27 + z^24 - z^18 + z^12 - z^9 + z^3 - 1)*$.3/$.2*x2*x1
+REL 50 111111 6 x1*x3 + (-z^24 - z^3)*x3*x1
+REL 50 111111 6 x1*x4 + (-z^24 - z^3)*$.1/$.3*x3^2 + z^27*$.2/$.3*x4*x1
+REL 50 111111 6 x2*x3 + z^9*x3*x2
+REL 50 111111 6 x3*x4 + (-z^24 - z^3)*x4*x3
+MODULI 50 111111 6 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+DONE 50 111111 6 (7.0E-2s)
+TTORUS 50 111111 6 dim 1 basis [
+(2 4 1)
+]
+TRESULT 50 111111 6 target_stratum 22 hits [] reasons { support, eta_off_stratum } (0.1s)
+TDONE 50 111111 6
+
+Total time: 1.159 seconds, Total memory usage: 32.09MB

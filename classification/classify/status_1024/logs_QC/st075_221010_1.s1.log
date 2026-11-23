@@ -1,0 +1,44 @@
+Magma V2.25-7     Thu Oct  8 2026 13:26:17 on ottawa   [Seed = 2284138616]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st075_221010_1.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 75 221010 1 CANDIDATE method=BINOMIAL dims=[] (0.3s)
+REL 75 221010 1 x1^2 + K1.1*$.1*$.2^2/($.3*$.4)*x4^2
+REL 75 221010 1 x1*x2 + 2*$.1*$.2/($.1*$.4)*x3*x4 - 2*$.1*K1.1*$.2/$.4*x4*x3
+REL 75 221010 1 x1*x3 - $.1*K1.1*$.2/$.3*x2*x4
+REL 75 221010 1 x2*x1 + 2*$.2/$.4*x3*x4 - K1.1*$.1*$.2/$.4*x4*x3
+REL 75 221010 1 x2^2 - 2*$.1*$.3/($.1*$.4)*x3^2
+REL 75 221010 1 x3*x1 - $.1^2*$.2/$.3*x4*x2
+MODULI 75 221010 1 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=1
+DONE 75 221010 1 (0.3s)
+KOSZUL 75 221010 1 dual_relations=10
+KOSZUL 75 221010 1 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.2s)
+KVERDICT 75 221010 1 NOT_PBW no quadratic GB in 48 orders (0.7s, total 0.9s)
+RTEST_D 75 221010 1 FAIL initial_spaces=16 pbw=10 pbw_wrong_dual_hilbert=10 (2.3s)
+RTEST_O 75 221010 1 FAIL x1:xi^2_term x2:xi^2_term x3:xi^2_term x4:xi^2_term x1op:xi^2_term x2op:xi^2_term x3op:xi^2_term x4op:xi^2_term (2.3s)
+RVERDICT 75 221010 1 NOT_PBW_NO_CERTIFICATE (2.3s, total 3.2s)
+QCTEST 75 221010 1 not_mu_symmetric_pairs=12,13,24,34
+QCVERDICT 75 221010 1 QC_FAIL (1.0E-2s, total 3.2s)
+
+Total time: 3.270 seconds, Total memory usage: 32.09MB

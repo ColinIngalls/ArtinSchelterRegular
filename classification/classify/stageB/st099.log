@@ -1,0 +1,6 @@
+Magma V2.25-7     Fri Sep 25 2026 22:53:26 on ottawa   [Seed = 3177243651]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st099.m"
+STRATUM 99 NC=15 blocks=[ 6x6, 4x4, 4x4 ] granks=[ 6, 4, 4 ] caps=[ 5, 3, 3 ] combos=3
+COMBO 99 [ 0, 3, 3 ] components=1 kept=0 (7.0E-2s)

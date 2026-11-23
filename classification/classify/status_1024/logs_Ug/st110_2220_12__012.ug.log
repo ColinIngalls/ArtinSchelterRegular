@@ -1,0 +1,126 @@
+Magma V2.25-7     Sat Nov 21 2026 16:53:39 on ottawa   [Seed = 978535334]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st110_2220_12__012.ug.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 110 2220 12 CANDIDATE method=RATIONAL dims=[] (1.7s)
+REL 110 2220 12 x1^2 + (-z^3 - z^2 - z)*$.1*$.2/($.1*$.5 + 1/2*(-z^3 - z^2 - z - 1)*$.2*$.4)*x2*x1 + 1/2*(z^3 - z - 2)*$.1^2*$.2^2/($.1^2*$.5^2 + (-z^3 - z^2 - z - 1)*$.1*$.2*$.4*$.5 + 1/2*(2*z^3 + z^2 - 1)*$.2^2*$.4^2)*x2^2 + 1/2*(-z^3 - z)*$.1^4*$.2^2*$.5/($.1^3*$.3*$.5^3 + (-z^3 - z^2 - z - 2)*$.1^2*$.2*$.3*$.4*$.5^2 + 1/2*(4*z^3 + 3*z^2 + 2*z + 1)*$.1*$.2^2*$.3*$.4^2*$.5 + 1/2*(-2*z^3 - z^2 + 1)*$.2^3*$.3*$.4^3)*x4^2
+REL 110 2220 12 x1*x2 + z^3*x2*x1 + $.1*$.2/($.1*$.5 + 1/2*(-z^3 - z^2 - z - 1)*$.2*$.4)*x2^2 + 1/2*(z^3 - z^2 + z - 1)*$.1^2*$.2^2*$.4/($.1^2*$.3*$.5^2 + 1/2*(-z^3 - z^2 - z - 3)*$.1*$.2*$.3*$.4*$.5 + 1/2*(z^3 + z^2 + z + 1)*$.2^2*$.3*$.4^2)*x4^2
+REL 110 2220 12 x1*x3 + -$.1*$.5/($.1*$.5 - $.2*$.4)*x3*x1 + -$.1*$.2/($.1*$.5 - $.2*$.4)*x3*x2
+REL 110 2220 12 x1*x4 + 1/2*(z^2 + 1)*$.1*$.2^2/($.1*$.3*$.5 - $.2*$.3*$.4)*x3^2 + ($.1*$.5 + (-z - 1)*$.2*$.4)/($.1*$.5 - $.2*$.4)*x4*x1 + -z*$.1*$.2/($.1*$.5 - $.2*$.4)*x4*x2
+REL 110 2220 12 x2*x3 + ((z^3 + 1)*$.1*$.4*$.5 - z^3*$.2*$.4^2)/($.1^2*$.5 - $.1*$.2*$.4)*x3*x1 + (z^3*$.1*$.5 + (-z^3 + 1)*$.2*$.4)/($.1*$.5 - $.2*$.4)*x3*x2
+REL 110 2220 12 x2*x4 + 1/2*(-z^2 - 1)*$.2^2*$.4/($.1*$.3*$.5 - $.2*$.3*$.4)*x3^2 + ((z - 1)*$.1*$.4*$.5 + $.2*$.4^2)/($.1^2*$.5 - $.1*$.2*$.4)*x4*x1 + z*$.1*$.5/($.1*$.5 - $.2*$.4)*x4*x2
+MODULI 110 2220 12 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 110 2220 12 (2.0s)
+UGBLOCKS 110 2220 12 eta blocks [
+[ 1, 2 ]
+] (unknowns 4 + det inverse)
+UGSOURCE 110 2220 12 field Multivariate rational function field of rank 5 over K
+Variables: $.1, $.2, $.3, $.4, $.5
+UGSOURCE 110 2220 12 eta [
+-z,
+-z,
+-z^3,
+z
+]
+UGTARGET 110 2220 12 stratum 12 N=4 E=[ 1, 2, 0, 0 ] P=[
+[ 1, 1, -3, 1 ]
+] words [
+[ 3, 4, 4, 4 ],
+[ 2, 2, 3, 4 ],
+[ 2, 2, 4, 3 ],
+[ 2, 3, 2, 4 ],
+[ 1, 1, 2, 3 ],
+[ 1, 1, 3, 2 ],
+[ 1, 2, 1, 3 ]
+]
+UGCLOSURE 110 2220 12 st012_111111_2 in K[s_1..s_1, c_1..c_7] (saturated by the denominators and the s_j): [
+$.1*$.5 + $.3,
+$.1^2*$.5 + $.4,
+$.6 + $.8,
+$.1*$.7 - $.8
+]
+UGCLOSURE 110 2220 12 st012_111111_3 in K[s_1..s_1, c_1..c_7] (saturated by the denominators and the s_j): [
+$.1*$.5 + $.3,
+$.1^2*$.5 + $.4,
+$.6 - $.8,
+$.1*$.7 + $.8
+]
+UGCLOSURE 110 2220 12 st012_111111_4 in K[s_1..s_1, c_1..c_7] (saturated by the denominators and the s_j): [
+-$.1*$.5 + $.3,
+-$.1^2*$.5 + $.4,
+$.6 + z^2*$.8,
+$.1*$.7 + z^2*$.8
+]
+UGCLOSURE 110 2220 12 st012_111111_5 in K[s_1..s_1, c_1..c_7] (saturated by the denominators and the s_j): [
+-$.1*$.5 + $.3,
+-$.1^2*$.5 + $.4,
+$.6 - z^2*$.8,
+$.1*$.7 - z^2*$.8
+]
+UGTEST 110 2220 12 st012_111111_2 pi=[ 2, 3, 1, 4 ] k=3 equations 37 GB 3 proper true (1.0E-2s)
+UGCONTAINED 110 2220 12 st012_111111_2 CANDIDATE pi=[ 2, 3, 1, 4 ] k=3 dim=2
+UGGB 110 2220 12 st012_111111_2 [
+$.1 + $.1/$.4*$.2,
+$.2*$.4*$.5 + ($.1*$.4*$.5 + 1/2*(-z^3 - z^2 - z - 1)*$.2*$.4^2)/($.1^2*$.5 - $.1*$.2*$.4),
+$.3 + 1/2*(-z^3 - z^2 - z + 1)*$.1*$.2/($.1*$.5 + 1/2*(-z^3 - z^2 - z - 1)*$.2*$.4)*$.4
+]
+UGTEST 110 2220 12 st012_111111_3 pi=[ 2, 3, 1, 4 ] k=3 equations 37 GB 1 proper false (2.0E-2s)
+UGTEST 110 2220 12 st012_111111_4 pi=[ 2, 3, 1, 4 ] k=3 equations 37 GB 1 proper false (3.0E-2s)
+UGTEST 110 2220 12 st012_111111_5 pi=[ 2, 3, 1, 4 ] k=3 equations 37 GB 1 proper false (2.0E-2s)
+UGTEST 110 2220 12 st012_111111_2 pi=[ 2, 3, 1, 4 ] k=7 equations 37 GB 3 proper true (2.0E-2s)
+UGCONTAINED 110 2220 12 st012_111111_2 CANDIDATE pi=[ 2, 3, 1, 4 ] k=7 dim=2
+UGGB 110 2220 12 st012_111111_2 [
+$.1 + $.1/$.4*$.2,
+$.2*$.4*$.5 + ($.1*$.4*$.5 + 1/2*(-z^3 - z^2 - z - 1)*$.2*$.4^2)/($.1^2*$.5 - $.1*$.2*$.4),
+$.3 + 1/2*(-z^3 - z^2 - z + 1)*$.1*$.2/($.1*$.5 + 1/2*(-z^3 - z^2 - z - 1)*$.2*$.4)*$.4
+]
+UGTEST 110 2220 12 st012_111111_3 pi=[ 2, 3, 1, 4 ] k=7 equations 37 GB 1 proper false (2.0E-2s)
+UGTEST 110 2220 12 st012_111111_4 pi=[ 2, 3, 1, 4 ] k=7 equations 37 GB 1 proper false (3.0E-2s)
+UGTEST 110 2220 12 st012_111111_5 pi=[ 2, 3, 1, 4 ] k=7 equations 37 GB 1 proper false (3.0E-2s)
+UGTEST 110 2220 12 st012_111111_2 pi=[ 3, 2, 1, 4 ] k=3 equations 37 GB 3 proper true (3.0E-2s)
+UGCONTAINED 110 2220 12 st012_111111_2 CANDIDATE pi=[ 3, 2, 1, 4 ] k=3 dim=2
+UGGB 110 2220 12 st012_111111_2 [
+$.1 + 1/2*(-z^3 - z^2 - z + 1)*$.1*$.2/($.1*$.5 + 1/2*(-z^3 - z^2 - z - 1)*$.2*$.4)*$.2,
+$.2*$.4*$.5 + (-$.1*$.4*$.5 + 1/2*(z^3 + z^2 + z + 1)*$.2*$.4^2)/($.1^2*$.5 - $.1*$.2*$.4),
+$.3 + $.1/$.4*$.4
+]
+UGTEST 110 2220 12 st012_111111_3 pi=[ 3, 2, 1, 4 ] k=3 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 110 2220 12 st012_111111_4 pi=[ 3, 2, 1, 4 ] k=3 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 110 2220 12 st012_111111_5 pi=[ 3, 2, 1, 4 ] k=3 equations 37 GB 1 proper false (2.0E-2s)
+UGTEST 110 2220 12 st012_111111_2 pi=[ 3, 2, 1, 4 ] k=7 equations 37 GB 3 proper true (3.0E-2s)
+UGCONTAINED 110 2220 12 st012_111111_2 CANDIDATE pi=[ 3, 2, 1, 4 ] k=7 dim=2
+UGGB 110 2220 12 st012_111111_2 [
+$.1 + 1/2*(-z^3 - z^2 - z + 1)*$.1*$.2/($.1*$.5 + 1/2*(-z^3 - z^2 - z - 1)*$.2*$.4)*$.2,
+$.2*$.4*$.5 + (-$.1*$.4*$.5 + 1/2*(z^3 + z^2 + z + 1)*$.2*$.4^2)/($.1^2*$.5 - $.1*$.2*$.4),
+$.3 + $.1/$.4*$.4
+]
+UGTEST 110 2220 12 st012_111111_3 pi=[ 3, 2, 1, 4 ] k=7 equations 37 GB 1 proper false (3.0E-2s)
+UGTEST 110 2220 12 st012_111111_4 pi=[ 3, 2, 1, 4 ] k=7 equations 37 GB 1 proper false (3.0E-2s)
+UGTEST 110 2220 12 st012_111111_5 pi=[ 3, 2, 1, 4 ] k=7 equations 37 GB 1 proper false (1.0E-2s)
+UGRESULT 110 2220 12 target_stratum 12 hits [ st012_111111_2 ] reasons { CONTAINED, eta_off_stratum, not_contained } field Multivariate rational function field of rank 5 over K
+Variables: $.1, $.2, $.3, $.4, $.5 (0.6s)
+UGDONE 110 2220 12
+
+Total time: 3.410 seconds, Total memory usage: 32.09MB

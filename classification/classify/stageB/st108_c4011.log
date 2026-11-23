@@ -1,0 +1,26 @@
+Magma V2.25-7     Sun Sep 27 2026 13:15:58 on ottawa   [Seed = 432684052]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st108_c4011.m"
+STRATUM 108 NC=17 blocks=[ 5x5, 5x5, 2x4, 4x2 ] ONLY combo=[ 4, 0, 1, 1 ] combos=1
+COMP 108 [ 4, 0, 1, 1 ] 1 dim=4 zero=[ 1, 2, 3, 4, 5, 6, 7, 8, 9, 11 ]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[1]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[2]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[3]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[4]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[5]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[6]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[7]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[8]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[9]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[11]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[12]*c[13] + c[14]^2
+GEN 108 [ 4, 0, 1, 1 ] 1 c[12]*c[16] + c[14]*c[17]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[12]*c[17] - c[14]*c[15]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[13]*c[15] + c[14]*c[17]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[13]*c[17] - c[14]*c[16]
+GEN 108 [ 4, 0, 1, 1 ] 1 c[15]*c[16] + c[17]^2
+COMBO 108 [ 4, 0, 1, 1 ] components=1 kept=1 (0.2s)
+STRATUM 108 DONE (0.2s)
+
+Total time: 0.540 seconds, Total memory usage: 32.09MB

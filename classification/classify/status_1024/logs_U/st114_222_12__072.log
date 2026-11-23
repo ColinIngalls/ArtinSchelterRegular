@@ -1,0 +1,43 @@
+Magma V2.25-7     Tue Oct  6 2026 20:21:20 on ottawa   [Seed = 1289991862]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st114_222_12__072.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 114 222 12 CANDIDATE method=RATIONAL dims=[] (0.4s)
+REL 114 222 12 x1*x2 + 1/s1*$.3/$.1*x2*x1
+REL 114 222 12 x1*x3 + ($.1*$.2*$.6 + $.1*$.3*$.5 + -1*$.2^2*$.4 + -1*$.2^2*$.5)/($.1*$.3*$.6 + -1*$.2*$.3*$.4)*x3*x1 + ($.1^2*$.3 + -1*$.1*$.2^2)/($.1*$.3*$.6 + -1*$.2*$.3*$.4)*x4*x1
+REL 114 222 12 x1*x4 + (-1*$.1*$.6^2 + $.2*$.4*$.6 + $.2*$.5*$.6 + -1*$.3*$.4*$.5)/($.1*$.3*$.6 + -1*$.2*$.3*$.4)*x3*x1 + ($.1*$.2*$.6 + -1*$.1*$.3*$.4)/($.1*$.3*$.6 + -1*$.2*$.3*$.4)*x4*x1
+REL 114 222 12 x2*x3 + ($.2*$.6 + -1*$.3*$.5)/($.1*$.6 + -1*$.2*$.5)*x3*x2 + (-1*$.1*$.3 + $.2^2)/($.1*$.6 + -1*$.2*$.5)*x4*x2
+REL 114 222 12 x2*x4 + ($.1*$.6^2 + -1*$.2*$.4*$.6 + -1*$.2*$.5*$.6 + $.3*$.4*$.5)/($.1^2*$.6 + -1*$.1*$.2*$.5)*x3*x2 + ($.1*$.2*$.6 + $.1*$.3*$.4 + -1*$.2^2*$.4 + -1*$.2^2*$.5)/($.1^2*$.6 + -1*$.1*$.2*$.5)*x4*x2
+REL 114 222 12 x3^2 + ($.1*$.3*$.4 + -1*$.2^2*$.4)/($.1*$.6^2 + -1*$.2*$.4*$.6 + -1*$.2*$.5*$.6 + $.3*$.4*$.5)*x3*x4 + ($.1*$.3*$.5 + -1*$.2^2*$.5)/($.1*$.6^2 + -1*$.2*$.4*$.6 + -1*$.2*$.5*$.6 + $.3*$.4*$.5)*x4*x3 + ($.1^2*$.3 + -1*$.1*$.2^2)/($.1*$.6^2 + -1*$.2*$.4*$.6 + -1*$.2*$.5*$.6 + $.3*$.4*$.5)*x4^2
+MODULI 114 222 12 fibre_dim=5 centraliser_dim=6 orbit_dim=2 moduli=3 family_dim=4
+DONE 114 222 12 (0.5s)
+UCONTAINED 114 222 12 st072_2211_1 timeout pi=[ 2, 3, 4, 1 ] k=1
+UCONTAINED 114 222 12 st072_2211_1 timeout pi=[ 3, 2, 4, 1 ] k=1
+UCONTAINED 114 222 12 st072_2211_1 timeout pi=[ 2, 3, 1, 4 ] k=1
+UCONTAINED 114 222 12 st072_2211_1 timeout pi=[ 3, 2, 1, 4 ] k=1
+URESULT 114 222 12 target_stratum 72 hits [ st072_2211_1:timeout ] reasons { support, CONTAINED, not_contained } (34.7s)
+UDONE 114 222 12
+
+Total time: 35.359 seconds, Total memory usage: 32.09MB

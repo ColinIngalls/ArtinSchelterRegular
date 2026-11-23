@@ -1,0 +1,78 @@
+Magma V2.25-7     Tue Oct  6 2026 20:19:17 on ottawa   [Seed = 3681821107]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st104_2211_20.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 104 2211 20 CANDIDATE method=RATIONAL dims=[] (6.4s)
+REL 104 2211 20 x1^2 + z^2*$.1/$.5*x4^2
+REL 104 2211 20 x1*x2 + (z^4*$.1*$.4 + (z^7 - z^5 - z^4)*$.2*$.3)/($.1*$.4 - $.2*$.3)*x2*x1 + (z^7 - z^5)*$.1*$.3/($.1*$.4 - $.2*$.3)*x3*x1
+REL 104 2211 20 x1*x3 + ((-z^7 - z^4)*$.1*$.2*$.4 + (z^5 + z^4)*$.2^2*$.3)/($.1^2*$.4 - $.1*$.2*$.3)*x2*x1 + (-z^7*$.1*$.4 + z^5*$.2*$.3)/($.1*$.4 - $.2*$.3)*x3*x1
+REL 104 2211 20 x1*x4 + (1/2*(-z^7 - 4*z^6 - 6*z^5 - 7*z^4 - 7*z^3 - 6*z^2 - 4*z - 1)*$.1^2*$.4^2 + 1/2*(-z^7 + 6*z^6 + 11*z^5 + 14*z^4 + 15*z^3 + 14*z^2 + 11*z + 6)*$.1*$.2*$.3*$.4 + 1/2*(2*z^7 - 2*z^6 - 5*z^5 - 7*z^4 - 8*z^3 - 8*z^2 - 7*z - 5)*$.2^2*$.3^2)/($.1*$.2*$.3*$.5)*x2*x3 + (1/2*(-z^7 + z^6 + 4*z^5 + 6*z^4 + 7*z^3 + 7*z^2 + 6*z + 4)*$.1^2*$.4^2 + 1/2*(6*z^7 + z^6 - 6*z^5 - 11*z^4 - 14*z^3 - 15*z^2 - 14*z - 11)*$.1*$.2*$.3*$.4 + 1/2*(-5*z^7 - 2*z^6 + 2*z^5 + 5*z^4 + 7*z^3 + 8*z^2 + 8*z + 7)*$.2^2*$.3^2)/($.1*$.2*$.3*$.5)*x3*x2 + (1/2*(z^7 + z^6 + z^5 + z^4 + z^3 + z^2 + z + 1)*$.1*$.4 + 1/2*(-z^7 - z^6 - z^5 - z^4 - z^3 - z^2 - z - 1)*$.2*$.3)/($.2*$.5)*x3^2 + -1*x4*x1
+REL 104 2211 20 x2^2 + (1/2*(-z^7 - z^6 - z^5 - z^4 - z^3 - z^2 - z + 1)*$.1^2*$.4 + 1/2*(-z^7 + z^6 + 3*z^5 + 3*z^4 + z^3 - z^2 - z + 1)*$.1*$.2*$.3)/($.1*$.2*$.4 + (-z^7 + z^5 + z^4 - z^2 - z)*$.2^2*$.3)*x2*x3 + (1/2*(z^7 + z^6 + z^5 + z^4 + z^3 + z^2 + z + 1)*$.1^2*$.4 + 1/2*(-3*z^7 - z^6 + z^5 + z^4 - z^3 - 3*z^2 - 3*z + 1)*$.1*$.2*$.3)/($.1*$.2*$.4 + (-z^7 + z^5 + z^4 - z^2 - z)*$.2^2*$.3)*x3*x2 + (-z^7 + z^5 + z^4 - z^2 - z + 1)*$.1^2*$.3/($.1*$.2*$.4 + (-z^7 + z^5 + z^4 - z^2 - z)*$.2^2*$.3)*x3^2
+REL 104 2211 20 x2*x4 + $.1/$.2*x3*x4 + z*x4*x2 + z*$.1/$.2*x4*x3
+MODULI 104 2211 20 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 104 2211 20 (6.7s)
+ISUPPORT 104 2211 20 [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 ]
+IETA 104 2211 20 [
+-z,
+-z^5,
+-z^5,
+z
+]
+ISTAB 104 2211 20 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 1, 3, 2, 4 ]
+], galois [ 1, 3, 5, 7, 9, 11, 13, 15 ], dimQ 5, others [ st104_2211_19, st104_2211_20, st104_2211_21, st104_2211_22 ] dims [ 5, 5, 5, 5 ]
+ISAME 104 2211 20 id st104_2211_20 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 104 2211 20 id st104_2211_20 pi=[ 1, 3, 2, 4 ] k=1
+IFAMILY 104 2211 20 matches [ st104_2211_20 ] (0.2s)
+ITWIST 104 2211 20 G finite: invariants [ 1, 1, 4 ], order 4 (mod scalars: /gcd with 4), exponent 4, K has mu_16
+ISAME 104 2211 20 tw[ 0, 2, 2 ] st104_2211_22 pi=[ 1, 2, 3, 4 ] k=9
+ISAME 104 2211 20 tw[ 0, 2, 2 ] st104_2211_22 pi=[ 1, 3, 2, 4 ] k=9
+ITWISTED 104 2211 20 t=zeta_4^[ 0, 2, 2 ] eta_ratio=[
+-1,
+-1,
+-1,
+-1
+] matches [ st104_2211_22 ]
+ISAME 104 2211 20 tw[ 2, 1, 1 ] st104_2211_21 pi=[ 1, 2, 3, 4 ] k=13
+ISAME 104 2211 20 tw[ 2, 1, 1 ] st104_2211_21 pi=[ 1, 3, 2, 4 ] k=13
+ITWISTED 104 2211 20 t=zeta_4^[ 2, 1, 1 ] eta_ratio=[
+-z^4,
+-z^4,
+-z^4,
+-z^4
+] matches [ st104_2211_21 ]
+ISAME 104 2211 20 tw[ 2, 3, 3 ] st104_2211_19 pi=[ 1, 2, 3, 4 ] k=5
+ISAME 104 2211 20 tw[ 2, 3, 3 ] st104_2211_19 pi=[ 1, 3, 2, 4 ] k=5
+ITWISTED 104 2211 20 t=zeta_4^[ 2, 3, 3 ] eta_ratio=[
+z^4,
+z^4,
+z^4,
+z^4
+] matches [ st104_2211_19 ]
+ILAMBDA 104 2211 20 rank_Lambda=12 jacobian_rank_wrt_Ft_vars=1 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 104 2211 20 (0.8s)
+
+Total time: 6.900 seconds, Total memory usage: 32.09MB

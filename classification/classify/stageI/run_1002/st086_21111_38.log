@@ -1,0 +1,94 @@
+Magma V2.25-7     Fri Oct  2 2026 09:16:52 on ottawa   [Seed = 1586207440]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st086_21111_38.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 86 21111 38 CANDIDATE method=RATIONAL dims=[] (0.1s)
+REL 86 21111 38 x1^2 + $.3/$.4*x2*x3 + -z^3*$.3/$.4*x3*x2
+REL 86 21111 38 x1*x2 + $.3/$.2*x3*x4 + z^3*$.3/$.2*x4*x3
+REL 86 21111 38 x1*x3 + (z^3 - z^2 + z - 1)*x3*x1 + (z^3 - z^2 + z - 1)*$.1/$.3*x4^2
+REL 86 21111 38 x1*x4 + -z^2*x4*x1
+REL 86 21111 38 x2*x1 + (-z^3 + z^2 - z + 1)*$.3/$.2*x3*x4 + z^2*$.3/$.2*x4*x3
+REL 86 21111 38 x2*x4 + z*x4*x2
+MODULI 86 21111 38 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+DONE 86 21111 38 (0.2s)
+ISUPPORT 86 21111 38 [ 3, 6, 7, 8, 9, 10, 11, 12, 14 ]
+IETA 86 21111 38 [
+z^3,
+-z^2,
+-z^3 + z^2 - z + 1,
+z
+]
+ISTAB 86 21111 38 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 4, 3, 1, 2 ],
+[ 3, 4, 2, 1 ],
+[ 2, 1, 4, 3 ]
+], galois [ 1, 3, 7, 9 ], dimQ 4, others [ st086_21111_1, st086_21111_10, st086_21111_11, st086_21111_12, st086_21111_13, st086_21111_14, st086_21111_15, st086_21111_16, st086_21111_17, st086_21111_18, st086_21111_19, st086_21111_2, st086_21111_20, st086_21111_21, st086_21111_22, st086_21111_23, st086_21111_24, st086_21111_25, st086_21111_3, st086_21111_34, st086_21111_35, st086_21111_36, st086_21111_37, st086_21111_38, st086_21111_39, st086_21111_4, st086_21111_40, st086_21111_47, st086_21111_48, st086_21111_49, st086_21111_7, st086_21111_8, st086_21111_9 ] dims [ 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 5, 4, 4, 3, 3, 4, 4, 4 ]
+ISAME 86 21111 38 id st086_21111_12 pi=[ 2, 1, 4, 3 ] k=9
+ISAME 86 21111 38 id st086_21111_15 pi=[ 4, 3, 1, 2 ] k=3
+ISAME 86 21111 38 id st086_21111_35 pi=[ 3, 4, 2, 1 ] k=7
+ISAME 86 21111 38 id st086_21111_38 pi=[ 1, 2, 3, 4 ] k=1
+IFAMILY 86 21111 38 matches [ st086_21111_38, st086_21111_15, st086_21111_12, st086_21111_35 ] (0.2s)
+ITWIST 86 21111 38 G finite: invariants [ 1, 1, 5 ], order 5 (mod scalars: /gcd with 4), exponent 5, K has mu_10
+ITWISTED 86 21111 38 t=zeta_5^[ 1, 3, 4 ] eta_ratio=[
+z^2,
+-z^3,
+-z,
+z^3 - z^2 + z - 1
+] matches []
+ISAME 86 21111 38 tw[ 2, 1, 3 ] st086_21111_12 pi=[ 2, 1, 4, 3 ] k=1
+ISAME 86 21111 38 tw[ 2, 1, 3 ] st086_21111_15 pi=[ 4, 3, 1, 2 ] k=7
+ISAME 86 21111 38 tw[ 2, 1, 3 ] st086_21111_35 pi=[ 3, 4, 2, 1 ] k=3
+ISAME 86 21111 38 tw[ 2, 1, 3 ] st086_21111_38 pi=[ 1, 2, 3, 4 ] k=9
+ITWISTED 86 21111 38 t=zeta_5^[ 2, 1, 3 ] eta_ratio=[
+z^3 - z^2 + z - 1,
+-z,
+z^2,
+-z^3
+] matches [ st086_21111_38, st086_21111_15, st086_21111_12, st086_21111_35 ]
+ISAME 86 21111 38 tw[ 3, 4, 2 ] st086_21111_12 pi=[ 2, 1, 4, 3 ] k=7
+ISAME 86 21111 38 tw[ 3, 4, 2 ] st086_21111_15 pi=[ 4, 3, 1, 2 ] k=9
+ISAME 86 21111 38 tw[ 3, 4, 2 ] st086_21111_35 pi=[ 3, 4, 2, 1 ] k=1
+ISAME 86 21111 38 tw[ 3, 4, 2 ] st086_21111_38 pi=[ 1, 2, 3, 4 ] k=3
+ITWISTED 86 21111 38 t=zeta_5^[ 3, 4, 2 ] eta_ratio=[
+-z,
+z^3 - z^2 + z - 1,
+-z^3,
+z^2
+] matches [ st086_21111_38, st086_21111_15, st086_21111_12, st086_21111_35 ]
+ISAME 86 21111 38 tw[ 4, 2, 1 ] st086_21111_12 pi=[ 2, 1, 4, 3 ] k=3
+ISAME 86 21111 38 tw[ 4, 2, 1 ] st086_21111_15 pi=[ 4, 3, 1, 2 ] k=1
+ISAME 86 21111 38 tw[ 4, 2, 1 ] st086_21111_35 pi=[ 3, 4, 2, 1 ] k=9
+ISAME 86 21111 38 tw[ 4, 2, 1 ] st086_21111_38 pi=[ 1, 2, 3, 4 ] k=7
+ITWISTED 86 21111 38 t=zeta_5^[ 4, 2, 1 ] eta_ratio=[
+-z^3,
+z^2,
+z^3 - z^2 + z - 1,
+-z
+] matches [ st086_21111_38, st086_21111_15, st086_21111_12, st086_21111_35 ]
+ILAMBDA 86 21111 38 rank_Lambda=5 jacobian_rank_wrt_Ft_vars=0 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 86 21111 38 (0.8s)
+
+Total time: 1.310 seconds, Total memory usage: 32.09MB

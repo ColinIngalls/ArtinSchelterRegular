@@ -1,0 +1,74 @@
+Magma V2.25-7     Sun Oct 11 2026 12:15:55 on ottawa   [Seed = 3829741789]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st117_222_20.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 117 222 20 CANDIDATE method=RATIONAL dims=[] (2.6s)
+REL 117 222 20 x1^2 + ((z^3 - 1)*$.1*$.5 + $.2*$.3)/($.2*$.6)*x2*x4 + ((-z^3 - z^2 + z)*$.1*$.3*$.5 + (-z^3 + 1)*$.1*$.4*$.5 + 1/2*(z^3 + z^2 - z)*$.2*$.3^2 + 1/2*(z^3 - 1)*$.2*$.3*$.4)/($.1*$.3*$.6)*x3*x2 + ((-z^3 - z^2 + z)*$.1*$.5 + $.2*$.4)/($.2*$.6)*x4*x2
+REL 117 222 20 x1*x2 + (z^2*$.3 + (z^3 - 1)*$.4)/$.3*x2*x1 + -1/2*$.1*$.2/($.1*$.5 - 1/2*$.2*$.3)*x3*x4 + -1/2*z^3*$.1*$.2/($.1*$.5 - 1/2*$.2*$.3)*x4*x3 + -$.1^2/($.1*$.5 - 1/2*$.2*$.3)*x4^2
+REL 117 222 20 x1*x3 + ((-z^2 + 1)*$.1*$.3*$.5 + (z^2 - 1)*$.2*$.3^2 + 1/2*(z^3 - z^2 - z)*$.2*$.3*$.4)/($.1*$.3*$.5 + (z^2 + z - 1)*$.1*$.4*$.5 + 1/2*(-z^3 - 1)*$.2*$.3^2 + (-z^2 + 1)*$.2*$.3*$.4)*x3*x1 + (z*$.1*$.3^2 + (z^3 - z)*$.1*$.3*$.4)/($.1*$.3*$.5 + (z^2 + z - 1)*$.1*$.4*$.5 + 1/2*(-z^3 - 1)*$.2*$.3^2 + (-z^2 + 1)*$.2*$.3*$.4)*x4*x1
+REL 117 222 20 x1*x4 + (-z*$.1*$.2*$.3*$.5 + (-z^3 + z)*$.1*$.2*$.4*$.5 + 1/2*z*$.2^2*$.3^2 + 1/2*(z^3 - z)*$.2^2*$.3*$.4)/($.1^2*$.3*$.5 + (z^2 + z - 1)*$.1^2*$.4*$.5 + 1/2*(-z^3 - 1)*$.1*$.2*$.3^2 + (-z^2 + 1)*$.1*$.2*$.3*$.4)*x3*x1 + (-z*$.1*$.3*$.5 + (-z^3 - z^2 + z)*$.1*$.4*$.5 + 1/2*(z^3 + z^2 - z)*$.2*$.3*$.4)/($.1*$.3*$.5 + (z^2 + z - 1)*$.1*$.4*$.5 + 1/2*(-z^3 - 1)*$.2*$.3^2 + (-z^2 + 1)*$.2*$.3*$.4)*x4*x1
+REL 117 222 20 x2*x3 + (-z^3 + 1)*$.1/$.2*x2*x4 + (z^3 - z)*x3*x2 + (z^3 + z^2 - z)*$.1/$.2*x4*x2
+REL 117 222 20 x3^2 + $.1^2*$.5/($.1*$.2*$.5 - 1/2*$.2^2*$.3)*x3*x4 + (-z^3*$.1^2*$.5 + z^3*$.1*$.2*$.3)/($.1*$.2*$.5 - 1/2*$.2^2*$.3)*x4*x3 + $.1^2*$.3/($.1*$.2*$.5 - 1/2*$.2^2*$.3)*x4^2
+MODULI 117 222 20 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 117 222 20 (2.7s)
+ISUPPORT 117 222 20 [ 1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20 ]
+IETA 117 222 20 [
+z^3 - z,
+z,
+-z^3,
+-z^3
+]
+ISTAB 117 222 20 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 2, 1, 3, 4 ],
+[ 1, 2, 4, 3 ],
+[ 2, 1, 4, 3 ]
+], galois [ 1, 5, 7, 11 ], dimQ 6, others [ st117_222_19, st117_222_20, st117_222_25, st117_222_26, st117_222_27, st117_222_29, st117_222_3, st117_222_30, st117_222_31, st117_222_32, st117_222_4 ] dims [ 6, 6, 6, 6, 6, 6, 6, 5, 5, 5, 6 ]
+ISAME 117 222 20 id st117_222_19 pi=[ 2, 1, 3, 4 ] k=5
+ISAME 117 222 20 id st117_222_19 pi=[ 2, 1, 4, 3 ] k=5
+ISAME 117 222 20 id st117_222_20 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 117 222 20 id st117_222_20 pi=[ 1, 2, 4, 3 ] k=1
+IFAMILY 117 222 20 matches [ st117_222_20, st117_222_19 ] (0.4s)
+ITWIST 117 222 20 G finite: invariants [ 1, 1, 3 ], order 3 (mod scalars: /gcd with 4), exponent 3, K has mu_12
+ITWISTED 117 222 20 t=zeta_3^[ 1, 2, 0 ] eta_ratio=[
+z^2 - 1,
+-z^2,
+1,
+1
+] matches []
+ISAME 117 222 20 tw[ 2, 1, 0 ] st117_222_19 pi=[ 2, 1, 3, 4 ] k=1
+ISAME 117 222 20 tw[ 2, 1, 0 ] st117_222_19 pi=[ 2, 1, 4, 3 ] k=1
+ISAME 117 222 20 tw[ 2, 1, 0 ] st117_222_20 pi=[ 1, 2, 3, 4 ] k=5
+ISAME 117 222 20 tw[ 2, 1, 0 ] st117_222_20 pi=[ 1, 2, 4, 3 ] k=5
+ITWISTED 117 222 20 t=zeta_3^[ 2, 1, 0 ] eta_ratio=[
+-z^2,
+z^2 - 1,
+1,
+1
+] matches [ st117_222_20, st117_222_19 ]
+ILAMBDA 117 222 20 rank_Lambda=13 jacobian_rank_wrt_Ft_vars=2 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 117 222 20 (0.8s)
+
+Total time: 3.270 seconds, Total memory usage: 32.09MB

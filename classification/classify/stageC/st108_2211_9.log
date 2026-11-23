@@ -1,0 +1,30 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [108 2211 9] toric-solving...
+    ToricSolver: 21 equations, 17 variables, rank 7, nullity 10
+      invariant factors > 1: [ 4 ]
+[108 2211 9] ELIM: U4 needs a root: adjoin $.1^4 + z, Ls -> 1; restarting
+[108 2211 9] ELIM: 12 steps (12 eliminations, transforms [ S4 ]), 5 free
+HILB 108 2211 9 degree 3 dim 20 expected 20 (22.1s)
+HILB 108 2211 9 degree 4 dim 36 expected 35 (22.2s)
+VERDICT 108 2211 9 DEAD_HILBERT method=ELIM_EXT[$.1^4 + z;s=t^1]_SPLIT4 dims=[ <3, 20, 20>, <4, 36, 35> ] (22.2s)

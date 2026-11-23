@@ -1,0 +1,38 @@
+Magma V2.25-7     Wed Sep 30 2026 12:55:55 on ottawa   [Seed = 1840920626]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st074_221001_5.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 74 221001 5 CANDIDATE method=RATIONAL dims=[] (7.0E-2s)
+REL 74 221001 5 x1^2 + s1^2*$.1/$.3*x4^2
+REL 74 221001 5 x1*x2 + -1/s1*$.2/$.1*x2*x1
+REL 74 221001 5 x1*x3 + $.1/$.2*x3*x1
+REL 74 221001 5 x2*x3 + z/s1*$.2^2/$.1^2*x3*x2
+REL 74 221001 5 x2*x4 + s1*$.1/$.2*x4*x2
+REL 74 221001 5 x3*x4 + $.2/$.1*x4*x3
+MODULI 74 221001 5 fibre_dim=2 centraliser_dim=4 orbit_dim=1 moduli=1 family_dim=2
+DONE 74 221001 5 (8.0E-2s)
+Loading "nabla_lib.m"
+NVERDICT 74 221001 5 NABLA_COMPONENT HHnabla=[ 1, 2, 1, 4 ] HH2A0=3 image=1 KSrank_A=2 KSrank_nabla=1 params=4 (0.7s)
+
+Total time: 1.889 seconds, Total memory usage: 32.09MB

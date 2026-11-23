@@ -1,0 +1,38 @@
+Magma V2.25-7     Sat Oct 10 2026 11:40:29 on ottawa   [Seed = 3564429922]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st115_222_10.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [115 222 10] toric-solving...
+    ToricSolver: 5 equations, 13 variables, rank 4, nullity 9
+      all invariant factors are 1 -- no roots needed
+  [115 222 10] STUCK after toric solve (11 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [115 222 10] t-space round 1: relation 1 of 11 is linear in t1 -- eliminating (8 toric parameter(s) remain after this).
+  [115 222 10] t-space round 2: relation 1 of 9 is linear in t2 -- eliminating (7 toric parameter(s) remain after this).
+  [115 222 10] t-space round 3: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [115 222 10] t-space round 3: relation 1 of 5 is linear in t4 -- eliminating (6 toric parameter(s) remain after this).
+  [115 222 10] t-space elimination: all leftover relations vanished after 3 round(s) -- SOLVED
+VERDICT 115 222 10 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 2, 4 ] confined_relations=2 (0.8s)
+
+Total time: 1.250 seconds, Total memory usage: 32.09MB

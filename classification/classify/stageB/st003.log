@@ -1,0 +1,23 @@
+Magma V2.25-7     Fri Sep 25 2026 20:53:18 on ottawa   [Seed = 3440423105]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st003.m"
+STRATUM 3 NC=6 blocks=[ 2x2, 2x2, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+COMP 3 [ 1, 1, 1, 1, 1, 1 ] 1 dim=3 zero=[]
+GEN 3 [ 1, 1, 1, 1, 1, 1 ] 1 c[1]*c[3] + -1*c[2]^2
+GEN 3 [ 1, 1, 1, 1, 1, 1 ] 1 c[1]*c[5] + -s1*c[3]*c[4]
+GEN 3 [ 1, 1, 1, 1, 1, 1 ] 1 c[1]*c[6] + 1/s2*c[2]*c[4]
+GEN 3 [ 1, 1, 1, 1, 1, 1 ] 1 c[2]*c[5] + s1*s2*c[3]*c[6]
+GEN 3 [ 1, 1, 1, 1, 1, 1 ] 1 c[2]*c[6] + 1/s2*c[3]*c[4]
+GEN 3 [ 1, 1, 1, 1, 1, 1 ] 1 c[4]*c[5] + -s1*s2^2*c[6]^2
+COMP 3 [ 1, 1, 1, 1, 1, 1 ] 2 dim=3 zero=[]
+GEN 3 [ 1, 1, 1, 1, 1, 1 ] 2 c[1]*c[3] + -1*c[2]^2
+GEN 3 [ 1, 1, 1, 1, 1, 1 ] 2 c[1]*c[5] + -s1*c[3]*c[4]
+GEN 3 [ 1, 1, 1, 1, 1, 1 ] 2 c[1]*c[6] + -1/s2*c[2]*c[4]
+GEN 3 [ 1, 1, 1, 1, 1, 1 ] 2 c[2]*c[5] + -s1*s2*c[3]*c[6]
+GEN 3 [ 1, 1, 1, 1, 1, 1 ] 2 c[2]*c[6] + -1/s2*c[3]*c[4]
+GEN 3 [ 1, 1, 1, 1, 1, 1 ] 2 c[4]*c[5] + -s1*s2^2*c[6]^2
+COMBO 3 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=2 (0.2s)
+STRATUM 3 DONE (0.3s)
+
+Total time: 0.470 seconds, Total memory usage: 32.09MB

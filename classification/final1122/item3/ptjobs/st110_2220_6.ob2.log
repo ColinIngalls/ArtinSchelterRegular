@@ -1,0 +1,41 @@
+Magma V2.25-7     Sun Nov 22 2026 17:16:48 on ottawa   [Seed = 2864883815]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/item3/ptjobs/st110_2220_6.ob2.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+POINT 110 2220 6 field_degree_over_K=2 tangent_dim=6 dimQ=6 smooth=true
+VERDICT 110 2220 6 DEAD_TWO_GENERATOR method=POINT pair=[ 1, 2 ] confined_relations=2 (0.9s)
+VERDICT 110 2220 6 CANDIDATE method=POINT dims=[] (0.9s)
+REL 110 2220 6 x1^2 + (1/13523203299*(-254883504*z^3 - 18200448*z^2 + 117519552*z - 64926304)*L.1 + 1/4507734433*(-922777380*z^3 - 2497910176*z^2 + 2981464464*z - 4953353832))*x2^2
+REL 110 2220 6 x1*x2 + x2*x1 + (1/1983747*(-86796*z^3 + 11232*z^2 + 29264*z + 15960)*L.1 + 1/661249*(-9744*z^3 - 387096*z^2 + 257436*z - 1499526))*x2^2
+REL 110 2220 6 x1*x3 - 2/3*x3*x1 - 2/3*z^3*x3*x2
+REL 110 2220 6 x1*x4 + (1/50356227*(-346653*z^3 + 1675636*z^2 + 1892277*z + 1677402)*L.1 + 1/33570818*(-58358373*z^3 - 50975694*z^2 - 50647167*z - 12867896))*x3^2 + z^3*x4*x1
+REL 110 2220 6 x2*x3 + 1/6*(-4*z - 9)*x3*x1 + 2/3*x3*x2
+REL 110 2220 6 x2*x4 + (1/33570818*(-346653*z^3 + 1675636*z^2 + 1892277*z + 1677402)*L.1 + 1/67141636*(-175075119*z^3 - 152927082*z^2 - 84799865*z - 38603688))*x3^2 + z^3*x4*x2
+MODULI 110 2220 6 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 110 2220 6 (0.9s)
+OB2POINT 110 2220 6 dimA3=22 syz=6 dimZ=20 dimB=14 homRR=36 HH2=6 (expected HH2=-1 KSrank=-1) (0.3s)
+OB2VERDICT 110 2220 6 BAD_POINT (invariants jump at the specialisation; change OBSEED)
+
+Total time: 1.389 seconds, Total memory usage: 32.09MB

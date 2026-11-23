@@ -1,0 +1,44 @@
+Magma V2.25-7     Fri Oct  2 2026 09:34:38 on ottawa   [Seed = 3930010213]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st049_111111_1__006.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 49 111111 1 CANDIDATE method=RATIONAL dims=[] (5.0E-2s)
+REL 49 111111 1 x1*x2 + -z^4*$.4/$.1*x2*x1
+REL 49 111111 1 x1*x3 + -z^8*$.2/$.3*x3*x1
+REL 49 111111 1 x1*x4 + z^2*$.1*$.3/($.2*$.4)*x4*x1
+REL 49 111111 1 x2*x3 + $.3/$.1*x3*x2
+REL 49 111111 1 x2*x4 + $.4/$.3*x4*x2
+REL 49 111111 1 x3*x4 + $.2/$.1*x4*x3
+MODULI 49 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+DONE 49 111111 1 (6.0E-2s)
+TTORUS 49 111111 1 dim 3 basis [
+(1 0 0),
+(0 1 0),
+(0 0 1)
+]
+TRESULT 49 111111 1 target_stratum 6 hits [] reasons { eta_off_stratum } (0.2s)
+TDONE 49 111111 1
+
+Total time: 0.690 seconds, Total memory usage: 32.09MB

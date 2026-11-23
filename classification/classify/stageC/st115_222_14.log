@@ -1,0 +1,37 @@
+Magma V2.25-7     Sat Oct 10 2026 11:40:29 on ottawa   [Seed = 4250782539]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st115_222_14.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [115 222 14] toric-solving...
+    ToricSolver: 9 equations, 13 variables, rank 4, nullity 9
+      all invariant factors are 1 -- no roots needed
+  [115 222 14] STUCK after toric solve (32 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [115 222 14] t-space round 1: relation 1 of 32 is linear in t4 -- eliminating (8 toric parameter(s) remain after this).
+  [115 222 14] t-space round 2: relation 3 of 25 is linear in t8 -- eliminating (7 toric parameter(s) remain after this).
+  [115 222 14] t-space elimination: STUCK after 2 round(s) -- no leftover relation is linear in any of the 7 remaining toric parameter(s) with a coefficient that is nonzero on the component (5 skipped).
+[115 222 14] ELIM: 14 steps (14 eliminations, transforms []), 6 free
+VERDICT 115 222 14 DEAD_TWO_GENERATOR method=ELIM pair=[ 2, 4 ] confined_relations=2 (383.9s)
+
+Total time: 372.399 seconds, Total memory usage: 32.09MB

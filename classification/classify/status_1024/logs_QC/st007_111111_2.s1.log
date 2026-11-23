@@ -1,0 +1,42 @@
+Magma V2.25-7     Thu Oct  8 2026 13:25:38 on ottawa   [Seed = 916164315]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st007_111111_2.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 7 111111 2 CANDIDATE method=RATIONAL dims=[] (3.0E-2s)
+REL 7 111111 2 x1*x2 + s2^2/s1*$.4/$.2*x2*x1 + s2^2*$.1/$.2*x4^2
+REL 7 111111 2 x1*x3 + 1/s2^2*$.2/$.3*x3*x1
+REL 7 111111 2 x1*x4 + $.3/$.4*x4*x1
+REL 7 111111 2 x2*x3 + $.3/$.2*x3*x2
+REL 7 111111 2 x2*x4 + $.4/$.3*x4*x2
+REL 7 111111 2 x3*x4 + s2*x4*x3
+MODULI 7 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=4
+DONE 7 111111 2 (4.0E-2s)
+KOSZUL 7 111111 2 dual_relations=10
+KOSZUL 7 111111 2 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (8.0E-2s)
+KVERDICT 7 111111 2 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (0.1s, total 0.1s)
+RVERDICT 7 111111 2 CERTIFIED_REGULAR (0.0s, total 0.2s)
+QCTEST 7 111111 2 mu_symmetric free_pairs=0 dualH_at_p=[ 1, 4, 6, 4, 1, 0 ] frob=true | free=[] normal_part_dim=3/4 classes=10 seq=[ 3, 4 ]
+QCVERDICT 7 111111 2 CERTIFIED_REGULAR_BY_SKEW_CLIFFORD (0.1s, total 0.3s)
+
+Total time: 0.780 seconds, Total memory usage: 32.09MB

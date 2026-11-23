@@ -1,0 +1,43 @@
+Magma V2.25-7     Fri Oct  2 2026 09:37:45 on ottawa   [Seed = 1706081439]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st087_21111_16__021.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 87 21111 16 CANDIDATE method=RATIONAL dims=[] (0.1s)
+REL 87 21111 16 x1*x2 + z^2*x2*x1
+REL 87 21111 16 x1*x3 + z^2*$.4/$.3*x3*x1 + -z^3*$.1/$.3*x4^2
+REL 87 21111 16 x1*x4 + -z^3*$.2/$.4*x2^2 + $.3/$.4*x4*x1
+REL 87 21111 16 x2*x3 + -z*x3*x2
+REL 87 21111 16 x2*x4 + z^2*x4*x2
+REL 87 21111 16 x3*x4 + $.4/$.3*x4*x3
+MODULI 87 21111 16 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+DONE 87 21111 16 (0.2s)
+UCONTAINED 87 21111 16 st021_111111_4 CANDIDATE pi=[ 1, 3, 2, 4 ] k=1
+UCONTAINED 87 21111 16 st021_111111_4 CANDIDATE pi=[ 1, 3, 2, 4 ] k=3
+UCONTAINED 87 21111 16 st021_111111_4 CANDIDATE pi=[ 1, 3, 2, 4 ] k=7
+UCONTAINED 87 21111 16 st021_111111_4 CANDIDATE pi=[ 1, 3, 2, 4 ] k=9
+URESULT 87 21111 16 target_stratum 21 hits [ st021_111111_4:CANDIDATE ] reasons { support, CONTAINED, not_contained } (0.1s)
+UDONE 87 21111 16
+
+Total time: 0.450 seconds, Total memory usage: 32.09MB

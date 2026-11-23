@@ -1,0 +1,49 @@
+Magma V2.25-7     Sat Oct 17 2026 08:16:14 on ottawa   [Seed = 580595664]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st120_222_2__072.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 120 222 2 CANDIDATE method=RATIONAL dims=[] (0.1s)
+REL 120 222 2 x1*x2 + z*$.7/$.5*x2*x1 + $.3/$.5*x3^2 + $.1/$.5*x4*x3 + $.2/$.5*x4^2
+REL 120 222 2 x1*x3 + -$.8/$.7*x3*x1 + -$.4/$.7*x4*x1
+REL 120 222 2 x1*x4 + ($.5*$.7 + $.6*$.8)/($.4*$.7)*x3*x1 + $.6/$.7*x4*x1
+REL 120 222 2 x2*x3 + $.6/$.5*x3*x2 + $.4/$.5*x4*x2
+REL 120 222 2 x2*x4 + (-$.5*$.7 - $.6*$.8)/($.4*$.5)*x3*x2 + -$.8/$.5*x4*x2
+REL 120 222 2 x3*x4 + -1*x4*x3
+MODULI 120 222 2 fibre_dim=7 centraliser_dim=6 orbit_dim=4 moduli=3 family_dim=3
+DONE 120 222 2 (0.2s)
+
+In file "st120_222_2__072.m", line 349, column 13:
+>>     ov := [ KK!0 : k in [1..D^4] ]; ovr := ov;
+               ^
+User error: Identifier 'KK' has not been declared or assigned
+
+In file "st120_222_2__072.m", line 357, column 54:
+>>     if assigned UFIELD then UF := UFIELD; else UF := KK; end if;
+                                                        ^
+User error: Identifier 'KK' has not been declared or assigned
+URESULT 120 222 2 target_stratum 72 hits [] reasons { support } (1.3s)
+UDONE 120 222 2
+
+Total time: 1.580 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,60 @@
+Magma V2.25-7     Mon Oct 12 2026 10:35:35 on ottawa   [Seed = 1509933892]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageNE/st120_222_32.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [120 222 32] toric-solving...
+    ToricSolver: 6 equations, 17 variables, rank 4, nullity 13
+      all invariant factors are 1 -- no roots needed
+  [120 222 32] STUCK after toric solve (20 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [120 222 32] t-space round 1: relation 1 of 20 is linear in t5 -- eliminating (12 toric parameter(s) remain after this).
+  [120 222 32] t-space round 2: relation 1 of 16 is linear in t2 -- eliminating (11 toric parameter(s) remain after this).
+  [120 222 32] t-space round 3: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [120 222 32] t-space round 3: relation 1 of 11 is linear in t10 -- eliminating (10 toric parameter(s) remain after this).
+  [120 222 32] t-space round 4: relation 1 of 4 is linear in t1 -- eliminating (9 toric parameter(s) remain after this).
+  [120 222 32] t-space round 5: relation 1 of 3 is linear in t1 -- eliminating (8 toric parameter(s) remain after this).
+  [120 222 32] t-space round 6: relation 1 of 2 is linear in t1 -- eliminating (7 toric parameter(s) remain after this).
+  [120 222 32] t-space round 7: relation 1 of 1 is linear in t4 -- eliminating (6 toric parameter(s) remain after this).
+  [120 222 32] t-space elimination: all leftover relations vanished after 7 round(s) -- SOLVED
+VERDICT 120 222 32 CANDIDATE method=TORIC_LINEAR dims=[] (0.5s)
+REL 120 222 32 x1^2 + (2*z*$.2*$.4*$.5 + (z - 1)*$.2*$.5^2 - 2*z*$.3*$.4^2 + (-z + 1)*$.3*$.4*$.5)/($.4*$.5*$.6 + z*$.5^2*$.6)*x2*x4 + (-$.4 - z*$.5)/$.6*x3*x2 + (-$.2*$.4 - 2*z*$.3*$.4 + (-z + 1)*$.3*$.5)/($.4*$.6 + z*$.5*$.6)*x4*x2
+REL 120 222 32 x1*x2 + -1/2*$.5/($.4 + 1/2*z*$.5)*x2*x1 + (1/2*(-z + 1)*$.1*$.4^2*$.5 + $.1*$.4*$.5^2 + 1/2*z*$.1*$.5^3)/($.2^2*$.4*$.5 + 1/2*z*$.2^2*$.5^2 - 2*$.2*$.3*$.4^2 - z*$.2*$.3*$.4*$.5 - 2*z*$.3^2*$.4^2 + (-2*z + 2)*$.3^2*$.4*$.5 + 1/2*$.3^2*$.5^2)*x3*x4 + (1/2*(z - 1)*$.1*$.4^2*$.5 - $.1*$.4*$.5^2 - 1/2*z*$.1*$.5^3)/($.2^2*$.4*$.5 + 1/2*z*$.2^2*$.5^2 - 2*$.2*$.3*$.4^2 - z*$.2*$.3*$.4*$.5 - 2*z*$.3^2*$.4^2 + (-2*z + 2)*$.3^2*$.4*$.5 + 1/2*$.3^2*$.5^2)*x4*x3
+REL 120 222 32 x1*x3 + (-$.2*$.4 - 2*z*$.3*$.4 + (-z + 1)*$.3*$.5)/($.2*$.5 - $.3*$.4)*x3*x1 + ($.2^2*$.5 - 2*$.2*$.3*$.4 - 2*z*$.3^2*$.4 + (-z + 1)*$.3^2*$.5)/($.2*$.5^2 - $.3*$.4*$.5)*x4*x1
+REL 120 222 32 x1*x4 + ($.4^2 + 2*z*$.4*$.5 + (z - 1)*$.5^2)/($.2*$.5 - $.3*$.4)*x3*x1 + (-$.2*$.4*$.5 + 2*$.3*$.4^2 + 2*z*$.3*$.4*$.5 + (z - 1)*$.3*$.5^2)/($.2*$.5^2 - $.3*$.4*$.5)*x4*x1
+REL 120 222 32 x2*x3 + ($.2 + z*$.3)/($.4 + z*$.5)*x2*x4 + (z - 1)*x3*x2 + ((z - 1)*$.2 - $.3)/($.4 + z*$.5)*x4*x2
+REL 120 222 32 x3^2 + $.3/$.5*x3*x4 + $.3/$.5*x4*x3 + (-$.2^2*$.5 + 2*$.2*$.3*$.4 + 2*z*$.3^2*$.4 + (z - 1)*$.3^2*$.5)/($.4^2*$.5 + 2*z*$.4*$.5^2 + (z - 1)*$.5^3)*x4^2
+MODULI 120 222 32 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 120 222 32 (0.5s)
+KOSZUL 120 222 32 dual_relations=10
+KOSZUL 120 222 32 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 120 222 32 NOT_PBW no quadratic GB in 48 orders (3.5s, total 4.0s)
+RTEST_D 120 222 32 FAIL initial_spaces=26 pbw=5 pbw_wrong_dual_hilbert=5 (12.2s)
+RTEST_O 120 222 32 CERTIFIED x2 op=false ore[delta0=false B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (12.6s)
+RVERDICT 120 222 32 CERTIFIED_REGULAR_BY_ORE (12.6s, total 16.6s)
+NE 120 222 32 point 8,41,23,38,34,37; normal-element ideal: 936 generators (0.6s)
+NE 120 222 32 components (projdim:GB degrees): 0:1,1,1
+NETEST 120 222 32 z=[0,0,1/3153*(-5720*z - 35354),-11] ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false]
+NEVERDICT 120 222 32 CERTIFIED_REGULAR_BY_NORMAL (0.8s, total 17.4s)
+
+Total time: 17.529 seconds, Total memory usage: 32.09MB

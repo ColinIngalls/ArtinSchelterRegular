@@ -1,0 +1,48 @@
+Magma V2.25-7     Wed Sep 30 2026 09:14:50 on ottawa   [Seed = 687819135]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st066_21111_1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+  [66 21111 1] toric-solving...
+    ToricSolver: 5 equations, 10 variables, rank 5, nullity 5
+      all invariant factors are 1 -- no roots needed
+  [66 21111 1] STUCK after toric solve (3 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [66 21111 1] t-space round 1: relation 1 of 3 is linear in t1 -- eliminating (4 toric parameter(s) remain after this).
+  [66 21111 1] t-space elimination: all leftover relations vanished after 1 round(s) -- SOLVED
+VERDICT 66 21111 1 CANDIDATE method=TORIC_LINEAR dims=[] (9.0E-2s)
+REL 66 21111 1 x1*x2 + 1/s1^2*$.4/$.3*x2*x1 + (s1^2*$.1*$.3^2*$.4 + -s1*$.1*$.4^3)/($.3^4 + 1/s1*$.3^2*$.4^2)*x4*x3
+REL 66 21111 1 x1*x3 + 1/s1*x3*x1 + s1^3*$.2/$.3*x4^2
+REL 66 21111 1 x1*x4 + $.3/$.4*x4*x1
+REL 66 21111 1 x2*x3 + $.4/$.3*x3*x2
+REL 66 21111 1 x2*x4 + $.1/$.2*x3^2 + s1*x4*x2
+REL 66 21111 1 x3*x4 + $.4/$.3*x4*x3
+MODULI 66 21111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+DONE 66 21111 1 (0.1s)
+KOSZUL 66 21111 1 dual_relations=10
+KOSZUL 66 21111 1 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 66 21111 1 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (0.2s, total 0.3s)
+RTEST_D 66 21111 1 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (9.0E-2s)
+RTEST_O 66 21111 1 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (0.1s)
+RVERDICT 66 21111 1 CERTIFIED_REGULAR (0.1s, total 0.5s)
+
+Total time: 1.379 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,107 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 100 222 9 CANDIDATE method=RATIONAL dims=[] (9.0E-2s)
+REL 100 222 9 x1^2 + (-$.1*$.2*$.4 - $.3^2*$.4)/($.1*$.5^2 - $.2*$.4^2 - 2*$.3*$.4*$.5)*x1*x2 + (-$.1*$.2*$.4 - $.3^2*$.4)/($.1*$.5^2 - $.2*$.4^2 - 2*$.3*$.4*$.5)*x2*x1 + (-$.1^2*$.2 - $.1*$.3^2)/($.1*$.5^2 - $.2*$.4^2 - 2*$.3*$.4*$.5)*x2^2
+REL 100 222 9 x1*x3 + (-$.2*$.4 - $.3*$.5)/($.1*$.5 - $.3*$.4)*x3*x1 + (-$.1*$.2 - $.3^2)/($.1*$.5 - $.3*$.4)*x3*x2
+REL 100 222 9 x1*x4 + (-z*$.1*$.2*$.4 - z*$.1*$.3*$.5)/($.1*$.2*$.5 - $.2*$.3*$.4)*x4*x1 + (-z*$.1^2*$.2 - z*$.1*$.3^2)/($.1*$.2*$.5 - $.2*$.3*$.4)*x4*x2
+REL 100 222 9 x2*x3 + ($.1*$.5^2 + $.2*$.4^2)/($.1^2*$.5 - $.1*$.3*$.4)*x3*x1 + ($.2*$.4 + $.3*$.5)/($.1*$.5 - $.3*$.4)*x3*x2
+REL 100 222 9 x2*x4 + (z*$.1*$.5^2 + z*$.2*$.4^2)/($.1*$.2*$.5 - $.2*$.3*$.4)*x4*x1 + (z*$.1*$.2*$.4 + z*$.1*$.3*$.5)/($.1*$.2*$.5 - $.2*$.3*$.4)*x4*x2
+REL 100 222 9 x3*x4 + $.2/$.1*x4*x3
+LIE 100 222 9 dim=3
+LIEBASIS 100 222 9 [
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+LIEBASIS 100 222 9 [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0
+]
+LIEBASIS 100 222 9 [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1
+]
+MINPOLY 100 222 9 $.1^2 - 36*$.1 + 320 squarefree=true
+EIGENBASIS 100 222 9 ok=true P=[
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1
+]
+OMEGA 100 222 9 dim=1
+NEWSUPPORT 100 222 9 [ 1134, 1143, 1234, 1243, 1314, 1324, 1341, 1342, 1413, 1423, 1431, 1432, 2134, 2143, 2234, 2243, 2314, 2324, 2341, 2342, 2413, 2423, 2431, 2432, 3114, 3124, 3141, 3142, 3214, 3224, 3241, 3242, 3411, 3412, 3421, 3422, 4113, 4123, 4131, 4132, 4213, 4223, 4231, 4232, 4311, 4312, 4321, 4322 ]
+OLDSUPPORT 100 222 9 [ 1134, 1143, 1234, 1243, 1314, 1324, 1341, 1342, 1413, 1423, 1431, 1432, 2134, 2143, 2234, 2243, 2314, 2324, 2341, 2342, 2413, 2423, 2431, 2432, 3114, 3124, 3141, 3142, 3214, 3224, 3241, 3242, 3411, 3412, 3421, 3422, 4113, 4123, 4131, 4132, 4213, 4223, 4231, 4232, 4311, 4312, 4321, 4322 ]
+LIEDONE 100 222 9

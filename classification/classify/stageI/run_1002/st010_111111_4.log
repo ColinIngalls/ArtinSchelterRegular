@@ -1,0 +1,51 @@
+Magma V2.25-7     Wed Sep 30 2026 10:38:30 on ottawa   [Seed = 2108295675]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st010_111111_4.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 10 111111 4 CANDIDATE method=RATIONAL dims=[] (3.0E-2s)
+REL 10 111111 4 x1^2 + 1/s1^4*$.2/$.3*x3^2
+REL 10 111111 4 x1*x2 + s1^2*x2*x1
+REL 10 111111 4 x1*x4 + -s1*x4*x1
+REL 10 111111 4 x2*x3 + 1/s1^2*x3*x2 + s1^2*$.1/$.2*x4^2
+REL 10 111111 4 x2*x4 + 1/s1*x4*x2
+REL 10 111111 4 x3*x4 + s1*x4*x3
+MODULI 10 111111 4 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=1
+DONE 10 111111 4 (4.0E-2s)
+ISUPPORT 10 111111 4 [ 1, 2, 3, 4, 5, 6, 7 ]
+IETA 10 111111 4 [
+-1/s1^3,
+s1^5,
+1/s1^3,
+s1
+]
+ISTAB 10 111111 4 stabiliser [
+[ 1, 2, 3, 4 ]
+], galois [ 1 ], dimQ 3, others [ st010_111111_1, st010_111111_2, st010_111111_3, st010_111111_4 ] dims [ 3, 3, 3, 3 ]
+ISAME 10 111111 4 id st010_111111_4 pi=[ 1, 2, 3, 4 ] k=1
+IFAMILY 10 111111 4 matches [ st010_111111_4 ] (3.0E-2s)
+ITWIST 10 111111 4 G positive-dimensional (rank L = 2)
+ILAMBDA 10 111111 4 rank_Lambda=4 jacobian_rank_wrt_Ft_vars=0 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 10 111111 4 (3.0E-2s)
+
+Total time: 1.139 seconds, Total memory usage: 32.09MB

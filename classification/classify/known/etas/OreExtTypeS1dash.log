@@ -1,0 +1,26 @@
+Magma V2.25-7     Wed Sep 30 2026 11:12:01 on ottawa   [Seed = 3963330590]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "OreExtTypeS1dash.m"
+KNOWN OreExtTypeS1dash rank_R=6 dim_omega=1 (9.0E-2s)
+KETA OreExtTypeS1dash [
+-c^2*d*alpha,
+-b*c*d,
+-1/b^3/c^3/d^3,
+-b^2*d/alpha
+] (file: [
+1/c^2/d/alpha,
+1/b/c/d,
+b^3*c^3*d^3,
+1/b^2/d*alpha
+])
+KATOMS OreExtTypeS1dash [
+[ 0, 3, 1, 0 ],
+[ 1, 1, 1, 1 ]
+]
+KSUPP OreExtTypeS1dash [
+[ 0, 3, 1, 0 ],
+[ 1, 1, 1, 1 ]
+]
+
+Total time: 1.110 seconds, Total memory usage: 32.09MB

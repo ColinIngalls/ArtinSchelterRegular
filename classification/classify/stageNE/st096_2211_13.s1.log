@@ -1,0 +1,47 @@
+Magma V2.25-7     Thu Oct  8 2026 11:59:04 on ottawa   [Seed = 882500484]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageNE/st096_2211_13.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 96 2211 13 CANDIDATE method=RATIONAL dims=[] (0.3s)
+REL 96 2211 13 x1^2 + (1/2*z^7*$.2^2 + 1/2*(-z^6 + z^4)*$.2*$.3 - 1/2*z^3*$.3^2)/($.2*$.5 + 1/2*(z^7 - z^5 - z^3 + z)*$.3*$.5)*x2*x4 + (1/2*z*$.2^2 + 1/2*(-z^6 - 1)*$.2*$.3 + 1/2*z^5*$.3^2)/($.2*$.5 + 1/2*(z^7 - z^5 - z^3 + z)*$.3*$.5)*x4*x2 + (1/2*(z^6 + z^2)*$.1*$.2 + 1/2*(-z^5 - z)*$.1*$.3)/($.2*$.5 + 1/2*(z^7 - z^5 - z^3 + z)*$.3*$.5)*x4^2
+REL 96 2211 13 x1*x2 + 1/2*(-z^7 - z^5 + z^3 + z)*$.1/($.2 + 1/2*(z^7 - z^5 - z^3 + z)*$.3)*x1*x4 + -z^2*x2*x1 + 1/2*(z^6 + z^4 + z^2 + 1)*$.1*$.4/($.2*$.5 + 1/2*(z^7 - z^5 - z^3 + z)*$.3*$.5)*x3^2 + 1/2*(z^7 - z^5 - z^3 - z)*$.1/($.2 + 1/2*(z^7 - z^5 - z^3 + z)*$.3)*x4*x1
+REL 96 2211 13 x1*x3 + -z^5*x3*x1
+REL 96 2211 13 x2^2 + (1/2*(-2*z^7 - z^5 + z)*$.1*$.2 + 1/2*(-z^4 + 1)*$.1*$.3)/($.2^2 + 1/2*(z^7 - 3*z^5 - z^3 + z)*$.2*$.3 + 1/2*(-z^6 + z^4 - z^2 - 1)*$.3^2)*x2*x4 + (1/2*(-z^7 + z^3 + 2*z)*$.1*$.2 + 1/2*(-z^6 - 2*z^4 - z^2)*$.1*$.3)/($.2^2 + 1/2*(z^7 - 3*z^5 - z^3 + z)*$.2*$.3 + 1/2*(-z^6 + z^4 - z^2 - 1)*$.3^2)*x4*x2 + (-z^6 + z^2 + 1)*$.1^2/($.2^2 + 1/2*(z^7 - 3*z^5 - z^3 + z)*$.2*$.3 + 1/2*(-z^6 + z^4 - z^2 - 1)*$.3^2)*x4^2
+REL 96 2211 13 x2*x3 + (1/2*(z^6 - z^2)*$.1*$.2 + 1/2*(-z^5 + z)*$.1*$.3)/($.2^2 + 1/2*(z^7 - 3*z^5 - z^3 + z)*$.2*$.3 + 1/2*(-z^6 + z^4 - z^2 - 1)*$.3^2)*x3*x4 + (1/2*(-z^7 + z^3 + 2*z)*$.1*$.2 + 1/2*(-z^6 - 2*z^4 - z^2)*$.1*$.3)/($.2^2 + 1/2*(z^7 - 3*z^5 - z^3 + z)*$.2*$.3 + 1/2*(-z^6 + z^4 - z^2 - 1)*$.3^2)*x4*x3
+REL 96 2211 13 x3*x2 + (1/2*(-2*z^7 - z^5 + z)*$.1*$.2 + 1/2*(-z^4 + 1)*$.1*$.3)/($.2^2 + 1/2*(z^7 - 3*z^5 - z^3 + z)*$.2*$.3 + 1/2*(-z^6 + z^4 - z^2 - 1)*$.3^2)*x3*x4 + (1/2*(z^6 - z^2)*$.1*$.2 + 1/2*(-z^5 + z)*$.1*$.3)/($.2^2 + 1/2*(z^7 - 3*z^5 - z^3 + z)*$.2*$.3 + 1/2*(-z^6 + z^4 - z^2 - 1)*$.3^2)*x4*x3
+MODULI 96 2211 13 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 96 2211 13 (0.5s)
+KOSZUL 96 2211 13 dual_relations=10
+KOSZUL 96 2211 13 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.3s)
+KVERDICT 96 2211 13 NOT_PBW no quadratic GB in 48 orders (2.7s, total 3.2s)
+RTEST_D 96 2211 13 FAIL initial_spaces=24 pbw=3 pbw_wrong_dual_hilbert=3 (19.8s)
+RTEST_O 96 2211 13 FAIL x1:xi^2_term x2:xi^2_term x3:xi^2_term x4:xi^2_term x1op:xi^2_term x2op:xi^2_term x3op:xi^2_term x4op:xi^2_term (19.8s)
+RVERDICT 96 2211 13 NOT_PBW_NO_CERTIFICATE (19.8s, total 22.9s)
+NE 96 2211 13 point 8,41,23,38,34; normal-element ideal: 859 generators (2.2s)
+NE 96 2211 13 components (projdim:GB degrees): 0:1,1,1
+NETEST 96 2211 13 z=[0,0,24,0] ore[delta0=true B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0]
+NEVERDICT 96 2211 13 CERTIFIED_REGULAR_BY_NORMAL (2.7s, total 25.6s)
+
+Total time: 21.039 seconds, Total memory usage: 32.09MB

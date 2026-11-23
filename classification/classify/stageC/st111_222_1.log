@@ -1,0 +1,36 @@
+Magma V2.25-7     Sat Oct 10 2026 10:59:47 on ottawa   [Seed = 2233843057]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st111_222_1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [111 222 1] toric-solving...
+    ToricSolver: 4 equations, 13 variables, rank 4, nullity 9
+      all invariant factors are 1 -- no roots needed
+  [111 222 1] STUCK after toric solve (3 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [111 222 1] t-space round 1: relation 1 of 3 is linear in t3 -- eliminating (8 toric parameter(s) remain after this).
+  [111 222 1] t-space round 2: relation 1 of 2 is linear in t3 -- eliminating (7 toric parameter(s) remain after this).
+  [111 222 1] t-space elimination: all leftover relations vanished after 2 round(s) -- SOLVED
+VERDICT 111 222 1 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 2, 3 ] confined_relations=2 (0.1s)
+
+Total time: 0.770 seconds, Total memory usage: 32.09MB

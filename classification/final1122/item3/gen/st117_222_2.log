@@ -1,0 +1,44 @@
+Magma V2.25-7     Sun Nov 22 2026 18:01:50 on ottawa   [Seed = 1530086504]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/item3/gen/st117_222_2.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+HILB 117 222 2 degree 3 dim 20 expected 20 (72.0s)
+HILB 117 222 2 degree 4 dim 35 expected 35 (72.0s)
+HILB 117 222 2 degree 5 dim 56 expected 56 (72.2s)
+HILB 117 222 2 degree 6 dim 84 expected 84 (72.6s)
+HILB 117 222 2 degree 7 dim 120 expected 120 (75.4s)
+HILB 117 222 2 degree 8 dim 165 expected 165 (90.4s)
+VERDICT 117 222 2 CANDIDATE method=RATIONAL dims=[ <3, 20, 20>, <4, 35, 35>, <5, 56, 56>, <6, 84, 84>, <7, 120, 120>, <8, 165, 165> ] hilbert_at=random[ 51, 43, -27, 10, 49, 34, 33 ][]_mod11317 (90.4s)
+REL 117 222 2 x1^2 + 7768*x2*x4 + 10351*x3*x2 + 5121*x4*x2
+REL 117 222 2 x1*x2 + 4197*x3^2 + 2281*x3*x4 + 8854*x4*x3 + 6846*x4^2
+REL 117 222 2 x1*x3 + 7897*x2^2 + 9244*x3*x1 + 6502*x4*x1
+REL 117 222 2 x1*x4 + 8238*x2^2 + 2234*x3*x1 + 768*x4*x1
+REL 117 222 2 x2*x1 + 9763*x3^2 + 7563*x3*x4 + 733*x4*x3 + 10648*x4^2
+REL 117 222 2 x2*x3 + 6206*x2*x4 + 10424*x3*x2 + 241*x4*x2
+MODULI 117 222 2 fibre_dim=6 centraliser_dim=6 orbit_dim=5 moduli=1 family_dim=1
+DONE 117 222 2 (110.9s)
+KOSZUL 117 222 2 dual_relations=10
+KOSZUL 117 222 2 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (3.5s)
+KVERDICT 117 222 2 NOT_PBW no quadratic GB in 48 orders (4016.9s, total 4127.8s)

@@ -1,0 +1,41 @@
+Magma V2.25-7     Fri Oct  2 2026 16:57:09 on ottawa   [Seed = 3462708922]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st073_2211_3.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 73 2211 3 CANDIDATE method=RATIONAL dims=[] (0.4s)
+REL 73 2211 3 x1^2 + (s1*$.1*$.3*$.6 + -s1*$.2^2*$.6)/($.1*$.5*$.6 + -s1*$.2*$.4*$.5 + -1*$.2*$.4*$.6 + s1*$.3*$.4^2)*x1*x3 + (s1^2*$.1*$.3*$.5 + -s1^2*$.2^2*$.5)/($.1*$.5*$.6 + -s1*$.2*$.4*$.5 + -1*$.2*$.4*$.6 + s1*$.3*$.4^2)*x3*x1 + (s1^3*$.1*$.3^2 + -s1^3*$.2^2*$.3)/($.1*$.5*$.6 + -s1*$.2*$.4*$.5 + -1*$.2*$.4*$.6 + s1*$.3*$.4^2)*x3^2
+REL 73 2211 3 x1*x2 + (-s1*$.1*$.2*$.5 + s1*$.1*$.3*$.4)/($.1*$.5*$.6 + -s1*$.2*$.4*$.5 + -1*$.2*$.4*$.6 + s1*$.3*$.4^2)*x2*x3 + (s1*$.1*$.3*$.6 + -s1^2*$.2^2*$.5 + -s1*$.2^2*$.6 + s1^2*$.2*$.3*$.4)/($.1*$.5*$.6 + -s1*$.2*$.4*$.5 + -1*$.2*$.4*$.6 + s1*$.3*$.4^2)*x3*x2
+REL 73 2211 3 x1*x4 + ($.1*$.3*$.6 + -s1*$.2*$.3*$.4)/($.1*$.2*$.6 + -s1*$.1*$.3*$.4)*x4*x1 + (s1^2*$.1*$.3^2 + -s1^2*$.2^2*$.3)/($.1*$.2*$.6 + -s1*$.1*$.3*$.4)*x4*x3
+REL 73 2211 3 x2*x1 + (s1^2*$.1*$.3*$.5 + -s1^2*$.2*$.3*$.4)/($.1*$.5*$.6 + -s1*$.2*$.4*$.5 + -1*$.2*$.4*$.6 + s1*$.3*$.4^2)*x2*x3 + (s1^3*$.2*$.3*$.5 + -s1^3*$.3^2*$.4)/($.1*$.5*$.6 + -s1*$.2*$.4*$.5 + -1*$.2*$.4*$.6 + s1*$.3*$.4^2)*x3*x2
+REL 73 2211 3 x2*x4 + $.1/$.3*x4*x2
+REL 73 2211 3 x3*x4 + (-1/s1*$.1*$.5*$.6 + $.2*$.4*$.5 + 1/s1*$.2*$.4*$.6 + -1*$.3*$.4^2)/($.1*$.2*$.6 + -s1*$.1*$.3*$.4)*x4*x1 + (-s1*$.1*$.3*$.5 + s1*$.2^2*$.5 + $.2^2*$.6 + -s1*$.2*$.3*$.4)/($.1*$.2*$.6 + -s1*$.1*$.3*$.4)*x4*x3
+MODULI 73 2211 3 fibre_dim=5 centraliser_dim=6 orbit_dim=2 moduli=3 family_dim=4
+DONE 73 2211 3 (0.5s)
+KOSZUL 73 2211 3 dual_relations=10
+KOSZUL 73 2211 3 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.2s)
+KVERDICT 73 2211 3 NOT_PBW no quadratic GB in 48 orders (4.3s, total 4.9s)
+KS 73 2211 3 dimA3=20 syzygies=4 (1.4s)
+KSVERDICT 73 2211 3 NOT_COMPONENT_TANGENT HH2=6 KSrank=4 params=7 dimZ=18 dimB=12 homRR=36 (6260.0s)
+
+Total time: 5595.189 seconds, Total memory usage: 160.16MB

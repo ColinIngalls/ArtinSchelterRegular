@@ -1,0 +1,7 @@
+F24 METHOD 69 21111 2 RATIONAL
+F24 RELN 69 21111 2 x1^2 + p1/p2*x2*x4 + (z - 1)*p1/p2*x4*x2
+F24 RELN 69 21111 2 x1*x2 + (z - 1)*x2*x1
+F24 RELN 69 21111 2 x1*x3 + z*x3*x1
+F24 RELN 69 21111 2 x1*x4 + -z*p1/p3*x2^2 + -z*x4*x1
+F24 RELN 69 21111 2 x2*x3 + (z - 1)*x3*x2
+F24 RELN 69 21111 2 x3^2 + p3/p4*x4^2

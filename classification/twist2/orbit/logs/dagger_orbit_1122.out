@@ -1,0 +1,18 @@
+ORBITPOINT 96 2211 13 vals=[
+ORBITCHECK 96 2211 13 fibre_dim=4 generic_orbit_dim=4 point_orbit_dim=4 centraliser_dim=6 dense=true
+ORBITPOINT 96 2211 14 vals=[
+ORBITCHECK 96 2211 14 fibre_dim=4 generic_orbit_dim=4 point_orbit_dim=4 centraliser_dim=6 dense=true
+ORBITPOINT 104 2211 20 vals=[
+ORBITCHECK 104 2211 20 fibre_dim=4 generic_orbit_dim=4 point_orbit_dim=4 centraliser_dim=6 dense=true
+ORBITPOINT 104 2211 21 vals=[
+ORBITCHECK 104 2211 21 fibre_dim=4 generic_orbit_dim=4 point_orbit_dim=4 centraliser_dim=6 dense=true
+ORBITPOINT 104 2211 22 vals=[
+ORBITCHECK 104 2211 22 fibre_dim=4 generic_orbit_dim=4 point_orbit_dim=4 centraliser_dim=6 dense=true
+ORBITPOINT 110 2220 9 vals=[
+ORBITCHECK 110 2220 9 fibre_dim=4 generic_orbit_dim=4 point_orbit_dim=4 centraliser_dim=6 dense=true
+ORBITPOINT 110 2220 10 vals=[
+ORBITCHECK 110 2220 10 fibre_dim=4 generic_orbit_dim=4 point_orbit_dim=4 centraliser_dim=6 dense=true
+ORBITPOINT 110 2220 11 vals=[
+ORBITCHECK 110 2220 11 fibre_dim=4 generic_orbit_dim=4 point_orbit_dim=4 centraliser_dim=6 dense=true
+ORBITPOINT 110 2220 12 vals=[
+ORBITCHECK 110 2220 12 fibre_dim=4 generic_orbit_dim=4 point_orbit_dim=4 centraliser_dim=6 dense=true

@@ -1,0 +1,45 @@
+Magma V2.25-7     Mon Oct 12 2026 10:35:48 on ottawa   [Seed = 2216828651]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st120_222_40.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 120 222 40 CANDIDATE method=RATIONAL dims=[] (0.3s)
+REL 120 222 40 x1*x2 + z*$.3/$.1*x2*x1
+REL 120 222 40 x1*x3 + (-$.1*$.2*$.6 - $.1*$.3*$.5 + $.2^2*$.4 + $.2^2*$.5)/($.1*$.3*$.6 - $.2*$.3*$.4)*x3*x1 + (-$.1^2*$.3 + $.1*$.2^2)/($.1*$.3*$.6 - $.2*$.3*$.4)*x4*x1
+REL 120 222 40 x1*x4 + ($.1*$.6^2 - $.2*$.4*$.6 - $.2*$.5*$.6 + $.3*$.4*$.5)/($.1*$.3*$.6 - $.2*$.3*$.4)*x3*x1 + (-$.1*$.2*$.6 + $.1*$.3*$.4)/($.1*$.3*$.6 - $.2*$.3*$.4)*x4*x1
+REL 120 222 40 x2*x3 + ($.2*$.6 - $.3*$.5)/($.1*$.6 - $.2*$.5)*x3*x2 + (-$.1*$.3 + $.2^2)/($.1*$.6 - $.2*$.5)*x4*x2
+REL 120 222 40 x2*x4 + ($.1*$.6^2 - $.2*$.4*$.6 - $.2*$.5*$.6 + $.3*$.4*$.5)/($.1^2*$.6 - $.1*$.2*$.5)*x3*x2 + ($.1*$.2*$.6 + $.1*$.3*$.4 - $.2^2*$.4 - $.2^2*$.5)/($.1^2*$.6 - $.1*$.2*$.5)*x4*x2
+REL 120 222 40 x3^2 + ($.1*$.3*$.4 - $.2^2*$.4)/($.1*$.6^2 - $.2*$.4*$.6 - $.2*$.5*$.6 + $.3*$.4*$.5)*x3*x4 + ($.1*$.3*$.5 - $.2^2*$.5)/($.1*$.6^2 - $.2*$.4*$.6 - $.2*$.5*$.6 + $.3*$.4*$.5)*x4*x3 + ($.1^2*$.3 - $.1*$.2^2)/($.1*$.6^2 - $.2*$.4*$.6 - $.2*$.5*$.6 + $.3*$.4*$.5)*x4^2
+MODULI 120 222 40 fibre_dim=5 centraliser_dim=6 orbit_dim=2 moduli=3 family_dim=3
+DONE 120 222 40 (0.3s)
+KOSZUL 120 222 40 dual_relations=10
+KOSZUL 120 222 40 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (7.0E-2s)
+KVERDICT 120 222 40 NOT_PBW no quadratic GB in 48 orders (0.6s, total 0.9s)
+RTEST_D 120 222 40 FAIL initial_spaces=2 pbw=2 pbw_wrong_dual_hilbert=2 (0.9s)
+RTEST_O 120 222 40 CERTIFIED x1 op=false ore[delta0=true B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (1.1s)
+RVERDICT 120 222 40 CERTIFIED_REGULAR_BY_ORE (1.1s, total 2.0s)
+QCTEST 120 222 40 not_mu_symmetric_pairs=13,14,23,24
+QCVERDICT 120 222 40 QC_FAIL (1.0E-2s, total 2.1s)
+
+Total time: 3.169 seconds, Total memory usage: 32.09MB

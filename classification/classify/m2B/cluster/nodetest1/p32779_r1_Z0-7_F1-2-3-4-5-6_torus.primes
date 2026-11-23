@@ -1,0 +1,67 @@
+PRIME
+PG v_13-8314*v_14
+PG v_12-v_14
+PG v_10-8314*v_11
+PG v_9-v_11
+PG v_8
+PG v_6-8314*v_7
+PG v_5-v_7
+PG v_3+8315*v_4
+PG v_2-8314*v_4
+PG v_1
+PRIME
+PG v_13+8315*v_14
+PG v_12+8315*v_14
+PG v_10+8315*v_11
+PG v_9+8315*v_11
+PG v_8
+PG v_6+8315*v_7
+PG v_5+8315*v_7
+PG v_3-v_4
+PG v_2-v_4
+PG v_1
+PRIME
+PG v_13+v_14
+PG v_12+8314*v_14
+PG v_10+v_11
+PG v_9+8314*v_11
+PG v_8
+PG v_6-v_7
+PG v_5-8314*v_7
+PG v_3-8314*v_4
+PG v_2+8315*v_4
+PG v_1
+PRIME
+PG v_13-v_14
+PG v_12-8314*v_14
+PG v_10-v_11
+PG v_9-8314*v_11
+PG v_8
+PG v_6-v_7
+PG v_5-8314*v_7
+PG v_3-8314*v_4
+PG v_2+8315*v_4
+PG v_1
+PRIME
+PG v_13-8315*v_14
+PG v_12-8315*v_14
+PG v_10-8315*v_11
+PG v_9-8315*v_11
+PG v_8
+PG v_6+8315*v_7
+PG v_5+8315*v_7
+PG v_3-v_4
+PG v_2-v_4
+PG v_1
+PRIME
+PG v_13+8314*v_14
+PG v_12+v_14
+PG v_10+8314*v_11
+PG v_9+v_11
+PG v_8
+PG v_6-8314*v_7
+PG v_5-v_7
+PG v_3+8315*v_4
+PG v_2-8314*v_4
+PG v_1
+DONE 6 torus 20.1176

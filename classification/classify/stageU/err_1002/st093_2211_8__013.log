@@ -1,0 +1,47 @@
+Magma V2.25-7     Fri Oct  2 2026 09:28:12 on ottawa   [Seed = 2287817486]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st093_2211_8__013.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [93 2211 8] toric-solving...
+    ToricSolver: 9 equations, 14 variables, rank 7, nullity 7
+      invariant factors > 1: [ 2 ]
+[93 2211 8] ELIM: 9 steps (9 eliminations, transforms [ S2 ]), 5 free
+VERDICT 93 2211 8 CANDIDATE method=ELIM_SPLIT2 dims=[] (0.4s)
+REL 93 2211 8 x1^2 + (1/2*(-z^3 + z)*$.1 - 1/2*z^3*$.2)/$.5*x2*x3 + (1/2*(z^3 - z)*$.1 + 1/2*z^3*$.2)/$.5*x3*x2
+REL 93 2211 8 x1*x2 + $.4/$.5*x1*x3 + -z^3*x2*x1 + -z^3*$.4/$.5*x3*x1
+REL 93 2211 8 x1*x4 + z*x4*x1
+REL 93 2211 8 x2^2 + (-1/2*z^2*$.1 + 1/2*$.2)/$.3*x2*x3 + (-1/2*z^2*$.1 + 1/2*$.2)/$.3*x3*x2 + (1/2*(z^2 - 1)*$.1^2*$.5 - 1/2*z^2*$.1*$.2*$.5 + 1/2*z^2*$.1*$.3*$.4 + 1/2*$.2*$.3*$.4)/($.3^2*$.5)*x3^2
+REL 93 2211 8 x2*x4 + ((-z^2 + 1)*$.1*$.5 + z^2*$.3*$.4)/($.1*$.5 + (-z^2 + 1)*$.3*$.4)*x4*x2 + (-2*z^2 + 2)*$.1*$.4/($.1*$.5 + (-z^2 + 1)*$.3*$.4)*x4*x3
+REL 93 2211 8 x3*x4 + -2*z^2*$.3*$.5/($.1*$.5 + (-z^2 + 1)*$.3*$.4)*x4*x2 + ((z^2 - 1)*$.1*$.5 - z^2*$.3*$.4)/($.1*$.5 + (-z^2 + 1)*$.3*$.4)*x4*x3
+MODULI 93 2211 8 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 93 2211 8 (0.7s)
+
+In file "st093_2211_8__013.m", line 267, column 35:
+>>   <"st013_111111_2", "CANDIDATE", [ R | cB[2] + cB[4], cB[3] - zB^2*cB[4], 
+                                     ^
+Runtime error in [ ... ]: Coerce failed for sequence element
+
+
+Total time: 1.290 seconds, Total memory usage: 32.09MB

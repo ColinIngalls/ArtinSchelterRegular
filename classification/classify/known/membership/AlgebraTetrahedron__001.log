@@ -1,0 +1,71 @@
+Magma V2.25-7     Thu Oct  8 2026 15:23:56 on ottawa   [Seed = 4032657229]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "AlgebraTetrahedron__001.m"
+KNOWN AlgebraTetrahedron rank_R=6 dim_omega=1 (0.2s)
+KNOWN AlgebraTetrahedron eta [
+-q14*q24*q34,
+-1/q12/q13/q14,
+-q12/q23/q24,
+-q13*q23/q34
+] (file: [
+1/q14/q24/q34,
+q12*q13*q14,
+1/q12*q23*q24,
+1/q13/q23*q34
+])
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 1, 2, 3, 4 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 2, 3, 4, 1 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 4, 1, 2, 3 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 3, 4, 1, 2 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 1, 3, 2, 4 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 2, 4, 3, 1 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 4, 2, 1, 3 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 3, 1, 4, 2 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 1, 4, 2, 3 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 2, 1, 3, 4 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 4, 3, 1, 2 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 3, 2, 4, 1 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 1, 2, 4, 3 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 2, 3, 1, 4 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 4, 1, 3, 2 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 3, 4, 2, 1 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 1, 3, 4, 2 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 2, 4, 1, 3 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 4, 2, 3, 1 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 3, 1, 2, 4 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 1, 4, 3, 2 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 2, 1, 4, 3 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 4, 3, 2, 1 ] rho=1
+KMATCH AlgebraTetrahedron st001_111111_1 pi=[ 3, 2, 1, 4 ] rho=1
+KRESULT AlgebraTetrahedron stratum 1 twisted=false members_of [ st001_111111_1 ]
+(0.6s)
+KWHY AlgebraTetrahedron {* *}
+KSUPPORT AlgebraTetrahedron [
+[ 1, 2, 3, 4 ],
+[ 1, 2, 4, 3 ],
+[ 1, 3, 2, 4 ],
+[ 1, 3, 4, 2 ],
+[ 1, 4, 2, 3 ],
+[ 1, 4, 3, 2 ],
+[ 2, 1, 3, 4 ],
+[ 2, 1, 4, 3 ],
+[ 2, 3, 1, 4 ],
+[ 2, 3, 4, 1 ],
+[ 2, 4, 1, 3 ],
+[ 2, 4, 3, 1 ],
+[ 3, 1, 2, 4 ],
+[ 3, 1, 4, 2 ],
+[ 3, 2, 1, 4 ],
+[ 3, 2, 4, 1 ],
+[ 3, 4, 1, 2 ],
+[ 3, 4, 2, 1 ],
+[ 4, 1, 2, 3 ],
+[ 4, 1, 3, 2 ],
+[ 4, 2, 1, 3 ],
+[ 4, 2, 3, 1 ],
+[ 4, 3, 1, 2 ],
+[ 4, 3, 2, 1 ]
+]
+
+Total time: 1.679 seconds, Total memory usage: 32.09MB

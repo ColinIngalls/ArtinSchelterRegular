@@ -1,0 +1,42 @@
+Magma V2.25-7     Sun Nov 22 2026 15:02:40 on ottawa   [Seed = 2330110916]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/item5/jobs/st086_21111_2.domgen.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 86 21111 2 CANDIDATE method=RATIONAL dims=[] (2.0E-2s)
+REL 86 21111 2 x1*x2 + $.4/$.3*x3*x4 + $.5/$.3*x4*x3
+REL 86 21111 2 x1*x3 + -z*$.5/$.4*x3*x1 + (-z^3 + z^2 - z + 1)*$.1/$.4*x4^2
+REL 86 21111 2 x1*x4 + (-z^3 + z^2 - z + 1)*$.2/$.5*x2^2 + $.4/$.5*x4*x1
+REL 86 21111 2 x2*x1 + (z^3 - z^2 + z - 1)*$.4/$.3*x3*x4 + (z^3 - z^2 + z - 1)*$.5/$.3*x4*x3
+REL 86 21111 2 x2*x3 + z^3*x3*x2
+REL 86 21111 2 x2*x4 + z*x4*x2
+MODULI 86 21111 2 fibre_dim=4 centraliser_dim=4 orbit_dim=3 moduli=1 family_dim=1
+DONE 86 21111 2 (3.0E-2s)
+KOSZUL 86 21111 2 dual_relations=10
+KOSZUL 86 21111 2 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (6.0E-2s)
+KVERDICT 86 21111 2 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (8.0E-2s, total 0.1s)
+RVERDICT 86 21111 2 CERTIFIED_REGULAR (0.0s, total 0.1s)
+DOMGEN 86 21111 2 initial_spaces_tried=1 skewpoly=false
+DOMGENVERDICT 86 21111 2 NOETHERIAN_DOMAIN_BY_ORE_DEGENERATION lam=[ 0, 0, 0, 0 ] x3 A ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (6.0E-2s)
+
+Total time: 0.960 seconds, Total memory usage: 32.09MB

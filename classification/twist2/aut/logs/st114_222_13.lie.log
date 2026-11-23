@@ -1,0 +1,120 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [114 222 13] toric-solving...
+    ToricSolver: 20 equations, 18 variables, rank 7, nullity 11
+      all invariant factors are 1 -- no roots needed
+  [114 222 13] STUCK after toric solve (78 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [114 222 13] t-space round 1: relation 1 of 78 is linear in t4 -- eliminating (10 toric parameter(s) remain after this).
+  [114 222 13] t-space round 2: relation 1 of 75 is linear in t1 -- eliminating (9 toric parameter(s) remain after this).
+  [114 222 13] t-space round 3: relation 1 of 65 is linear in t1 -- eliminating (8 toric parameter(s) remain after this).
+  [114 222 13] t-space round 4: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [114 222 13] t-space round 4: relation 1 of 46 is linear in t2 -- eliminating (7 toric parameter(s) remain after this).
+  [114 222 13] t-space round 5: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [114 222 13] t-space round 5: relation 1 of 31 is linear in t5 -- eliminating (6 toric parameter(s) remain after this).
+  [114 222 13] t-space elimination: all leftover relations vanished after 5 round(s) -- SOLVED
+VERDICT 114 222 13 CANDIDATE method=TORIC_LINEAR dims=[] (13.3s)
+REL 114 222 13 x1*x2 + (1/s1*$.2^2*$.6^2 + -2/s1*$.2*$.4*$.6^2 + 1/s1*$.4^2*$.6^2)/($.2^2*$.5^2 + -2*$.2*$.3*$.5*$.6 + 2*$.3^2*$.6^2 + -2*$.3*$.4*$.5*$.6 + $.4^2*$.5^2)*x2*x1 + (-2*$.1*$.2^3*$.6^4 + 6*$.1*$.2^2*$.4*$.6^4 + -6*$.1*$.2*$.4^2*$.6^4 + 2*$.1*$.4^3*$.6^4)/($.2^6*$.5^2 + -2*$.2^5*$.3*$.5*$.6 + 2*$.2^4*$.3^2*$.6^2 + -2*$.2^4*$.3*$.4*$.5*$.6 + 3*$.2^4*$.4^2*$.5^2 + -4*$.2^3*$.3*$.4^2*$.5*$.6 + 4*$.2^2*$.3^2*$.4^2*$.6^2 + -4*$.2^2*$.3*$.4^3*$.5*$.6 + 3*$.2^2*$.4^4*$.5^2 + -2*$.2*$.3*$.4^4*$.5*$.6 + 2*$.3^2*$.4^4*$.6^2 + -2*$.3*$.4^5*$.5*$.6 + $.4^6*$.5^2)*x3*x4 + (2*$.1*$.2^3*$.6^4 + -6*$.1*$.2^2*$.4*$.6^4 + 6*$.1*$.2*$.4^2*$.6^4 + -2*$.1*$.4^3*$.6^4)/($.2^6*$.5^2 + -2*$.2^5*$.3*$.5*$.6 + 2*$.2^4*$.3^2*$.6^2 + -2*$.2^4*$.3*$.4*$.5*$.6 + 3*$.2^4*$.4^2*$.5^2 + -4*$.2^3*$.3*$.4^2*$.5*$.6 + 4*$.2^2*$.3^2*$.4^2*$.6^2 + -4*$.2^2*$.3*$.4^3*$.5*$.6 + 3*$.2^2*$.4^4*$.5^2 + -2*$.2*$.3*$.4^4*$.5*$.6 + 2*$.3^2*$.4^4*$.6^2 + -2*$.3*$.4^5*$.5*$.6 + $.4^6*$.5^2)*x4*x3
+REL 114 222 13 x1*x3 + ($.2^2*$.5 + -2*$.3*$.4*$.6 + $.4^2*$.5)/($.2^2*$.6 + -2*$.2*$.4*$.6 + $.4^2*$.6)*x3*x1 + ($.2^3*$.5 + -1*$.2^2*$.3*$.6 + $.2*$.4^2*$.5 + -1*$.3*$.4^2*$.6)/($.2^2*$.6^2 + -2*$.2*$.4*$.6^2 + $.4^2*$.6^2)*x4*x1
+REL 114 222 13 x1*x4 + (-2*$.2*$.5 + 2*$.3*$.6)/($.2^2 + -2*$.2*$.4 + $.4^2)*x3*x1 + (-1*$.2^2*$.5 + 2*$.2*$.3*$.6 + -2*$.2*$.4*$.5 + $.4^2*$.5)/($.2^2*$.6 + -2*$.2*$.4*$.6 + $.4^2*$.6)*x4*x1
+REL 114 222 13 x2*x3 + ($.2^2*$.5*$.6 + -2*$.2*$.4*$.5*$.6 + 2*$.3*$.4*$.6^2 + -1*$.4^2*$.5*$.6)/($.2^2*$.5^2 + -2*$.2*$.3*$.5*$.6 + 2*$.3^2*$.6^2 + -2*$.3*$.4*$.5*$.6 + $.4^2*$.5^2)*x3*x2 + ($.2^2*$.3*$.6 + -1*$.2^2*$.4*$.5 + $.3*$.4^2*$.6 + -1*$.4^3*$.5)/($.2^2*$.5^2 + -2*$.2*$.3*$.5*$.6 + 2*$.3^2*$.6^2 + -2*$.3*$.4*$.5*$.6 + $.4^2*$.5^2)*x4*x2
+REL 114 222 13 x2*x4 + (-2*$.3*$.6^3 + 2*$.4*$.5*$.6^2)/($.2^2*$.5^2 + -2*$.2*$.3*$.5*$.6 + 2*$.3^2*$.6^2 + -2*$.3*$.4*$.5*$.6 + $.4^2*$.5^2)*x3*x2 + ($.2^2*$.5*$.6 + -2*$.2*$.3*$.6^2 + $.4^2*$.5*$.6)/($.2^2*$.5^2 + -2*$.2*$.3*$.5*$.6 + 2*$.3^2*$.6^2 + -2*$.3*$.4*$.5*$.6 + $.4^2*$.5^2)*x4*x2
+REL 114 222 13 x3^2 + $.2/$.6*x3*x4 + $.4/$.6*x4*x3 + (1/2*$.2^2 + 1/2*$.4^2)/$.6^2*x4^2
+SPEC_S1 114 222 13 stratum parameters set to 1
+LIE 114 222 13 dim=3
+LIEBASIS 114 222 13 [
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+44/95,
+0,
+0,
+-4517/8360,
+1
+]
+LIEBASIS 114 222 13 [
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+44/95,
+0,
+0,
+-4517/8360,
+1
+]
+LIEBASIS 114 222 13 [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+-88/95,
+0,
+0,
+4517/4180,
+-1
+]
+MINPOLY 114 222 13 $.1^4 - 88*$.1^3 + 22600904/9025*$.1^2 - 225654176/9025*$.1 + 367113936/9025 squarefree=true
+EIGENBASIS 114 222 13 ok=true P=[
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+1/1408*(-95*SF.1 + 3610),
+1/1408*(95*SF.1 - 570)
+]
+OMEGA 114 222 13 dim=1
+NEWSUPPORT 114 222 13 [ 1234, 1243, 1324, 1342, 1423, 1432, 2134, 2143, 2314, 2341, 2413, 2431, 3124, 3142, 3214, 3241, 3412, 3421, 3434, 4123, 4132, 4213, 4231, 4312, 4321, 4343 ]
+OLDSUPPORT 114 222 13 [ 1233, 1234, 1243, 1244, 1323, 1324, 1332, 1342, 1423, 1424, 1432, 1442, 2133, 2134, 2143, 2144, 2313, 2314, 2331, 2341, 2413, 2414, 2431, 2441, 3123, 3124, 3132, 3142, 3213, 3214, 3231, 3241, 3312, 3321, 3333, 3334, 3343, 3344, 3412, 3421, 3433, 3434, 3443, 3444, 4123, 4124, 4132, 4142, 4213, 4214, 4231, 4241, 4312, 4321, 4333, 4334, 4343, 4344, 4412, 4421, 4433, 4434, 4443, 4444 ]
+LIEDONE 114 222 13

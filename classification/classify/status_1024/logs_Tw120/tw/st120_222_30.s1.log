@@ -1,0 +1,88 @@
+Magma V2.25-7     Sun Nov 22 2026 10:55:09 on ottawa   [Seed = 1143750603]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageTw/st120_222_30.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [120 222 30] toric-solving...
+    ToricSolver: 6 equations, 16 variables, rank 6, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [120 222 30] STUCK after toric solve (11 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [120 222 30] t-space round 1: relation 1 of 11 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [120 222 30] t-space round 2: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [120 222 30] t-space round 2: relation 1 of 10 is linear in t3 -- eliminating (8 toric parameter(s) remain after this).
+  [120 222 30] t-space round 3: relation 1 of 6 is linear in t1 -- eliminating (7 toric parameter(s) remain after this).
+  [120 222 30] t-space round 4: relation 1 of 3 is linear in t5 -- eliminating (6 toric parameter(s) remain after this).
+  [120 222 30] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+VERDICT 120 222 30 CANDIDATE method=TORIC_LINEAR dims=[] (1.0s)
+REL 120 222 30 x1*x2 + (-z*$.1*$.5^2*$.6 + $.1*$.6^3)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3^2 + (-z*$.1*$.4*$.5^2 + $.1*$.4*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3*x4 + (-z*$.1*$.2*$.5^2 + $.1*$.2*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x4*x3 + -z*$.1/($.2 - $.4)*x4^2
+REL 120 222 30 x1*x3 + (-$.3*$.5 + (-z + 1)*$.4*$.6)/($.3*$.6 - $.4*$.5)*x3*x1 + (-$.3^2 + (-z + 1)*$.4^2)/($.3*$.6 - $.4*$.5)*x4*x1
+REL 120 222 30 x1*x4 + ($.5^2 + (z - 1)*$.6^2)/($.3*$.6 - $.4*$.5)*x3*x1 + ($.3*$.5 + (z - 1)*$.4*$.6)/($.3*$.6 - $.4*$.5)*x4*x1
+REL 120 222 30 x2*x1 + ((-z + 1)*$.1*$.5^2*$.6 + z*$.1*$.6^3)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3^2 + ((-z + 1)*$.1*$.2*$.5^2 + z*$.1*$.2*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3*x4 + ((-z + 1)*$.1*$.4*$.5^2 + z*$.1*$.4*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x4*x3 + (-z + 1)*$.1/($.2 - $.4)*x4^2
+REL 120 222 30 x2*x3 + ($.2*$.6 - z*$.3*$.5)/($.2*$.5 - $.3*$.6)*x3*x2 + ($.2^2 - z*$.3^2)/($.2*$.5 - $.3*$.6)*x4*x2
+REL 120 222 30 x2*x4 + (z*$.5^2 - $.6^2)/($.2*$.5 - $.3*$.6)*x3*x2 + (-$.2*$.6 + z*$.3*$.5)/($.2*$.5 - $.3*$.6)*x4*x2
+MODULI 120 222 30 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 120 222 30 (1.1s)
+OB2POINT 120 222 30 dimA3=20 syz=4 dimZ=16 dimB=14 homRR=36 HH2=2 (expected HH2=2 KSrank=1) (0.2s)
+OB2DIMS 120 222 30 dimZ=16 dimB=14 KSrank=1 HH2=2 extra=1 (dim H incl Hom=51)
+TWDER 120 222 30 dim Der(A)_0 at the point = 2
+TWX 120 222 30 X1 = [
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1/2,
+0,
+0,
+0,
+0,
+1/2
+]  minpoly $.1^3 - 3/2*$.1^2 + 1/2*$.1  nilpotent false scalar false | twist tangent in Z: true, in H: false
+TWX 120 222 30 X2 = [
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1/2,
+0,
+0,
+0,
+0,
+1/2
+]  minpoly $.1^3 - 3/2*$.1^2 + 1/2*$.1  nilpotent false scalar false | twist tangent in Z: true, in H: false
+TWDIMS 120 222 30 dimZ(incl Hom)=52 dimH=51 dim(H + twists)=52 new twist directions 1, extra left 0
+TWVERDICT 120 222 30 COMPONENT_UP_TO_TWIST (H + twist directions = Z: the twists of the family form a component)
+
+Total time: 2.180 seconds, Total memory usage: 32.09MB

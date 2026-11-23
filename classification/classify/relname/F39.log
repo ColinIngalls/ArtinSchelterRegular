@@ -1,0 +1,35 @@
+Magma V2.25-7     Sat Nov 21 2026 10:51:06 on ottawa   [Seed = 1981587587]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../relname/F39.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+METHOD 77 21111 12 RATIONAL
+RELN 77 21111 12 x1^2 + p2/p4*x2*x3 + -z^7*p2/p4*x3*x2
+RELN 77 21111 12 x1*x2 + (-z^7 + z^5 - z^3 + z)*x2*x1 + z^2*p1/p3*x4^2
+RELN 77 21111 12 x1*x3 + z*x3*x1
+RELN 77 21111 12 x1*x4 + p2/p3*x3^2 + z^7*x4*x1
+RELN 77 21111 12 x2*x4 + -p4/p3*x3*x1 + -z^3*x4*x2
+RELN 77 21111 12 x3*x4 + z*x4*x3
+
+Total time: 0.760 seconds, Total memory usage: 32.09MB

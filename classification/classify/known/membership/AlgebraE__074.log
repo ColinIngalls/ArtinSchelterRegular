@@ -1,0 +1,60 @@
+Magma V2.25-7     Thu Oct  8 2026 15:23:42 on ottawa   [Seed = 28083919]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "AlgebraE__074.m"
+KNOWN AlgebraE rank_R=6 dim_omega=1 (5.0E-2s)
+KNOWN AlgebraE eta [
+-2*h^2,
+2*h^2,
+-1/2*ii/h^2,
+1/2*ii/h^2
+] (file: [
+1/2/h^2,
+-1/2/h^2,
+-2*ii*h^2,
+2*ii*h^2
+])
+KMATCH AlgebraE st074_220110_6 pi=[ 2, 3, 4, 1 ] rho=-ii
+KMATCH AlgebraE st074_221001_11 pi=[ 4, 1, 2, 3 ] rho=-ii
+KMATCH AlgebraE st074_221001_12 pi=[ 1, 4, 3, 2 ] rho=-ii
+KMATCH AlgebraE st074_220110_5 pi=[ 3, 2, 1, 4 ] rho=-ii
+KMATCH AlgebraE st074_221001_12 pi=[ 1, 4, 2, 3 ] rho=ii
+KMATCH AlgebraE st074_220110_5 pi=[ 3, 2, 4, 1 ] rho=ii
+KMATCH AlgebraE st074_220110_6 pi=[ 2, 3, 1, 4 ] rho=ii
+KMATCH AlgebraE st074_221001_11 pi=[ 4, 1, 3, 2 ] rho=ii
+KRESULT AlgebraE stratum 74 twisted=false members_of [ st074_221001_11, 
+st074_220110_6, st074_221001_12, st074_220110_5 ] (0.2s)
+KWHY AlgebraE {* eta^^8, ideal:st074_220110_10^^8, ideal:st074_220110_11^^8, 
+ideal:st074_220110_12^^8, ideal:st074_220110_5^^6, ideal:st074_220110_6^^6, 
+ideal:st074_220110_7^^8, ideal:st074_220110_8^^8, ideal:st074_220110_9^^8, 
+ideal:st074_221001_10^^8, ideal:st074_221001_11^^6, ideal:st074_221001_12^^6, 
+ideal:st074_221001_5^^8, ideal:st074_221001_6^^8, ideal:st074_221001_7^^8, 
+ideal:st074_221001_8^^8, ideal:st074_221001_9^^8, support^^32 *}
+KSUPPORT AlgebraE [
+[ 1, 1, 3, 4 ],
+[ 1, 1, 4, 3 ],
+[ 1, 3, 2, 3 ],
+[ 1, 3, 4, 1 ],
+[ 1, 4, 2, 4 ],
+[ 1, 4, 3, 1 ],
+[ 2, 2, 3, 4 ],
+[ 2, 2, 4, 3 ],
+[ 2, 3, 1, 3 ],
+[ 2, 3, 4, 2 ],
+[ 2, 4, 1, 4 ],
+[ 2, 4, 3, 2 ],
+[ 3, 1, 1, 4 ],
+[ 3, 1, 3, 2 ],
+[ 3, 2, 2, 4 ],
+[ 3, 2, 3, 1 ],
+[ 3, 4, 1, 1 ],
+[ 3, 4, 2, 2 ],
+[ 4, 1, 1, 3 ],
+[ 4, 1, 4, 2 ],
+[ 4, 2, 2, 3 ],
+[ 4, 2, 4, 1 ],
+[ 4, 3, 1, 1 ],
+[ 4, 3, 2, 2 ]
+]
+
+Total time: 1.270 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,174 @@
+Magma V2.25-7     Wed Oct  7 2026 13:28:42 on ottawa   [Seed = 95022713]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageU/st099_222_8__072.ub2.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [99 222 8] toric-solving...
+    ToricSolver: 9 equations, 15 variables, rank 5, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [99 222 8] STUCK after toric solve (56 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [99 222 8] t-space round 1: relation 1 of 56 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [99 222 8] t-space round 2: relation 1 of 54 is linear in t7 -- eliminating (8 toric parameter(s) remain after this).
+  [99 222 8] t-space round 3: relation 1 of 50 is linear in t4 -- eliminating (7 toric parameter(s) remain after this).
+  [99 222 8] t-space round 4: relation 2 of 24 is linear in t1 -- eliminating (6 toric parameter(s) remain after this).
+  [99 222 8] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+VERDICT 99 222 8 CANDIDATE method=TORIC_LINEAR dims=[] (42.6s)
+REL 99 222 8 x1*x2 + (-1/s1*$.1^2*$.6^3 + (-2*z + 2)/s1*$.1*$.2*$.4*$.6^2 + 2*z/s1*$.2^2*$.4^2*$.6)/($.1^2*$.5^2*$.6 + -2*$.1*$.2*$.3*$.5*$.6 + 2*z*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (-2*z - 2)*$.2^2*$.3*$.4*$.5)*x2*x1 + (-1*$.1^2*$.2*$.6^2 + (-2*z + 2)*$.1*$.2^2*$.4*$.6 + 2*z*$.2^3*$.4^2)/($.1^2*$.5^2*$.6 + -2*$.1*$.2*$.3*$.5*$.6 + 2*z*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (-2*z - 2)*$.2^2*$.3*$.4*$.5)*x3*x4 + (z*$.1^2*$.2*$.6^2 + (-2*z - 2)*$.1*$.2^2*$.4*$.6 + 2*$.2^3*$.4^2)/($.1^2*$.5^2*$.6 + -2*$.1*$.2*$.3*$.5*$.6 + 2*z*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (-2*z - 2)*$.2^2*$.3*$.4*$.5)*x4*x3 + (-1*$.1^3*$.6^2 + (-2*z + 2)*$.1^2*$.2*$.4*$.6 + 2*z*$.1*$.2^2*$.4^2)/($.1^2*$.5^2*$.6 + -2*$.1*$.2*$.3*$.5*$.6 + 2*z*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (-2*z - 2)*$.2^2*$.3*$.4*$.5)*x4^2
+REL 99 222 8 x1*x3 + (z*$.1^2*$.5*$.6 + -2*$.1*$.2*$.4*$.5 + -2*z*$.2^2*$.3*$.4)/($.1^2*$.6^2 + (2*z - 2)*$.1*$.2*$.4*$.6 + -2*z*$.2^2*$.4^2)*x3*x1 + (z*$.1^3*$.5*$.6^2 + -z*$.1^2*$.2*$.3*$.6^2 + -3*$.1^2*$.2*$.4*$.5*$.6 + 2*$.1*$.2^2*$.3*$.4*$.6 + -2*z*$.1*$.2^2*$.4^2*$.5)/($.1^2*$.2*$.6^3 + (2*z - 2)*$.1*$.2^2*$.4*$.6^2 + -2*z*$.2^3*$.4^2*$.6)*x4*x1
+REL 99 222 8 x1*x4 + (-2*z*$.1*$.2*$.5*$.6 + 2*z*$.2^2*$.3*$.6 + 2*$.2^2*$.4*$.5)/($.1^2*$.6^2 + (2*z - 2)*$.1*$.2*$.4*$.6 + -2*z*$.2^2*$.4^2)*x3*x1 + (-z*$.1^2*$.5*$.6^2 + 2*z*$.1*$.2*$.3*$.6^2 + (-2*z + 2)*$.1*$.2*$.4*$.5*$.6 + -2*$.2^2*$.3*$.4*$.6 + (2*z + 2)*$.2^2*$.4^2*$.5)/($.1^2*$.6^3 + (2*z - 2)*$.1*$.2*$.4*$.6^2 + -2*z*$.2^2*$.4^2*$.6)*x4*x1
+REL 99 222 8 x2*x3 + ($.1^2*$.5*$.6^2 + (2*z - 2)*$.1*$.2*$.4*$.5*$.6 + 2*$.2^2*$.3*$.4*$.6 + (-2*z - 2)*$.2^2*$.4^2*$.5)/($.1^2*$.5^2*$.6 + -2*$.1*$.2*$.3*$.5*$.6 + 2*z*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (-2*z - 2)*$.2^2*$.3*$.4*$.5)*x3*x2 + ($.1^2*$.3*$.6^2 + -1*$.1^2*$.4*$.5*$.6 + 2*z*$.1*$.2*$.3*$.4*$.6 + -2*z*$.1*$.2*$.4^2*$.5)/($.1^2*$.5^2*$.6 + -2*$.1*$.2*$.3*$.5*$.6 + 2*z*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (-2*z - 2)*$.2^2*$.3*$.4*$.5)*x4*x2
+REL 99 222 8 x2*x4 + (-2*$.2^2*$.3*$.6^2 + 2*$.2^2*$.4*$.5*$.6)/($.1^2*$.5^2*$.6 + -2*$.1*$.2*$.3*$.5*$.6 + 2*z*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (-2*z - 2)*$.2^2*$.3*$.4*$.5)*x3*x2 + ($.1^2*$.5*$.6^2 + -2*$.1*$.2*$.3*$.6^2 + 2*z*$.1*$.2*$.4*$.5*$.6 + -2*z*$.2^2*$.3*$.4*$.6)/($.1^2*$.5^2*$.6 + -2*$.1*$.2*$.3*$.5*$.6 + 2*z*$.1*$.2*$.4*$.5^2 + 2*$.2^2*$.3^2*$.6 + (-2*z - 2)*$.2^2*$.3*$.4*$.5)*x4*x2
+REL 99 222 8 x3^2 + ($.1*$.6 + z*$.2*$.4)/($.2*$.6)*x3*x4 + $.4/$.6*x4*x3 + (1/2*$.1^2*$.6 + z*$.1*$.2*$.4)/($.2^2*$.6)*x4^2
+MODULI 99 222 8 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=3
+DONE 99 222 8 (43.0s)
+OB2POINT 99 222 8 dimA3=20 syz=4 dimZ=17 dimB=13 homRR=36 HH2=4 (expected HH2=4 KSrank=3) (1.5s)
+OB2DIMS 99 222 8 dimZ=17 dimB=13 KSrank=3 HH2=4 extra=1 (dim H incl Hom=52)
+OB2NAK 99 222 8 dim W4 = 1
+OB2NAK 99 222 8 sigma0 = [
+22,
+0,
+0,
+0,
+0,
+-1/22,
+0,
+0,
+0,
+0,
+z,
+0,
+0,
+0,
+0,
+z
+] (diagonal: true)
+OB2NAK 99 222 8 e1 sigma1 = [
+1/17723438676347359188809213485*(-1126692682393785496570398598*z - 2513078975772464427233352106),
+0,
+0,
+0,
+0,
+1/389915650879641902153802696670*(-270563694841457189725335489*z - 89015178827915477552373903),
+0,
+0,
+0,
+0,
+1/126885148145257501*(-161971965810312*z - 1107322308555500),
+1/126885148145257501*(-1283445805475100*z + 2018475927890204),
+0,
+0,
+1/5202291073955557541*(-15582520851378368*z - 12120464085737408),
+1/126885148145257501*(342495385740184*z + 2677689514278148)
+]
+OB2NAKBLOCK 99 222 8 e1 eigenvalue 22 indices [ 1 ]: block [
+1/17723438676347359188809213485*(-1126692682393785496570398598*z - 2513078975772464427233352106)
+] -> scalar (eigenvalue moves)
+OB2NAKMU 99 222 8 e1 lambda=22 idx=[ 1 ] charpoly=[
+1/17723438676347359188809213485*(1126692682393785496570398598*z + 2513078975772464427233352106),
+1
+] roots=[
+<1/17723438676347359188809213485*(-1126692682393785496570398598*z - 2513078975772464427233352106), 1>
+]
+OB2NAKBLOCK 99 222 8 e1 eigenvalue z indices [ 3, 4 ]: block [
+1/126885148145257501*(-161971965810312*z - 1107322308555500),
+1/126885148145257501*(-1283445805475100*z + 2018475927890204),
+1/5202291073955557541*(-15582520851378368*z - 12120464085737408),
+1/126885148145257501*(342495385740184*z + 2677689514278148)
+] -> non-scalar (eigenvalues split)
+OB2NAKMU 99 222 8 e1 lambda=z idx=[ 3, 4 ] charpoly=[
+1/63759913828140039510001*(-1684039089421291584*z - 7227904567503446640),
+1/252507255001*(-359249872*z - 3125102648),
+1
+] roots=[
+<1/252507255001*(-179624936*z - 1562551324), 1>,
+<1/252507255001*(538874808*z + 4687653972), 1>
+]
+OB2NAKBLOCK 99 222 8 e1 eigenvalue -1/22 indices [ 2 ]: block [
+1/389915650879641902153802696670*(-270563694841457189725335489*z - 89015178827915477552373903)
+] -> scalar (eigenvalue moves)
+OB2NAKMU 99 222 8 e1 lambda=-1/22 idx=[ 2 ] charpoly=[
+1/389915650879641902153802696670*(270563694841457189725335489*z + 89015178827915477552373903),
+1
+] roots=[
+<1/389915650879641902153802696670*(-270563694841457189725335489*z - 89015178827915477552373903), 1>
+]
+OB2ATOMS 99 222 8 e1 surviving 2 of 7: [
+[ 0, 0, 3, 1 ],
+[ 1, 1, 1, 1 ]
+]
+OB2ATOMS 99 222 8 e1 surviving 2 of 7: [
+[ 0, 0, 1, 3 ],
+[ 1, 1, 1, 1 ]
+]
+OB2UBASIS 99 222 8 e1 [
+1,
+0,
+0,
+0,
+0,
+0,
+1/502501*(5476*z + 554671),
+1/2010004*(957227*z - 1181743),
+0,
+0,
+1/502501*(-5476*z - 52170),
+1/2010004*(-957227*z + 1181743),
+0,
+1,
+0,
+0
+]
+OB2UBASIST 99 222 8 e1 [
+1,
+0,
+0,
+0,
+0,
+0,
+1,
+1/41*(4*z + 4),
+0,
+0,
+1,
+1/1517*(1410*z + 1706),
+0,
+1,
+0,
+0
+]
+OB2WSUPP 99 222 8 e1 support of w0 in basis: 28 words
+OB2WSUPP 99 222 8 e1 support of w0 in basis: 60 words
+OB2WSUPP 99 222 8 e1 support of w0 in basis: 60 words
+UDIAG omega vs w0: proportional true, reversed proportional false, supports equal true
+UBASIS applied: 28 words
+UDIAG 99 222 8 omega words 28, allowed words in B 48; best permutation [ 1, 2, 3, 4 ] leaves 4 words outside: [
+[ 2, 2, 2, 3 ],
+[ 2, 3, 2, 2 ],
+[ 3, 2, 2, 2 ],
+[ 2, 2, 3, 2 ]
+]
+URESULT 99 222 8 target_stratum 72 hits [] reasons { support } (1.7s)
+UDONE 99 222 8
+
+Total time: 34.229 seconds, Total memory usage: 32.09MB

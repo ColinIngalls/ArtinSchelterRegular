@@ -1,0 +1,42 @@
+Magma V2.25-7     Sun Nov 22 2026 16:34:51 on ottawa   [Seed = 2397485621]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/item5/skew/st066_21111_11.skew.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 66 21111 11 CANDIDATE method=BINOMIAL dims=[] (8.0E-2s)
+REL 66 21111 11 x1*x2 + 1/2*$.1^4*$.3/$.4*x3*x4 + 1/2*$.1^5*$.3/$.4*x4*x3
+REL 66 21111 11 x1*x3 + 1/$.1^2*x3*x1 + $.1^3*$.3/$.2*x4^2
+REL 66 21111 11 x1*x4 + 1/$.1*x4*x1
+REL 66 21111 11 x2*x1 + 1/2*$.1^7*$.3/$.4*x3*x4 + 1/2*$.1^8*$.3/$.4*x4*x3
+REL 66 21111 11 x2*x3 + $.1*x3*x2
+REL 66 21111 11 x2*x4 + $.1^3*$.2/$.4*x3^2 + $.1^2*x4*x2
+MODULI 66 21111 11 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=1
+DONE 66 21111 11 (9.0E-2s)
+KOSZUL 66 21111 11 dual_relations=10
+KOSZUL 66 21111 11 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 66 21111 11 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (0.1s, total 0.2s)
+RVERDICT 66 21111 11 CERTIFIED_REGULAR (1.0E-2s, total 0.2s)
+DOMGEN 66 21111 11 initial_spaces_tried=13 skewpoly=false
+DOMGENVERDICT 66 21111 11 DOM_FAIL  (1.1s)
+
+Total time: 1.929 seconds, Total memory usage: 32.09MB

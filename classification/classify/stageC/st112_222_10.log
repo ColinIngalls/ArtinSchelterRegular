@@ -1,0 +1,31 @@
+Magma V2.25-7     Wed Sep 30 2026 16:43:22 on ottawa   [Seed = 3094324873]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st112_222_10.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+  [112 222 10] toric-solving...
+    ToricSolver: 19 equations, 13 variables, rank 5, nullity 8
+      invariant factors > 1: [ 2 ]
+VERDICT 112 222 10 NO_POINT dim=6 (1.1s)
+
+Total time: 2.060 seconds, Total memory usage: 32.09MB

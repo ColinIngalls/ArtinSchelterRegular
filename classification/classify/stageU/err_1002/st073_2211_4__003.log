@@ -1,0 +1,43 @@
+Magma V2.25-7     Fri Oct  2 2026 09:25:44 on ottawa   [Seed = 2354665066]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st073_2211_4__003.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 73 2211 4 CANDIDATE method=RATIONAL dims=[] (0.4s)
+REL 73 2211 4 x1^2 + (s1*$.1*$.3*$.5 + -s1*$.2^2*$.5)/($.1*$.5^2 + -2*$.2*$.4*$.5 + $.3*$.4^2)*x1*x3 + (s1*$.1*$.3*$.5 + -s1*$.2^2*$.5)/($.1*$.5^2 + -2*$.2*$.4*$.5 + $.3*$.4^2)*x3*x1 + (s1^2*$.1*$.3^2 + -s1^2*$.2^2*$.3)/($.1*$.5^2 + -2*$.2*$.4*$.5 + $.3*$.4^2)*x3^2
+REL 73 2211 4 x1*x2 + ($.1*$.2*$.5 + -1*$.1*$.3*$.4)/($.1*$.5^2 + -1*$.3*$.4^2)*x2*x3 + (s1*$.1*$.3*$.5 + -s1*$.2*$.3*$.4)/($.1*$.5^2 + -1*$.3*$.4^2)*x3*x2
+REL 73 2211 4 x1*x4 + (-1*$.1*$.3*$.5 + $.2*$.3*$.4)/($.1*$.2*$.5 + -1*$.1*$.3*$.4)*x4*x1 + (-s1*$.1*$.3^2 + s1*$.2^2*$.3)/($.1*$.2*$.5 + -1*$.1*$.3*$.4)*x4*x3
+REL 73 2211 4 x2*x1 + (s1*$.1*$.3*$.5 + -s1*$.2*$.3*$.4)/($.1*$.5^2 + -1*$.3*$.4^2)*x2*x3 + (s1^2*$.2*$.3*$.5 + -s1^2*$.3^2*$.4)/($.1*$.5^2 + -1*$.3*$.4^2)*x3*x2
+REL 73 2211 4 x2*x4 + $.1/$.3*x4*x2
+REL 73 2211 4 x3*x4 + (1/s1*$.1*$.5^2 + -1/s1*$.3*$.4^2)/($.1*$.2*$.5 + -1*$.1*$.3*$.4)*x4*x1 + ($.1*$.3*$.5 + -1*$.2*$.3*$.4)/($.1*$.2*$.5 + -1*$.1*$.3*$.4)*x4*x3
+MODULI 73 2211 4 fibre_dim=4 centraliser_dim=6 orbit_dim=3 moduli=1 family_dim=2
+DONE 73 2211 4 (0.4s)
+
+In file "st073_2211_4__003.m", line 267, column 35:
+>>   <"st003_111111_1", "CANDIDATE", [ R | cB[1]*cB[3] + -1*cB[2]^2, cB[1]*cB[
+                                     ^
+Runtime error in [ ... ]: Coerce failed for sequence element
+
+
+Total time: 0.710 seconds, Total memory usage: 32.09MB

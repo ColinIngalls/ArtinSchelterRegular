@@ -1,0 +1,94 @@
+Magma V2.25-7     Fri Oct  2 2026 09:17:03 on ottawa   [Seed = 903934386]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st087_21111_24.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 87 21111 24 CANDIDATE method=BINOMIAL dims=[] (9.0E-2s)
+REL 87 21111 24 x1^2 + z^2*K1.1*$.3/$.4*x2*x3 + z^2*$.3/$.4*x3*x2
+REL 87 21111 24 x1*x2 + z^2*x2*x1 + $.2/$.3*x4*x3
+REL 87 21111 24 x1*x3 + -z^3*x3*x1
+REL 87 21111 24 x1*x4 + (z^3 - z^2 + z - 1)*x4*x1
+REL 87 21111 24 x2*x4 + -z^3*$.1/$.3*x3^2 + -z^3*K1.1*x4*x2
+REL 87 21111 24 x3*x4 + -z^2*K1.1*x4*x3
+MODULI 87 21111 24 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+DONE 87 21111 24 (0.2s)
+ISUPPORT 87 21111 24 [ 1, 5, 7, 8, 9, 10, 11, 12, 14 ]
+IETA 87 21111 24 [
+-z,
+z^3 - z^2 + z - 1,
+-z^3,
+z^2
+]
+ISTAB 87 21111 24 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 4, 3, 1, 2 ],
+[ 3, 4, 2, 1 ],
+[ 2, 1, 4, 3 ]
+], galois [ 1, 3, 7, 9 ], dimQ 4, others [ st087_21111_1, st087_21111_10, st087_21111_11, st087_21111_12, st087_21111_13, st087_21111_14, st087_21111_15, st087_21111_16, st087_21111_17, st087_21111_18, st087_21111_19, st087_21111_2, st087_21111_20, st087_21111_23, st087_21111_24, st087_21111_25, st087_21111_26, st087_21111_27, st087_21111_28, st087_21111_29, st087_21111_3, st087_21111_32, st087_21111_33, st087_21111_34, st087_21111_4, st087_21111_5, st087_21111_6, st087_21111_7, st087_21111_8, st087_21111_9 ] dims [ 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 5, 4, 3, 3, 4, 4, 4, 4, 4, 4 ]
+ISAME 87 21111 24 id st087_21111_17 pi=[ 2, 1, 4, 3 ] k=9
+ISAME 87 21111 24 id st087_21111_24 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 87 21111 24 id st087_21111_29 pi=[ 4, 3, 1, 2 ] k=3
+ISAME 87 21111 24 id st087_21111_9 pi=[ 3, 4, 2, 1 ] k=7
+IFAMILY 87 21111 24 matches [ st087_21111_9, st087_21111_24, st087_21111_29, st087_21111_17 ] (0.3s)
+ITWIST 87 21111 24 G finite: invariants [ 1, 1, 5 ], order 5 (mod scalars: /gcd with 4), exponent 5, K has mu_10
+ISAME 87 21111 24 tw[ 1, 3, 4 ] st087_21111_17 pi=[ 2, 1, 4, 3 ] k=7
+ISAME 87 21111 24 tw[ 1, 3, 4 ] st087_21111_24 pi=[ 1, 2, 3, 4 ] k=3
+ISAME 87 21111 24 tw[ 1, 3, 4 ] st087_21111_29 pi=[ 4, 3, 1, 2 ] k=9
+ISAME 87 21111 24 tw[ 1, 3, 4 ] st087_21111_9 pi=[ 3, 4, 2, 1 ] k=1
+ITWISTED 87 21111 24 t=zeta_5^[ 1, 3, 4 ] eta_ratio=[
+z^2,
+-z^3,
+-z,
+z^3 - z^2 + z - 1
+] matches [ st087_21111_9, st087_21111_24, st087_21111_29, st087_21111_17 ]
+ITWISTED 87 21111 24 t=zeta_5^[ 2, 1, 3 ] eta_ratio=[
+z^3 - z^2 + z - 1,
+-z,
+z^2,
+-z^3
+] matches []
+ISAME 87 21111 24 tw[ 3, 4, 2 ] st087_21111_17 pi=[ 2, 1, 4, 3 ] k=3
+ISAME 87 21111 24 tw[ 3, 4, 2 ] st087_21111_24 pi=[ 1, 2, 3, 4 ] k=7
+ISAME 87 21111 24 tw[ 3, 4, 2 ] st087_21111_29 pi=[ 4, 3, 1, 2 ] k=1
+ISAME 87 21111 24 tw[ 3, 4, 2 ] st087_21111_9 pi=[ 3, 4, 2, 1 ] k=9
+ITWISTED 87 21111 24 t=zeta_5^[ 3, 4, 2 ] eta_ratio=[
+-z,
+z^3 - z^2 + z - 1,
+-z^3,
+z^2
+] matches [ st087_21111_9, st087_21111_24, st087_21111_29, st087_21111_17 ]
+ISAME 87 21111 24 tw[ 4, 2, 1 ] st087_21111_17 pi=[ 2, 1, 4, 3 ] k=1
+ISAME 87 21111 24 tw[ 4, 2, 1 ] st087_21111_24 pi=[ 1, 2, 3, 4 ] k=9
+ISAME 87 21111 24 tw[ 4, 2, 1 ] st087_21111_29 pi=[ 4, 3, 1, 2 ] k=7
+ISAME 87 21111 24 tw[ 4, 2, 1 ] st087_21111_9 pi=[ 3, 4, 2, 1 ] k=3
+ITWISTED 87 21111 24 t=zeta_5^[ 4, 2, 1 ] eta_ratio=[
+-z^3,
+z^2,
+z^3 - z^2 + z - 1,
+-z
+] matches [ st087_21111_9, st087_21111_24, st087_21111_29, st087_21111_17 ]
+ILAMBDA 87 21111 24 rank_Lambda=5 jacobian_rank_wrt_Ft_vars=0 method=BINOMIAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 87 21111 24 (1.5s)
+
+Total time: 1.909 seconds, Total memory usage: 32.09MB

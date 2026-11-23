@@ -1,0 +1,129 @@
+Magma V2.25-7     Sun Nov 22 2026 08:47:20 on ottawa   [Seed = 1413336402]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st120_222_30__021.ug.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [120 222 30] toric-solving...
+    ToricSolver: 6 equations, 16 variables, rank 6, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [120 222 30] STUCK after toric solve (11 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [120 222 30] t-space round 1: relation 1 of 11 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [120 222 30] t-space round 2: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [120 222 30] t-space round 2: relation 1 of 10 is linear in t3 -- eliminating (8 toric parameter(s) remain after this).
+  [120 222 30] t-space round 3: relation 1 of 6 is linear in t1 -- eliminating (7 toric parameter(s) remain after this).
+  [120 222 30] t-space round 4: relation 1 of 3 is linear in t5 -- eliminating (6 toric parameter(s) remain after this).
+  [120 222 30] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+VERDICT 120 222 30 CANDIDATE method=TORIC_LINEAR dims=[] (1.2s)
+REL 120 222 30 x1*x2 + (-z*$.1*$.5^2*$.6 + $.1*$.6^3)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3^2 + (-z*$.1*$.4*$.5^2 + $.1*$.4*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3*x4 + (-z*$.1*$.2*$.5^2 + $.1*$.2*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x4*x3 + -z*$.1/($.2 - $.4)*x4^2
+REL 120 222 30 x1*x3 + (-$.3*$.5 + (-z + 1)*$.4*$.6)/($.3*$.6 - $.4*$.5)*x3*x1 + (-$.3^2 + (-z + 1)*$.4^2)/($.3*$.6 - $.4*$.5)*x4*x1
+REL 120 222 30 x1*x4 + ($.5^2 + (z - 1)*$.6^2)/($.3*$.6 - $.4*$.5)*x3*x1 + ($.3*$.5 + (z - 1)*$.4*$.6)/($.3*$.6 - $.4*$.5)*x4*x1
+REL 120 222 30 x2*x1 + ((-z + 1)*$.1*$.5^2*$.6 + z*$.1*$.6^3)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3^2 + ((-z + 1)*$.1*$.2*$.5^2 + z*$.1*$.2*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3*x4 + ((-z + 1)*$.1*$.4*$.5^2 + z*$.1*$.4*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x4*x3 + (-z + 1)*$.1/($.2 - $.4)*x4^2
+REL 120 222 30 x2*x3 + ($.2*$.6 - z*$.3*$.5)/($.2*$.5 - $.3*$.6)*x3*x2 + ($.2^2 - z*$.3^2)/($.2*$.5 - $.3*$.6)*x4*x2
+REL 120 222 30 x2*x4 + (z*$.5^2 - $.6^2)/($.2*$.5 - $.3*$.6)*x3*x2 + (-$.2*$.6 + z*$.3*$.5)/($.2*$.5 - $.3*$.6)*x4*x2
+MODULI 120 222 30 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 120 222 30 (1.3s)
+UGBLOCKS 120 222 30 eta blocks [
+[ 3, 4 ]
+] (unknowns 4 + det inverse)
+UGSOURCE 120 222 30 field Multivariate rational function field of rank 6 over K
+Variables: $.1, $.2, $.3, $.4, $.5, $.6
+UGSOURCE 120 222 30 eta [
+-z + 1,
+z,
+-1,
+-1
+]
+UGTARGET 120 222 30 stratum 21 N=1 E=[ 0, 0, 0, 0 ] P=[
+[ -7, 9, -3, 1 ]
+] words [
+[ 3, 4, 4, 4 ],
+[ 2, 3, 3, 3 ],
+[ 1, 2, 3, 4 ],
+[ 1, 2, 4, 3 ],
+[ 1, 3, 2, 4 ],
+[ 1, 3, 4, 2 ],
+[ 1, 4, 2, 3 ],
+[ 1, 4, 3, 2 ]
+]
+UGCLOSURE 120 222 30 st021_111111_1 in K[s_1..s_1, c_1..c_8] (saturated by the denominators and the s_j): [
+$.2,
+$.3,
+$.4*$.9 - $.6*$.8,
+$.5*$.7 - $.6*$.8
+]
+UGCLOSURE 120 222 30 st021_111111_2 in K[s_1..s_1, c_1..c_8] (saturated by the denominators and the s_j): [
+$.2,
+-$.1^3*$.6 + $.4,
+-$.1^3*$.6*$.9 + $.5*$.7,
+-$.1^3*$.9 + $.8
+]
+UGCLOSURE 120 222 30 st021_111111_3 in K[s_1..s_1, c_1..c_8] (saturated by the denominators and the s_j): [
+-$.1*$.4*$.7 + $.6*$.8,
+-$.1*$.4 + $.5,
+-$.1*$.7 + $.9,
+$.3
+]
+UGCLOSURE 120 222 30 st021_111111_4 in K[s_1..s_1, c_1..c_8] (saturated by the denominators and the s_j): [
+-$.1^3*$.6 + $.4,
+-$.1^4*$.6 + $.5,
+$.1*$.7 - $.9,
+-$.1^3*$.9 + $.8
+]
+UGTEST 120 222 30 st021_111111_1 pi=[ 4, 1, 2, 3 ] k=1 equations 36 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_2 pi=[ 4, 1, 2, 3 ] k=1 equations 36 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_3 pi=[ 4, 1, 2, 3 ] k=1 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_4 pi=[ 4, 1, 2, 3 ] k=1 equations 37 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_1 pi=[ 4, 1, 2, 3 ] k=5 equations 36 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_2 pi=[ 4, 1, 2, 3 ] k=5 equations 36 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_3 pi=[ 4, 1, 2, 3 ] k=5 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_4 pi=[ 4, 1, 2, 3 ] k=5 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_1 pi=[ 1, 4, 2, 3 ] k=1 equations 36 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_2 pi=[ 1, 4, 2, 3 ] k=1 equations 36 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_3 pi=[ 1, 4, 2, 3 ] k=1 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_4 pi=[ 1, 4, 2, 3 ] k=1 equations 37 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_1 pi=[ 1, 4, 2, 3 ] k=5 equations 36 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_2 pi=[ 1, 4, 2, 3 ] k=5 equations 36 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_3 pi=[ 1, 4, 2, 3 ] k=5 equations 37 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_4 pi=[ 1, 4, 2, 3 ] k=5 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_1 pi=[ 4, 1, 3, 2 ] k=1 equations 36 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_2 pi=[ 4, 1, 3, 2 ] k=1 equations 36 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_3 pi=[ 4, 1, 3, 2 ] k=1 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_4 pi=[ 4, 1, 3, 2 ] k=1 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_1 pi=[ 4, 1, 3, 2 ] k=5 equations 36 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_2 pi=[ 4, 1, 3, 2 ] k=5 equations 36 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_3 pi=[ 4, 1, 3, 2 ] k=5 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_4 pi=[ 4, 1, 3, 2 ] k=5 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_1 pi=[ 1, 4, 3, 2 ] k=1 equations 36 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_2 pi=[ 1, 4, 3, 2 ] k=1 equations 36 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_3 pi=[ 1, 4, 3, 2 ] k=1 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_4 pi=[ 1, 4, 3, 2 ] k=1 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_1 pi=[ 1, 4, 3, 2 ] k=5 equations 36 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_2 pi=[ 1, 4, 3, 2 ] k=5 equations 36 GB 1 proper false (0.0s)
+UGTEST 120 222 30 st021_111111_3 pi=[ 1, 4, 3, 2 ] k=5 equations 37 GB 1 proper false (1.0E-2s)
+UGTEST 120 222 30 st021_111111_4 pi=[ 1, 4, 3, 2 ] k=5 equations 37 GB 1 proper false (0.0s)
+UGRESULT 120 222 30 target_stratum 21 hits [] reasons { eta_off_stratum, not_contained } field Multivariate rational function field of rank 6 over K
+Variables: $.1, $.2, $.3, $.4, $.5, $.6 (0.3s)
+UGDONE 120 222 30
+
+Total time: 2.580 seconds, Total memory usage: 32.09MB

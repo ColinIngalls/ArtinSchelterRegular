@@ -1,0 +1,164 @@
+Magma V2.25-7     Sat Oct 24 2026 13:40:00 on ottawa   [Seed = 2719229332]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st120_222_31__046.ub2s2.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [120 222 31] toric-solving...
+    ToricSolver: 6 equations, 17 variables, rank 4, nullity 13
+      all invariant factors are 1 -- no roots needed
+  [120 222 31] STUCK after toric solve (21 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [120 222 31] t-space round 1: relation 1 of 21 is linear in t4 -- eliminating (12 toric parameter(s) remain after this).
+  [120 222 31] t-space round 2: relation 1 of 18 is linear in t3 -- eliminating (11 toric parameter(s) remain after this).
+  [120 222 31] t-space round 3: relation 1 of 13 is linear in t5 -- eliminating (10 toric parameter(s) remain after this).
+  [120 222 31] t-space round 4: relation 1 of 4 is linear in t2 -- eliminating (9 toric parameter(s) remain after this).
+  [120 222 31] t-space round 5: relation 1 of 3 is linear in t2 -- eliminating (8 toric parameter(s) remain after this).
+  [120 222 31] t-space round 6: relation 1 of 2 is linear in t2 -- eliminating (7 toric parameter(s) remain after this).
+  [120 222 31] t-space round 7: relation 1 of 1 is linear in t5 -- eliminating (6 toric parameter(s) remain after this).
+  [120 222 31] t-space elimination: all leftover relations vanished after 7 round(s) -- SOLVED
+VERDICT 120 222 31 CANDIDATE method=TORIC_LINEAR dims=[] (0.7s)
+REL 120 222 31 x1*x2 + 1/2*$.6/($.5 - 1/2*z*$.6)*x2*x1 + (1/2*(z - 1)*$.2*$.5^2*$.6 + $.2*$.5*$.6^2 - 1/2*z*$.2*$.6^3)/($.3^2*$.5*$.6 - 1/2*z*$.3^2*$.6^2 - 2*$.3*$.4*$.5^2 + z*$.3*$.4*$.5*$.6 + 2*z*$.4^2*$.5^2 + (-2*z + 2)*$.4^2*$.5*$.6 - 1/2*$.4^2*$.6^2)*x3*x4 + (1/2*(-z + 1)*$.2*$.5^2*$.6 - $.2*$.5*$.6^2 + 1/2*z*$.2*$.6^3)/($.3^2*$.5*$.6 - 1/2*z*$.3^2*$.6^2 - 2*$.3*$.4*$.5^2 + z*$.3*$.4*$.5*$.6 + 2*z*$.4^2*$.5^2 + (-2*z + 2)*$.4^2*$.5*$.6 - 1/2*$.4^2*$.6^2)*x4*x3
+REL 120 222 31 x1*x3 + ((-z + 1)*$.1*$.3 - $.1*$.4)/($.3*$.6 - $.4*$.5)*x2^2 + (-$.3*$.5 + 2*z*$.4*$.5 + (-z + 1)*$.4*$.6)/($.3*$.6 - $.4*$.5)*x3*x1 + ($.3^2*$.6 - 2*$.3*$.4*$.5 + 2*z*$.4^2*$.5 + (-z + 1)*$.4^2*$.6)/($.3*$.6^2 - $.4*$.5*$.6)*x4*x1
+REL 120 222 31 x1*x4 + ((z - 1)*$.1*$.5 + $.1*$.6)/($.3*$.6 - $.4*$.5)*x2^2 + ($.5^2 - 2*z*$.5*$.6 + (z - 1)*$.6^2)/($.3*$.6 - $.4*$.5)*x3*x1 + (-$.3*$.5*$.6 + 2*$.4*$.5^2 - 2*z*$.4*$.5*$.6 + (z - 1)*$.4*$.6^2)/($.3*$.6^2 - $.4*$.5*$.6)*x4*x1
+REL 120 222 31 x2*x3 + (1/2*(-z + 1)*$.3*$.5*$.6 + (z - 1)*$.4*$.5^2 + $.4*$.5*$.6 - 1/2*z*$.4*$.6^2)/($.3*$.5*$.6 - 1/2*z*$.3*$.6^2 - $.4*$.5^2 + 1/2*z*$.4*$.5*$.6)*x3*x2 + (1/2*(-z + 1)*$.3^2*$.6 + (z - 1)*$.3*$.4*$.5 + $.4^2*$.5 - 1/2*z*$.4^2*$.6)/($.3*$.5*$.6 - 1/2*z*$.3*$.6^2 - $.4*$.5^2 + 1/2*z*$.4*$.5*$.6)*x4*x2
+REL 120 222 31 x2*x4 + (1/2*(-z + 1)*$.5^2*$.6 - $.5*$.6^2 + 1/2*z*$.6^3)/($.3*$.5*$.6 - 1/2*z*$.3*$.6^2 - $.4*$.5^2 + 1/2*z*$.4*$.5*$.6)*x3*x2 + (1/2*(-z + 1)*$.3*$.5*$.6 - $.4*$.5*$.6 + 1/2*z*$.4*$.6^2)/($.3*$.5*$.6 - 1/2*z*$.3*$.6^2 - $.4*$.5^2 + 1/2*z*$.4*$.5*$.6)*x4*x2
+REL 120 222 31 x3^2 + $.4/$.6*x3*x4 + $.4/$.6*x4*x3 + (-$.3^2*$.6 + 2*$.3*$.4*$.5 - 2*z*$.4^2*$.5 + (z - 1)*$.4^2*$.6)/($.5^2*$.6 - 2*z*$.5*$.6^2 + (z - 1)*$.6^3)*x4^2
+MODULI 120 222 31 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 120 222 31 (0.8s)
+OB2POINT 120 222 31 dimA3=20 syz=4 dimZ=16 dimB=14 homRR=36 HH2=2 (expected HH2=2 KSrank=1) (0.2s)
+OB2DIMS 120 222 31 dimZ=16 dimB=14 KSrank=1 HH2=2 extra=1 (dim H incl Hom=51)
+OB2NAK 120 222 31 dim W4 = 1
+OB2NAK 120 222 31 sigma0 = [
+-z + 1,
+0,
+0,
+0,
+0,
+z,
+0,
+0,
+0,
+0,
+-1,
+0,
+0,
+0,
+0,
+-1
+] (diagonal: true)
+OB2NAK 120 222 31 e1 sigma1 = [
+1/2640042153*(-3587099776*z + 792054224),
+0,
+0,
+0,
+0,
+1/2640042153*(-792054224*z - 2795045552),
+0,
+0,
+0,
+0,
+1/23760379377*(-126805140800*z + 63638607136),
+1/71281138131*(1648466830400*z - 827301892768),
+0,
+0,
+1/815751*(-938600*z - 86216),
+1/23760379377*(126805140800*z - 63638607136)
+]
+OB2NAKBLOCK 120 222 31 e1 eigenvalue -z + 1 indices [ 1 ]: block [
+1/2640042153*(-3587099776*z + 792054224)
+] -> scalar (eigenvalue moves)
+OB2NAKMU 120 222 31 e1 lambda=-z + 1 idx=[ 1 ] charpoly=[
+1/2640042153*(3587099776*z - 792054224),
+1
+] roots=[
+<1/2640042153*(-3587099776*z + 792054224), 1>
+]
+OB2NAKBLOCK 120 222 31 e1 eigenvalue -1 indices [ 3, 4 ]: block [
+1/23760379377*(-126805140800*z + 63638607136),
+1/71281138131*(1648466830400*z - 827301892768),
+1/815751*(-938600*z - 86216),
+1/23760379377*(126805140800*z - 63638607136)
+] -> non-scalar (eigenvalues split)
+OB2NAKMU 120 222 31 e1 lambda=-1 idx=[ 3, 4 ] charpoly=[
+1/258141576652476867*(4079978303074336000*z - 1685001721741421824),
+0,
+1
+] roots=[
+<1/880014051*(-2795045552*z + 3587099776), 1>,
+<1/880014051*(2795045552*z - 3587099776), 1>
+]
+OB2NAKBLOCK 120 222 31 e1 eigenvalue z indices [ 2 ]: block [
+1/2640042153*(-792054224*z - 2795045552)
+] -> scalar (eigenvalue moves)
+OB2NAKMU 120 222 31 e1 lambda=z idx=[ 2 ] charpoly=[
+1/2640042153*(792054224*z + 2795045552),
+1
+] roots=[
+<1/2640042153*(-792054224*z - 2795045552), 1>
+]
+OB2ATOMS 120 222 31 e1 surviving 7 of 13: [
+[ 0, 0, 1, 1 ],
+[ 0, 0, 2, 2 ],
+[ 0, 3, 0, 1 ],
+[ 1, 1, 0, 0 ],
+[ 1, 1, 1, 1 ],
+[ 2, 2, 0, 0 ],
+[ 3, 0, 1, 0 ]
+]
+OB2ATOMS 120 222 31 e1 surviving 7 of 13: [
+[ 0, 0, 1, 1 ],
+[ 0, 0, 2, 2 ],
+[ 0, 3, 1, 0 ],
+[ 1, 1, 0, 0 ],
+[ 1, 1, 1, 1 ],
+[ 2, 2, 0, 0 ],
+[ 3, 0, 0, 1 ]
+]
+OB2UBASIS 120 222 31 e1 [
+1,
+0,
+0,
+0,
+0,
+0,
+1/54*(-26*z + 65),
+1/81*(169*z - 247),
+0,
+0,
+1/54*(26*z - 11),
+1/81*(-169*z + 247),
+0,
+1,
+0,
+0
+] (absolute field degree 2)
+UDIAG omega vs w0: proportional true, reversed proportional false, supports equal true
+UBASIS applied: 30 words
+UDIAG 120 222 31 omega words 30, allowed words in B 36; best permutation [ 1, 2, 3, 4 ] leaves 2 words outside: [
+[ 2, 3, 2, 3 ],
+[ 3, 2, 3, 2 ]
+]
+URESULT 120 222 31 target_stratum 46 hits [] reasons { support } (5.0E-2s)
+UDONE 120 222 31
+
+Total time: 2.290 seconds, Total memory usage: 32.09MB

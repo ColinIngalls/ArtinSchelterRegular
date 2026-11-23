@@ -1,0 +1,41 @@
+Magma V2.25-7     Thu Oct  1 2026 12:46:19 on ottawa   [Seed = 3043053872]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st102_1122_46.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 102 1122 46 CANDIDATE method=RATIONAL dims=[] (4.0E-2s)
+REL 102 1122 46 x1^2 + $.1/$.3*x2*x3 + -$.1/$.3*x3*x2
+REL 102 1122 46 x1*x3 + z^4*x3*x1
+REL 102 1122 46 x1*x4 + z^3*x4*x1
+REL 102 1122 46 x2^2 + $.1/$.2*x3^2
+REL 102 1122 46 x2*x4 + -z^3*x4*x2
+REL 102 1122 46 x3*x4 + -z^3*x4*x3
+MODULI 102 1122 46 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=0
+DONE 102 1122 46 (5.0E-2s)
+KOSZUL 102 1122 46 dual_relations=10
+KOSZUL 102 1122 46 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (7.0E-2s)
+KVERDICT 102 1122 46 NOT_PBW no quadratic GB in 48 orders (0.2s, total 0.3s)
+KS 102 1122 46 dimA3=20 syzygies=4 (4.0E-2s)
+KSVERDICT 102 1122 46 NOT_COMPONENT_TANGENT HH2=1 KSrank=0 params=3 dimZ=15 dimB=14 homRR=36 (0.2s)
+
+Total time: 1.159 seconds, Total memory usage: 32.09MB

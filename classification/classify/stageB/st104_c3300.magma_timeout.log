@@ -1,0 +1,6 @@
+Magma V2.25-7     Mon Sep 28 2026 19:58:51 on ottawa   [Seed = 2108549223]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st104_c3300.m"
+STRATUM 104 NC=16 blocks=[ 4x6, 6x4, 2x4, 4x2 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+bash: line 1: 19292 Killed                  nice -n 5 magma st104_c3300.m

@@ -1,0 +1,10 @@
+Magma V2.25-7     Fri Sep 25 2026 20:53:31 on ottawa   [Seed = 3795820317]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st083.m"
+STRATUM 83 NC=13 blocks=[ 5x4, 4x5, 4x4 ] granks=[ 4, 4, 4 ] caps=[ 3, 3, 3 ] combos=2
+COMBO 83 [ 2, 2, 2 ] components=2 kept=0 (2.3s)
+COMBO 83 [ 3, 3, 0 ] components=1 kept=0 (0.4s)
+STRATUM 83 DONE (2.7s)
+
+Total time: 3.080 seconds, Total memory usage: 32.09MB

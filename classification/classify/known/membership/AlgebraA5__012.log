@@ -1,0 +1,52 @@
+Magma V2.25-7     Thu Oct  8 2026 15:23:42 on ottawa   [Seed = 780380640]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "AlgebraA5__012.m"
+KNOWN AlgebraA5 rank_R=6 dim_omega=1 (0.1s)
+KNOWN AlgebraA5 eta [
+d,
+-d,
+i*d,
+1/d^3
+] (file: [
+-1/d,
+1/d,
+i/d,
+-d^3
+])
+KMATCH AlgebraA5 st012_111111_3 pi=[ 4, 2, 1, 3 ] rho=i
+KRESULT AlgebraA5 stratum 12 twisted=false members_of [ st012_111111_3 ] (0.2s)
+KWHY AlgebraA5 {* eta, ideal:st012_111111_2, ideal:st012_111111_4, 
+ideal:st012_111111_5, support^^46 *}
+KSUPPORT AlgebraA5 [
+[ 1, 1, 1, 4 ],
+[ 1, 1, 4, 1 ],
+[ 1, 2, 2, 4 ],
+[ 1, 2, 4, 2 ],
+[ 1, 4, 1, 1 ],
+[ 1, 4, 2, 2 ],
+[ 2, 1, 2, 4 ],
+[ 2, 1, 4, 2 ],
+[ 2, 2, 1, 4 ],
+[ 2, 2, 4, 1 ],
+[ 2, 3, 3, 4 ],
+[ 2, 3, 4, 3 ],
+[ 2, 4, 1, 2 ],
+[ 2, 4, 2, 1 ],
+[ 2, 4, 3, 3 ],
+[ 3, 2, 3, 4 ],
+[ 3, 2, 4, 3 ],
+[ 3, 3, 2, 4 ],
+[ 3, 3, 4, 2 ],
+[ 3, 4, 2, 3 ],
+[ 3, 4, 3, 2 ],
+[ 4, 1, 1, 1 ],
+[ 4, 1, 2, 2 ],
+[ 4, 2, 1, 2 ],
+[ 4, 2, 2, 1 ],
+[ 4, 2, 3, 3 ],
+[ 4, 3, 2, 3 ],
+[ 4, 3, 3, 2 ]
+]
+
+Total time: 1.189 seconds, Total memory usage: 32.09MB

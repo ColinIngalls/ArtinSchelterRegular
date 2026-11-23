@@ -1,0 +1,52 @@
+Magma V2.25-7     Thu Oct  8 2026 15:24:03 on ottawa   [Seed = 596550790]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "CentExtTypeS2__003.m"
+KNOWN CentExtTypeS2 rank_R=6 dim_omega=1 (3.0E-2s)
+KNOWN CentExtTypeS2 eta [
+-alpha^2,
+-1,
+1/alpha,
+-1/alpha
+] (file: [
+1/alpha^2,
+1,
+-alpha,
+alpha
+])
+KMATCH CentExtTypeS2 st003_111111_1 pi=[ 2, 3, 4, 1 ] rho=-1
+KMATCH CentExtTypeS2 st003_111111_2 pi=[ 3, 2, 4, 1 ] rho=-1
+KMATCH CentExtTypeS2 st003_111111_1 pi=[ 2, 3, 1, 4 ] rho=-1
+KMATCH CentExtTypeS2 st003_111111_2 pi=[ 3, 2, 1, 4 ] rho=-1
+KRESULT CentExtTypeS2 stratum 3 twisted=false members_of [ st003_111111_1, 
+st003_111111_2 ] (8.0E-2s)
+KWHY CentExtTypeS2 {* ideal:st003_111111_1^^2, ideal:st003_111111_2^^2, 
+support^^20 *}
+KSUPPORT CentExtTypeS2 [
+[ 1, 2, 3, 3 ],
+[ 1, 2, 4, 4 ],
+[ 1, 3, 2, 3 ],
+[ 1, 3, 3, 2 ],
+[ 1, 4, 2, 4 ],
+[ 1, 4, 4, 2 ],
+[ 2, 1, 3, 3 ],
+[ 2, 1, 4, 4 ],
+[ 2, 3, 1, 3 ],
+[ 2, 3, 3, 1 ],
+[ 2, 4, 1, 4 ],
+[ 2, 4, 4, 1 ],
+[ 3, 1, 2, 3 ],
+[ 3, 1, 3, 2 ],
+[ 3, 2, 1, 3 ],
+[ 3, 2, 3, 1 ],
+[ 3, 3, 1, 2 ],
+[ 3, 3, 2, 1 ],
+[ 4, 1, 2, 4 ],
+[ 4, 1, 4, 2 ],
+[ 4, 2, 1, 4 ],
+[ 4, 2, 4, 1 ],
+[ 4, 4, 1, 2 ],
+[ 4, 4, 2, 1 ]
+]
+
+Total time: 1.000 seconds, Total memory usage: 32.09MB

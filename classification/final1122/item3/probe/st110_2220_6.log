@@ -1,0 +1,14 @@
+Magma V2.25-7     Sun Nov 22 2026 15:03:07 on ottawa   [Seed = 2449060043]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st110_2220_6.m"
+
+In file "st110_2220_6.m", line 1, column 1:
+>> load "SolvePipeline.m";
+   ^
+User error: Could not open file "SolvePipeline.m" (No such file or directory)
+PROBE st110_2220_6 N=8 m=0 NC=17 ngens=66 hom=true dim=6
+PROBEDEG st110_2220_6 40 (9.0E-2s)
+PROBEZERO st110_2220_6 [ 1, 2, 3, 6 ]
+
+Total time: 0.470 seconds, Total memory usage: 32.09MB

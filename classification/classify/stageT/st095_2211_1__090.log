@@ -1,0 +1,58 @@
+Magma V2.25-7     Tue Oct  6 2026 20:15:13 on ottawa   [Seed = 2752201058]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st095_2211_1__090.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 95 2211 1 CANDIDATE method=RATIONAL dims=[] (9.0E-2s)
+REL 95 2211 1 x1*x2 + (-z^6*$.3*$.6 + z^6*$.5^2)/($.3*$.6 - $.4*$.5)*x2*x1 + (-z^6*$.3*$.4 + z^6*$.3*$.5)/($.3*$.6 - $.4*$.5)*x3*x1 + (-z^2*$.1*$.5 + z^2*$.2*$.3)/($.3*$.6 - $.4*$.5)*x4^2
+REL 95 2211 1 x1*x3 + (z^6*$.4*$.6 - z^6*$.5*$.6)/($.3*$.6 - $.4*$.5)*x2*x1 + (-z^6*$.3*$.6 + z^6*$.4^2)/($.3*$.6 - $.4*$.5)*x3*x1 + (z^2*$.1*$.6 - z^2*$.2*$.4)/($.3*$.6 - $.4*$.5)*x4^2
+REL 95 2211 1 x1*x4 + -z^7*x4*x1
+REL 95 2211 1 x2^2 + $.4/$.6*x2*x3 + $.5/$.6*x3*x2 + $.3/$.6*x3^2
+REL 95 2211 1 x2*x4 + z*x4*x2
+REL 95 2211 1 x3*x4 + z*x4*x3
+MODULI 95 2211 1 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 95 2211 1 (0.1s)
+TTORUS 95 2211 1 dim 1 basis [
+( 1 -1 -1)
+]
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 2, 3, 4 ] k=1
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 2, 3, 4 ] k=3
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 2, 3, 4 ] k=5
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 2, 3, 4 ] k=7
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 2, 3, 4 ] k=9
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 2, 3, 4 ] k=11
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 2, 3, 4 ] k=13
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 2, 3, 4 ] k=15
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 3, 2, 4 ] k=1
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 3, 2, 4 ] k=3
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 3, 2, 4 ] k=5
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 3, 2, 4 ] k=7
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 3, 2, 4 ] k=9
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 3, 2, 4 ] k=11
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 3, 2, 4 ] k=13
+TCONTAINED 95 2211 1 st090_2211_6 CANDIDATE pi=[ 1, 3, 2, 4 ] k=15
+TRESULT 95 2211 1 target_stratum 90 hits [ st090_2211_6:CANDIDATE ] reasons { support, CONTAINED, not_contained } (0.5s)
+TDONE 95 2211 1
+
+Total time: 0.990 seconds, Total memory usage: 32.09MB

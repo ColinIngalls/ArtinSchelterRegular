@@ -1,0 +1,32 @@
+Magma V2.25-7     Fri Sep 25 2026 20:53:19 on ottawa   [Seed = 1485120854]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st037.m"
+STRATUM 37 NC=8 blocks=[ 3x3, 3x3, 3x2, 2x3, 2x2 ] granks=[ 3, 3, 2, 2, 2 ] caps=[ 2, 2, 1, 1, 1 ] combos=1
+COMP 37 [ 2, 2, 1, 1, 0 ] 1 dim=4 zero=[ 1, 2 ]
+GEN 37 [ 2, 2, 1, 1, 0 ] 1 c[1]
+GEN 37 [ 2, 2, 1, 1, 0 ] 1 c[2]
+GEN 37 [ 2, 2, 1, 1, 0 ] 1 c[4] + (-z^5 + z^4 - z^3 + z^2 - z + 1)*c[6]
+GEN 37 [ 2, 2, 1, 1, 0 ] 1 c[5] + z^3*c[6]
+COMP 37 [ 2, 2, 1, 1, 0 ] 2 dim=3 zero=[ 1, 2, 3, 8 ]
+GEN 37 [ 2, 2, 1, 1, 0 ] 2 c[1]
+GEN 37 [ 2, 2, 1, 1, 0 ] 2 c[2]
+GEN 37 [ 2, 2, 1, 1, 0 ] 2 c[3]
+GEN 37 [ 2, 2, 1, 1, 0 ] 2 c[4]*c[6] - c[5]^2
+GEN 37 [ 2, 2, 1, 1, 0 ] 2 c[8]
+COMP 37 [ 2, 2, 1, 1, 0 ] 3 dim=3 zero=[ 1, 2, 7, 8 ]
+GEN 37 [ 2, 2, 1, 1, 0 ] 3 c[1]
+GEN 37 [ 2, 2, 1, 1, 0 ] 3 c[2]
+GEN 37 [ 2, 2, 1, 1, 0 ] 3 c[4]*c[6] - c[5]^2
+GEN 37 [ 2, 2, 1, 1, 0 ] 3 c[7]
+GEN 37 [ 2, 2, 1, 1, 0 ] 3 c[8]
+COMP 37 [ 2, 2, 1, 1, 0 ] 4 dim=3 zero=[ 1, 2, 8 ]
+GEN 37 [ 2, 2, 1, 1, 0 ] 4 c[1]
+GEN 37 [ 2, 2, 1, 1, 0 ] 4 c[2]
+GEN 37 [ 2, 2, 1, 1, 0 ] 4 c[4] + (-z^5 + z^4 - z^3 + z^2 - z + 1)*c[6]
+GEN 37 [ 2, 2, 1, 1, 0 ] 4 c[5] - z^3*c[6]
+GEN 37 [ 2, 2, 1, 1, 0 ] 4 c[8]
+COMBO 37 [ 2, 2, 1, 1, 0 ] components=4 kept=4 (0.2s)
+STRATUM 37 DONE (0.2s)
+
+Total time: 0.470 seconds, Total memory usage: 32.09MB

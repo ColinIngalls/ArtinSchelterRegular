@@ -1,0 +1,10 @@
+F11 SIMG 42 21111 3 s1 = u1^2
+F11 SIMG 42 21111 3 s2 = u2^2
+F11 FIELD 42 21111 3 r : $.1^2 + 1 = 0 over Cyclotomic Field of order 1 and degree 1
+F11 METHOD 42 21111 3 BINOMIAL
+F11 RELN 42 21111 3 x1*x2 + r*p1/(u1^2*u2*p2)*x2*x1 + u2^2*p4/p2*x4*x3
+F11 RELN 42 21111 3 x1*x3 + -p3/p1*x3*x1
+F11 RELN 42 21111 3 x1*x4 + r*u2*p2/p3*x4*x1
+F11 RELN 42 21111 3 x2*x3 + r*p1/(u2*p3)*x3*x2
+F11 RELN 42 21111 3 x2*x4 + p3/p2*x4*x2
+F11 RELN 42 21111 3 x3*x4 + -r*u2*x4*x3

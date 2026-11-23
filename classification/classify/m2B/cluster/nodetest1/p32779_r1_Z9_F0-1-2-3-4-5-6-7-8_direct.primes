@@ -1,0 +1,31 @@
+PRIME
+PG v_14
+PG v_13
+PG v_11
+PG v_10
+PG v_8*v_9-v_5*v_12
+PG v_7*v_9-v_2*v_12
+PG v_6*v_9-v_3*v_12
+PG v_4*v_9+8315*v_1*v_12
+PG v_6*v_7+8315*v_4*v_8
+PG v_5*v_7-v_2*v_8
+PG v_3*v_7-8314*v_1*v_8
+PG v_5*v_6-v_3*v_8
+PG v_2*v_6-8314*v_1*v_8
+PG v_4*v_5+8315*v_1*v_8
+PG v_3*v_4+8315*v_1*v_6
+PG v_2*v_4+8315*v_1*v_7
+PG v_2*v_3-8314*v_1*v_5
+PRIME
+PG v_14
+PG v_13
+PG v_11
+PG v_10
+PG v_6-8314*v_7
+PG v_5-v_7
+PG v_3+8315*v_4
+PG v_2-8314*v_4
+PG v_7^2-8314*v_4*v_8
+PG v_4*v_7+8315*v_1*v_8
+PG v_4^2-8314*v_1*v_7
+DONE 2 direct 20.188

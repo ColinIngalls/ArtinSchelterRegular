@@ -1,0 +1,10 @@
+F34 SIMG 75 221010 1 s1 = u1^2
+F34 FIELD 75 221010 1 r : $.1^2 - 2 = 0 over Number Field with defining polynomial $.1^2 + 1/2 over K
+F34 FIELD 75 221010 1 a : $.1^2 + 1/2 = 0 over Cyclotomic Field of order 2 and degree 1
+F34 METHOD 75 221010 1 BINOMIAL
+F34 RELN 75 221010 1 x1^2 + r*u1*p1^2/(p2*p3)*x4^2
+F34 RELN 75 221010 1 x1*x2 + 2*a*p1/(u1*p3)*x3*x4 - 2*a*r*p1/p3*x4*x3
+F34 RELN 75 221010 1 x1*x3 - a*r*p1/p2*x2*x4
+F34 RELN 75 221010 1 x2*x1 + 2*p1/p3*x3*x4 - r*u1*p1/p3*x4*x3
+F34 RELN 75 221010 1 x2^2 - 2*a*p2/(u1*p3)*x3^2
+F34 RELN 75 221010 1 x3*x1 - u1^2*p1/p2*x4*x2

@@ -1,0 +1,37 @@
+Magma V2.25-7     Thu Oct  1 2026 12:14:41 on ottawa   [Seed = 704496935]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st108_2211_2.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+  [108 2211 2] toric-solving...
+    ToricSolver: 6 equations, 17 variables, rank 6, nullity 11
+      all invariant factors are 1 -- no roots needed
+  [108 2211 2] STUCK after toric solve (44 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [108 2211 2] t-space round 1: relation 1 of 44 is linear in t2 -- eliminating (10 toric parameter(s) remain after this).
+  [108 2211 2] t-space round 2: relation 1 of 43 is linear in t1 -- eliminating (9 toric parameter(s) remain after this).
+  [108 2211 2] t-space round 3: relation 1 of 40 is linear in t1 -- eliminating (8 toric parameter(s) remain after this).
+  [108 2211 2] t-space round 4: relation 9 of 38 is linear in t1 -- eliminating (7 toric parameter(s) remain after this).
+  [108 2211 2] t-space elimination: STUCK after 4 round(s) -- no leftover relation is linear in any of the 7 remaining toric parameter(s) with a coefficient that is nonzero on the component (8 skipped).
+VERDICT 108 2211 2 NO_POINT dim=6 (93.5s)
+
+Total time: 88.260 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,28 @@
+# Group A (rank 4, NC <= 17), smallest first: M2 path (no s variables)
+m2b st049_c111111
+m2b st081_c2211
+m2b st086_c21111
+m2b st087_c21111
+m2b st089_c2211
+m2b st092_c2211
+m2b st093_c2211
+m2b st095_c2211
+m2b st096_c2211
+m2b st100_c222
+m2b st102_c1122
+m2b st102_c2211
+m2b st103_c1212
+m2b st104_c2211
+m2b st104_c3300
+m2b st106_c2211
+m2b st108_c2211
+m2b st109_c2211
+m2b st109_c3300
+m2b st110_c2211
+m2b st110_c2220
+m2b st111_c222
+# rank 3 left from eta0_list2 (st124_c222/c411 install waits until their Magma jobs end or are killed)
+eta0 st124_c222
+eta0 st124_c411
+eta0 st124_c600
+eta0 st125_c33

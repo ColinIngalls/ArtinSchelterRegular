@@ -1,0 +1,42 @@
+Magma V2.25-7     Sun Nov 22 2026 16:34:51 on ottawa   [Seed = 3201731077]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/item5/skew/st066_21111_7.skew.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 66 21111 7 CANDIDATE method=BINOMIAL dims=[] (8.0E-2s)
+REL 66 21111 7 x1*x2 + K1.1*$.3/($.1^3*$.2)*x3*x4 + K1.1*$.5/($.1^3*$.2)*x4*x3
+REL 66 21111 7 x1*x3 + K1.1*$.5/($.1^3*$.3)*x3*x1 + $.1^6*$.4/$.3*x4^2
+REL 66 21111 7 x1*x4 + $.3/$.5*x4*x1
+REL 66 21111 7 x2*x1 + $.3/$.2*x3*x4 + $.5/$.2*x4*x3
+REL 66 21111 7 x2*x3 + -K1.1*$.1*x3*x2
+REL 66 21111 7 x2*x4 + $.1^2*x4*x2
+MODULI 66 21111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+DONE 66 21111 7 (0.1s)
+KOSZUL 66 21111 7 dual_relations=10
+KOSZUL 66 21111 7 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 66 21111 7 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (0.2s, total 0.3s)
+RVERDICT 66 21111 7 CERTIFIED_REGULAR (0.0s, total 0.3s)
+DOMGEN 66 21111 7 initial_spaces_tried=8 skewpoly=true
+DOMGENVERDICT 66 21111 7 NOETHERIAN_DOMAIN_BY_SKEWPOLY_DEGENERATION lam=[ 0, 2, 0, 1 ] x1 A ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (0.3s)
+
+Total time: 1.300 seconds, Total memory usage: 32.09MB

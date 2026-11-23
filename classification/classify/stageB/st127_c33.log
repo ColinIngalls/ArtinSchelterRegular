@@ -1,0 +1,6 @@
+Magma V2.25-7     Thu Oct  1 2026 20:09:30 on ottawa   [Seed = 2338265009]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st127_c33.m"
+STRATUM 127 NC=30 blocks=[ 10x6, 6x10 ] ONLY combo=[ 3, 3 ] combos=1
+bash: line 1: 27275 Killed                  nice -n 5 magma st127_c33.m

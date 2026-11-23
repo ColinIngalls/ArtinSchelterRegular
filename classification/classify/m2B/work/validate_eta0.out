@@ -1,0 +1,29 @@
+st073_c2211: M2(eta0) DONE 4 4 2.90843 wall 3s
+ETA0 twist: L=1 e=[ 0, -1, -2, 0, -1, 0, 2, 1, 1, 0, 2, 0 ]
+ETA0 comps=4 kept=4 (0.6s)
+COMBO 73 [ 2, 2, 1, 1 ] components=4 kept=4 (0.6s, via Macaulay2 minimalPrimes at the torsion point eta0)
+STRATUM 73 DONE (0.8s)
+st073_c2211 7.11 s 117760 KB
+ref 4 new 4  ref-in-new 4 new-in-ref 4
+st099_c222: M2 failed
+/usr/share/Macaulay2/Core/startup.m2:80:23:(0):[5]: --backtrace: parse error--
+/usr/share/Macaulay2/Core/Core.m2:126:61:(1):[4]: --back trace--
+/usr/share/Macaulay2/Core/Core.m2:138:29:(1):[2]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:547:66:(0):[1]: --back trace--
+/usr/share/Macaulay2/Core/startup.m2:635:41:(2): --back trace--
+Command exited with non-zero status 1
+st099_c222 1010.91 s 1000660 KB
+cat: st099_c222.eta0.log: No such file or directory
+ref 9 new 0  ref-in-new 0 new-in-ref 0
+st090_c2211: M2(eta0) DONE 10 10 17.5199 (s0=1) wall 15s
+ETA0 twist: L=1 e=[ 2, 2, 2, 3, 4, 2, 3, 2, 3, 4, 4, 2, 3, 4 ]
+ETA0 comps=10 kept=10 (2.5s)
+COMBO 90 [ 2, 2, 1, 1 ] components=10 kept=10 (2.7s, via Macaulay2 minimalPrimes at the torsion point eta0)
+STRATUM 90 DONE (2.8s)
+st090_c2211 19.57 s 264172 KB
+ref 10 new 10  ref-in-new 10 new-in-ref 10
+./run_m2b_eta0.sh: line 21: syntax error near unexpected token `('
+Command exited with non-zero status 2
+st112_c222 2855.88 s 1631864 KB
+cat: st112_c222.eta0.log: No such file or directory
+ref 10 new 0  ref-in-new 0 new-in-ref 0

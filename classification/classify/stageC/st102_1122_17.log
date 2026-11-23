@@ -1,0 +1,37 @@
+Magma V2.25-7     Thu Oct  1 2026 12:05:07 on ottawa   [Seed = 3996778684]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st102_1122_17.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+  [102 1122 17] toric-solving...
+    ToricSolver: 3 equations, 8 variables, rank 2, nullity 6
+      all invariant factors are 1 -- no roots needed
+  [102 1122 17] STUCK after toric solve (4 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [102 1122 17] t-space round 1: relation 1 of 4 is linear in t1 -- eliminating (5 toric parameter(s) remain after this).
+  [102 1122 17] t-space round 2: relation 1 of 3 is linear in t2 -- eliminating (4 toric parameter(s) remain after this).
+  [102 1122 17] t-space elimination: all leftover relations vanished after 2 round(s) -- SOLVED
+HILB 102 1122 17 degree 3 dim 20 expected 20 (0.6s)
+HILB 102 1122 17 degree 4 dim 37 expected 35 (0.6s)
+VERDICT 102 1122 17 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 20, 20>, <4, 37, 35> ] (0.6s)
+
+Total time: 0.840 seconds, Total memory usage: 32.09MB

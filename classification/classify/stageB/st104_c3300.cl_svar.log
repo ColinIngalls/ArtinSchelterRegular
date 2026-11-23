@@ -1,0 +1,5 @@
+Magma V2.25-7     Thu Oct  1 2026 12:00:53 on ottawa   [Seed = 2125109029]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st104_c3300_import_svar.m"
+STRATUM 104 NC=16 blocks=[ 4x6, 6x4, 2x4, 4x2 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1

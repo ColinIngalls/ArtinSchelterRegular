@@ -1,0 +1,46 @@
+Magma V2.25-7     Sat Nov 21 2026 10:51:10 on ottawa   [Seed = 3652390692]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../relname/F85.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [114 222 5] toric-solving...
+    ToricSolver: 8 equations, 18 variables, rank 6, nullity 12
+      all invariant factors are 1 -- no roots needed
+  [114 222 5] STUCK after toric solve (85 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [114 222 5] t-space round 1: relation 1 of 85 is linear in t4 -- eliminating (11 toric parameter(s) remain after this).
+  [114 222 5] t-space round 2: relation 1 of 84 is linear in t3 -- eliminating (10 toric parameter(s) remain after this).
+  [114 222 5] t-space round 3: relation 1 of 78 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [114 222 5] t-space round 4: relation 2 of 71 is linear in t7 -- eliminating (8 toric parameter(s) remain after this).
+  [114 222 5] t-space round 5: skipped 5 linear choice(s) whose coefficient vanishes on the component
+  [114 222 5] t-space round 5: relation 47 of 69 is linear in t4 -- eliminating (7 toric parameter(s) remain after this).
+  [114 222 5] t-space elimination: all leftover relations vanished after 5 round(s) -- SOLVED
+METHOD 114 222 5 TORIC_LINEAR
+RELN 114 222 5 x1*x2 + (-1/s1*p1*p5^3*p7 + -1/s1*p2*p5*p7^3 + 2/s1*p3*p5^2*p7^2)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x2*x1 + (p1^2*p5^3 + p1*p2*p5*p7^2 + -3*p1*p3*p5^2*p7 + -1*p2*p3*p7^3 + 2*p3^2*p5*p7^2)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x3*x4 + (p1^2*p5^3 + p1*p2*p5*p7^2 + -3*p1*p3*p5^2*p7 + -1*p2*p3*p7^3 + 2*p3^2*p5*p7^2)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x4*x3 + (-2*p1^2*p2*p5^3*p7 + p1^2*p3*p5^4 + -2*p1*p2^2*p5*p7^3 + 6*p1*p2*p3*p5^2*p7^2 + -2*p1*p3^2*p5^3*p7 + p2^2*p3*p7^4 + -2*p2*p3^2*p5*p7^3)/(p1^2*p4^2*p5^2*p7 + -2*p1^2*p4*p5^3*p6 + -1*p1*p2*p5^2*p6^2*p7 + -2*p1*p3*p4^2*p5*p7^2 + 4*p1*p3*p4*p5^2*p6*p7 + p1*p3*p5^3*p6^2 + p2*p3*p5*p6^2*p7^2 + p3^2*p4^2*p7^3 + -2*p3^2*p4*p5*p6*p7^2 + -1*p3^2*p5^2*p6^2*p7)*x4^2
+RELN 114 222 5 x1*x3 + (p1*p4*p5 + p2*p6*p7 + -1*p3*p4*p7 + -1*p3*p5*p6)/(p1*p5^2 + p2*p7^2 + -2*p3*p5*p7)*x3*x1 + (-1*p2*p4*p7^2 + p2*p5*p6*p7 + p3*p4*p5*p7 + -1*p3*p5^2*p6)/(p1*p5^2*p7 + p2*p7^3 + -2*p3*p5*p7^2)*x4*x1
+RELN 114 222 5 x1*x4 + (-1*p1*p4*p5*p7 + p1*p5^2*p6 + p3*p4*p7^2 + -1*p3*p5*p6*p7)/(p1*p5^3 + p2*p5*p7^2 + -2*p3*p5^2*p7)*x3*x1 + (-1*p1*p4*p5*p7 + 2*p1*p5^2*p6 + p2*p6*p7^2 + p3*p4*p7^2 + -3*p3*p5*p6*p7)/(p1*p5^2*p7 + p2*p7^3 + -2*p3*p5*p7^2)*x4*x1
+RELN 114 222 5 x2*x3 + (p1*p4*p5^2*p7 + -2*p1*p5^3*p6 + -1*p2*p5*p6*p7^2 + -1*p3*p4*p5*p7^2 + 3*p3*p5^2*p6*p7)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x3*x2 + (-1*p2*p4*p5*p7^2 + p2*p5^2*p6*p7 + p3*p4*p5^2*p7 + -1*p3*p5^3*p6)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x4*x2
+RELN 114 222 5 x2*x4 + (-1*p1*p4*p5*p7^2 + p1*p5^2*p6*p7 + p3*p4*p7^3 + -1*p3*p5*p6*p7^2)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x3*x2 + (-1*p1*p4*p5^2*p7 + -1*p2*p5*p6*p7^2 + p3*p4*p5*p7^2 + p3*p5^2*p6*p7)/(p1*p4^2*p5*p7 + -2*p1*p4*p5^2*p6 + -1*p2*p5*p6^2*p7 + -1*p3*p4^2*p7^2 + 2*p3*p4*p5*p6*p7 + p3*p5^2*p6^2)*x4*x2
+RELN 114 222 5 x3^2 + p5/p7*x3*x4 + p5/p7*x4*x3 + (-1*p2*p5*p7 + p3*p5^2)/(p1*p5*p7 + -1*p3*p7^2)*x4^2
+
+Total time: 107.049 seconds, Total memory usage: 32.09MB

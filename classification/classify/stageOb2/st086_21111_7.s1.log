@@ -1,0 +1,42 @@
+Magma V2.25-7     Wed Oct  7 2026 12:54:43 on ottawa   [Seed = 629749271]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageOb2/st086_21111_7.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 86 21111 7 CANDIDATE method=RATIONAL dims=[] (4.0E-2s)
+REL 86 21111 7 x1*x2 + z*x2*x1 + -z^3*$.1/$.4*x4*x3
+REL 86 21111 7 x1*x3 + (-z^3 + z^2 - z + 1)*x3*x1 + (-z^3 + z^2 - z + 1)*$.2/$.4*x4^2
+REL 86 21111 7 x1*x4 + -z*$.3/$.4*x2^2 + -z^2*x4*x1
+REL 86 21111 7 x2*x3 + z^3*x3*x2
+REL 86 21111 7 x2*x4 + z*x4*x2
+REL 86 21111 7 x3*x4 + z^3*x4*x3
+MODULI 86 21111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+DONE 86 21111 7 (5.0E-2s)
+OB2POINT 86 21111 7 dimA3=20 syz=4 dimZ=16 dimB=15 homRR=36 HH2=1 (expected HH2=1 KSrank=0) (0.2s)
+OB2DIMS 86 21111 7 dimZ=16 dimB=15 KSrank=0 HH2=1 extra=1 (dim H incl Hom=51)
+OB2CHECK 86 21111 7 ob(random k in H)=0: true
+OB2CHECK 86 21111 7 ob(random k in H)=0: true
+OB2DIR 86 21111 7 e1: OBSTRUCTED_ORDER2
+OB2VERDICT 86 21111 7 OBSTRUCTED_ORDER2 -> MAXIMAL (closure is a component) extra=1 HH2=1 KSrank=0 (1.8s)
+
+Total time: 2.629 seconds, Total memory usage: 32.09MB

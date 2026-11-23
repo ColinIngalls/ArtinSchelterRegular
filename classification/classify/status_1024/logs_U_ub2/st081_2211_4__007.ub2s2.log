@@ -1,0 +1,206 @@
+Magma V2.25-7     Wed Oct  7 2026 13:35:22 on ottawa   [Seed = 2184079943]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageU/st081_2211_4__007.ub2s2.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 81 2211 4 CANDIDATE method=RATIONAL dims=[] (0.2s)
+REL 81 2211 4 x1^2 + ((-z + 1)*$.2^2*$.4 + (z - 1)*$.3^2*$.4)/($.2*$.4*$.6 + (-z + 1)*$.2*$.5^2 + (z - 1)*$.3*$.4*$.5 - $.3*$.5*$.6)*x1*x2 + ($.2^2*$.6 - $.3^2*$.6)/($.2*$.4*$.6 + (-z + 1)*$.2*$.5^2 + (z - 1)*$.3*$.4*$.5 - $.3*$.5*$.6)*x2*x1 + ((-z + 1)*$.2^3 + (z - 1)*$.2*$.3^2)/($.2*$.4*$.6 + (-z + 1)*$.2*$.5^2 + (z - 1)*$.3*$.4*$.5 - $.3*$.5*$.6)*x2^2 + ((-z + 1)*$.1*$.2^2 + (z - 1)*$.1*$.3^2)/($.2*$.4*$.6 + (-z + 1)*$.2*$.5^2 + (z - 1)*$.3*$.4*$.5 - $.3*$.5*$.6)*x3^2
+REL 81 2211 4 x1*x3 + ($.2^2*$.4 + $.2*$.3*$.5 - $.3^2*$.4 - z*$.3^2*$.6)/($.2^2*$.5 - z*$.2*$.3*$.6)*x3*x1 + ($.2^2 - $.3^2)/($.2*$.5 - z*$.3*$.6)*x3*x2
+REL 81 2211 4 x1*x4 + ((z - 1)*$.2*$.4 + (-z + 1)*$.3*$.5)/($.2*$.5 - $.3*$.4)*x4*x1 + ((z - 1)*$.2^2 + (-z + 1)*$.3^2)/($.2*$.5 - $.3*$.4)*x4*x2
+REL 81 2211 4 x2*x3 + (-z*$.2*$.4*$.6 - $.2*$.5^2 + $.3*$.4*$.5 + z*$.3*$.5*$.6)/($.2^2*$.5 - z*$.2*$.3*$.6)*x3*x1 + (-z*$.2*$.6 + $.3*$.5)/($.2*$.5 - z*$.3*$.6)*x3*x2
+REL 81 2211 4 x2*x4 + ($.2*$.4*$.6 + (-z + 1)*$.2*$.5^2 + (z - 1)*$.3*$.4*$.5 - $.3*$.5*$.6)/($.2^2*$.5 - $.2*$.3*$.4)*x4*x1 + ($.2^2*$.6 + (-z + 1)*$.2*$.3*$.5 + (z - 1)*$.3^2*$.4 - $.3^2*$.6)/($.2^2*$.5 - $.2*$.3*$.4)*x4*x2
+REL 81 2211 4 x3*x4 + (z - 1)*x4*x3
+MODULI 81 2211 4 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+DONE 81 2211 4 (0.2s)
+OB2POINT 81 2211 4 dimA3=20 syz=4 dimZ=17 dimB=13 homRR=36 HH2=4 (expected HH2=4 KSrank=2) (0.3s)
+OB2DIMS 81 2211 4 dimZ=17 dimB=13 KSrank=2 HH2=4 extra=2 (dim H incl Hom=51)
+OB2NAK 81 2211 4 dim W4 = 1
+OB2NAK 81 2211 4 sigma0 = [
+z,
+0,
+0,
+0,
+0,
+z,
+0,
+0,
+0,
+0,
+-z,
+0,
+0,
+0,
+0,
+1
+] (diagonal: true)
+OB2NAK 81 2211 4 e1 sigma1 = [
+1/1570167578*(6553410*z - 7905501),
+1/35749*(740*z - 1065),
+0,
+0,
+1/1570167578*(-799875*z + 4118580),
+1/785083789*(1013175*z - 5216868),
+0,
+0,
+0,
+0,
+1/87844*(-240*z + 513),
+0,
+0,
+0,
+0,
+1/87844*(-1539*z + 819)
+]
+OB2NAKBLOCK 81 2211 4 e1 eigenvalue -z indices [ 3 ]: block [
+1/87844*(-240*z + 513)
+] -> scalar (eigenvalue moves)
+OB2NAKMU 81 2211 4 e1 lambda=-z idx=[ 3 ] charpoly=[
+1/87844*(240*z - 513),
+1
+] roots=[
+<1/87844*(-240*z + 513), 1>
+]
+OB2NAKBLOCK 81 2211 4 e1 eigenvalue 1 indices [ 4 ]: block [
+1/87844*(-1539*z + 819)
+] -> scalar (eigenvalue moves)
+OB2NAKMU 81 2211 4 e1 lambda=1 idx=[ 4 ] charpoly=[
+1/87844*(1539*z - 819),
+1
+] roots=[
+<1/87844*(-1539*z + 819), 1>
+]
+OB2NAKBLOCK 81 2211 4 e1 eigenvalue z indices [ 1, 2 ]: block [
+1/1570167578*(6553410*z - 7905501),
+1/35749*(740*z - 1065),
+1/1570167578*(-799875*z + 4118580),
+1/785083789*(1013175*z - 5216868)
+] -> non-scalar (eigenvalues split)
+OB2NAKMU 81 2211 4 e1 lambda=z idx=[ 1, 2 ] charpoly=[
+1/616356555750596521*(-54099383867190*z + 58965293793159),
+1/43922*(-240*z + 513),
+1
+] roots=[]
+OB2ATOMS 81 2211 4 e1 surviving 2 of 5: [
+[ 0, 0, 3, 1 ],
+[ 1, 1, 1, 1 ]
+]
+OB2UBASIS 81 2211 4 e1 [
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+1/22099529730083300697099775614750*(-4735801048834176771252157974686779264*L.1^3 - 77782307192986760794639785893045694*L.1^2 - 639351280857924116650925953694883*L.1 + 6867636936584663076097831630398),
+1/33149294595124951045649663422125*(41371118858323056660654854176480508672*L.1^3 + 391066087728530679646879383986385372*L.1^2 + 9689847440924663075353268172280374*L.1 + 48279001007810613269053755586386),
+0,
+0,
+1/22099529730083300697099775614750*(4735801048834176771252157974686779264*L.1^3 + 77782307192986760794639785893045694*L.1^2 + 639351280857924116650925953694883*L.1 + 15231892793498637621001943984352),
+1/33149294595124951045649663422125*(-41371118858323056660654854176480508672*L.1^3 - 391066087728530679646879383986385372*L.1^2 - 9689847440924663075353268172280374*L.1 - 48279001007810613269053755586386),
+0,
+0
+] (absolute field degree 4)
+OB2NAK 81 2211 4 e2 sigma1 = [
+1/224309654*(301804*z + 168549),
+1/15321*(296*z - 426),
+0,
+0,
+1/112154827*(-53325*z + 274572),
+1/224309654*(-301804*z - 168549),
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+OB2NAKBLOCK 81 2211 4 e2 eigenvalue -z indices [ 3 ]: block [
+0
+] -> zero
+OB2NAKMU 81 2211 4 e2 lambda=-z idx=[ 3 ] charpoly=[
+0,
+1
+] roots=[
+<0, 1>
+]
+OB2NAKBLOCK 81 2211 4 e2 eigenvalue 1 indices [ 4 ]: block [
+0
+] -> zero
+OB2NAKMU 81 2211 4 e2 lambda=1 idx=[ 4 ] charpoly=[
+0,
+1
+] roots=[
+<0, 1>
+]
+OB2NAKBLOCK 81 2211 4 e2 eigenvalue z indices [ 1, 2 ]: block [
+1/224309654*(301804*z + 168549),
+1/15321*(296*z - 426),
+1/112154827*(-53325*z + 274572),
+1/224309654*(-301804*z - 168549)
+] -> non-scalar (eigenvalues split)
+OB2NAKMU 81 2211 4 e2 lambda=z idx=[ 1, 2 ] charpoly=[
+1/50314820877599716*(-2775599641984*z + 3025463860471),
+0,
+1
+] roots=[]
+OB2ATOMS 81 2211 4 e2 surviving 3 of 5: [
+[ 0, 0, 0, 1 ],
+[ 0, 0, 3, 1 ],
+[ 1, 1, 1, 1 ]
+]
+OB2UBASIS 81 2211 4 e2 [
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+1/732634097399797216*(243135051056303167633900*L.1^3 + 6892724017758561333*L.1 + 366317048699898608),
+1/3846329011348935384*(-3882227830037542167719828*L.1^3 - 926255122823378141547*L.1),
+0,
+0,
+1/732634097399797216*(-243135051056303167633900*L.1^3 - 6892724017758561333*L.1 + 366317048699898608),
+1/3846329011348935384*(3882227830037542167719828*L.1^3 + 926255122823378141547*L.1),
+0,
+0
+] (absolute field degree 4)
+UDIAG omega vs w0: proportional true, reversed proportional false, supports equal true
+UBASIS applied: 28 words
+UDIAG 81 2211 4 omega words 28, allowed words in B 28; best permutation [ 4, 3, 1, 2 ] leaves 0 words outside: []
+UCONTAINED 81 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 1, 2 ] k=1
+UCONTAINED 81 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 1, 2 ] k=5
+UCONTAINED 81 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 2, 1 ] k=1
+UCONTAINED 81 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 2, 1 ] k=5
+URESULT 81 2211 4 target_stratum 7 hits [ st007_111111_2:CANDIDATE ] reasons { support, CONTAINED, not_contained } (0.1s)
+UDONE 81 2211 4
+
+Total time: 1.800 seconds, Total memory usage: 32.09MB

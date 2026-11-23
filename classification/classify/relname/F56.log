@@ -1,0 +1,36 @@
+Magma V2.25-7     Sat Nov 21 2026 10:51:07 on ottawa   [Seed = 427020271]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../relname/F56.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+FIELD 87 21111 9 r : $.1^2 + z^3 - z^2 + z - 1 = 0 over Cyclotomic Field of order 10 and degree 4
+METHOD 87 21111 9 BINOMIAL
+RELN 87 21111 9 x1*x2 + (z^3 - z^2 + z - 1)*r*p4/p2*x3*x4 + r*p4/p2*x4*x3
+RELN 87 21111 9 x1*x3 + -z^3*x3*x1
+RELN 87 21111 9 x1*x4 + -z*p3/p4*x2^2 + z^2*r*x4*x1
+RELN 87 21111 9 x2*x1 + (z^3 - z^2 + z - 1)*p4/p2*x3*x4 + p4/p2*x4*x3
+RELN 87 21111 9 x2*x3 + -z*x3*x2
+RELN 87 21111 9 x2*x4 + z*r*p1/p4*x3^2 + -r*x4*x2
+
+Total time: 0.890 seconds, Total memory usage: 32.09MB

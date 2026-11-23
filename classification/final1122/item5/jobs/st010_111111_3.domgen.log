@@ -1,0 +1,44 @@
+Magma V2.25-7     Sun Nov 22 2026 15:02:32 on ottawa   [Seed = 2864876505]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/item5/jobs/st010_111111_3.domgen.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 10 111111 3 CANDIDATE method=RATIONAL dims=[] (1.0E-2s)
+REL 10 111111 3 x1^2 + 1/s1^4*$.2/$.3*x3^2
+REL 10 111111 3 x1*x2 + -s1^2*x2*x1
+REL 10 111111 3 x1*x4 + s1*x4*x1
+REL 10 111111 3 x2*x3 + 1/s1^2*x3*x2 + s1^2*$.1/$.2*x4^2
+REL 10 111111 3 x2*x4 + 1/s1*x4*x2
+REL 10 111111 3 x3*x4 + s1*x4*x3
+MODULI 10 111111 3 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=1
+DONE 10 111111 3 (2.0E-2s)
+KOSZUL 10 111111 3 dual_relations=10
+KOSZUL 10 111111 3 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (6.0E-2s)
+KVERDICT 10 111111 3 NOT_PBW no quadratic GB in 48 orders (0.3s, total 0.3s)
+RTEST_D 10 111111 3 FAIL initial_spaces=8 pbw=6 pbw_wrong_dual_hilbert=6 (0.9s)
+RTEST_O 10 111111 3 CERTIFIED x2 op=false ore[delta0=false B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (0.9s)
+RVERDICT 10 111111 3 CERTIFIED_REGULAR_BY_ORE (0.9s, total 1.2s)
+DOMGEN 10 111111 3 initial_spaces_tried=1 skewpoly=false
+DOMGENVERDICT 10 111111 3 NOETHERIAN_DOMAIN_BY_ORE_DEGENERATION lam=[ 0, 0, 0, 0 ] x2 A ore[delta0=false B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (8.0E-2s)
+
+Total time: 1.669 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,44 @@
+Magma V2.25-7     Sun Nov 22 2026 15:02:49 on ottawa   [Seed = 3201736692]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/item5/jobs/st105_2211_4.domgen.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 105 2211 4 CANDIDATE method=RATIONAL dims=[] (2.0E-2s)
+REL 105 2211 4 x1^2 + -$.2/$.6*x3*x4 + -$.2/$.6*x4*x3
+REL 105 2211 4 x1*x2 + $.5/$.6*x1*x3 + z*x2*x1 + z*$.5/$.6*x3*x1
+REL 105 2211 4 x1*x4 + -1*x4*x1
+REL 105 2211 4 x2^2 + $.1/$.4*x3*x2 + $.3/$.4*x3^2 + $.2/$.4*x4^2
+REL 105 2211 4 x2*x3 + -1*x3*x2
+REL 105 2211 4 x2*x4 + $.5/$.6*x3*x4 + x4*x2 + $.5/$.6*x4*x3
+MODULI 105 2211 4 fibre_dim=5 centraliser_dim=6 orbit_dim=5 moduli=0 family_dim=0
+DONE 105 2211 4 (3.0E-2s)
+KOSZUL 105 2211 4 dual_relations=10
+KOSZUL 105 2211 4 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (5.0E-2s)
+KVERDICT 105 2211 4 NOT_PBW no quadratic GB in 48 orders (0.2s, total 0.2s)
+RTEST_D 105 2211 4 FAIL initial_spaces=26 pbw=15 pbw_wrong_dual_hilbert=15 (1.4s)
+RTEST_O 105 2211 4 FAIL x1:xi^2_term x2:xi^2_term x3:xi^2_term x4:xi^2_term x1op:xi^2_term x2op:xi^2_term x3op:xi^2_term x4op:xi^2_term (1.4s)
+RVERDICT 105 2211 4 NOT_PBW_NO_CERTIFICATE (1.4s, total 1.6s)
+DOMGEN 105 2211 4 initial_spaces_tried=27 skewpoly=false
+DOMGENVERDICT 105 2211 4 DOM_FAIL  (0.6s)
+
+Total time: 2.960 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,43 @@
+Magma V2.25-7     Fri Oct  2 2026 09:25:41 on ottawa   [Seed = 1401326015]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st049_111111_7__021.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 49 111111 7 CANDIDATE method=RATIONAL dims=[] (3.0E-2s)
+REL 49 111111 7 x1*x2 + -z^8*x2*x1
+REL 49 111111 7 x1*x3 + z^6*$.2/$.3*x2^2 + $.4/$.3*x3*x1
+REL 49 111111 7 x1*x4 + z^6*$.1/$.4*x3^2 + -z^6*$.3/$.4*x4*x1
+REL 49 111111 7 x2*x3 + -z^8*x3*x2
+REL 49 111111 7 x2*x4 + z^10*x4*x2
+REL 49 111111 7 x3*x4 + $.4/$.3*x4*x3
+MODULI 49 111111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+DONE 49 111111 7 (4.0E-2s)
+
+In file "st049_111111_7__021.m", line 267, column 35:
+>>   <"st021_111111_1", "CANDIDATE", [ R | cB[1], cB[2], cB[3]*cB[8] + -1*cB[5
+                                     ^
+Runtime error in [ ... ]: Coerce failed for sequence element
+
+
+Total time: 0.410 seconds, Total memory usage: 32.09MB

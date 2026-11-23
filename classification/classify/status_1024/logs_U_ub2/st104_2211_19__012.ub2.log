@@ -1,0 +1,166 @@
+Magma V2.25-7     Wed Oct  7 2026 13:28:14 on ottawa   [Seed = 1858241917]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageU/st104_2211_19__012.ub2.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 104 2211 19 CANDIDATE method=RATIONAL dims=[] (9.2s)
+REL 104 2211 19 x1^2 + z^2*$.1/$.5*x4^2
+REL 104 2211 19 x1*x2 + (-$.1*$.4 + (-z^7 - z^5 + 1)*$.2*$.3)/($.1*$.4 - $.2*$.3)*x2*x1 + (-z^7 - z^5)*$.1*$.3/($.1*$.4 - $.2*$.3)*x3*x1
+REL 104 2211 19 x1*x3 + ((z^7 + 1)*$.1*$.2*$.4 + (z^5 - 1)*$.2^2*$.3)/($.1^2*$.4 - $.1*$.2*$.3)*x2*x1 + (z^7*$.1*$.4 + z^5*$.2*$.3)/($.1*$.4 - $.2*$.3)*x3*x1
+REL 104 2211 19 x1*x4 + (1/2*(-z^7 - 6*z^6 + 6*z^5 + z^4 - 7*z^3 + 4*z^2 + 4*z - 7)*$.1^2*$.4^2 + 1/2*(-z^7 + 14*z^6 - 11*z^5 - 6*z^4 + 15*z^3 - 6*z^2 - 11*z + 14)*$.1*$.2*$.3*$.4 + 1/2*(2*z^7 - 8*z^6 + 5*z^5 + 5*z^4 - 8*z^3 + 2*z^2 + 7*z - 7)*$.2^2*$.3^2)/($.1*$.2*$.3*$.5)*x2*x3 + (1/2*(-z^7 + 7*z^6 - 4*z^5 - 4*z^4 + 7*z^3 - z^2 - 6*z + 6)*$.1^2*$.4^2 + 1/2*(6*z^7 - 15*z^6 + 6*z^5 + 11*z^4 - 14*z^3 - z^2 + 14*z - 11)*$.1*$.2*$.3*$.4 + 1/2*(-5*z^7 + 8*z^6 - 2*z^5 - 7*z^4 + 7*z^3 + 2*z^2 - 8*z + 5)*$.2^2*$.3^2)/($.1*$.2*$.3*$.5)*x3*x2 + (1/2*(z^7 + z^6 - z^5 - z^4 + z^3 - z^2 - z + 1)*$.1*$.4 + 1/2*(-z^7 - z^6 + z^5 + z^4 - z^3 + z^2 + z - 1)*$.2*$.3)/($.2*$.5)*x3^2 + x4*x1
+REL 104 2211 19 x2^2 + (1/2*(-z^7 + z^6 + z^5 - z^4 + z^3 + z^2 - z + 1)*$.1^2*$.4 + 1/2*(z^7 - z^6 + z^5 + 3*z^4 + z^3 + z^2 + 3*z + 1)*$.1*$.2*$.3)/($.1*$.2*$.4 + (z^5 + z^4 + z^3 + z^2 + z)*$.2^2*$.3)*x2*x3 + (1/2*(z^7 - z^6 - z^5 + z^4 - z^3 - z^2 + z + 1)*$.1^2*$.4 + 1/2*(-z^7 + z^6 + 3*z^5 + z^4 + 3*z^3 + 3*z^2 + z + 1)*$.1*$.2*$.3)/($.1*$.2*$.4 + (z^5 + z^4 + z^3 + z^2 + z)*$.2^2*$.3)*x3*x2 + (z^5 + z^4 + z^3 + z^2 + z + 1)*$.1^2*$.3/($.1*$.2*$.4 + (z^5 + z^4 + z^3 + z^2 + z)*$.2^2*$.3)*x3^2
+REL 104 2211 19 x2*x4 + $.1/$.2*x3*x4 + z*x4*x2 + z*$.1/$.2*x4*x3
+MODULI 104 2211 19 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 104 2211 19 (10.0s)
+OB2POINT 104 2211 19 dimA3=20 syz=4 dimZ=15 dimB=14 homRR=36 HH2=1 (expected HH2=1 KSrank=0) (2.0s)
+OB2DIMS 104 2211 19 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+OB2NAK 104 2211 19 dim W4 = 1
+OB2NAK 104 2211 19 sigma0 = [
+-z,
+0,
+0,
+0,
+0,
+-z^5,
+0,
+0,
+0,
+0,
+-z^5,
+0,
+0,
+0,
+0,
+z
+] (diagonal: true)
+OB2NAK 104 2211 19 e1 sigma1 = [
+-4/697*z^2,
+0,
+0,
+0,
+0,
+1/445383*(15088*z^7 + 12532*z^6 - 15088*z^3 - 15088*z^2 - 15088*z - 15088),
+1/10863*(-1886*z^7 - 608*z^6 + 1886*z^3 + 1886*z^2 + 1886*z + 1886),
+0,
+0,
+1/445383*(2944*z^7 + 2944*z^6 - 2944*z^3 - 2944*z^2 - 2944*z - 2944),
+1/445383*(-15088*z^7 - 7420*z^6 + 15088*z^3 + 15088*z^2 + 15088*z + 15088),
+0,
+0,
+0,
+0,
+4/697*z^2
+]
+OB2NAKBLOCK 104 2211 19 e1 eigenvalue z indices [ 4 ]: block [
+4/697*z^2
+] -> scalar (eigenvalue moves)
+OB2NAKMU 104 2211 19 e1 lambda=z idx=[ 4 ] charpoly=[
+-4/697*z^2,
+1
+] roots=[
+<4/697*z^2, 1>
+]
+OB2NAKBLOCK 104 2211 19 e1 eigenvalue -z indices [ 1 ]: block [
+-4/697*z^2
+] -> scalar (eigenvalue moves)
+OB2NAKMU 104 2211 19 e1 lambda=-z idx=[ 1 ] charpoly=[
+4/697*z^2,
+1
+] roots=[
+<-4/697*z^2, 1>
+]
+OB2NAKBLOCK 104 2211 19 e1 eigenvalue -z^5 indices [ 2, 3 ]: block [
+1/445383*(15088*z^7 + 12532*z^6 - 15088*z^3 - 15088*z^2 - 15088*z - 15088),
+1/10863*(-1886*z^7 - 608*z^6 + 1886*z^3 + 1886*z^2 + 1886*z + 1886),
+1/445383*(2944*z^7 + 2944*z^6 - 2944*z^3 - 2944*z^2 - 2944*z - 2944),
+1/445383*(-15088*z^7 - 7420*z^6 + 15088*z^3 + 15088*z^2 + 15088*z + 15088)
+] -> non-scalar (eigenvalues split)
+OB2NAKMU 104 2211 19 e1 lambda=-z^5 idx=[ 2, 3 ] charpoly=[
+48/485809*z^4,
+-8/697*z^6,
+1
+] roots=[
+<-4/697*z^6, 1>,
+<12/697*z^6, 1>
+]
+OB2ATOMS 104 2211 19 e1 surviving 3 of 8: [
+[ 0, 0, 1, 3 ],
+[ 1, 2, 1, 0 ],
+[ 2, 0, 1, 1 ]
+]
+OB2ATOMS 104 2211 19 e1 surviving 3 of 8: [
+[ 0, 1, 0, 3 ],
+[ 1, 1, 2, 0 ],
+[ 2, 1, 0, 1 ]
+]
+OB2UBASIS 104 2211 19 e1 [
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+1/639*(-943*z^5 - 943*z^4 - 943*z^3 - 943*z^2 - 943*z - 304),
+1/5112*(38663*z^5 + 38663*z^4 + 38663*z^3 + 38663*z^2 + 38663*z + 12464),
+0,
+0,
+1/639*(943*z^5 + 943*z^4 + 943*z^3 + 943*z^2 + 943*z + 943),
+1/5112*(-38663*z^5 - 38663*z^4 - 38663*z^3 - 38663*z^2 - 38663*z - 12464),
+0
+]
+OB2UBASIST 104 2211 19 e1 [
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+1/49302765831872134048769*(8944682444503646158080*z^7 + 9320868951446804465664*z^6 - 5901144091661944394568*z^5 - 10392625573242108342912*z^4 - 8810987866899429851136*z^3 + 12900343020304601312712*z^2 + 9199595676674036570112*z + 8626110286036393164800),
+0,
+0,
+1,
+8/41,
+0
+]
+OB2WSUPP 104 2211 19 e1 support of w0 in basis: 28 words
+OB2WSUPP 104 2211 19 e1 support of w0 in basis: 64 words
+OB2WSUPP 104 2211 19 e1 support of w0 in basis: 64 words
+UDIAG omega vs w0: proportional true, reversed proportional false, supports equal true
+UBASIS applied: 28 words
+UDIAG 104 2211 19 omega words 28, allowed words in B 28; best permutation [ 4, 2, 1, 3 ] leaves 0 words outside: []
+UCONTAINED 104 2211 19 st012_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=3
+UCONTAINED 104 2211 19 st012_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=7
+UCONTAINED 104 2211 19 st012_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=11
+UCONTAINED 104 2211 19 st012_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=15
+URESULT 104 2211 19 target_stratum 12 hits [ st012_111111_2:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (6.0E-2s)
+UDONE 104 2211 19
+
+Total time: 19.429 seconds, Total memory usage: 64.12MB

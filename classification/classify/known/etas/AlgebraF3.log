@@ -1,0 +1,34 @@
+Magma V2.25-7     Wed Sep 30 2026 11:11:52 on ottawa   [Seed = 837189047]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "AlgebraF3.m"
+KNOWN AlgebraF3 rank_R=6 dim_omega=1 (7.0E-2s)
+KETA AlgebraF3 [
+-1/q13/q23*q34,
+-1,
+-1,
+-q13*q23/q34
+] (file: [
+q13*q23/q34,
+1,
+1,
+1/q13/q23*q34
+])
+KATOMS AlgebraF3 [
+[ 0, 1, 1, 0 ],
+[ 0, 1, 3, 0 ],
+[ 0, 2, 2, 0 ],
+[ 0, 3, 1, 0 ],
+[ 1, 0, 0, 1 ],
+[ 1, 0, 2, 1 ],
+[ 1, 1, 1, 1 ],
+[ 1, 2, 0, 1 ],
+[ 2, 0, 0, 2 ]
+]
+KSUPP AlgebraF3 [
+[ 0, 1, 3, 0 ],
+[ 0, 3, 1, 0 ],
+[ 1, 1, 1, 1 ]
+]
+
+Total time: 0.960 seconds, Total memory usage: 32.09MB

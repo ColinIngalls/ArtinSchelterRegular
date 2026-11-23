@@ -1,0 +1,5 @@
+Magma V2.25-7     Fri Sep 25 2026 22:54:39 on ottawa   [Seed = 198595301]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st111.m"
+STRATUM 111 NC=17 blocks=[ 5x5, 5x5, 4x4 ] granks=[ 5, 5, 4 ] caps=[ 4, 4, 3 ] combos=2

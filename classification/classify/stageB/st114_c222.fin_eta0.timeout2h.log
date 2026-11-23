@@ -1,0 +1,6 @@
+Magma V2.25-7     Thu Oct  1 2026 18:53:31 on ottawa   [Seed = 2621968928]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st114_c222_importfin_eta0.m"
+STRATUM 114 NC=19 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+ETA0 twist: L=4 e=[ 2, 2, 2, 2, 2, 2, -2, 0, 1, 2, 0, 0, 1, 2, 1, 2, 0, 1, 2 ]

@@ -1,0 +1,113 @@
+Magma V2.25-7     Wed Oct  7 2026 13:17:31 on ottawa   [Seed = 1509248420]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageOb2/st002_111111_1.strat.nak.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 2 111111 1 CANDIDATE method=RATIONAL dims=[] (3.0E-2s)
+REL 2 111111 1 x1*x2 + 1/(s1*s2)*$.4/$.1*x2*x1
+REL 2 111111 1 x1*x3 + s1*$.2/$.3*x3*x1
+REL 2 111111 1 x1*x4 + $.1*$.3/($.2*$.4)*x4*x1
+REL 2 111111 1 x2*x3 + $.3/$.1*x3*x2
+REL 2 111111 1 x2*x4 + $.4/$.3*x4*x2
+REL 2 111111 1 x3*x4 + $.2/$.1*x4*x3
+MODULI 2 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=5
+DONE 2 111111 1 (3.0E-2s)
+OB2POINT 2 111111 1 dimA3=20 syz=4 dimZ=18 dimB=12 homRR=36 HH2=6 (expected HH2=6 KSrank=5) (0.3s)
+OB2DIMS 2 111111 1 dimZ=18 dimB=12 KSrank=5 HH2=6 extra=1 (dim H incl Hom=53)
+OB2STRAT 2 111111 1 dimZ(incl Hom)=54 dimH=53 dim(Z cap stratum)=54 -> extra in stratum 1, leaving 0 (KS in ambient: true; ambient dim 54)
+OB2STRATDIR 2 111111 1 e1 in stratum ambient: true
+OB2NAK 2 111111 1 dim W4 = 1
+OB2NAK 2 111111 1 sigma0 = [
+37,
+0,
+0,
+0,
+0,
+1/1258,
+0,
+0,
+0,
+0,
+34,
+0,
+0,
+0,
+0,
+1
+] (diagonal: true)
+OB2NAK 2 111111 1 e1 sigma1 = [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+17/19,
+0,
+0,
+0,
+0,
+-1/38
+]
+OB2NAKBLOCK 2 111111 1 e1 eigenvalue 1/1258 indices [ 2 ]: block [
+0
+] -> zero
+OB2NAKMU 2 111111 1 e1 lambda=1/1258 idx=[ 2 ] charpoly=[
+0,
+1
+] roots=[
+<0, 1>
+]
+OB2NAKBLOCK 2 111111 1 e1 eigenvalue 34 indices [ 3 ]: block [
+17/19
+] -> scalar (eigenvalue moves)
+OB2NAKMU 2 111111 1 e1 lambda=34 idx=[ 3 ] charpoly=[
+-17/19,
+1
+] roots=[
+<17/19, 1>
+]
+OB2NAKBLOCK 2 111111 1 e1 eigenvalue 1 indices [ 4 ]: block [
+-1/38
+] -> scalar (eigenvalue moves)
+OB2NAKMU 2 111111 1 e1 lambda=1 idx=[ 4 ] charpoly=[
+1/38,
+1
+] roots=[
+<-1/38, 1>
+]
+OB2NAKBLOCK 2 111111 1 e1 eigenvalue 37 indices [ 1 ]: block [
+0
+] -> zero
+OB2NAKMU 2 111111 1 e1 lambda=37 idx=[ 1 ] charpoly=[
+0,
+1
+] roots=[
+<0, 1>
+]
+
+Total time: 1.199 seconds, Total memory usage: 32.09MB

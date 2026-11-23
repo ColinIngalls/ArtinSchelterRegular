@@ -1,0 +1,56 @@
+Magma V2.25-7     Thu Oct  8 2026 13:31:42 on ottawa   [Seed = 3395777376]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st114_222_5.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [114 222 5] toric-solving...
+    ToricSolver: 8 equations, 18 variables, rank 6, nullity 12
+      all invariant factors are 1 -- no roots needed
+  [114 222 5] STUCK after toric solve (85 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [114 222 5] t-space round 1: relation 1 of 85 is linear in t4 -- eliminating (11 toric parameter(s) remain after this).
+  [114 222 5] t-space round 2: relation 1 of 84 is linear in t3 -- eliminating (10 toric parameter(s) remain after this).
+  [114 222 5] t-space round 3: relation 1 of 78 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [114 222 5] t-space round 4: relation 2 of 71 is linear in t7 -- eliminating (8 toric parameter(s) remain after this).
+  [114 222 5] t-space round 5: skipped 5 linear choice(s) whose coefficient vanishes on the component
+  [114 222 5] t-space round 5: relation 47 of 69 is linear in t4 -- eliminating (7 toric parameter(s) remain after this).
+  [114 222 5] t-space elimination: all leftover relations vanished after 5 round(s) -- SOLVED
+VERDICT 114 222 5 CANDIDATE method=TORIC_LINEAR dims=[] (244.7s)
+REL 114 222 5 x1*x2 + (-1/s1*$.1*$.5^3*$.7 + -1/s1*$.2*$.5*$.7^3 + 2/s1*$.3*$.5^2*$.7^2)/($.1*$.4^2*$.5*$.7 + -2*$.1*$.4*$.5^2*$.6 + -1*$.2*$.5*$.6^2*$.7 + -1*$.3*$.4^2*$.7^2 + 2*$.3*$.4*$.5*$.6*$.7 + $.3*$.5^2*$.6^2)*x2*x1 + ($.1^2*$.5^3 + $.1*$.2*$.5*$.7^2 + -3*$.1*$.3*$.5^2*$.7 + -1*$.2*$.3*$.7^3 + 2*$.3^2*$.5*$.7^2)/($.1*$.4^2*$.5*$.7 + -2*$.1*$.4*$.5^2*$.6 + -1*$.2*$.5*$.6^2*$.7 + -1*$.3*$.4^2*$.7^2 + 2*$.3*$.4*$.5*$.6*$.7 + $.3*$.5^2*$.6^2)*x3*x4 + ($.1^2*$.5^3 + $.1*$.2*$.5*$.7^2 + -3*$.1*$.3*$.5^2*$.7 + -1*$.2*$.3*$.7^3 + 2*$.3^2*$.5*$.7^2)/($.1*$.4^2*$.5*$.7 + -2*$.1*$.4*$.5^2*$.6 + -1*$.2*$.5*$.6^2*$.7 + -1*$.3*$.4^2*$.7^2 + 2*$.3*$.4*$.5*$.6*$.7 + $.3*$.5^2*$.6^2)*x4*x3 + (-2*$.1^2*$.2*$.5^3*$.7 + $.1^2*$.3*$.5^4 + -2*$.1*$.2^2*$.5*$.7^3 + 6*$.1*$.2*$.3*$.5^2*$.7^2 + -2*$.1*$.3^2*$.5^3*$.7 + $.2^2*$.3*$.7^4 + -2*$.2*$.3^2*$.5*$.7^3)/($.1^2*$.4^2*$.5^2*$.7 + -2*$.1^2*$.4*$.5^3*$.6 + -1*$.1*$.2*$.5^2*$.6^2*$.7 + -2*$.1*$.3*$.4^2*$.5*$.7^2 + 4*$.1*$.3*$.4*$.5^2*$.6*$.7 + $.1*$.3*$.5^3*$.6^2 + $.2*$.3*$.5*$.6^2*$.7^2 + $.3^2*$.4^2*$.7^3 + -2*$.3^2*$.4*$.5*$.6*$.7^2 + -1*$.3^2*$.5^2*$.6^2*$.7)*x4^2
+REL 114 222 5 x1*x3 + ($.1*$.4*$.5 + $.2*$.6*$.7 + -1*$.3*$.4*$.7 + -1*$.3*$.5*$.6)/($.1*$.5^2 + $.2*$.7^2 + -2*$.3*$.5*$.7)*x3*x1 + (-1*$.2*$.4*$.7^2 + $.2*$.5*$.6*$.7 + $.3*$.4*$.5*$.7 + -1*$.3*$.5^2*$.6)/($.1*$.5^2*$.7 + $.2*$.7^3 + -2*$.3*$.5*$.7^2)*x4*x1
+REL 114 222 5 x1*x4 + (-1*$.1*$.4*$.5*$.7 + $.1*$.5^2*$.6 + $.3*$.4*$.7^2 + -1*$.3*$.5*$.6*$.7)/($.1*$.5^3 + $.2*$.5*$.7^2 + -2*$.3*$.5^2*$.7)*x3*x1 + (-1*$.1*$.4*$.5*$.7 + 2*$.1*$.5^2*$.6 + $.2*$.6*$.7^2 + $.3*$.4*$.7^2 + -3*$.3*$.5*$.6*$.7)/($.1*$.5^2*$.7 + $.2*$.7^3 + -2*$.3*$.5*$.7^2)*x4*x1
+REL 114 222 5 x2*x3 + ($.1*$.4*$.5^2*$.7 + -2*$.1*$.5^3*$.6 + -1*$.2*$.5*$.6*$.7^2 + -1*$.3*$.4*$.5*$.7^2 + 3*$.3*$.5^2*$.6*$.7)/($.1*$.4^2*$.5*$.7 + -2*$.1*$.4*$.5^2*$.6 + -1*$.2*$.5*$.6^2*$.7 + -1*$.3*$.4^2*$.7^2 + 2*$.3*$.4*$.5*$.6*$.7 + $.3*$.5^2*$.6^2)*x3*x2 + (-1*$.2*$.4*$.5*$.7^2 + $.2*$.5^2*$.6*$.7 + $.3*$.4*$.5^2*$.7 + -1*$.3*$.5^3*$.6)/($.1*$.4^2*$.5*$.7 + -2*$.1*$.4*$.5^2*$.6 + -1*$.2*$.5*$.6^2*$.7 + -1*$.3*$.4^2*$.7^2 + 2*$.3*$.4*$.5*$.6*$.7 + $.3*$.5^2*$.6^2)*x4*x2
+REL 114 222 5 x2*x4 + (-1*$.1*$.4*$.5*$.7^2 + $.1*$.5^2*$.6*$.7 + $.3*$.4*$.7^3 + -1*$.3*$.5*$.6*$.7^2)/($.1*$.4^2*$.5*$.7 + -2*$.1*$.4*$.5^2*$.6 + -1*$.2*$.5*$.6^2*$.7 + -1*$.3*$.4^2*$.7^2 + 2*$.3*$.4*$.5*$.6*$.7 + $.3*$.5^2*$.6^2)*x3*x2 + (-1*$.1*$.4*$.5^2*$.7 + -1*$.2*$.5*$.6*$.7^2 + $.3*$.4*$.5*$.7^2 + $.3*$.5^2*$.6*$.7)/($.1*$.4^2*$.5*$.7 + -2*$.1*$.4*$.5^2*$.6 + -1*$.2*$.5*$.6^2*$.7 + -1*$.3*$.4^2*$.7^2 + 2*$.3*$.4*$.5*$.6*$.7 + $.3*$.5^2*$.6^2)*x4*x2
+REL 114 222 5 x3^2 + $.5/$.7*x3*x4 + $.5/$.7*x4*x3 + (-1*$.2*$.5*$.7 + $.3*$.5^2)/($.1*$.5*$.7 + -1*$.3*$.7^2)*x4^2
+MODULI 114 222 5 fibre_dim=6 centraliser_dim=6 orbit_dim=4 moduli=2 family_dim=3
+DONE 114 222 5 (244.9s)
+KOSZUL 114 222 5 dual_relations=10
+KOSZUL 114 222 5 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (3.8s)
+KVERDICT 114 222 5 NOT_PBW no quadratic GB in 48 orders (48.3s, total 293.2s)
+RTEST_D 114 222 5 FAIL initial_spaces=8 pbw=2 pbw_wrong_dual_hilbert=2 (40.1s)
+RTEST_O 114 222 5 CERTIFIED x1 op=false ore[delta0=false B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (48.0s)
+RVERDICT 114 222 5 CERTIFIED_REGULAR_BY_ORE (48.0s, total 341.2s)
+QCTEST 114 222 5 not_mu_symmetric_pairs=13,14,23,24
+QCVERDICT 114 222 5 QC_FAIL (6.0E-2s, total 341.3s)
+
+Total time: 269.290 seconds, Total memory usage: 32.09MB

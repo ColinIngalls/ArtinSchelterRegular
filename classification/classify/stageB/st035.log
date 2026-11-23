@@ -1,0 +1,21 @@
+Magma V2.25-7     Fri Sep 25 2026 20:53:19 on ottawa   [Seed = 1656692588]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st035.m"
+STRATUM 35 NC=8 blocks=[ 3x3, 2x3, 3x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 2, 1, 1, 1, 1, 1 ] combos=2
+COMBO 35 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=0 (4.0E-2s)
+COMP 35 [ 2, 1, 1, 1, 1, 0 ] 1 dim=4 zero=[ 1, 2, 3 ]
+GEN 35 [ 2, 1, 1, 1, 1, 0 ] 1 c[1]
+GEN 35 [ 2, 1, 1, 1, 1, 0 ] 1 c[2]
+GEN 35 [ 2, 1, 1, 1, 1, 0 ] 1 c[3]
+GEN 35 [ 2, 1, 1, 1, 1, 0 ] 1 c[6]*c[7] - z^3*c[8]^2
+COMP 35 [ 2, 1, 1, 1, 1, 0 ] 2 dim=3 zero=[ 1, 2, 4, 5 ]
+GEN 35 [ 2, 1, 1, 1, 1, 0 ] 2 c[1]
+GEN 35 [ 2, 1, 1, 1, 1, 0 ] 2 c[2]
+GEN 35 [ 2, 1, 1, 1, 1, 0 ] 2 c[4]
+GEN 35 [ 2, 1, 1, 1, 1, 0 ] 2 c[5]
+GEN 35 [ 2, 1, 1, 1, 1, 0 ] 2 c[6]*c[7] - z^3*c[8]^2
+COMBO 35 [ 2, 1, 1, 1, 1, 0 ] components=2 kept=2 (4.0E-2s)
+STRATUM 35 DONE (0.1s)
+
+Total time: 0.460 seconds, Total memory usage: 32.09MB

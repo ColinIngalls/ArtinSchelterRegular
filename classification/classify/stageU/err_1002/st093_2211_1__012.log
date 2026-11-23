@@ -1,0 +1,43 @@
+Magma V2.25-7     Fri Oct  2 2026 09:27:19 on ottawa   [Seed = 1117231458]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st093_2211_1__012.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 93 2211 1 CANDIDATE method=RATIONAL dims=[] (8.0E-2s)
+REL 93 2211 1 x1^2 + (-$.2*$.4 + $.3^2)/($.3*$.6 - $.4*$.5)*x2*x3 + (-$.2*$.4 + $.3^2)/($.3*$.6 - $.4*$.5)*x3*x2 + (-$.1*$.4 + $.2*$.3)/($.3*$.6 - $.4*$.5)*x3^2
+REL 93 2211 1 x1*x2 + $.5/$.6*x1*x3 + x2*x1 + $.5/$.6*x3*x1
+REL 93 2211 1 x1*x4 + (-z^2 + 1)*x4*x1
+REL 93 2211 1 x2^2 + ($.2*$.6 - $.3*$.5)/($.3*$.6 - $.4*$.5)*x2*x3 + ($.2*$.6 - $.3*$.5)/($.3*$.6 - $.4*$.5)*x3*x2 + ($.1*$.6 - $.2*$.5)/($.3*$.6 - $.4*$.5)*x3^2
+REL 93 2211 1 x2*x4 + (z^2 - 1)*x4*x2
+REL 93 2211 1 x3*x4 + (z^2 - 1)*x4*x3
+MODULI 93 2211 1 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 93 2211 1 (0.1s)
+
+In file "st093_2211_1__012.m", line 267, column 35:
+>>   <"st012_111111_2", "CANDIDATE", [ R | cB[2] + sB1*cB[4], cB[3] + sB1^2*cB
+                                     ^
+Runtime error in [ ... ]: Coerce failed for sequence element
+
+
+Total time: 0.610 seconds, Total memory usage: 32.09MB

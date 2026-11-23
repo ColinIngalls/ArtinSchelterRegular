@@ -1,0 +1,14 @@
+Magma V2.25-7     Sun Nov 22 2026 15:03:07 on ottawa   [Seed = 2482746057]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st111_222_19.m"
+
+In file "st111_222_19.m", line 1, column 1:
+>> load "SolvePipeline.m";
+   ^
+User error: Could not open file "SolvePipeline.m" (No such file or directory)
+PROBE st111_222_19 N=8 m=0 NC=17 ngens=152 hom=true dim=6
+PROBEDEG st111_222_19 56 (0.3s)
+PROBEZERO st111_222_19 [ 16, 17 ]
+
+Total time: 0.710 seconds, Total memory usage: 32.09MB

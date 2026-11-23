@@ -1,0 +1,46 @@
+Magma V2.25-7     Thu Oct  8 2026 12:06:20 on ottawa   [Seed = 3615097573]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageNE/st105_2211_4.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 105 2211 4 CANDIDATE method=RATIONAL dims=[] (2.0E-2s)
+REL 105 2211 4 x1^2 + -$.2/$.6*x3*x4 + -$.2/$.6*x4*x3
+REL 105 2211 4 x1*x2 + $.5/$.6*x1*x3 + z*x2*x1 + z*$.5/$.6*x3*x1
+REL 105 2211 4 x1*x4 + -1*x4*x1
+REL 105 2211 4 x2^2 + $.1/$.4*x3*x2 + $.3/$.4*x3^2 + $.2/$.4*x4^2
+REL 105 2211 4 x2*x3 + -1*x3*x2
+REL 105 2211 4 x2*x4 + $.5/$.6*x3*x4 + x4*x2 + $.5/$.6*x4*x3
+MODULI 105 2211 4 fibre_dim=5 centraliser_dim=6 orbit_dim=5 moduli=0 family_dim=0
+DONE 105 2211 4 (3.0E-2s)
+KOSZUL 105 2211 4 dual_relations=10
+KOSZUL 105 2211 4 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (8.0E-2s)
+KVERDICT 105 2211 4 NOT_PBW no quadratic GB in 48 orders (0.3s, total 0.3s)
+RTEST_D 105 2211 4 FAIL initial_spaces=26 pbw=15 pbw_wrong_dual_hilbert=15 (2.3s)
+RTEST_O 105 2211 4 FAIL x1:xi^2_term x2:xi^2_term x3:xi^2_term x4:xi^2_term x1op:xi^2_term x2op:xi^2_term x3op:xi^2_term x4op:xi^2_term (2.3s)
+RVERDICT 105 2211 4 NOT_PBW_NO_CERTIFICATE (2.4s, total 2.7s)
+NE 105 2211 4 point 8,41,23,38,34,37; normal-element ideal: 879 generators (0.4s)
+NE 105 2211 4 components (projdim:GB degrees): 0:1,1,1
+NETEST 105 2211 4 z=[0,1221/34,33,0] ore[delta0=true B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0]
+NEVERDICT 105 2211 4 CERTIFIED_REGULAR_BY_NORMAL (0.5s, total 3.2s)
+
+Total time: 3.509 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,40 @@
+Magma V2.25-7     Wed Oct  7 2026 13:12:21 on ottawa   [Seed = 94966312]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageOb2/st109_2211_10.strat.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 109 2211 10 CANDIDATE method=RATIONAL dims=[] (0.6s)
+REL 109 2211 10 x1^2 + (z + 1)*$.1*$.4/($.2*$.3)*x2*x1 + z*$.1^2*$.4^2/($.2^2*$.3^2)*x2^2 + (-1/2*z*$.1^3*$.4^3 + 1/2*$.1^2*$.2^2*$.3*$.4)/($.2^3*$.3^2*$.5)*x3^2
+REL 109 2211 10 x1*x2 + -z*x2*x1 + (-z + 1)*$.1*$.4/($.2*$.3)*x2^2 + 1/2*(z - 1)*$.1^2*$.4^2/($.2^2*$.3*$.5)*x3^2
+REL 109 2211 10 x1*x3 + (z*$.1*$.4^2 + $.2^2*$.3)/($.1*$.4^2 - $.2^2*$.3)*x3*x1 + (z + 1)*$.1*$.2*$.4/($.1*$.4^2 - $.2^2*$.3)*x3*x2 + -2*$.2^2*$.4/($.1*$.4^2 - $.2^2*$.3)*x4^2
+REL 109 2211 10 x1*x4 + $.2/$.4*x2*x4 + -z*x4*x1 + -z*$.2/$.4*x4*x2
+REL 109 2211 10 x2*x3 + (-z - 1)*$.2*$.3*$.4/($.1*$.4^2 - $.2^2*$.3)*x3*x1 + (-$.1*$.4^2 - z*$.2^2*$.3)/($.1*$.4^2 - $.2^2*$.3)*x3*x2 + 2*$.2*$.4^2/($.1*$.4^2 - $.2^2*$.3)*x4^2
+REL 109 2211 10 x3*x4 + z*x4*x3
+MODULI 109 2211 10 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 109 2211 10 (0.7s)
+OB2POINT 109 2211 10 dimA3=20 syz=4 dimZ=15 dimB=14 homRR=36 HH2=1 (expected HH2=1 KSrank=0) (0.6s)
+OB2DIMS 109 2211 10 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+OB2STRAT 109 2211 10 dimZ(incl Hom)=51 dimH=50 dim(Z cap stratum)=50 -> extra in stratum 0, leaving 1 (KS in ambient: true; ambient dim 60)
+OB2STRATDIR 109 2211 10 e1 in stratum ambient: false
+
+Total time: 1.360 seconds, Total memory usage: 32.09MB

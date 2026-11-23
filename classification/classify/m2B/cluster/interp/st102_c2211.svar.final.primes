@@ -1,0 +1,663 @@
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_11
+PG v_10
+PG v_9
+PG v_8
+PG v_7
+PG v_5
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_10
+PG v_9
+PG v_8
+PG v_7
+PG v_5
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_4
+PG v_2
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_4
+PG v_3
+PG v_2
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_10-v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_5*v_6+zz^2*v_4*v_12
+PG v_2+zz^2*v_4
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_13*v_14-zz^3*v_15^2
+PG v_12
+PG v_11
+PG v_10
+PG v_9*v_13+zz^2*v_8*v_15
+PG v_8*v_14+zz*v_9*v_15
+PG v_8*v_13+zz^2*v_7*v_15
+PG v_8^2-v_7*v_9
+PG v_7*v_14+zz*v_8*v_15
+PG v_6
+PG v_5
+PG v_4
+PG v_3
+PG v_2
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_11
+PG v_10
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_2+zz^2*v_4
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_11
+PG v_10
+PG v_8-zz^5*v_9
+PG v_7+zz^2*v_9
+PG v_6
+PG v_3+zz^5*v_4
+PG v_2+zz^2*v_4
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_11
+PG v_10
+PG v_8-zz^5*v_9
+PG v_7+zz^2*v_9
+PG v_6
+PG v_3-zz^5*v_4
+PG v_2+zz^2*v_4
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_11+zz^2*v_12
+PG v_10-zz^4*v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_4
+PG v_2
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_14-v_15
+PG v_13-zz^3*v_15
+PG v_12
+PG v_11
+PG v_10
+PG v_9
+PG v_8
+PG v_7
+PG v_5
+PG v_4
+PG v_2
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_11
+PG v_10
+PG v_9
+PG v_8
+PG v_7
+PG v_5
+PG v_3+zz^7*v_4
+PG v_2+zz^6*v_4
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_11
+PG v_10
+PG v_8-zz^5*v_9
+PG v_7+zz^2*v_9
+PG v_6
+PG v_4
+PG v_3
+PG v_2
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_10
+PG v_9
+PG v_8
+PG v_7
+PG v_5
+PG v_3-zz^3*v_4
+PG v_2-zz^6*v_4
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_10
+PG v_8-zz^5*v_9
+PG v_7+zz^2*v_9
+PG v_6
+PG v_4
+PG v_3
+PG v_2
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_11+zz^6*v_12
+PG v_10+zz^4*v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_4
+PG v_3
+PG v_2
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_10-v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_5
+PG v_4
+PG v_3
+PG v_2
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_14-v_15
+PG v_13-zz^3*v_15
+PG v_12
+PG v_11
+PG v_10
+PG v_9
+PG v_8
+PG v_7
+PG v_5
+PG v_4
+PG v_3
+PG v_2
+PRIME
+PG zz^8 + 1
+PG v_14-v_15
+PG v_13-zz^3*v_15
+PG v_11+v_12
+PG v_10-v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_5
+PG v_4
+PG v_3
+PG v_2
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_14-v_15
+PG v_13-zz^3*v_15
+PG v_11-v_12
+PG v_10-v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_5
+PG v_4
+PG v_3
+PG v_2
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_10
+PG v_8-zz*v_9
+PG v_7-zz^2*v_9
+PG v_6
+PG v_5
+PG v_3*v_9-zz^7*v_4*v_9-zz^3*v_1*v_11
+PG v_2+zz^6*v_4
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_10
+PG v_8-zz^5*v_9
+PG v_7+zz^2*v_9
+PG v_6
+PG v_4*v_9+(zz^4+1)*v_1*v_11
+PG v_3+((1/2)*zz^7+(1/2)*zz^3)*v_4
+PG v_2+zz^2*v_4
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_11+v_12
+PG v_10-v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_5*v_6+zz^2*v_4*v_12
+PG v_3-zz^5*v_4
+PG v_2+zz^2*v_4
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_11-v_12
+PG v_10-v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_5*v_6+zz^2*v_4*v_12
+PG v_3+zz^5*v_4
+PG v_2+zz^2*v_4
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_11^2-v_10*v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_4
+PG v_3
+PG v_2
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_14-v_15
+PG v_13-zz^3*v_15
+PG v_12
+PG v_11
+PG v_10
+PG v_8+zz*v_9
+PG v_7-zz^2*v_9
+PG v_6*v_9-zz*v_4*v_15
+PG v_5
+PG v_3-zz^3*v_4
+PG v_2-zz^6*v_4
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_13*v_14-zz^3*v_15^2
+PG v_12
+PG v_11
+PG v_10
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_5
+PG v_4
+PG v_2
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_11
+PG v_10
+PG v_9
+PG v_8
+PG v_7
+PG v_5
+PG v_3^2-v_2*v_4
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_10
+PG v_8^2-v_7*v_9
+PG v_6
+PG v_5
+PG v_4
+PG v_3
+PG v_2
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_11+v_12
+PG v_10-v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_5*v_6+zz^2*v_4*v_12
+PG v_3-zz^5*v_4
+PG v_2+zz^2*v_4
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_11-v_12
+PG v_10-v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_5*v_6+zz^2*v_4*v_12
+PG v_3+zz^5*v_4
+PG v_2+zz^2*v_4
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_14-v_15
+PG v_13-zz^3*v_15
+PG v_12*v_15+(zz^6+zz^2)*v_3*v_16
+PG v_11+((1/2)*zz^6-(1/2)*zz^2)*v_12
+PG v_10-v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_5
+PG v_4
+PG v_2
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_14-zz^4*v_15
+PG v_13+zz^7*v_15
+PG v_11+zz^2*v_12
+PG v_10-zz^4*v_12
+PG v_9*v_12+zz^3*v_5*v_15
+PG v_8-zz^5*v_9
+PG v_7+zz^2*v_9
+PG v_6
+PG v_4
+PG v_3
+PG v_2
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_14+zz^4*v_15
+PG v_13-zz^7*v_15
+PG v_11*v_15-zz^6*v_12*v_15-zz^4*v_3*v_16
+PG v_10+zz^4*v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_5
+PG v_4
+PG v_2
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_11
+PG v_10
+PG v_8^2-v_7*v_9
+PG v_6
+PG v_5
+PG v_3^2-v_2*v_4
+PG v_2*v_8+zz^7*v_4*v_9
+PG v_2*v_7+zz^7*v_4*v_8
+PRIME
+PG zz^8 + 1
+PG v_13*v_14-zz^3*v_15^2
+PG v_12*v_14-v_10*v_15
+PG v_11^2-v_10*v_12
+PG v_10*v_13-zz^3*v_12*v_15
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_5
+PG v_4
+PG v_3
+PG v_2
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_10
+PG v_8^2-v_7*v_9
+PG v_6
+PG v_5
+PG v_4*v_7+zz^3*v_3*v_9-zz^6*v_1*v_11
+PG v_4^2*v_8+zz^4*v_2*v_3*v_9-zz^7*v_1*v_2*v_11
+PG v_3*v_8+zz^7*v_4*v_8-zz^2*v_2*v_9+zz*v_3*v_9-v_4*v_9
+PG v_3*v_7+zz^3*v_2*v_9-zz^5*v_1*v_11
+PG v_3^2*v_9-v_2*v_4*v_9-zz^3*v_1*v_3*v_11+zz^2*v_1*v_4*v_11
+PG v_2*v_8+zz^7*v_4*v_9
+PG v_2*v_7+zz^7*v_4*v_8
+PG v_2^2+zz^7*v_2*v_3-zz^6*v_2*v_4+zz^5*v_3*v_4-zz^4*v_4^2
+PRIME
+PG zz^8 + 1
+PG v_13*v_14-zz^3*v_15^2
+PG v_12*v_14-v_10*v_15
+PG v_12*v_13-zz^5*v_11*v_14+zz^5*v_3*v_16
+PG v_11*v_14^2+zz^6*v_12*v_15^2-v_3*v_14*v_16
+PG v_11*v_13-zz^3*v_11*v_14+zz*v_10*v_15+zz^7*v_11*v_15-zz^5*v_12*v_15+zz^3*v_3*v_16
+PG v_11^2*v_15-v_10*v_12*v_15-zz^6*v_3*v_10*v_16+zz^4*v_3*v_11*v_16-zz^2*v_3*v_12*v_16
+PG v_11^2*v_14+zz^6*v_10*v_11*v_15-zz^4*v_10*v_12*v_15+zz^2*v_11*v_12*v_15-v_12^2*v_15-v_3*v_11*v_16-zz^6*v_3*v_12*v_16
+PG v_10*v_14+zz^6*v_11*v_14-zz^4*v_10*v_15+zz^2*v_11*v_15-v_12*v_15
+PG v_10*v_13-zz^3*v_12*v_15
+PG v_10^2+zz^6*v_10*v_11-zz^4*v_10*v_12+zz^2*v_11*v_12-v_12^2
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_5
+PG v_4
+PG v_2
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_14-zz^2*v_15
+PG v_13-zz*v_15
+PG v_11+zz*v_12
+PG v_10-zz^2*v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_5
+PG v_4
+PG v_3
+PG v_2
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_14-zz^2*v_15
+PG v_13-zz*v_15
+PG v_11-zz*v_12
+PG v_10-zz^2*v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_5
+PG v_4
+PG v_3
+PG v_2
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_14+zz^2*v_15
+PG v_13+zz*v_15
+PG v_11+zz^5*v_12
+PG v_10+zz^2*v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_5
+PG v_4
+PG v_3
+PG v_2
+PRIME
+PG zz^8 + 1
+PG v_16
+PG v_14+zz^2*v_15
+PG v_13+zz*v_15
+PG v_11-zz^5*v_12
+PG v_10+zz^2*v_12
+PG v_9
+PG v_8
+PG v_7
+PG v_6
+PG v_5
+PG v_4
+PG v_3
+PG v_2
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_11
+PG v_10
+PG v_8+zz^7*v_9
+PG v_7+zz^6*v_9
+PG v_6
+PG v_5
+PG v_3+v_4
+PG v_2-v_4
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_11
+PG v_10
+PG v_8+zz^7*v_9
+PG v_7+zz^6*v_9
+PG v_6
+PG v_5
+PG v_3-v_4
+PG v_2-v_4
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_11
+PG v_10
+PG v_8-zz^7*v_9
+PG v_7+zz^6*v_9
+PG v_6
+PG v_5
+PG v_3+zz^4*v_4
+PG v_2+v_4
+PG v_1
+PRIME
+PG zz^8 + 1
+PG v_15
+PG v_14
+PG v_13
+PG v_12
+PG v_11
+PG v_10
+PG v_8-zz^7*v_9
+PG v_7+zz^6*v_9
+PG v_6
+PG v_5
+PG v_3-zz^4*v_4
+PG v_2+v_4
+PG v_1
+DONE 46 46 CERTIFIED FINAL interp {33073, 33329} wall 623

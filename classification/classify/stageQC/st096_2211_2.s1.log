@@ -1,0 +1,45 @@
+Magma V2.25-7     Thu Oct  8 2026 13:28:00 on ottawa   [Seed = 431268194]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st096_2211_2.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 96 2211 2 CANDIDATE method=RATIONAL dims=[] (4.0E-2s)
+REL 96 2211 2 x1^2 + (-z*$.2*$.4 + z*$.3^2)/($.3*$.6 - $.4*$.5)*x2*x4 + (-z*$.2*$.4 + z*$.3^2)/($.3*$.6 - $.4*$.5)*x4*x2 + (-z^2*$.1*$.4 + z^2*$.2*$.3)/($.3*$.6 - $.4*$.5)*x4^2
+REL 96 2211 2 x1*x2 + z*$.5/$.6*x1*x4 + -1*x2*x1 + -z*$.5/$.6*x4*x1
+REL 96 2211 2 x1*x3 + -z^7*x3*x1
+REL 96 2211 2 x2^2 + (z*$.2*$.6 - z*$.3*$.5)/($.3*$.6 - $.4*$.5)*x2*x4 + (z*$.2*$.6 - z*$.3*$.5)/($.3*$.6 - $.4*$.5)*x4*x2 + (z^2*$.1*$.6 - z^2*$.2*$.5)/($.3*$.6 - $.4*$.5)*x4^2
+REL 96 2211 2 x2*x3 + -z^7*x3*x2
+REL 96 2211 2 x3*x4 + z*x4*x3
+MODULI 96 2211 2 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 96 2211 2 (6.0E-2s)
+KOSZUL 96 2211 2 dual_relations=10
+KOSZUL 96 2211 2 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 96 2211 2 NOT_PBW no quadratic GB in 48 orders (0.5s, total 0.6s)
+RTEST_D 96 2211 2 FAIL initial_spaces=8 pbw=6 pbw_wrong_dual_hilbert=6 (2.4s)
+RTEST_O 96 2211 2 CERTIFIED x3 op=false ore[delta0=true B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (2.8s)
+RVERDICT 96 2211 2 CERTIFIED_REGULAR_BY_ORE (2.8s, total 3.4s)
+QCTEST 96 2211 2 mu_symmetric free_pairs=0 dualH_at_p=[ 1, 4, 6, 4, 1, 0 ] frob=true | free=[] normal_part_dim=4/4 classes=5 seq=[ 4 ]
+QCVERDICT 96 2211 2 CERTIFIED_REGULAR_BY_SKEW_CLIFFORD (0.3s, total 3.6s)
+
+Total time: 3.520 seconds, Total memory usage: 32.09MB

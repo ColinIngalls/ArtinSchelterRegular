@@ -1,0 +1,57 @@
+Magma V2.25-7     Thu Oct  8 2026 12:01:30 on ottawa   [Seed = 3763156167]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageNE/st112_222_8g1.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [112 222 8g1] toric-solving...
+    ToricSolver: 6 equations, 16 variables, rank 6, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [112 222 8g1] STUCK after toric solve (11 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [112 222 8g1] t-space round 1: relation 1 of 11 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [112 222 8g1] t-space round 2: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [112 222 8g1] t-space round 2: relation 1 of 10 is linear in t3 -- eliminating (8 toric parameter(s) remain after this).
+  [112 222 8g1] t-space round 3: relation 1 of 6 is linear in t1 -- eliminating (7 toric parameter(s) remain after this).
+  [112 222 8g1] t-space round 4: relation 1 of 3 is linear in t5 -- eliminating (6 toric parameter(s) remain after this).
+  [112 222 8g1] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+VERDICT 112 222 8g1 CANDIDATE method=TORIC_LINEAR dims=[] (2.9s)
+REL 112 222 8g1 x1*x2 + (-z*s1*$.1*$.5^2*$.6 + $.1*$.6^3)/($.2^2*$.3*$.5 + z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + -z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x3^2 + (-z*s1*$.1*$.4*$.5^2 + $.1*$.4*$.6^2)/($.2^2*$.3*$.5 + z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + -z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x3*x4 + (-z*s1*$.1*$.2*$.5^2 + $.1*$.2*$.6^2)/($.2^2*$.3*$.5 + z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + -z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x4*x3 + -z*s1*$.1/($.2 + -1*$.4)*x4^2
+REL 112 222 8g1 x1*x3 + (-1*$.3*$.5 + -z/s1*$.4*$.6)/($.3*$.6 + -1*$.4*$.5)*x3*x1 + (-1*$.3^2 + -z/s1*$.4^2)/($.3*$.6 + -1*$.4*$.5)*x4*x1
+REL 112 222 8g1 x1*x4 + ($.5^2 + z/s1*$.6^2)/($.3*$.6 + -1*$.4*$.5)*x3*x1 + ($.3*$.5 + z/s1*$.4*$.6)/($.3*$.6 + -1*$.4*$.5)*x4*x1
+REL 112 222 8g1 x2*x1 + (s1^2*$.1*$.5^2*$.6 + z*s1*$.1*$.6^3)/($.2^2*$.3*$.5 + z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + -z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x3^2 + (s1^2*$.1*$.2*$.5^2 + z*s1*$.1*$.2*$.6^2)/($.2^2*$.3*$.5 + z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + -z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x3*x4 + (s1^2*$.1*$.4*$.5^2 + z*s1*$.1*$.4*$.6^2)/($.2^2*$.3*$.5 + z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + -z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x4*x3 + s1^2*$.1/($.2 + -1*$.4)*x4^2
+REL 112 222 8g1 x2*x3 + ($.2*$.6 + -z*s1*$.3*$.5)/($.2*$.5 + -1*$.3*$.6)*x3*x2 + ($.2^2 + -z*s1*$.3^2)/($.2*$.5 + -1*$.3*$.6)*x4*x2
+REL 112 222 8g1 x2*x4 + (z*s1*$.5^2 + -1*$.6^2)/($.2*$.5 + -1*$.3*$.6)*x3*x2 + (-1*$.2*$.6 + z*s1*$.3*$.5)/($.2*$.5 + -1*$.3*$.6)*x4*x2
+MODULI 112 222 8g1 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=2
+DONE 112 222 8g1 (3.2s)
+KOSZUL 112 222 8g1 dual_relations=10
+KOSZUL 112 222 8g1 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (1.0s)
+KVERDICT 112 222 8g1 NOT_PBW no quadratic GB in 48 orders (24.3s, total 27.5s)
+RTEST_D 112 222 8g1 FAIL initial_spaces=12 pbw=6 pbw_wrong_dual_hilbert=6 (7.7s)
+RTEST_O 112 222 8g1 FAIL x1:projections_rank_3_3_4 x2:projections_rank_3_3_4 x3:xi^2_term x4:xi^2_term x1op:projections_rank_3_3_4 x2op:projections_rank_3_3_4 x3op:xi^2_term x4op:xi^2_term (7.8s)
+RVERDICT 112 222 8g1 NOT_PBW_NO_CERTIFICATE (7.8s, total 35.3s)
+NE 112 222 8g1 point 8,41,23,38,34,37,22; normal-element ideal: 920 generators (1.2s)
+NE 112 222 8g1 components (projdim:GB degrees): 
+NETEST 112 222 8g1 no_normal_element_of_degree_1
+NEVERDICT 112 222 8g1 NE_FAIL (1.4s, total 36.7s)
+
+Total time: 30.230 seconds, Total memory usage: 32.09MB

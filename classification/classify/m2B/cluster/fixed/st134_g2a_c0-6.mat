@@ -1,0 +1,21 @@
+M2VARS 0 60 4
+CYC zz^2 + 1
+M2BLOCK 1 0 8 8
+M2ROW [ -zz*v_60, -zz*v_59, -v_60, -zz*v_51, -v_59, -zz*v_47, -zz*v_52, -zz*v_48 ]
+M2ROW [ v_51, v_47, v_53, v_27, v_49, v_20, v_28, v_21 ]
+M2ROW [ zz*v_45, zz*v_44, -v_45, -zz*v_17, -v_42, -zz*v_13, -v_17, -zz*v_14 ]
+M2ROW [ zz*v_43, zz*v_38, -v_44, v_14, -v_37, v_9, -v_15, v_10 ]
+M2ROW [ zz*v_42, zz*v_37, -v_43, -zz*v_15, -v_36, -zz*v_8, -v_13, -zz*v_9 ]
+M2ROW [ zz*v_36, zz*v_26, -v_38, zz*v_10, -v_26, -zz*v_3, -v_8, -v_3 ]
+M2ROW [ zz*v_53, zz*v_49, -v_52, -zz*v_28, -v_48, -zz*v_21, -zz*v_29, -zz*v_22 ]
+M2ROW [ zz*v_27, zz*v_20, -v_29, zz*v_4, -v_22, zz*v_1, -v_4, -v_1 ]
+M2BLOCK 2 6 8 8
+M2ROW [ v_60, v_52, v_45, v_43, v_44, v_38, -v_53, v_29 ]
+M2ROW [ v_59, v_48, v_42, v_36, v_37, v_26, -v_49, v_22 ]
+M2ROW [ zz*v_60, -zz*v_53, -zz*v_45, -zz*v_42, -zz*v_43, -zz*v_36, -v_51, -zz*v_27 ]
+M2ROW [ zz*v_52, zz*v_29, v_17, v_13, v_15, v_8, -v_28, v_4 ]
+M2ROW [ zz*v_59, -zz*v_49, -zz*v_44, -zz*v_37, -zz*v_38, -zz*v_26, -v_47, -zz*v_20 ]
+M2ROW [ zz*v_48, zz*v_22, zz*v_14, zz*v_9, -v_10, v_3, -v_21, v_1 ]
+M2ROW [ zz*v_51, zz*v_28, zz*v_17, zz*v_15, -v_14, -zz*v_10, -v_27, -zz*v_4 ]
+M2ROW [ zz*v_47, zz*v_21, zz*v_13, zz*v_8, -v_9, zz*v_3, -v_20, -zz*v_1 ]
+M2ZERO [ 2, 5, 6, 7, 11, 12, 16, 18, 19, 23, 24, 25, 30, 31, 32, 33, 34, 35, 39, 40, 41, 46, 50, 54, 55, 56, 57, 58 ]

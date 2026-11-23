@@ -1,0 +1,46 @@
+Magma V2.25-7     Thu Oct  8 2026 11:58:50 on ottawa   [Seed = 3005113459]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageNE/st069_21111_11.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 69 21111 11 CANDIDATE method=BINOMIAL dims=[] (0.1s)
+REL 69 21111 11 x1*x2 + z*K1.1^2*$.3/$.2*x3^2 + z*K1.1^3*$.1/$.2*x4^2
+REL 69 21111 11 x1*x3 + -z*K1.1^3*x3*x1
+REL 69 21111 11 x1*x4 + z*K1.1^3*x4*x1
+REL 69 21111 11 x2*x1 + $.3/$.2*x3^2 + K1.1*$.1/$.2*x4^2
+REL 69 21111 11 x2*x3 + K1.1*x3*x2
+REL 69 21111 11 x2*x4 + K1.1*x4*x2
+MODULI 69 21111 11 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=0
+DONE 69 21111 11 (0.2s)
+KOSZUL 69 21111 11 dual_relations=10
+KOSZUL 69 21111 11 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 69 21111 11 NOT_PBW no quadratic GB in 48 orders (0.7s, total 0.9s)
+RTEST_D 69 21111 11 FAIL initial_spaces=6 pbw=4 pbw_wrong_dual_hilbert=4 (4.2s)
+RTEST_O 69 21111 11 FAIL x1:projections_rank_3_3_4 x2:projections_rank_3_3_4 x3:xi^2_term x4:xi^2_term x1op:projections_rank_3_3_4 x2op:projections_rank_3_3_4 x3op:xi^2_term x4op:xi^2_term (4.2s)
+RVERDICT 69 21111 11 NOT_PBW_NO_CERTIFICATE (4.2s, total 5.1s)
+NE 69 21111 11 point 8,41,23; normal-element ideal: 800 generators (1.5s)
+NE 69 21111 11 components (projdim:GB degrees): 0:1,1,1 0:1,1,1
+NETEST 69 21111 11 z=[0,-39,0,0] ore[delta0=true B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0]
+NEVERDICT 69 21111 11 CERTIFIED_REGULAR_BY_NORMAL (2.0s, total 7.0s)
+
+Total time: 4.969 seconds, Total memory usage: 32.09MB

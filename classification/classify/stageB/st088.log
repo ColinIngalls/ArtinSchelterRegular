@@ -1,0 +1,9 @@
+Magma V2.25-7     Fri Sep 25 2026 20:53:34 on ottawa   [Seed = 2254175100]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st088.m"
+STRATUM 88 NC=14 blocks=[ 4x4, 2x4, 2x4, 4x2, 4x2 ] granks=[ 4, 2, 2, 2, 2 ] caps=[ 3, 1, 1, 1, 1 ] combos=1
+COMBO 88 [ 2, 1, 1, 1, 1 ] components=1 kept=0 (0.1s)
+STRATUM 88 DONE (0.1s)
+
+Total time: 0.820 seconds, Total memory usage: 32.09MB

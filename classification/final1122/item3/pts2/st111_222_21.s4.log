@@ -1,0 +1,29 @@
+Magma V2.25-7     Sun Nov 22 2026 15:44:22 on ottawa   [Seed = 1729058984]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/item3/pts2/st111_222_21.s4.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+PTS st111_222_21 dimQ=6 codim=11 zero=[ 16, 17 ]
+PTDONE st111_222_21 found=0 min_fibre_deg=2 (15.0s)
+
+Total time: 15.740 seconds, Total memory usage: 32.09MB

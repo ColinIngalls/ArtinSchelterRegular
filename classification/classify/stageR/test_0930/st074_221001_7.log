@@ -1,0 +1,42 @@
+Magma V2.25-7     Wed Sep 30 2026 09:15:20 on ottawa   [Seed = 3306333373]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st074_221001_7.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 74 221001 7 CANDIDATE method=BINOMIAL dims=[] (9.0E-2s)
+REL 74 221001 7 x1^2 + -$.1^2*$.2/$.4*x4^2
+REL 74 221001 7 x1*x2 + -z*K1.1/$.1*x2*x1 + z*$.3/$.4*x4*x3
+REL 74 221001 7 x1*x3 + K1.1/$.1*x3*x1
+REL 74 221001 7 x2*x3 + -1*x3*x2
+REL 74 221001 7 x2*x4 + z*$.3/($.1^2*$.2)*x3*x1 + K1.1*$.1*x4*x2
+REL 74 221001 7 x3*x4 + z*K1.1*$.1*x4*x3
+MODULI 74 221001 7 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=1
+DONE 74 221001 7 (0.1s)
+KOSZUL 74 221001 7 dual_relations=10
+KOSZUL 74 221001 7 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 74 221001 7 NOT_PBW no quadratic GB in 48 orders (0.7s, total 0.8s)
+RTEST_D 74 221001 7 FAIL initial_spaces=12 pbw=4 pbw_wrong_dual_hilbert=4 (2.5s)
+RTEST_O 74 221001 7 CERTIFIED x2 op=false ore[delta0=false B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (2.7s)
+RVERDICT 74 221001 7 CERTIFIED_REGULAR_BY_ORE (2.7s, total 3.5s)
+
+Total time: 4.290 seconds, Total memory usage: 32.09MB

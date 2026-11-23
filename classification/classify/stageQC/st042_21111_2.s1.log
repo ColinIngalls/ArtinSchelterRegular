@@ -1,0 +1,42 @@
+Magma V2.25-7     Thu Oct  8 2026 13:25:46 on ottawa   [Seed = 3245111592]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st042_21111_2.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 42 21111 2 CANDIDATE method=BINOMIAL dims=[] (5.0E-2s)
+REL 42 21111 2 x1*x2 + K1.1*$.3/($.1*$.6)*x3*x4 + -$.4/($.1^2*$.6)*x4*x3
+REL 42 21111 2 x1*x3 + $.5/($.2^2*$.3)*x3*x1
+REL 42 21111 2 x1*x4 + K1.1*$.2^2*$.3/($.1*$.5)*x4*x1
+REL 42 21111 2 x2*x1 + $.3/$.6*x3*x4 + K1.1*$.4/($.1*$.6)*x4*x3
+REL 42 21111 2 x2*x3 + K1.1*$.4/($.1*$.5)*x3*x2
+REL 42 21111 2 x2*x4 + -$.1^2*$.5/$.4*x4*x2
+MODULI 42 21111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=4
+DONE 42 21111 2 (6.0E-2s)
+KOSZUL 42 21111 2 dual_relations=10
+KOSZUL 42 21111 2 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (8.0E-2s)
+KVERDICT 42 21111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (0.2s, total 0.2s)
+RVERDICT 42 21111 2 CERTIFIED_REGULAR (1.0E-2s, total 0.3s)
+QCTEST 42 21111 2 not_mu_symmetric_pairs=12
+QCVERDICT 42 21111 2 QC_FAIL (1.0E-2s, total 0.3s)
+
+Total time: 0.930 seconds, Total memory usage: 32.09MB

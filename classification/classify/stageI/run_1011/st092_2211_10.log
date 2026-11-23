@@ -1,0 +1,54 @@
+Magma V2.25-7     Tue Oct  6 2026 20:06:09 on ottawa   [Seed = 4082898400]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st092_2211_10.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 92 2211 10 CANDIDATE method=RATIONAL dims=[] (7.0E-2s)
+REL 92 2211 10 x1^2 + (z*$.1*$.3*$.5 - z*$.2^2*$.5)/($.1*$.5^2 - 2*$.2*$.4*$.5 + $.3*$.4^2)*x1*x3 + (z*$.1*$.3*$.5 - z*$.2^2*$.5)/($.1*$.5^2 - 2*$.2*$.4*$.5 + $.3*$.4^2)*x3*x1 + (z^2*$.1*$.3^2 - z^2*$.2^2*$.3)/($.1*$.5^2 - 2*$.2*$.4*$.5 + $.3*$.4^2)*x3^2
+REL 92 2211 10 x1*x2 + ($.1*$.2*$.5 - $.1*$.3*$.4)/($.1*$.5^2 - $.3*$.4^2)*x2*x3 + (z*$.1*$.3*$.5 - z*$.2*$.3*$.4)/($.1*$.5^2 - $.3*$.4^2)*x3*x2
+REL 92 2211 10 x1*x4 + (-$.1*$.3*$.5 + $.2*$.3*$.4)/($.1*$.2*$.5 - $.1*$.3*$.4)*x4*x1 + (-z*$.1*$.3^2 + z*$.2^2*$.3)/($.1*$.2*$.5 - $.1*$.3*$.4)*x4*x3
+REL 92 2211 10 x2*x1 + (z*$.1*$.3*$.5 - z*$.2*$.3*$.4)/($.1*$.5^2 - $.3*$.4^2)*x2*x3 + (z^2*$.2*$.3*$.5 - z^2*$.3^2*$.4)/($.1*$.5^2 - $.3*$.4^2)*x3*x2
+REL 92 2211 10 x2*x4 + $.1/$.3*x4*x2
+REL 92 2211 10 x3*x4 + ((-z^3 - z^2 - z - 1)*$.1*$.5^2 + (z^3 + z^2 + z + 1)*$.3*$.4^2)/($.1*$.2*$.5 - $.1*$.3*$.4)*x4*x1 + ($.1*$.3*$.5 - $.2*$.3*$.4)/($.1*$.2*$.5 - $.1*$.3*$.4)*x4*x3
+MODULI 92 2211 10 fibre_dim=4 centraliser_dim=6 orbit_dim=3 moduli=1 family_dim=1
+DONE 92 2211 10 (8.0E-2s)
+ISUPPORT 92 2211 10 [ 1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14 ]
+IETA 92 2211 10 [
+z,
+z^3,
+z,
+1
+]
+ISTAB 92 2211 10 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 3, 2, 1, 4 ]
+], galois [ 1, 2, 3, 4 ], dimQ 5, others [ st092_2211_1, st092_2211_10, st092_2211_6, st092_2211_7, st092_2211_8 ] dims [ 6, 5, 6, 6, 5 ]
+ISAME 92 2211 10 id st092_2211_10 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 92 2211 10 id st092_2211_10 pi=[ 3, 2, 1, 4 ] k=1
+IFAMILY 92 2211 10 matches [ st092_2211_10 ] (6.0E-2s)
+ITWIST 92 2211 10 G positive-dimensional (rank L = 1)
+ILAMBDA 92 2211 10 rank_Lambda=10 jacobian_rank_wrt_Ft_vars=3 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 92 2211 10 (8.0E-2s)
+
+Total time: 0.440 seconds, Total memory usage: 32.09MB

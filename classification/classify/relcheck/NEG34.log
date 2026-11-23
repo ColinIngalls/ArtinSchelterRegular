@@ -1,0 +1,39 @@
+Magma V2.25-7     Sun Nov 22 2026 07:10:39 on ottawa   [Seed = 4254354802]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../relcheck/NEG34.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+SIMG 75 221010 1 s1 = u1^2
+FIELD 75 221010 1 r : $.1^2 - 2 = 0 over Number Field with defining polynomial $.1^2 + 1/2 over K
+FIELD 75 221010 1 a : $.1^2 + 1/2 = 0 over Cyclotomic Field of order 2 and degree 1
+METHOD 75 221010 1 BINOMIAL
+RELN 75 221010 1 x1^2 + r*u1*p1^2/(p2*p3)*x4^2
+RELN 75 221010 1 x1*x2 + 2*a*p1/(u1*p3)*x3*x4 - 2*a*r*p1/p3*x4*x3
+RELN 75 221010 1 x1*x3 - a*r*p1/p2*x2*x4
+RELN 75 221010 1 x2*x1 + 2*p1/p3*x3*x4 - r*u1*p1/p3*x4*x3
+RELN 75 221010 1 x2^2 - 2*a*p2/(u1*p3)*x3^2
+RELN 75 221010 1 x3*x1 - u1^2*p1/p2*x4*x2
+EXACTCHECK 75 221010 1 rankP 6 rankG 6 rankJ 7 BAD
+
+Total time: 1.379 seconds, Total memory usage: 32.09MB

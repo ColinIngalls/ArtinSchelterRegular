@@ -1,0 +1,254 @@
+Magma V2.25-7     Sun Nov 22 2026 11:44:09 on ottawa   [Seed = 2196435478]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st120_222_30.ugs.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [120 222 30] toric-solving...
+    ToricSolver: 6 equations, 16 variables, rank 6, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [120 222 30] STUCK after toric solve (11 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [120 222 30] t-space round 1: relation 1 of 11 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [120 222 30] t-space round 2: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [120 222 30] t-space round 2: relation 1 of 10 is linear in t3 -- eliminating (8 toric parameter(s) remain after this).
+  [120 222 30] t-space round 3: relation 1 of 6 is linear in t1 -- eliminating (7 toric parameter(s) remain after this).
+  [120 222 30] t-space round 4: relation 1 of 3 is linear in t5 -- eliminating (6 toric parameter(s) remain after this).
+  [120 222 30] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+VERDICT 120 222 30 CANDIDATE method=TORIC_LINEAR dims=[] (1.0s)
+REL 120 222 30 x1*x2 + (-z*$.1*$.5^2*$.6 + $.1*$.6^3)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3^2 + (-z*$.1*$.4*$.5^2 + $.1*$.4*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3*x4 + (-z*$.1*$.2*$.5^2 + $.1*$.2*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x4*x3 + -z*$.1/($.2 - $.4)*x4^2
+REL 120 222 30 x1*x3 + (-$.3*$.5 + (-z + 1)*$.4*$.6)/($.3*$.6 - $.4*$.5)*x3*x1 + (-$.3^2 + (-z + 1)*$.4^2)/($.3*$.6 - $.4*$.5)*x4*x1
+REL 120 222 30 x1*x4 + ($.5^2 + (z - 1)*$.6^2)/($.3*$.6 - $.4*$.5)*x3*x1 + ($.3*$.5 + (z - 1)*$.4*$.6)/($.3*$.6 - $.4*$.5)*x4*x1
+REL 120 222 30 x2*x1 + ((-z + 1)*$.1*$.5^2*$.6 + z*$.1*$.6^3)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3^2 + ((-z + 1)*$.1*$.2*$.5^2 + z*$.1*$.2*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3*x4 + ((-z + 1)*$.1*$.4*$.5^2 + z*$.1*$.4*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x4*x3 + (-z + 1)*$.1/($.2 - $.4)*x4^2
+REL 120 222 30 x2*x3 + ($.2*$.6 - z*$.3*$.5)/($.2*$.5 - $.3*$.6)*x3*x2 + ($.2^2 - z*$.3^2)/($.2*$.5 - $.3*$.6)*x4*x2
+REL 120 222 30 x2*x4 + (z*$.5^2 - $.6^2)/($.2*$.5 - $.3*$.6)*x3*x2 + (-$.2*$.6 + z*$.3*$.5)/($.2*$.5 - $.3*$.6)*x4*x2
+MODULI 120 222 30 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 120 222 30 (1.0s)
+UGSSOURCE 120 222 30 eta over L = [
+-w^2 + 1,
+w^2,
+-1,
+-1
+]
+UGSBLOCKS 120 222 30 [
+[ 3, 4 ]
+]
+UGSCLOSURE 120 222 30 st112_222_8g1 [
+-zT*$.1*$.7*$.10^2*$.16 - 2*zT*$.1*$.7*$.10*$.11*$.16 - zT*$.1*$.7*$.11^2*$.16 + zT*$.1*$.10^3*$.11 + 2*zT*$.1*$.10^2*$.11^2 + zT*$.1*$.10*$.11^3 + $.7^2*$.17^2 + 2*$.7*$.8*$.16*$.17 + $.8^2*$.16^2 - $.8*$.10^2*$.17 - 2*$.8*$.10*$.11*$.17 - $.8*$.11^2*$.17,
+-zT*$.1*$.7*$.10*$.16 - zT*$.1*$.7*$.11*$.16 + zT*$.1*$.10^2*$.11 + zT*$.1*$.10*$.11^2 + $.7*$.14*$.17 - $.8*$.10*$.17 - $.8*$.11*$.17 + $.8*$.14*$.16,
+-zT*$.1*$.7*$.16 + zT*$.1*$.10*$.11 - $.8*$.17 + $.14^2,
+$.2*$.6 - $.10^2 + $.11^2,
+$.3*$.6 - $.7*$.10 + $.7*$.11,
+$.5*$.6 - $.10*$.16 + $.11*$.16,
+-$.7*$.17 - $.8*$.16 + $.10*$.14 + $.11*$.14,
+$.2*$.7 - $.3*$.10 - $.3*$.11,
+-$.3*$.16 + $.5*$.7,
+-$.2*$.16 + $.5*$.10 + $.5*$.11,
+-$.2*$.14 + $.3*$.17 + $.5*$.8,
+-zT*$.1*$.7 + $.9,
+-zT*$.1*$.11 + $.13,
+-zT*$.1*$.10 + $.15,
+-zT*$.1*$.16 + $.18,
+$.12 - $.14,
+$.4
+]
+UGSCLOSURE 120 222 30 st112_222_8g2 [
+zT*$.1*$.7*$.10^2*$.16 + 2*zT*$.1*$.7*$.10*$.11*$.16 + zT*$.1*$.7*$.11^2*$.16 - zT*$.1*$.10^3*$.11 - 2*zT*$.1*$.10^2*$.11^2 - zT*$.1*$.10*$.11^3 + $.7^2*$.17^2 + 2*$.7*$.8*$.16*$.17 + $.8^2*$.16^2 - $.8*$.10^2*$.17 - 2*$.8*$.10*$.11*$.17 - $.8*$.11^2*$.17,
+zT*$.1*$.7*$.10*$.16 + zT*$.1*$.7*$.11*$.16 - zT*$.1*$.10^2*$.11 - zT*$.1*$.10*$.11^2 + $.7*$.14*$.17 - $.8*$.10*$.17 - $.8*$.11*$.17 + $.8*$.14*$.16,
+zT*$.1*$.7*$.16 - zT*$.1*$.10*$.11 - $.8*$.17 + $.14^2,
+$.2*$.6 - $.10^2 + $.11^2,
+$.3*$.6 - $.7*$.10 + $.7*$.11,
+$.5*$.6 - $.10*$.16 + $.11*$.16,
+-$.7*$.17 - $.8*$.16 + $.10*$.14 + $.11*$.14,
+$.2*$.7 - $.3*$.10 - $.3*$.11,
+-$.3*$.16 + $.5*$.7,
+-$.2*$.16 + $.5*$.10 + $.5*$.11,
+-$.2*$.14 + $.3*$.17 + $.5*$.8,
+zT*$.1*$.7 + $.9,
+zT*$.1*$.11 + $.13,
+zT*$.1*$.10 + $.15,
+zT*$.1*$.16 + $.18,
+$.12 - $.14,
+$.4
+]
+UGSCLOSURE 120 222 30 st112_222_10g1 [
+-zT*$.1*$.7*$.16^2 + zT*$.1*$.10*$.11*$.16 + $.7*$.17^2 - $.10*$.14*$.17 - $.11*$.14*$.17 + $.14^2*$.16,
+zT*$.1*$.7*$.16 - zT*$.1*$.10*$.11 - $.8*$.17 + $.12*$.14,
+-$.7*$.12 - $.7*$.14 + $.8*$.10 + $.8*$.11,
+-$.7*$.17 + $.8*$.16,
+-$.10*$.17 - $.11*$.17 + $.12*$.16 + $.14*$.16,
+-zT*$.1*$.7 + $.9,
+-zT*$.1*$.10 + $.13,
+-zT*$.1*$.11 + $.15,
+-zT*$.1*$.16 + $.18,
+$.2,
+$.3,
+$.4,
+$.5
+]
+UGSCLOSURE 120 222 30 st112_222_10g2 [
+zT*$.1*$.7*$.16^2 - zT*$.1*$.10*$.11*$.16 + $.7*$.17^2 - $.10*$.14*$.17 - $.11*$.14*$.17 + $.14^2*$.16,
+-zT*$.1*$.7*$.16 + zT*$.1*$.10*$.11 - $.8*$.17 + $.12*$.14,
+-$.7*$.12 - $.7*$.14 + $.8*$.10 + $.8*$.11,
+-$.7*$.17 + $.8*$.16,
+-$.10*$.17 - $.11*$.17 + $.12*$.16 + $.14*$.16,
+zT*$.1*$.7 + $.9,
+zT*$.1*$.10 + $.13,
+zT*$.1*$.11 + $.15,
+zT*$.1*$.16 + $.18,
+$.2,
+$.3,
+$.4,
+$.5
+]
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 1, 2, 3, 4 ] i->w^3 u=-w^3 + w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g1 pi=[ 1, 2, 3, 4 ] i->w^3 u=-w^3 + w dim=4
+UGSGB 120 222 30 st112_222_8g1 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 1, 2, 3, 4 ] i->w^3 u=-w^3 + w equations 8 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 1, 2, 3, 4 ] i->w^3 u=-w^3 + w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 1, 2, 3, 4 ] i->w^3 u=-w^3 + w equations 12 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 1, 2, 3, 4 ] i->w^3 u=w^3 - w equations 8 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 1, 2, 3, 4 ] i->w^3 u=w^3 - w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g2 pi=[ 1, 2, 3, 4 ] i->w^3 u=w^3 - w dim=4
+UGSGB 120 222 30 st112_222_8g2 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 1, 2, 3, 4 ] i->w^3 u=w^3 - w equations 12 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 1, 2, 3, 4 ] i->w^3 u=w^3 - w equations 10 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 1, 2, 3, 4 ] i->w^9 u=-w^3 + w equations 8 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 1, 2, 3, 4 ] i->w^9 u=-w^3 + w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g2 pi=[ 1, 2, 3, 4 ] i->w^9 u=-w^3 + w dim=4
+UGSGB 120 222 30 st112_222_8g2 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 1, 2, 3, 4 ] i->w^9 u=-w^3 + w equations 12 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 1, 2, 3, 4 ] i->w^9 u=-w^3 + w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 1, 2, 3, 4 ] i->w^9 u=w^3 - w equations 1 GB 1 proper true (1.0E-2s)
+UGSCONTAINED 120 222 30 st112_222_8g1 pi=[ 1, 2, 3, 4 ] i->w^9 u=w^3 - w dim=4
+UGSGB 120 222 30 st112_222_8g1 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 1, 2, 3, 4 ] i->w^9 u=w^3 - w equations 8 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 1, 2, 3, 4 ] i->w^9 u=w^3 - w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 1, 2, 3, 4 ] i->w^9 u=w^3 - w equations 12 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 2, 1, 3, 4 ] i->w^3 u=-w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g1 pi=[ 2, 1, 3, 4 ] i->w^3 u=-w dim=4
+UGSGB 120 222 30 st112_222_8g1 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 2, 1, 3, 4 ] i->w^3 u=-w equations 8 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 2, 1, 3, 4 ] i->w^3 u=-w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 2, 1, 3, 4 ] i->w^3 u=-w equations 12 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 2, 1, 3, 4 ] i->w^3 u=w equations 8 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 2, 1, 3, 4 ] i->w^3 u=w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g2 pi=[ 2, 1, 3, 4 ] i->w^3 u=w dim=4
+UGSGB 120 222 30 st112_222_8g2 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 2, 1, 3, 4 ] i->w^3 u=w equations 12 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 2, 1, 3, 4 ] i->w^3 u=w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 2, 1, 3, 4 ] i->w^9 u=-w equations 8 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 2, 1, 3, 4 ] i->w^9 u=-w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g2 pi=[ 2, 1, 3, 4 ] i->w^9 u=-w dim=4
+UGSGB 120 222 30 st112_222_8g2 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 2, 1, 3, 4 ] i->w^9 u=-w equations 12 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 2, 1, 3, 4 ] i->w^9 u=-w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 2, 1, 3, 4 ] i->w^9 u=w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g1 pi=[ 2, 1, 3, 4 ] i->w^9 u=w dim=4
+UGSGB 120 222 30 st112_222_8g1 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 2, 1, 3, 4 ] i->w^9 u=w equations 8 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 2, 1, 3, 4 ] i->w^9 u=w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 2, 1, 3, 4 ] i->w^9 u=w equations 12 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 1, 2, 4, 3 ] i->w^3 u=-w^3 + w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g1 pi=[ 1, 2, 4, 3 ] i->w^3 u=-w^3 + w dim=4
+UGSGB 120 222 30 st112_222_8g1 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 1, 2, 4, 3 ] i->w^3 u=-w^3 + w equations 8 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 1, 2, 4, 3 ] i->w^3 u=-w^3 + w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 1, 2, 4, 3 ] i->w^3 u=-w^3 + w equations 12 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 1, 2, 4, 3 ] i->w^3 u=w^3 - w equations 8 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 1, 2, 4, 3 ] i->w^3 u=w^3 - w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g2 pi=[ 1, 2, 4, 3 ] i->w^3 u=w^3 - w dim=4
+UGSGB 120 222 30 st112_222_8g2 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 1, 2, 4, 3 ] i->w^3 u=w^3 - w equations 12 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 1, 2, 4, 3 ] i->w^3 u=w^3 - w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 1, 2, 4, 3 ] i->w^9 u=-w^3 + w equations 8 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 1, 2, 4, 3 ] i->w^9 u=-w^3 + w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g2 pi=[ 1, 2, 4, 3 ] i->w^9 u=-w^3 + w dim=4
+UGSGB 120 222 30 st112_222_8g2 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 1, 2, 4, 3 ] i->w^9 u=-w^3 + w equations 12 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 1, 2, 4, 3 ] i->w^9 u=-w^3 + w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 1, 2, 4, 3 ] i->w^9 u=w^3 - w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g1 pi=[ 1, 2, 4, 3 ] i->w^9 u=w^3 - w dim=4
+UGSGB 120 222 30 st112_222_8g1 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 1, 2, 4, 3 ] i->w^9 u=w^3 - w equations 8 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 1, 2, 4, 3 ] i->w^9 u=w^3 - w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 1, 2, 4, 3 ] i->w^9 u=w^3 - w equations 12 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 2, 1, 4, 3 ] i->w^3 u=-w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g1 pi=[ 2, 1, 4, 3 ] i->w^3 u=-w dim=4
+UGSGB 120 222 30 st112_222_8g1 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 2, 1, 4, 3 ] i->w^3 u=-w equations 8 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 2, 1, 4, 3 ] i->w^3 u=-w equations 10 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 2, 1, 4, 3 ] i->w^3 u=-w equations 12 GB 1 proper false (1.0E-2s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 2, 1, 4, 3 ] i->w^3 u=w equations 8 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 2, 1, 4, 3 ] i->w^3 u=w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g2 pi=[ 2, 1, 4, 3 ] i->w^3 u=w dim=4
+UGSGB 120 222 30 st112_222_8g2 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 2, 1, 4, 3 ] i->w^3 u=w equations 12 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 2, 1, 4, 3 ] i->w^3 u=w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 2, 1, 4, 3 ] i->w^9 u=-w equations 8 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 2, 1, 4, 3 ] i->w^9 u=-w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g2 pi=[ 2, 1, 4, 3 ] i->w^9 u=-w dim=4
+UGSGB 120 222 30 st112_222_8g2 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 2, 1, 4, 3 ] i->w^9 u=-w equations 12 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 2, 1, 4, 3 ] i->w^9 u=-w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_8g1 pi=[ 2, 1, 4, 3 ] i->w^9 u=w equations 1 GB 1 proper true (0.0s)
+UGSCONTAINED 120 222 30 st112_222_8g1 pi=[ 2, 1, 4, 3 ] i->w^9 u=w dim=4
+UGSGB 120 222 30 st112_222_8g1 [
+$.1*$.4*$.5 + -1*$.2*$.3*$.5 + -1
+]
+UGSTEST 120 222 30 st112_222_8g2 pi=[ 2, 1, 4, 3 ] i->w^9 u=w equations 8 GB 1 proper false (2.0E-2s)
+UGSTEST 120 222 30 st112_222_10g1 pi=[ 2, 1, 4, 3 ] i->w^9 u=w equations 10 GB 1 proper false (0.0s)
+UGSTEST 120 222 30 st112_222_10g2 pi=[ 2, 1, 4, 3 ] i->w^9 u=w equations 12 GB 1 proper false (2.0E-2s)
+UGSRESULT 120 222 30 hits [ st112_222_8g1, st112_222_8g2 ] reasons { CONTAINED, eta_off_branch, not_contained } (4.7s)
+UGSDONE 120 222 30
+
+Total time: 6.929 seconds, Total memory usage: 32.09MB

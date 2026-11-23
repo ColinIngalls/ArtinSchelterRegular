@@ -1,0 +1,44 @@
+Magma V2.25-7     Thu Oct  8 2026 13:25:39 on ottawa   [Seed = 2570330486]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageQC/st010_111111_3.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 10 111111 3 CANDIDATE method=RATIONAL dims=[] (2.0E-2s)
+REL 10 111111 3 x1^2 + 1/s1^4*$.2/$.3*x3^2
+REL 10 111111 3 x1*x2 + -s1^2*x2*x1
+REL 10 111111 3 x1*x4 + s1*x4*x1
+REL 10 111111 3 x2*x3 + 1/s1^2*x3*x2 + s1^2*$.1/$.2*x4^2
+REL 10 111111 3 x2*x4 + 1/s1*x4*x2
+REL 10 111111 3 x3*x4 + s1*x4*x3
+MODULI 10 111111 3 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=1
+DONE 10 111111 3 (3.0E-2s)
+KOSZUL 10 111111 3 dual_relations=10
+KOSZUL 10 111111 3 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 10 111111 3 NOT_PBW no quadratic GB in 48 orders (0.3s, total 0.4s)
+RTEST_D 10 111111 3 FAIL initial_spaces=8 pbw=6 pbw_wrong_dual_hilbert=6 (1.2s)
+RTEST_O 10 111111 3 CERTIFIED x2 op=false ore[delta0=false B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (1.2s)
+RVERDICT 10 111111 3 CERTIFIED_REGULAR_BY_ORE (1.2s, total 1.6s)
+QCTEST 10 111111 3 mu_symmetric free_pairs=1 dualH_at_p=[ 1, 4, 6, 4, 1, 0 ] frob=true | free=[ 1 ] normal_part_dim=3/4 classes=9 seq=[ 3, 4 ]
+QCVERDICT 10 111111 3 CERTIFIED_REGULAR_BY_SKEW_CLIFFORD (0.1s, total 1.7s)
+
+Total time: 2.080 seconds, Total memory usage: 32.09MB

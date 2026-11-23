@@ -1,0 +1,23 @@
+M2VARS 0 14 8
+CYC zz^4 + 1
+M2BLOCK 1 2 4 4
+M2ROW [ v_13, v_11, 0, -v_12 ]
+M2ROW [ v_10, v_9, v_12, 0 ]
+M2ROW [ 0, zz^3*v_12, -zz^2*v_13, -zz^2*v_10 ]
+M2ROW [ -zz^3*v_12, 0, -zz^2*v_11, -zz^2*v_9 ]
+M2BLOCK 2 2 4 4
+M2ROW [ v_7, v_4, v_3, v_5 ]
+M2ROW [ -zz^3*v_6, v_2, v_5, v_1 ]
+M2ROW [ zz*v_3, zz*v_5, zz^2*v_7, zz*v_6 ]
+M2ROW [ zz*v_5, zz*v_1, zz^2*v_4, zz^2*v_2 ]
+M2BLOCK 3 1 2 6
+M2ROW [ zz^3*v_14, zz^3*v_13, zz^3*v_10, zz^3*v_11, zz^3*v_9, -zz^2*v_14 ]
+M2ROW [ zz*v_8, zz*v_7, zz*v_4, v_6, zz*v_2, zz^2*v_8 ]
+M2ZERO []
+M2TWO 1 4 6 4
+M2ROW [ v_14, 0, 0, v_8 ]
+M2ROW [ -zz^3*v_13, 0, 0, zz*v_7 ]
+M2ROW [ -zz^3*v_11, 0, 0, v_6 ]
+M2ROW [ -zz^3*v_10, 0, 0, zz*v_4 ]
+M2ROW [ -zz^3*v_9, 0, 0, zz*v_2 ]
+M2ROW [ zz*v_14, 0, 0, zz^3*v_8 ]

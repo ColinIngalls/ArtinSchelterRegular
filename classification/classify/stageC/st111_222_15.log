@@ -1,0 +1,38 @@
+Magma V2.25-7     Sat Oct 10 2026 10:57:47 on ottawa   [Seed = 2701236698]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st111_222_15.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [111 222 15] toric-solving...
+    ToricSolver: 6 equations, 15 variables, rank 5, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [111 222 15] STUCK after toric solve (13 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [111 222 15] t-space round 1: relation 1 of 13 is linear in t3 -- eliminating (9 toric parameter(s) remain after this).
+  [111 222 15] t-space round 2: relation 2 of 12 is linear in t4 -- eliminating (8 toric parameter(s) remain after this).
+  [111 222 15] t-space round 3: relation 2 of 11 is linear in t6 -- eliminating (7 toric parameter(s) remain after this).
+  [111 222 15] t-space elimination: STUCK after 3 round(s) -- no leftover relation is linear in any of the 7 remaining toric parameter(s) with a coefficient that is nonzero on the component (4 skipped).
+[111 222 15] ELIM: 11 steps (11 eliminations, transforms []), 6 free
+VERDICT 111 222 15 DEAD_TWO_GENERATOR method=ELIM pair=[ 2, 3 ] confined_relations=2 (1.2s)
+
+Total time: 1.730 seconds, Total memory usage: 32.09MB

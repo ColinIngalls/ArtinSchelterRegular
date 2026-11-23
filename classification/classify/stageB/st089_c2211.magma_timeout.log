@@ -1,0 +1,6 @@
+Magma V2.25-7     Mon Sep 28 2026 07:57:37 on ottawa   [Seed = 2944373692]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st089_c2211.m"
+STRATUM 89 NC=14 blocks=[ 4x4, 4x4, 2x6, 6x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+bash: line 1: 18573 Killed                  nice -n 5 magma st089_c2211.m

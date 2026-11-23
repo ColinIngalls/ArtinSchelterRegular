@@ -1,0 +1,225 @@
+Magma V2.25-7     Sat Oct 24 2026 17:03:15 on ottawa   [Seed = 3188312571]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageKM/st112_222_8g2.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+  [112 222 8g2] toric-solving...
+    ToricSolver: 6 equations, 16 variables, rank 6, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [112 222 8g2] STUCK after toric solve (11 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [112 222 8g2] t-space round 1: relation 1 of 11 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [112 222 8g2] t-space round 2: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [112 222 8g2] t-space round 2: relation 1 of 10 is linear in t3 -- eliminating (8 toric parameter(s) remain after this).
+  [112 222 8g2] t-space round 3: relation 1 of 6 is linear in t1 -- eliminating (7 toric parameter(s) remain after this).
+  [112 222 8g2] t-space round 4: relation 1 of 3 is linear in t5 -- eliminating (6 toric parameter(s) remain after this).
+  [112 222 8g2] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+VERDICT 112 222 8g2 CANDIDATE method=TORIC_LINEAR dims=[] (1.9s)
+REL 112 222 8g2 x1*x2 + (z*s1*$.1*$.5^2*$.6 + $.1*$.6^3)/($.2^2*$.3*$.5 + -z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x3^2 + (z*s1*$.1*$.4*$.5^2 + $.1*$.4*$.6^2)/($.2^2*$.3*$.5 + -z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x3*x4 + (z*s1*$.1*$.2*$.5^2 + $.1*$.2*$.6^2)/($.2^2*$.3*$.5 + -z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x4*x3 + z*s1*$.1/($.2 + -1*$.4)*x4^2
+REL 112 222 8g2 x1*x3 + (-1*$.3*$.5 + z/s1*$.4*$.6)/($.3*$.6 + -1*$.4*$.5)*x3*x1 + (-1*$.3^2 + z/s1*$.4^2)/($.3*$.6 + -1*$.4*$.5)*x4*x1
+REL 112 222 8g2 x1*x4 + ($.5^2 + -z/s1*$.6^2)/($.3*$.6 + -1*$.4*$.5)*x3*x1 + ($.3*$.5 + -z/s1*$.4*$.6)/($.3*$.6 + -1*$.4*$.5)*x4*x1
+REL 112 222 8g2 x2*x1 + (s1^2*$.1*$.5^2*$.6 + -z*s1*$.1*$.6^3)/($.2^2*$.3*$.5 + -z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x3^2 + (s1^2*$.1*$.2*$.5^2 + -z*s1*$.1*$.2*$.6^2)/($.2^2*$.3*$.5 + -z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x3*x4 + (s1^2*$.1*$.4*$.5^2 + -z*s1*$.1*$.4*$.6^2)/($.2^2*$.3*$.5 + -z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x4*x3 + s1^2*$.1/($.2 + -1*$.4)*x4^2
+REL 112 222 8g2 x2*x3 + ($.2*$.6 + z*s1*$.3*$.5)/($.2*$.5 + -1*$.3*$.6)*x3*x2 + ($.2^2 + z*s1*$.3^2)/($.2*$.5 + -1*$.3*$.6)*x4*x2
+REL 112 222 8g2 x2*x4 + (-z*s1*$.5^2 + -1*$.6^2)/($.2*$.5 + -1*$.3*$.6)*x3*x2 + (-1*$.2*$.6 + -z*s1*$.3*$.5)/($.2*$.5 + -1*$.3*$.6)*x4*x2
+MODULI 112 222 8g2 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=2
+DONE 112 222 8g2 (2.1s)
+KMDUAL 112 222 8g2 [ 4, 6, 4, 1 ] seed=1
+KMORDER 112 222 8g2 [ 1, 2, 3, 4 ] complete=false i=1 maxdeg=11 (0.6s)
+KMORDER 112 222 8g2 [ 2, 3, 4, 1 ] complete=false i=1 maxdeg=11 (4.2s)
+KMORDER 112 222 8g2 [ 4, 1, 2, 3 ] complete=false i=1 maxdeg=11 (6.8s)
+KMORDER 112 222 8g2 [ 3, 4, 1, 2 ] complete=true  (6.8s)
+KMTIP 1 [ 3, 3, 4 ]
+KMTIP 1 [ 3, 4, 4 ]
+KMTIP 1 [ 1, 1 ]
+KMTIP 1 [ 1, 2 ]
+KMTIP 1 [ 1, 3 ]
+KMTIP 1 [ 1, 4 ]
+KMTIP 1 [ 2, 3 ]
+KMTIP 1 [ 2, 4 ]
+KMTIP 2 [ 3, 3, 4 ]
+KMTIP 2 [ 3, 3, 6 ]
+KMTIP 2 [ 3, 4, 4 ]
+KMTIP 2 [ 3, 4, 6 ]
+KMTIP 2 [ 1, 1 ]
+KMTIP 2 [ 1, 2 ]
+KMTIP 2 [ 1, 3 ]
+KMTIP 2 [ 1, 4 ]
+KMTIP 2 [ 1, 5 ]
+KMTIP 2 [ 1, 6 ]
+KMTIP 2 [ 1, 7 ]
+KMTIP 2 [ 1, 8 ]
+KMTIP 2 [ 2, 3 ]
+KMTIP 2 [ 2, 4 ]
+KMTIP 2 [ 2, 5 ]
+KMTIP 2 [ 2, 6 ]
+KMTIP 2 [ 5, 1 ]
+KMTIP 2 [ 5, 2 ]
+KMTIP 2 [ 5, 3 ]
+KMTIP 2 [ 5, 4 ]
+KMTIP 2 [ 5, 5 ]
+KMTIP 2 [ 5, 6 ]
+KMTIP 2 [ 5, 7 ]
+KMTIP 2 [ 5, 8 ]
+KMTIP 2 [ 6, 1 ]
+KMTIP 2 [ 6, 2 ]
+KMTIP 2 [ 6, 3 ]
+KMTIP 2 [ 6, 4 ]
+KMTIP 2 [ 6, 5 ]
+KMTIP 2 [ 6, 6 ]
+KMTIP 2 [ 6, 7 ]
+KMTIP 2 [ 6, 8 ]
+KMTIP 2 [ 7, 1 ]
+KMTIP 2 [ 7, 2 ]
+KMTIP 2 [ 7, 3 ]
+KMTIP 2 [ 7, 4 ]
+KMTIP 2 [ 7, 5 ]
+KMTIP 2 [ 7, 6 ]
+KMTIP 2 [ 7, 7 ]
+KMTIP 2 [ 7, 8 ]
+KMTIP 2 [ 8, 1 ]
+KMTIP 2 [ 8, 2 ]
+KMTIP 2 [ 8, 3 ]
+KMTIP 2 [ 8, 4 ]
+KMTIP 2 [ 8, 5 ]
+KMTIP 2 [ 8, 6 ]
+KMTIP 2 [ 8, 7 ]
+KMTIP 2 [ 8, 8 ]
+KMTIP 3 [ 2, 1, 7 ]
+KMTIP 3 [ 2, 1, 10 ]
+KMTIP 3 [ 3, 1, 10 ]
+KMTIP 3 [ 3, 3, 4 ]
+KMTIP 3 [ 3, 4, 4 ]
+KMTIP 3 [ 1, 1 ]
+KMTIP 3 [ 1, 2 ]
+KMTIP 3 [ 1, 3 ]
+KMTIP 3 [ 1, 4 ]
+KMTIP 3 [ 1, 5 ]
+KMTIP 3 [ 1, 6 ]
+KMTIP 3 [ 1, 8 ]
+KMTIP 3 [ 1, 9 ]
+KMTIP 3 [ 2, 3 ]
+KMTIP 3 [ 2, 4 ]
+KMTIP 3 [ 5, 1 ]
+KMTIP 3 [ 5, 2 ]
+KMTIP 3 [ 5, 3 ]
+KMTIP 3 [ 5, 4 ]
+KMTIP 3 [ 5, 5 ]
+KMTIP 3 [ 5, 6 ]
+KMTIP 3 [ 5, 7 ]
+KMTIP 3 [ 5, 8 ]
+KMTIP 3 [ 5, 9 ]
+KMTIP 3 [ 5, 10 ]
+KMTIP 3 [ 6, 1 ]
+KMTIP 3 [ 6, 2 ]
+KMTIP 3 [ 6, 3 ]
+KMTIP 3 [ 6, 4 ]
+KMTIP 3 [ 6, 5 ]
+KMTIP 3 [ 6, 6 ]
+KMTIP 3 [ 6, 7 ]
+KMTIP 3 [ 6, 8 ]
+KMTIP 3 [ 6, 9 ]
+KMTIP 3 [ 6, 10 ]
+KMTIP 3 [ 7, 1 ]
+KMTIP 3 [ 7, 2 ]
+KMTIP 3 [ 7, 3 ]
+KMTIP 3 [ 7, 4 ]
+KMTIP 3 [ 7, 5 ]
+KMTIP 3 [ 7, 6 ]
+KMTIP 3 [ 7, 7 ]
+KMTIP 3 [ 7, 8 ]
+KMTIP 3 [ 7, 9 ]
+KMTIP 3 [ 7, 10 ]
+KMTIP 3 [ 8, 1 ]
+KMTIP 3 [ 8, 2 ]
+KMTIP 3 [ 8, 3 ]
+KMTIP 3 [ 8, 4 ]
+KMTIP 3 [ 8, 5 ]
+KMTIP 3 [ 8, 6 ]
+KMTIP 3 [ 8, 7 ]
+KMTIP 3 [ 8, 8 ]
+KMTIP 3 [ 8, 9 ]
+KMTIP 3 [ 8, 10 ]
+KMTIP 3 [ 9, 1 ]
+KMTIP 3 [ 9, 2 ]
+KMTIP 3 [ 9, 3 ]
+KMTIP 3 [ 9, 4 ]
+KMTIP 3 [ 9, 5 ]
+KMTIP 3 [ 9, 6 ]
+KMTIP 3 [ 9, 7 ]
+KMTIP 3 [ 9, 8 ]
+KMTIP 3 [ 9, 9 ]
+KMTIP 3 [ 9, 10 ]
+KMTIP 3 [ 10, 1 ]
+KMTIP 3 [ 10, 2 ]
+KMTIP 3 [ 10, 3 ]
+KMTIP 3 [ 10, 4 ]
+KMTIP 3 [ 10, 5 ]
+KMTIP 3 [ 10, 6 ]
+KMTIP 3 [ 10, 7 ]
+KMTIP 3 [ 10, 8 ]
+KMTIP 3 [ 10, 9 ]
+KMTIP 3 [ 10, 10 ]
+KMTIP 4 [ 2, 1, 7 ]
+KMTIP 4 [ 3, 3, 4 ]
+KMTIP 4 [ 3, 4, 4 ]
+KMTIP 4 [ 1, 1 ]
+KMTIP 4 [ 1, 2 ]
+KMTIP 4 [ 1, 3 ]
+KMTIP 4 [ 1, 4 ]
+KMTIP 4 [ 1, 6 ]
+KMTIP 4 [ 2, 3 ]
+KMTIP 4 [ 2, 4 ]
+KMTIP 4 [ 5, 1 ]
+KMTIP 4 [ 5, 2 ]
+KMTIP 4 [ 5, 3 ]
+KMTIP 4 [ 5, 4 ]
+KMTIP 4 [ 5, 5 ]
+KMTIP 4 [ 5, 6 ]
+KMTIP 4 [ 5, 7 ]
+KMTIP 4 [ 5, 8 ]
+KMTIP 4 [ 6, 1 ]
+KMTIP 4 [ 6, 2 ]
+KMTIP 4 [ 6, 3 ]
+KMTIP 4 [ 6, 4 ]
+KMTIP 4 [ 6, 5 ]
+KMTIP 4 [ 6, 6 ]
+KMTIP 4 [ 6, 7 ]
+KMTIP 4 [ 6, 8 ]
+KMTIP 4 [ 7, 1 ]
+KMTIP 4 [ 7, 2 ]
+KMTIP 4 [ 7, 3 ]
+KMTIP 4 [ 7, 4 ]
+KMTIP 4 [ 7, 5 ]
+KMTIP 4 [ 7, 6 ]
+KMTIP 4 [ 7, 7 ]
+KMTIP 4 [ 7, 8 ]
+KMTIP 4 [ 8, 1 ]
+KMTIP 4 [ 8, 2 ]
+KMTIP 4 [ 8, 3 ]
+KMTIP 4 [ 8, 4 ]
+KMTIP 4 [ 8, 5 ]
+KMTIP 4 [ 8, 6 ]
+KMTIP 4 [ 8, 7 ]
+KMTIP 4 [ 8, 8 ]
+KMVERDICT 112 222 8g2 FINITE_GB order=[ 3, 4, 1, 2 ] seed=1 (6.8s)
+
+Total time: 9.640 seconds, Total memory usage: 32.09MB

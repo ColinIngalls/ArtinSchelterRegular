@@ -1,0 +1,167 @@
+Magma V2.25-7     Sat Oct 17 2026 08:20:59 on ottawa   [Seed = 898381774]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st120_222_52__046.ub2.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [120 222 52] toric-solving...
+    ToricSolver: 17 equations, 19 variables, rank 6, nullity 13
+      invariant factors > 1: [ 2 ]
+[120 222 52] ELIM: U2 needs a root: adjoin $.1^2 - z, Ls -> 1; restarting
+[120 222 52] ELIM: 17 steps (17 eliminations, transforms [ S2 ]), 5 free
+VERDICT 120 222 52 CANDIDATE method=ELIM_EXT[$.1^2 - z;s=t^1]_SPLIT2 dims=[] (41.3s)
+REL 120 222 52 x1^2 + ($.1*$.1*$.5 - $.1*$.2*$.4)/$.5^2*x2*x4 + -z*$.2/$.5*x3*x2 + ((-z + 1)*$.1*$.1*$.5 + ((z - 1)*$.1 - z)*$.2*$.4)/$.5^2*x4*x2
+REL 120 222 52 x1*x2 + $.1*x2*x1 + ((z*$.1 - 1)*$.1*$.5 + (-z*$.1 + 1)*$.2*$.4)/($.3*$.5)*x3*x4 + ((-z*$.1 + 1)*$.1*$.5 + (z*$.1 - 1)*$.2*$.4)/($.3*$.5)*x4*x3
+REL 120 222 52 x1*x3 + ($.1*$.3*$.5 + (-1/2*z*$.1 - 1/2)*$.2*$.3*$.4)/($.1*$.5^2 - $.2*$.4*$.5)*x2^2 + z*$.1*$.5/($.1*$.5 - $.2*$.4)*x3*x1 + (((z - 1)*$.1 + z)*$.1*$.4*$.5 + (-z + 1)*$.1*$.2*$.4^2)/($.1*$.5^2 - $.2*$.4*$.5)*x4*x1
+REL 120 222 52 x1*x4 + (1/2*z*$.1 - 1/2)*$.2*$.3/($.1*$.5 - $.2*$.4)*x2^2 + -z*$.2*$.5/($.1*$.5 - $.2*$.4)*x3*x1 + ((-z + 1)*$.1*$.1*$.5 + ((z - 1)*$.1 - z)*$.2*$.4)/($.1*$.5 - $.2*$.4)*x4*x1
+REL 120 222 52 x2*x3 + $.4/$.5*x2*x4 + $.1*x3*x2 + $.1*$.4/$.5*x4*x2
+REL 120 222 52 x3^2 + $.1/$.2*x3*x4 + (z*$.1*$.1*$.5 + (-z*$.1 + 1)*$.2*$.4)/($.2*$.5)*x4*x3 + ((z*$.1 + 1)*$.1*$.4*$.5 - z*$.1*$.2*$.4^2)/($.2*$.5^2)*x4^2
+MODULI 120 222 52 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 120 222 52 (42.0s)
+OB2POINT 120 222 52 dimA3=20 syz=4 dimZ=15 dimB=14 homRR=36 HH2=1 (expected HH2=1 KSrank=0) (0.5s)
+OB2DIMS 120 222 52 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+OB2NAK 120 222 52 dim W4 = 1
+OB2NAK 120 222 52 sigma0 = [
+-z + 1,
+0,
+0,
+0,
+0,
+z,
+0,
+0,
+0,
+0,
+-1,
+0,
+0,
+0,
+0,
+-1
+] (diagonal: true)
+OB2NAK 120 222 52 e1 sigma1 = [
+544/131815*z*KK.1 + 272/131815,
+0,
+0,
+0,
+0,
+544/131815*KK.1 + 1/131815*(-272*z + 272),
+0,
+0,
+0,
+0,
+1/84757045*(413712*z - 413712)*KK.1 - 1382304/84757045*z,
+1/2067245*(13872*z - 13872)*KK.1 + 41616/2067245*z,
+0,
+0,
+1/84757045*(1635216*z - 1635216)*KK.1 - 958512/84757045*z,
+1/84757045*(-413712*z + 413712)*KK.1 + 1382304/84757045*z
+]
+OB2NAKBLOCK 120 222 52 e1 eigenvalue -z + 1 indices [ 1 ]: block [
+544/131815*z*KK.1 + 272/131815
+] -> scalar (eigenvalue moves)
+OB2NAKMU 120 222 52 e1 lambda=-z + 1 idx=[ 1 ] charpoly=[
+-544/131815*z*KK.1 - 272/131815,
+1
+] roots=[
+<544/131815*z*KK.1 + 272/131815, 1>
+]
+OB2NAKBLOCK 120 222 52 e1 eigenvalue z indices [ 2 ]: block [
+544/131815*KK.1 + 1/131815*(-272*z + 272)
+] -> scalar (eigenvalue moves)
+OB2NAKMU 120 222 52 e1 lambda=z idx=[ 2 ] charpoly=[
+-544/131815*KK.1 + 1/131815*(272*z - 272),
+1
+] roots=[
+<544/131815*KK.1 + 1/131815*(-272*z + 272), 1>
+]
+OB2NAKBLOCK 120 222 52 e1 eigenvalue -1 indices [ 3, 4 ]: block [
+1/84757045*(413712*z - 413712)*KK.1 - 1382304/84757045*z,
+1/2067245*(13872*z - 13872)*KK.1 + 41616/2067245*z,
+1/84757045*(1635216*z - 1635216)*KK.1 - 958512/84757045*z,
+1/84757045*(-413712*z + 413712)*KK.1 + 1382304/84757045*z
+] -> non-scalar (eigenvalues split)
+OB2NAKMU 120 222 52 e1 lambda=-1 idx=[ 3, 4 ] charpoly=[
+2663424/17375194225*KK.1 + 1/17375194225*(1997568*z - 1997568),
+0,
+1
+] roots=[
+<1/131815*(-1632*z + 1632)*KK.1 - 816/131815*z, 1>,
+<1/131815*(1632*z - 1632)*KK.1 + 816/131815*z, 1>
+]
+OB2ATOMS 120 222 52 e1 surviving 7 of 13: [
+[ 0, 0, 1, 1 ],
+[ 0, 0, 2, 2 ],
+[ 0, 3, 0, 1 ],
+[ 1, 1, 0, 0 ],
+[ 1, 1, 1, 1 ],
+[ 2, 2, 0, 0 ],
+[ 3, 0, 1, 0 ]
+]
+OB2ATOMS 120 222 52 e1 surviving 7 of 13: [
+[ 0, 0, 1, 1 ],
+[ 0, 0, 2, 2 ],
+[ 0, 3, 1, 0 ],
+[ 1, 1, 0, 0 ],
+[ 1, 1, 1, 1 ],
+[ 2, 2, 0, 0 ],
+[ 3, 0, 0, 1 ]
+]
+OB2UBASIS 120 222 52 e1 [
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+-779/1286*z*KK.1 + 779/1286,
+697/1286*z*KK.1 - 697/1286,
+0,
+0,
+779/1286*z*KK.1 + 507/1286,
+-697/1286*z*KK.1 + 697/1286
+] (absolute field degree 4)
+UDIAG omega vs w0: proportional true, reversed proportional false, supports equal true
+UBASIS applied: 40 words
+UDIAG 120 222 52 omega words 40, allowed words in B 36; best permutation [ 1, 2, 3, 4 ] leaves 12 words outside: [
+[ 3, 4, 3, 4 ],
+[ 1, 1, 4, 1 ],
+[ 4, 1, 1, 1 ],
+[ 4, 3, 4, 3 ],
+[ 2, 2, 1, 1 ],
+[ 1, 4, 1, 1 ],
+[ 2, 1, 2, 1 ],
+[ 1, 1, 2, 2 ],
+[ 1, 2, 1, 2 ],
+[ 1, 2, 2, 1 ],
+[ 1, 1, 1, 4 ],
+[ 2, 1, 1, 2 ]
+]
+URESULT 120 222 52 target_stratum 46 hits [] reasons { support } (0.1s)
+UDONE 120 222 52
+
+Total time: 44.060 seconds, Total memory usage: 32.09MB

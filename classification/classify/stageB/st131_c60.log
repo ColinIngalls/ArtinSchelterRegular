@@ -1,0 +1,12 @@
+Magma V2.25-7     Fri Oct  2 2026 20:13:10 on ottawa   [Seed = 1757563446]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st131_c60.m"
+STRATUM 131 NC=33 blocks=[ 10x10, 6x6 ] ONLY combo=[ 6, 0 ] combos=1
+
+Current total memory usage: 55610.4MB, failed memory request: 4611.0MB
+System error: Out of memory.
+All virtual memory has been exhausted so Magma cannot perform this statement.
+STRATUM 131 DONE (11350.6s)
+
+Total time: 9221.110 seconds, Total memory usage: 55610.38MB

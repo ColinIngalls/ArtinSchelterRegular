@@ -1,0 +1,101 @@
+== F45_s1.cert
+  ok   (1) rank r = 6
+  ok   (1) rank S3 = 44
+  ok   (2) sigma S3 = 0, rank sigma = 4
+  ok   (3) dim Hom(R,R) = 36
+  ok   (3) dim T_q D_3 = 96 - rank Cond - 36 = 16
+  ok   (3) dim orbit = rank(Hom + B) - 36 = 15
+  ok   (4) phi1 tangent: sigma1 S3 + sigma S3(phi1) = 0
+  ok   (4) phi1 not in Hom(R,R) + orbit
+  ok   (5) y A = 0
+  ok   (5) y b != 0
+VERIFIED F45_s1: the order-2 lifting system is inconsistent (y b = 1894528*z^3)
+== F45_s2.cert
+  ok   (1) rank r = 6
+  ok   (1) rank S3 = 44
+  ok   (2) sigma S3 = 0, rank sigma = 4
+  ok   (3) dim Hom(R,R) = 36
+  ok   (3) dim T_q D_3 = 96 - rank Cond - 36 = 16
+  ok   (3) dim orbit = rank(Hom + B) - 36 = 15
+  ok   (4) phi1 tangent: sigma1 S3 + sigma S3(phi1) = 0
+  ok   (4) phi1 not in Hom(R,R) + orbit
+  ok   (5) y A = 0
+  ok   (5) y b != 0
+VERIFIED F45_s2: the order-2 lifting system is inconsistent (y b = 22425768*z^3)
+== F47_s1.cert
+  ok   (1) rank r = 6
+  ok   (1) rank S3 = 44
+  ok   (2) sigma S3 = 0, rank sigma = 4
+  ok   (3) dim Hom(R,R) = 36
+  ok   (3) dim T_q D_3 = 96 - rank Cond - 36 = 16
+  ok   (3) dim orbit = rank(Hom + B) - 36 = 15
+  ok   (4) phi1 tangent: sigma1 S3 + sigma S3(phi1) = 0
+  ok   (4) phi1 not in Hom(R,R) + orbit
+  ok   (5) y A = 0
+  ok   (5) y b != 0
+VERIFIED F47_s1: the order-2 lifting system is inconsistent (y b = -265696*z^3)
+== F47_s2.cert
+  ok   (1) rank r = 6
+  ok   (1) rank S3 = 44
+  ok   (2) sigma S3 = 0, rank sigma = 4
+  ok   (3) dim Hom(R,R) = 36
+  ok   (3) dim T_q D_3 = 96 - rank Cond - 36 = 16
+  ok   (3) dim orbit = rank(Hom + B) - 36 = 15
+  ok   (4) phi1 tangent: sigma1 S3 + sigma S3(phi1) = 0
+  ok   (4) phi1 not in Hom(R,R) + orbit
+  ok   (5) y A = 0
+  ok   (5) y b != 0
+VERIFIED F47_s2: the order-2 lifting system is inconsistent (y b = -1410*z^3)
+== F49_s1.cert
+  ok   (1) rank r = 6
+  ok   (1) rank S3 = 44
+  ok   (2) sigma S3 = 0, rank sigma = 4
+  ok   (3) dim Hom(R,R) = 36
+  ok   (3) dim T_q D_3 = 96 - rank Cond - 36 = 16
+  ok   (3) dim orbit = rank(Hom + B) - 36 = 15
+  ok   (4) phi1 tangent: sigma1 S3 + sigma S3(phi1) = 0
+  ok   (4) phi1 not in Hom(R,R) + orbit
+  ok   (5) y A = 0
+  ok   (5) y b != 0
+VERIFIED F49_s1: the order-2 lifting system is inconsistent (y b = -15050452691212800*z)
+== F49_s2.cert
+  ok   (1) rank r = 6
+  ok   (1) rank S3 = 44
+  ok   (2) sigma S3 = 0, rank sigma = 4
+  ok   (3) dim Hom(R,R) = 36
+  ok   (3) dim T_q D_3 = 96 - rank Cond - 36 = 16
+  ok   (3) dim orbit = rank(Hom + B) - 36 = 15
+  ok   (4) phi1 tangent: sigma1 S3 + sigma S3(phi1) = 0
+  ok   (4) phi1 not in Hom(R,R) + orbit
+  ok   (5) y A = 0
+  ok   (5) y b != 0
+VERIFIED F49_s2: the order-2 lifting system is inconsistent (y b = -4841144446063500*z)
+== F51_s1.cert
+  ok   (1) rank r = 6
+  ok   (1) rank S3 = 44
+  ok   (2) sigma S3 = 0, rank sigma = 4
+  ok   (3) dim Hom(R,R) = 36
+  ok   (3) dim T_q D_3 = 96 - rank Cond - 36 = 16
+  ok   (3) dim orbit = rank(Hom + B) - 36 = 15
+  ok   (4) phi1 tangent: sigma1 S3 + sigma S3(phi1) = 0
+  ok   (4) phi1 not in Hom(R,R) + orbit
+  ok   (5) y A = 0
+  ok   (5) y b != 0
+VERIFIED F51_s1: the order-2 lifting system is inconsistent (y b = 408865449308477961912*z)
+== F51_s2.cert
+  ok   (1) rank r = 6
+  ok   (1) rank S3 = 44
+  ok   (2) sigma S3 = 0, rank sigma = 4
+  ok   (3) dim Hom(R,R) = 36
+  ok   (3) dim T_q D_3 = 96 - rank Cond - 36 = 16
+  ok   (3) dim orbit = rank(Hom + B) - 36 = 15
+  ok   (4) phi1 tangent: sigma1 S3 + sigma S3(phi1) = 0
+  ok   (4) phi1 not in Hom(R,R) + orbit
+  ok   (5) y A = 0
+  ok   (5) y b != 0
+VERIFIED F51_s2: the order-2 lifting system is inconsistent (y b = 3665313864087120*z)
+== control
+rank S3 = 44
+dim Z = 16, dim B (orbit) = 15, dim Hom(R,R) = 36
+order-2 system: rank A = 396, rank [A|b] = 396
+CONTROL F41_s1: SOLVABLE (unobstructed), as expected

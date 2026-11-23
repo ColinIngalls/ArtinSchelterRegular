@@ -1,0 +1,86 @@
+Magma V2.25-7     Sat Oct 17 2026 08:16:13 on ottawa   [Seed = 2753407318]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st120_222_31.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [120 222 31] toric-solving...
+    ToricSolver: 6 equations, 17 variables, rank 4, nullity 13
+      all invariant factors are 1 -- no roots needed
+  [120 222 31] STUCK after toric solve (21 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [120 222 31] t-space round 1: relation 1 of 21 is linear in t4 -- eliminating (12 toric parameter(s) remain after this).
+  [120 222 31] t-space round 2: relation 1 of 18 is linear in t3 -- eliminating (11 toric parameter(s) remain after this).
+  [120 222 31] t-space round 3: relation 1 of 13 is linear in t5 -- eliminating (10 toric parameter(s) remain after this).
+  [120 222 31] t-space round 4: relation 1 of 4 is linear in t2 -- eliminating (9 toric parameter(s) remain after this).
+  [120 222 31] t-space round 5: relation 1 of 3 is linear in t2 -- eliminating (8 toric parameter(s) remain after this).
+  [120 222 31] t-space round 6: relation 1 of 2 is linear in t2 -- eliminating (7 toric parameter(s) remain after this).
+  [120 222 31] t-space round 7: relation 1 of 1 is linear in t5 -- eliminating (6 toric parameter(s) remain after this).
+  [120 222 31] t-space elimination: all leftover relations vanished after 7 round(s) -- SOLVED
+VERDICT 120 222 31 CANDIDATE method=TORIC_LINEAR dims=[] (0.8s)
+REL 120 222 31 x1*x2 + 1/2*$.6/($.5 - 1/2*z*$.6)*x2*x1 + (1/2*(z - 1)*$.2*$.5^2*$.6 + $.2*$.5*$.6^2 - 1/2*z*$.2*$.6^3)/($.3^2*$.5*$.6 - 1/2*z*$.3^2*$.6^2 - 2*$.3*$.4*$.5^2 + z*$.3*$.4*$.5*$.6 + 2*z*$.4^2*$.5^2 + (-2*z + 2)*$.4^2*$.5*$.6 - 1/2*$.4^2*$.6^2)*x3*x4 + (1/2*(-z + 1)*$.2*$.5^2*$.6 - $.2*$.5*$.6^2 + 1/2*z*$.2*$.6^3)/($.3^2*$.5*$.6 - 1/2*z*$.3^2*$.6^2 - 2*$.3*$.4*$.5^2 + z*$.3*$.4*$.5*$.6 + 2*z*$.4^2*$.5^2 + (-2*z + 2)*$.4^2*$.5*$.6 - 1/2*$.4^2*$.6^2)*x4*x3
+REL 120 222 31 x1*x3 + ((-z + 1)*$.1*$.3 - $.1*$.4)/($.3*$.6 - $.4*$.5)*x2^2 + (-$.3*$.5 + 2*z*$.4*$.5 + (-z + 1)*$.4*$.6)/($.3*$.6 - $.4*$.5)*x3*x1 + ($.3^2*$.6 - 2*$.3*$.4*$.5 + 2*z*$.4^2*$.5 + (-z + 1)*$.4^2*$.6)/($.3*$.6^2 - $.4*$.5*$.6)*x4*x1
+REL 120 222 31 x1*x4 + ((z - 1)*$.1*$.5 + $.1*$.6)/($.3*$.6 - $.4*$.5)*x2^2 + ($.5^2 - 2*z*$.5*$.6 + (z - 1)*$.6^2)/($.3*$.6 - $.4*$.5)*x3*x1 + (-$.3*$.5*$.6 + 2*$.4*$.5^2 - 2*z*$.4*$.5*$.6 + (z - 1)*$.4*$.6^2)/($.3*$.6^2 - $.4*$.5*$.6)*x4*x1
+REL 120 222 31 x2*x3 + (1/2*(-z + 1)*$.3*$.5*$.6 + (z - 1)*$.4*$.5^2 + $.4*$.5*$.6 - 1/2*z*$.4*$.6^2)/($.3*$.5*$.6 - 1/2*z*$.3*$.6^2 - $.4*$.5^2 + 1/2*z*$.4*$.5*$.6)*x3*x2 + (1/2*(-z + 1)*$.3^2*$.6 + (z - 1)*$.3*$.4*$.5 + $.4^2*$.5 - 1/2*z*$.4^2*$.6)/($.3*$.5*$.6 - 1/2*z*$.3*$.6^2 - $.4*$.5^2 + 1/2*z*$.4*$.5*$.6)*x4*x2
+REL 120 222 31 x2*x4 + (1/2*(-z + 1)*$.5^2*$.6 - $.5*$.6^2 + 1/2*z*$.6^3)/($.3*$.5*$.6 - 1/2*z*$.3*$.6^2 - $.4*$.5^2 + 1/2*z*$.4*$.5*$.6)*x3*x2 + (1/2*(-z + 1)*$.3*$.5*$.6 - $.4*$.5*$.6 + 1/2*z*$.4*$.6^2)/($.3*$.5*$.6 - 1/2*z*$.3*$.6^2 - $.4*$.5^2 + 1/2*z*$.4*$.5*$.6)*x4*x2
+REL 120 222 31 x3^2 + $.4/$.6*x3*x4 + $.4/$.6*x4*x3 + (-$.3^2*$.6 + 2*$.3*$.4*$.5 - 2*z*$.4^2*$.5 + (z - 1)*$.4^2*$.6)/($.5^2*$.6 - 2*z*$.5*$.6^2 + (z - 1)*$.6^3)*x4^2
+MODULI 120 222 31 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 120 222 31 (1.0s)
+ISUPPORT 120 222 31 [ 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 ]
+IETA 120 222 31 [
+-z + 1,
+z,
+-1,
+-1
+]
+ISTAB 120 222 31 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 2, 1, 3, 4 ],
+[ 1, 2, 4, 3 ],
+[ 2, 1, 4, 3 ]
+], galois [ 1, 5 ], dimQ 6, others [ st120_222_12, st120_222_13, st120_222_2, st120_222_31, st120_222_32, st120_222_39, st120_222_40, st120_222_45, st120_222_46, st120_222_47, st120_222_52 ] dims [ 6, 6, 8, 6, 6, 6, 6, 6, 6, 6, 5 ]
+ISAME 120 222 31 id st120_222_31 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 120 222 31 id st120_222_31 pi=[ 1, 2, 4, 3 ] k=1
+ISAME 120 222 31 id st120_222_32 pi=[ 2, 1, 3, 4 ] k=5
+ISAME 120 222 31 id st120_222_32 pi=[ 2, 1, 4, 3 ] k=5
+IFAMILY 120 222 31 matches [ st120_222_32, st120_222_31 ] (0.4s)
+ITWIST 120 222 31 G finite: invariants [ 1, 1, 3 ], order 3 (mod scalars: /gcd with 4), exponent 3, K has mu_6
+ISAME 120 222 31 tw[ 1, 2, 0 ] st120_222_31 pi=[ 1, 2, 3, 4 ] k=5
+ISAME 120 222 31 tw[ 1, 2, 0 ] st120_222_31 pi=[ 1, 2, 4, 3 ] k=5
+ISAME 120 222 31 tw[ 1, 2, 0 ] st120_222_32 pi=[ 2, 1, 3, 4 ] k=1
+ISAME 120 222 31 tw[ 1, 2, 0 ] st120_222_32 pi=[ 2, 1, 4, 3 ] k=1
+ITWISTED 120 222 31 t=zeta_3^[ 1, 2, 0 ] eta_ratio=[
+z - 1,
+-z,
+1,
+1
+] matches [ st120_222_32, st120_222_31 ]
+ITWISTED 120 222 31 t=zeta_3^[ 2, 1, 0 ] eta_ratio=[
+-z,
+z - 1,
+1,
+1
+] matches []
+ILAMBDA 120 222 31 rank_Lambda=13 jacobian_rank_wrt_Ft_vars=2 method=TORIC_LINEAR (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 120 222 31 (0.9s)
+
+Total time: 1.679 seconds, Total memory usage: 32.09MB

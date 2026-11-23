@@ -1,0 +1,53 @@
+Magma V2.25-7     Wed Sep 30 2026 10:38:53 on ottawa   [Seed = 569791918]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st101_2022_11.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 101 2022 11 CANDIDATE method=RATIONAL dims=[] (2.0E-2s)
+REL 101 2022 11 x1^2 + $.1/$.3*x2^2
+REL 101 2022 11 x1*x3 + z*x3*x1
+REL 101 2022 11 x1*x4 + $.2/$.3*x3*x2 + -1*x4*x1
+REL 101 2022 11 x2*x3 + -z*x3*x2
+REL 101 2022 11 x2*x4 + z*$.2/$.1*x3*x1 + -1*x4*x2
+REL 101 2022 11 x3*x4 + x4*x3
+MODULI 101 2022 11 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=0
+DONE 101 2022 11 (3.0E-2s)
+ISUPPORT 101 2022 11 [ 3, 4, 5, 11, 13, 14, 15 ]
+IETA 101 2022 11 [
+z,
+-z,
+-1,
+1
+]
+ISTAB 101 2022 11 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 2, 1, 3, 4 ]
+], galois [ 1, 3 ], dimQ 3, others [ st101_0222_10, st101_0222_11, st101_0222_12, st101_0222_13, st101_0222_14, st101_0222_15, st101_0222_16, st101_0222_17, st101_0222_18, st101_0222_9, st101_2022_10, st101_2022_11, st101_2022_12, st101_2022_13, st101_2022_14, st101_2022_15, st101_2022_16, st101_2022_5, st101_2022_6, st101_2022_7, st101_2022_8, st101_2022_9 ] dims [ 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ]
+ISAME 101 2022 11 id st101_2022_11 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 101 2022 11 id st101_2022_11 pi=[ 2, 1, 3, 4 ] k=3
+IFAMILY 101 2022 11 matches [ st101_2022_11 ] (0.1s)
+ITWIST 101 2022 11 G positive-dimensional (rank L = 2)
+ILAMBDA 101 2022 11 rank_Lambda=4 jacobian_rank_wrt_Ft_vars=0 method=RATIONAL (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 101 2022 11 (0.1s)
+
+Total time: 0.990 seconds, Total memory usage: 32.09MB

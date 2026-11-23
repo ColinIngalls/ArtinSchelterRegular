@@ -1,0 +1,41 @@
+Magma V2.25-7     Wed Sep 30 2026 08:28:35 on ottawa   [Seed = 3761736406]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st066_21111_10.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 66 21111 10 CANDIDATE method=BINOMIAL dims=[] (6.0E-2s)
+REL 66 21111 10 x1*x2 + $.5/($.1^4*$.4)*x2*x1 + $.1^4*$.3/$.4*x4*x3
+REL 66 21111 10 x1*x3 + -K1.1*$.4/($.1*$.5)*x3*x1 + -K1.1*$.1^7*$.2/$.5*x4^2
+REL 66 21111 10 x1*x4 + K1.1/$.1*x4*x1
+REL 66 21111 10 x2*x3 + $.5/$.4*x3*x2
+REL 66 21111 10 x2*x4 + $.1^2*x4*x2
+REL 66 21111 10 x3*x4 + -K1.1*$.1*x4*x3
+MODULI 66 21111 10 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+DONE 66 21111 10 (8.0E-2s)
+KOSZUL 66 21111 10 dual_relations=10
+KOSZUL 66 21111 10 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 66 21111 10 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (0.1s, total 0.2s)
+KS 66 21111 10 dimA3=20 syzygies=4 (6.0E-2s)
+KSVERDICT 66 21111 10 COMPONENT HH2=2 KSrank=2 params=5 dimZ=16 dimB=14 homRR=36 (0.7s)
+
+Total time: 1.600 seconds, Total memory usage: 32.09MB

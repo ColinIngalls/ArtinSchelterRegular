@@ -1,0 +1,55 @@
+Magma V2.25-7     Thu Oct  8 2026 11:59:03 on ottawa   [Seed = 1340250352]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../stageNE/st089_2211_5.s1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [89 2211 5] toric-solving...
+    ToricSolver: 8 equations, 12 variables, rank 4, nullity 8
+      all invariant factors are 1 -- no roots needed
+  [89 2211 5] STUCK after toric solve (25 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [89 2211 5] t-space round 1: relation 1 of 25 is linear in t4 -- eliminating (7 toric parameter(s) remain after this).
+  [89 2211 5] t-space round 2: relation 1 of 22 is linear in t2 -- eliminating (6 toric parameter(s) remain after this).
+  [89 2211 5] t-space elimination: STUCK after 2 round(s) -- no leftover relation is linear in any of the 6 remaining toric parameter(s) with a coefficient that is nonzero on the component (0 skipped).
+[89 2211 5] ELIM: 11 steps (9 eliminations, transforms [ A, B ]), 5 free
+VERDICT 89 2211 5 CANDIDATE method=ELIM dims=[] (3.5s)
+REL 89 2211 5 x1^2 + (1/2*z*$.1^2 + 1/2*z^2*$.2^2)/($.2*$.5)*x4^2
+REL 89 2211 5 x1*x2 + -z^3*$.3/$.4*x2*x1 + (-z^3*$.1^2*$.3*$.4 - z^3*$.1*$.2*$.3^2 - $.1*$.2*$.4^2 - $.2^2*$.3*$.4)/($.1*$.2*$.4*$.5)*x3*x1
+REL 89 2211 5 x1*x3 + z^3*$.5/$.4*x2*x1 + (z^3*$.1^2*$.4 + z^3*$.1*$.2*$.3 + $.2^2*$.4)/($.1*$.2*$.4)*x3*x1
+REL 89 2211 5 x2^2 + ($.1^2*$.4 + $.1*$.2*$.3 - z*$.2^2*$.4)/($.1*$.2*$.5)*x2*x3 + $.3/$.5*x3*x2 + ($.1^2*$.3*$.4 + $.1*$.2*$.3^2 - z*$.1*$.2*$.4^2 - z*$.2^2*$.3*$.4)/($.1*$.2*$.5^2)*x3^2
+REL 89 2211 5 x2*x4 + ($.1^4*$.4 + $.1^3*$.2*$.3 - z*$.1*$.2^3*$.3 + z^2*$.2^4*$.4)/($.1^3*$.2*$.4 + z*$.1*$.2^3*$.4)*x4*x2 + ($.1^4*$.3*$.4 + $.1^3*$.2*$.3^2 - z*$.1^3*$.2*$.4^2 - 2*z*$.1^2*$.2^2*$.3*$.4 - z*$.1*$.2^3*$.3^2 + z^2*$.1*$.2^3*$.4^2 + z^2*$.2^4*$.3*$.4)/($.1^3*$.2*$.4*$.5 + z*$.1*$.2^3*$.4*$.5)*x4*x3
+REL 89 2211 5 x3*x4 + (-$.1^2*$.5 + z*$.2^2*$.5)/($.1^2*$.4 + z*$.2^2*$.4)*x4*x2 + (-$.1^2*$.3 + 2*z*$.1*$.2*$.4 + z*$.2^2*$.3)/($.1^2*$.4 + z*$.2^2*$.4)*x4*x3
+MODULI 89 2211 5 fibre_dim=4 centraliser_dim=6 orbit_dim=3 moduli=1 family_dim=1
+DONE 89 2211 5 (3.5s)
+KOSZUL 89 2211 5 dual_relations=10
+KOSZUL 89 2211 5 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.2s)
+KVERDICT 89 2211 5 NOT_PBW no quadratic GB in 48 orders (2.4s, total 5.9s)
+RTEST_D 89 2211 5 FAIL initial_spaces=8 pbw=4 pbw_wrong_dual_hilbert=4 (3.7s)
+RTEST_O 89 2211 5 FAIL x1:xi^2_term x2:xi^2_term x3:xi^2_term x4:xi^2_term x1op:xi^2_term x2op:xi^2_term x3op:xi^2_term x4op:xi^2_term (3.7s)
+RVERDICT 89 2211 5 NOT_PBW_NO_CERTIFICATE (3.7s, total 9.6s)
+NE 89 2211 5 point 8,41,23,38,34; normal-element ideal: 862 generators (1.5s)
+NE 89 2211 5 components (projdim:GB degrees): 0:1,1,1 0:1,1,1
+NETEST 89 2211 5 z=[0,1/21666331681*(-83200328464*z^3 - 9825969472*z^2 - 1160448256*z - 137049088),-16,0] projections_rank_0_0_0 op:projections_rank_0_0_0 | z=[0,1/21666331681*(-151273324480*z^3 - 17865399040*z^2 - 2109905920*z - 249180160),-33,0] projections_rank_0_0_0 op:projections_rank_0_0_0 | z=[0,1/21666331681*(-147491491368*z^3 - 17418764064*z^2 - 2057158272*z - 242950656),-2,0] projections_rank_0_0_0 op:projections_rank_0_0_0 | z=[0,-41820/1247,27,0] projections_rank_0_0_0 op:projections_rank_0_0_0 | z=[0,16728/1247,-37,0] projections_rank_0_0_0 op:projections_rank_0_0_0 | z=[0,46002/1247,-5,0] projections_rank_0_0_0 op:projections_rank_0_0_0
+NEVERDICT 89 2211 5 NE_FAIL (3.4s, total 13.1s)
+
+Total time: 11.109 seconds, Total memory usage: 32.09MB

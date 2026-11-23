@@ -1,0 +1,42 @@
+Magma V2.25-7     Wed Sep 30 2026 09:15:27 on ottawa   [Seed = 2809186009]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st077_21111_13.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 77 21111 13 CANDIDATE method=RATIONAL dims=[] (7.0E-2s)
+REL 77 21111 13 x1*x2 + (z^7 - z^5 + z^3 - z)*$.4/$.2*x2*x1 + z^2*$.1/$.2*x4^2
+REL 77 21111 13 x1*x3 + (-z^6 + z^4 - z^2 + 1)*$.2/$.3*x3*x1
+REL 77 21111 13 x1*x4 + $.3/$.4*x4*x1
+REL 77 21111 13 x2*x3 + $.3/$.2*x3*x2
+REL 77 21111 13 x2*x4 + $.4/$.3*x4*x2
+REL 77 21111 13 x3*x4 + z*x4*x3
+MODULI 77 21111 13 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+DONE 77 21111 13 (8.0E-2s)
+KOSZUL 77 21111 13 dual_relations=10
+KOSZUL 77 21111 13 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (9.0E-2s)
+KVERDICT 77 21111 13 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (0.1s, total 0.2s)
+RTEST_D 77 21111 13 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (4.0E-2s)
+RTEST_O 77 21111 13 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (7.0E-2s)
+RVERDICT 77 21111 13 CERTIFIED_REGULAR (8.0E-2s, total 0.3s)
+
+Total time: 1.149 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,986 @@
+stageB/st001.log:STRATUM 1 NC=6 blocks=[ 2x2, 2x2, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st001.log:COMBO 1 [ 1, 1, 1, 1, 1, 1 ] components=1 kept=1 (0.1s)
+stageB/st001.log:STRATUM 1 DONE (0.1s)
+stageB/st002.log:STRATUM 2 NC=6 blocks=[ 2x2, 2x2, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st002.log:COMBO 2 [ 1, 1, 1, 1, 1, 1 ] components=1 kept=1 (5.0E-2s)
+stageB/st002.log:STRATUM 2 DONE (8.0E-2s)
+stageB/st003.log:STRATUM 3 NC=6 blocks=[ 2x2, 2x2, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st003.log:COMBO 3 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=2 (0.2s)
+stageB/st003.log:STRATUM 3 DONE (0.3s)
+stageB/st004.log:STRATUM 4 NC=6 blocks=[ 2x2, 2x2, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st004.log:COMBO 4 [ 1, 1, 1, 1, 1, 1 ] components=1 kept=1 (7.0E-2s)
+stageB/st004.log:STRATUM 4 DONE (0.2s)
+stageB/st005.log:STRATUM 5 NC=6 blocks=[ 2x2, 2x2, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st005.log:COMBO 5 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=2 (8.0E-2s)
+stageB/st005.log:STRATUM 5 DONE (0.1s)
+stageB/st006.log:STRATUM 6 NC=6 blocks=[ 2x2, 2x2, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st006.log:COMBO 6 [ 1, 1, 1, 1, 1, 1 ] components=1 kept=1 (2.0E-2s)
+stageB/st006.log:STRATUM 6 DONE (6.0E-2s)
+stageB/st007.log:STRATUM 7 NC=7 blocks=[ 3x2, 2x3, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st007.log:COMBO 7 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=2 (2.0E-2s)
+stageB/st007.log:STRATUM 7 DONE (9.0E-2s)
+stageB/st008.log:STRATUM 8 NC=7 blocks=[ 3x2, 2x3, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st008.log:COMBO 8 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=2 (6.0E-2s)
+stageB/st008.log:STRATUM 8 DONE (0.1s)
+stageB/st009.log:STRATUM 9 NC=7 blocks=[ 3x2, 2x3, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st009.log:COMBO 9 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=2 (5.0E-2s)
+stageB/st009.log:STRATUM 9 DONE (0.1s)
+stageB/st010.log:STRATUM 10 NC=7 blocks=[ 3x2, 2x3, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st010.log:COMBO 10 [ 1, 1, 1, 1, 1, 1 ] components=5 kept=5 (0.2s)
+stageB/st010.log:STRATUM 10 DONE (0.2s)
+stageB/st011.log:STRATUM 11 NC=7 blocks=[ 3x2, 2x3, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st011.log:COMBO 11 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=0 (3.0E-2s)
+stageB/st011.log:STRATUM 11 DONE (0.1s)
+stageB/st012.log:STRATUM 12 NC=7 blocks=[ 3x2, 2x3, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st012.log:COMBO 12 [ 1, 1, 1, 1, 1, 1 ] components=6 kept=6 (0.3s)
+stageB/st012.log:STRATUM 12 DONE (0.4s)
+stageB/st013.log:STRATUM 13 NC=7 blocks=[ 3x2, 2x3, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st013.log:COMBO 13 [ 1, 1, 1, 1, 1, 1 ] components=6 kept=6 (0.5s)
+stageB/st013.log:STRATUM 13 DONE (0.5s)
+stageB/st014.log:STRATUM 14 NC=7 blocks=[ 3x2, 2x3, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st014.log:COMBO 14 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=0 (0.1s)
+stageB/st014.log:STRATUM 14 DONE (0.2s)
+stageB/st015.log:STRATUM 15 NC=7 blocks=[ 3x2, 2x3, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st015.log:COMBO 15 [ 1, 1, 1, 1, 1, 1 ] components=5 kept=5 (0.3s)
+stageB/st015.log:STRATUM 15 DONE (0.3s)
+stageB/st016.log:STRATUM 16 NC=7 blocks=[ 3x2, 2x3, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st016.log:COMBO 16 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=0 (1.0s)
+stageB/st016.log:STRATUM 16 DONE (1.1s)
+stageB/st017.log:STRATUM 17 NC=7 blocks=[ 3x3, 3x2, 2x3, 2x2, 2x2 ] granks=[ 3, 2, 2, 2, 2 ] caps=[ 2, 1, 1, 1, 1 ] combos=1
+stageB/st017.log:COMBO 17 [ 2, 1, 1, 1, 1 ] components=4 kept=4 (0.6s)
+stageB/st017.log:STRATUM 17 DONE (0.6s)
+stageB/st018.log:STRATUM 18 NC=7 blocks=[ 3x3, 3x3, 2x2, 2x2, 2x2 ] granks=[ 3, 3, 2, 2, 2 ] caps=[ 2, 2, 1, 1, 1 ] combos=1
+stageB/st018.log:COMBO 18 [ 2, 2, 1, 1, 0 ] components=3 kept=3 (2.0E-2s)
+stageB/st018.log:STRATUM 18 DONE (4.0E-2s)
+stageB/st019.log:STRATUM 19 NC=7 blocks=[ 3x3, 2x3, 3x2, 2x2, 2x2 ] granks=[ 3, 2, 2, 2, 2 ] caps=[ 2, 1, 1, 1, 1 ] combos=1
+stageB/st019.log:COMBO 19 [ 2, 1, 1, 1, 1 ] components=6 kept=6 (0.6s)
+stageB/st019.log:STRATUM 19 DONE (0.6s)
+stageB/st020.log:STRATUM 20 NC=7 blocks=[ 5x5, 4x2, 2x4 ] granks=[ 4, 2, 2 ] caps=[ 4, 1, 1 ] combos=1
+stageB/st020.log:COMBO 20 [ 4, 1, 1 ] components=1 kept=1 (6.0E-2s)
+stageB/st020.log:STRATUM 20 DONE (0.1s)
+stageB/st021.log:STRATUM 21 NC=8 blocks=[ 3x2, 3x2, 2x3, 2x3, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st021.log:COMBO 21 [ 1, 1, 1, 1, 1, 1 ] components=4 kept=4 (0.1s)
+stageB/st021.log:STRATUM 21 DONE (0.2s)
+stageB/st022.log:STRATUM 22 NC=8 blocks=[ 3x2, 3x2, 2x3, 2x3, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st022.log:COMBO 22 [ 1, 1, 1, 1, 1, 1 ] components=4 kept=4 (0.3s)
+stageB/st022.log:STRATUM 22 DONE (0.3s)
+stageB/st023.log:STRATUM 23 NC=8 blocks=[ 3x2, 3x2, 2x3, 2x3, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st023.log:COMBO 23 [ 1, 1, 1, 1, 1, 1 ] components=11 kept=11 (4.6s)
+stageB/st023.log:STRATUM 23 DONE (4.6s)
+stageB/st024.log:STRATUM 24 NC=8 blocks=[ 4x2, 2x4, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st024.log:COMBO 24 [ 1, 1, 1, 1, 1, 1 ] components=3 kept=3 (0.2s)
+stageB/st024.log:STRATUM 24 DONE (0.2s)
+stageB/st025.log:STRATUM 25 NC=8 blocks=[ 4x2, 2x4, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st025.log:COMBO 25 [ 1, 1, 1, 1, 1, 1 ] components=4 kept=2 (0.2s)
+stageB/st025.log:STRATUM 25 DONE (0.3s)
+stageB/st026.log:STRATUM 26 NC=8 blocks=[ 2x4, 4x2, 2x4, 4x2 ] granks=[ 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1 ] combos=0
+stageB/st026.log:STRATUM 26 DONE (2.0E-2s)
+stageB/st027.log:STRATUM 27 NC=8 blocks=[ 4x2, 4x2, 2x4, 2x4 ] granks=[ 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1 ] combos=0
+stageB/st027.log:STRATUM 27 DONE (3.0E-2s)
+stageB/st028.log:STRATUM 28 NC=8 blocks=[ 4x2, 2x4, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st028.log:COMBO 28 [ 1, 1, 1, 1, 1, 1 ] components=3 kept=3 (0.2s)
+stageB/st028.log:STRATUM 28 DONE (0.2s)
+stageB/st029.log:STRATUM 29 NC=8 blocks=[ 2x4, 4x2, 2x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st029.log:COMBO 29 [ 1, 1, 1, 1, 1, 1 ] components=4 kept=2 (8.0E-2s)
+stageB/st029.log:STRATUM 29 DONE (0.1s)
+stageB/st030.log:STRATUM 30 NC=8 blocks=[ 2x4, 2x4, 4x2, 4x2 ] granks=[ 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1 ] combos=0
+stageB/st030.log:STRATUM 30 DONE (1.0E-2s)
+stageB/st031.log:STRATUM 31 NC=8 blocks=[ 2x4, 2x4, 4x2, 4x2 ] granks=[ 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1 ] combos=0
+stageB/st031.log:STRATUM 31 DONE (4.0E-2s)
+stageB/st032.log:STRATUM 32 NC=8 blocks=[ 3x3, 3x2, 2x3, 2x2, 2x2 ] granks=[ 3, 2, 2, 2, 2 ] caps=[ 2, 1, 1, 1, 1 ] combos=1
+stageB/st032.log:COMBO 32 [ 2, 1, 1, 1, 1 ] components=2 kept=2 (5.0E-2s)
+stageB/st032.log:STRATUM 32 DONE (7.0E-2s)
+stageB/st033.log:STRATUM 33 NC=8 blocks=[ 3x3, 3x3, 2x2, 2x2, 2x2, 2x2 ] granks=[ 3, 3, 2, 2, 2, 2 ] caps=[ 2, 2, 1, 1, 1, 1 ] combos=3
+stageB/st033.log:COMBO 33 [ 1, 1, 1, 1, 1, 1 ] components=6 kept=0 (0.6s)
+stageB/st033.log:COMBO 33 [ 2, 2, 0, 0, 1, 1 ] components=2 kept=2 (9.0E-2s)
+stageB/st033.log:COMBO 33 [ 2, 2, 1, 1, 0, 0 ] components=3 kept=3 (0.2s)
+stageB/st033.log:STRATUM 33 DONE (0.9s)
+stageB/st034.log:STRATUM 34 NC=8 blocks=[ 3x3, 3x2, 2x3, 2x2, 2x2 ] granks=[ 3, 2, 2, 2, 2 ] caps=[ 2, 1, 1, 1, 1 ] combos=1
+stageB/st034.log:COMBO 34 [ 2, 1, 1, 1, 1 ] components=2 kept=2 (0.2s)
+stageB/st034.log:STRATUM 34 DONE (0.2s)
+stageB/st035.log:STRATUM 35 NC=8 blocks=[ 3x3, 2x3, 3x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 2, 1, 1, 1, 1, 1 ] combos=2
+stageB/st035.log:COMBO 35 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=0 (4.0E-2s)
+stageB/st035.log:COMBO 35 [ 2, 1, 1, 1, 1, 0 ] components=2 kept=2 (4.0E-2s)
+stageB/st035.log:STRATUM 35 DONE (0.1s)
+stageB/st036.log:STRATUM 36 NC=8 blocks=[ 3x3, 2x3, 3x2, 2x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 2, 1, 1, 1, 1, 1 ] combos=2
+stageB/st036.log:COMBO 36 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=0 (6.0E-2s)
+stageB/st036.log:COMBO 36 [ 2, 1, 1, 1, 1, 0 ] components=2 kept=2 (3.0E-2s)
+stageB/st036.log:STRATUM 36 DONE (0.1s)
+stageB/st037.log:STRATUM 37 NC=8 blocks=[ 3x3, 3x3, 3x2, 2x3, 2x2 ] granks=[ 3, 3, 2, 2, 2 ] caps=[ 2, 2, 1, 1, 1 ] combos=1
+stageB/st037.log:COMBO 37 [ 2, 2, 1, 1, 0 ] components=4 kept=4 (0.2s)
+stageB/st037.log:STRATUM 37 DONE (0.2s)
+stageB/st038.log:STRATUM 38 NC=8 blocks=[ 3x3, 3x3, 3x2, 2x3, 2x2 ] granks=[ 3, 3, 2, 2, 2 ] caps=[ 2, 2, 1, 1, 1 ] combos=1
+stageB/st038.log:COMBO 38 [ 2, 2, 1, 1, 0 ] components=6 kept=6 (0.4s)
+stageB/st038.log:STRATUM 38 DONE (0.4s)
+stageB/st039.log:STRATUM 39 NC=8 blocks=[ 3x3, 2x4, 4x2, 2x2, 2x2 ] granks=[ 3, 2, 2, 2, 2 ] caps=[ 2, 1, 1, 1, 1 ] combos=1
+stageB/st039.log:COMBO 39 [ 2, 1, 1, 1, 1 ] components=9 kept=9 (0.7s)
+stageB/st039.log:STRATUM 39 DONE (0.8s)
+stageB/st040.log:STRATUM 40 NC=8 blocks=[ 4x3, 3x4, 3x2, 2x3 ] granks=[ 3, 3, 2, 2 ] caps=[ 2, 2, 1, 1 ] combos=1
+stageB/st040.log:COMBO 40 [ 2, 2, 1, 1 ] components=5 kept=5 (0.8s)
+stageB/st040.log:STRATUM 40 DONE (0.8s)
+stageB/st041.log:STRATUM 41 NC=8 blocks=[ 3x4, 4x3, 3x2, 2x3 ] granks=[ 3, 3, 2, 2 ] caps=[ 2, 2, 1, 1 ] combos=1
+stageB/st041.log:COMBO 41 [ 2, 2, 1, 1 ] components=5 kept=5 (1.4s)
+stageB/st041.log:STRATUM 41 DONE (1.4s)
+stageB/st042.log:STRATUM 42 NC=8 blocks=[ 4x4, 2x2, 2x2, 2x2, 2x2 ] granks=[ 4, 2, 2, 2, 2 ] caps=[ 3, 1, 1, 1, 1 ] combos=1
+stageB/st042.log:COMBO 42 [ 2, 1, 1, 1, 1 ] components=3 kept=3 (0.9s)
+stageB/st042.log:STRATUM 42 DONE (0.9s)
+stageB/st043.log:STRATUM 43 NC=8 blocks=[ 4x4, 2x2, 2x2, 2x2, 2x2, 2x2 ] granks=[ 4, 2, 2, 2, 2, 2 ] caps=[ 3, 1, 1, 1, 1, 1 ] combos=4
+stageB/st043.log:COMBO 43 [ 1, 1, 1, 1, 1, 1 ] components=1 kept=0 (1.0E-2s)
+stageB/st043.log:COMBO 43 [ 2, 1, 1, 1, 1, 0 ] components=2 kept=2 (0.2s)
+stageB/st043.log:COMBO 43 [ 3, 0, 1, 0, 1, 1 ] components=2 kept=0 (6.0E-2s)
+stageB/st043.log:COMBO 43 [ 3, 1, 0, 1, 0, 1 ] components=2 kept=0 (0.1s)
+stageB/st043.log:STRATUM 43 DONE (0.3s)
+stageB/st044.log:STRATUM 44 NC=8 blocks=[ 4x4, 2x2, 2x2, 2x2, 2x2 ] granks=[ 4, 2, 2, 2, 2 ] caps=[ 3, 1, 1, 1, 1 ] combos=1
+stageB/st044.log:COMBO 44 [ 2, 1, 1, 1, 1 ] components=6 kept=4 (0.4s)
+stageB/st044.log:STRATUM 44 DONE (0.4s)
+stageB/st045.log:STRATUM 45 NC=9 blocks=[ 3x2, 2x3, 3x2, 3x2, 2x3, 2x3 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st045.log:COMBO 45 [ 1, 1, 1, 1, 1, 1 ] components=8 kept=8 (3.0s)
+stageB/st045.log:STRATUM 45 DONE (3.0s)
+stageB/st046.log:STRATUM 46 NC=9 blocks=[ 3x2, 3x2, 2x3, 3x2, 2x3, 2x3 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st046.log:COMBO 46 [ 1, 1, 1, 1, 1, 1 ] components=5 kept=5 (0.2s)
+stageB/st046.log:STRATUM 46 DONE (0.2s)
+stageB/st047.log:STRATUM 47 NC=9 blocks=[ 3x2, 3x2, 3x2, 2x3, 2x3, 2x3 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st047.log:COMBO 47 [ 1, 1, 1, 1, 1, 1 ] components=12 kept=12 (4.2s)
+stageB/st047.log:STRATUM 47 DONE (4.2s)
+stageB/st048_c111111.log:STRATUM 48 NC=9 blocks=[ 3x2, 3x2, 3x2, 2x3, 2x3, 2x3 ] ONLY combo=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st048_c111111.log:COMBO 48 [ 1, 1, 1, 1, 1, 1 ] components=8 kept=8 (11539.6s)
+stageB/st048_c111111.log:STRATUM 48 DONE (11539.7s)
+stageB/st048.log:STRATUM 48 NC=9 blocks=[ 3x2, 3x2, 3x2, 2x3, 2x3, 2x3 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st049_c111111.log:STRATUM 49 NC=9 blocks=[ 3x2, 3x2, 3x2, 2x3, 2x3, 2x3 ] ONLY combo=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st049_c111111.log:COMBO 49 [ 1, 1, 1, 1, 1, 1 ] components=8 kept=8 (2.9s, via Macaulay2 minimalPrimes)
+stageB/st049_c111111.log:STRATUM 49 DONE (3.0s)
+stageB/st049_c111111.magma_timeout.log:STRATUM 49 NC=9 blocks=[ 3x2, 3x2, 3x2, 2x3, 2x3, 2x3 ] ONLY combo=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st049.log:STRATUM 49 NC=9 blocks=[ 3x2, 3x2, 3x2, 2x3, 2x3, 2x3 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st050.log:STRATUM 50 NC=9 blocks=[ 3x2, 2x3, 2x3, 3x2, 3x2, 2x3 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st050.log:COMBO 50 [ 1, 1, 1, 1, 1, 1 ] components=8 kept=8 (0.7s)
+stageB/st050.log:STRATUM 50 DONE (0.7s)
+stageB/st051.log:STRATUM 51 NC=9 blocks=[ 3x3, 4x2, 2x4, 2x2, 2x2 ] granks=[ 3, 2, 2, 2, 2 ] caps=[ 2, 1, 1, 1, 1 ] combos=1
+stageB/st051.log:COMBO 51 [ 2, 1, 1, 1, 1 ] components=8 kept=8 (0.3s)
+stageB/st051.log:STRATUM 51 DONE (0.3s)
+stageB/st052.log:STRATUM 52 NC=9 blocks=[ 4x4, 3x3, 3x3, 2x2, 2x2 ] granks=[ 4, 3, 3, 2, 2 ] caps=[ 3, 2, 2, 1, 1 ] combos=3
+stageB/st052.log:COMBO 52 [ 0, 2, 2, 1, 1 ] components=5 kept=4 (5.0E-2s)
+stageB/st052.log:COMBO 52 [ 2, 1, 1, 1, 1 ] components=4 kept=4 (0.1s)
+stageB/st052.log:COMBO 52 [ 2, 2, 2, 0, 0 ] components=5 kept=5 (0.1s)
+stageB/st052.log:STRATUM 52 DONE (0.3s)
+stageB/st053.log:STRATUM 53 NC=9 blocks=[ 4x4, 3x3, 3x3, 2x2, 2x2 ] granks=[ 4, 3, 3, 2, 2 ] caps=[ 3, 2, 2, 1, 1 ] combos=3
+stageB/st053.log:COMBO 53 [ 0, 2, 2, 1, 1 ] components=5 kept=4 (0.1s)
+stageB/st053.log:COMBO 53 [ 2, 1, 1, 1, 1 ] components=4 kept=4 (0.2s)
+stageB/st053.log:COMBO 53 [ 2, 2, 2, 0, 0 ] components=5 kept=5 (4.0E-2s)
+stageB/st053.log:STRATUM 53 DONE (0.3s)
+stageB/st054.log:STRATUM 54 NC=9 blocks=[ 5x5, 4x2, 2x4 ] granks=[ 5, 2, 2 ] caps=[ 4, 1, 1 ] combos=1
+stageB/st054.log:COMBO 54 [ 4, 1, 1 ] components=3 kept=3 (0.3s)
+stageB/st054.log:STRATUM 54 DONE (0.4s)
+stageB/st055.log:STRATUM 55 NC=10 blocks=[ 4x2, 2x4, 3x2, 3x2, 2x3, 2x3 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st055.log:COMBO 55 [ 1, 1, 1, 1, 1, 1 ] components=14 kept=14 (15.5s)
+stageB/st055.log:STRATUM 55 DONE (15.6s)
+stageB/st056.log:STRATUM 56 NC=10 blocks=[ 4x2, 2x4, 3x2, 3x2, 2x3, 2x3 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st056.log:COMBO 56 [ 1, 1, 1, 1, 1, 1 ] components=9 kept=9 (6.6s)
+stageB/st056.log:STRATUM 56 DONE (6.7s)
+stageB/st057.log:STRATUM 57 NC=10 blocks=[ 4x2, 2x4, 3x2, 2x3, 3x2, 2x3 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st057.log:COMBO 57 [ 1, 1, 1, 1, 1, 1 ] components=10 kept=10 (2.3s)
+stageB/st057.log:STRATUM 57 DONE (2.3s)
+stageB/st058.log:STRATUM 58 NC=10 blocks=[ 2x4, 2x4, 4x2, 4x2, 2x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 1, 1, 1, 1, 1, 1 ] combos=1
+stageB/st058.log:COMBO 58 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=0 (0.2s)
+stageB/st058.log:STRATUM 58 DONE (0.3s)
+stageB/st059.log:STRATUM 59 NC=10 blocks=[ 3x3, 3x3, 2x2, 2x2, 2x2, 2x2, 2x2 ] granks=[ 3, 3, 2, 2, 2, 2, 2 ] caps=[ 2, 2, 1, 1, 1, 1, 1 ] combos=3
+stageB/st059.log:COMBO 59 [ 1, 1, 1, 1, 1, 1, 0 ] components=6 kept=4 (0.8s)
+stageB/st059.log:COMBO 59 [ 2, 2, 0, 1, 0, 1, 0 ] components=3 kept=3 (0.1s)
+stageB/st059.log:COMBO 59 [ 2, 2, 1, 0, 1, 0, 0 ] components=2 kept=2 (2.0E-2s)
+stageB/st059.log:STRATUM 59 DONE (0.9s)
+stageB/st060.log:STRATUM 60 NC=10 blocks=[ 3x3, 2x4, 4x2, 2x3, 3x2, 2x2 ] granks=[ 2, 2, 2, 2, 2, 2 ] caps=[ 2, 1, 1, 1, 1, 1 ] combos=2
+stageB/st060.log:COMBO 60 [ 1, 1, 1, 1, 1, 1 ] components=4 kept=0 (0.1s)
+stageB/st060.log:COMBO 60 [ 2, 1, 1, 1, 1, 0 ] components=4 kept=4 (0.2s)
+stageB/st060.log:STRATUM 60 DONE (0.3s)
+stageB/st061.log:STRATUM 61 NC=10 blocks=[ 4x3, 3x4, 3x3, 2x2, 2x2 ] granks=[ 3, 3, 3, 2, 2 ] caps=[ 2, 2, 2, 1, 1 ] combos=3
+stageB/st061.log:COMBO 61 [ 1, 1, 2, 1, 1 ] components=9 kept=6 (0.9s)
+stageB/st061.log:COMBO 61 [ 2, 2, 0, 1, 1 ] components=4 kept=4 (8.0E-2s)
+stageB/st061.log:COMBO 61 [ 2, 2, 2, 0, 0 ] components=2 kept=2 (0.1s)
+stageB/st061.log:STRATUM 61 DONE (1.1s)
+stageB/st062.log:STRATUM 62 NC=10 blocks=[ 5x5, 4x2, 2x4 ] granks=[ 5, 2, 2 ] caps=[ 4, 1, 1 ] combos=1
+stageB/st062.log:COMBO 62 [ 4, 1, 1 ] components=2 kept=2 (0.1s)
+stageB/st062.log:STRATUM 62 DONE (0.2s)
+stageB/st063.log:STRATUM 63 NC=11 blocks=[ 4x3, 3x4, 3x2, 2x3, 2x2, 2x2 ] granks=[ 3, 3, 2, 2, 2, 2 ] caps=[ 2, 2, 1, 1, 1, 1 ] combos=3
+stageB/st063.log:COMBO 63 [ 1, 1, 1, 1, 1, 1 ] components=10 kept=10 (7.3s)
+stageB/st063.log:COMBO 63 [ 2, 2, 0, 0, 1, 1 ] components=7 kept=7 (0.6s)
+stageB/st063.log:COMBO 63 [ 2, 2, 1, 1, 0, 0 ] components=5 kept=5 (3.7s)
+stageB/st063.log:STRATUM 63 DONE (11.6s)
+stageB/st064.log:STRATUM 64 NC=11 blocks=[ 4x3, 3x4, 3x3, 2x2, 2x2, 2x2 ] granks=[ 3, 3, 2, 2, 2, 2 ] caps=[ 2, 2, 2, 1, 1, 1 ] combos=5
+stageB/st064.log:COMBO 64 [ 1, 1, 1, 1, 1, 1 ] components=4 kept=0 (0.2s)
+stageB/st064.log:COMBO 64 [ 1, 1, 2, 1, 1, 0 ] components=6 kept=3 (0.2s)
+stageB/st064.log:COMBO 64 [ 2, 2, 0, 1, 1, 0 ] components=5 kept=5 (0.1s)
+stageB/st064.log:COMBO 64 [ 2, 2, 1, 0, 0, 1 ] components=3 kept=0 (7.0E-2s)
+stageB/st064.log:COMBO 64 [ 2, 2, 2, 0, 0, 0 ] components=1 kept=1 (0.1s)
+stageB/st064.log:STRATUM 64 DONE (0.7s)
+stageB/st065.log:STRATUM 65 NC=11 blocks=[ 4x3, 3x4, 3x3, 2x2, 2x2 ] granks=[ 3, 3, 3, 2, 2 ] caps=[ 2, 2, 2, 1, 1 ] combos=3
+stageB/st065.log:COMBO 65 [ 1, 1, 2, 1, 1 ] components=8 kept=6 (0.6s)
+stageB/st065.log:COMBO 65 [ 2, 2, 0, 1, 1 ] components=5 kept=5 (0.2s)
+stageB/st065.log:COMBO 65 [ 2, 2, 2, 0, 0 ] components=1 kept=1 (0.1s)
+stageB/st065.log:STRATUM 65 DONE (0.9s)
+stageB/st066_c21111.log:STRATUM 66 NC=11 blocks=[ 4x4, 3x3, 3x3, 2x2, 2x2 ] ONLY combo=[ 2, 1, 1, 1, 1 ] combos=1
+stageB/st066_c21111.log:COMBO 66 [ 2, 1, 1, 1, 1 ] components=11 kept=11 (37677.8s)
+stageB/st066_c21111.log:STRATUM 66 DONE (37694.2s)
+stageB/st066_c22200.log:STRATUM 66 NC=11 blocks=[ 4x4, 3x3, 3x3, 2x2, 2x2 ] ONLY combo=[ 2, 2, 2, 0, 0 ] combos=1
+stageB/st066_c22200.log:COMBO 66 [ 2, 2, 2, 0, 0 ] components=8 kept=8 (0.3s)
+stageB/st066_c22200.log:STRATUM 66 DONE (0.3s)
+stageB/st066.log:STRATUM 66 NC=11 blocks=[ 4x4, 3x3, 3x3, 2x2, 2x2 ] granks=[ 4, 3, 3, 2, 2 ] caps=[ 3, 2, 2, 1, 1 ] combos=3
+stageB/st066.log:COMBO 66 [ 0, 2, 2, 1, 1 ] components=5 kept=4 (5.0E-2s)
+stageB/st067.log:STRATUM 67 NC=11 blocks=[ 4x4, 3x3, 3x3, 2x2, 2x2, 2x2 ] granks=[ 4, 3, 3, 2, 2, 2 ] caps=[ 3, 2, 2, 1, 1, 1 ] combos=7
+stageB/st067.log:COMBO 67 [ 0, 2, 2, 1, 1, 0 ] components=3 kept=0 (0.1s)
+stageB/st067.log:COMBO 67 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=0 (1.0E-2s)
+stageB/st067.log:COMBO 67 [ 1, 2, 2, 0, 0, 1 ] components=3 kept=0 (3.0E-2s)
+stageB/st067.log:COMBO 67 [ 2, 1, 1, 1, 1, 0 ] components=8 kept=8 (0.9s)
+stageB/st067.log:COMBO 67 [ 2, 2, 2, 0, 0, 0 ] components=1 kept=1 (8.0E-2s)
+stageB/st067.log:COMBO 67 [ 3, 0, 0, 1, 1, 1 ] components=1 kept=0 (0.1s)
+stageB/st067.log:COMBO 67 [ 3, 1, 1, 0, 0, 1 ] components=5 kept=0 (0.2s)
+stageB/st067.log:STRATUM 67 DONE (1.5s)
+stageB/st068.log:STRATUM 68 NC=11 blocks=[ 4x4, 2x4, 2x4, 4x2, 4x2 ] granks=[ 4, 2, 2, 2, 2 ] caps=[ 3, 1, 1, 1, 1 ] combos=1
+stageB/st068.log:COMBO 68 [ 2, 1, 1, 1, 1 ] components=1 kept=0 (6.0E-2s)
+stageB/st068.log:STRATUM 68 DONE (8.0E-2s)
+stageB/st069.log:STRATUM 69 NC=11 blocks=[ 4x4, 3x3, 3x3, 2x2, 2x2 ] granks=[ 4, 3, 3, 2, 2 ] caps=[ 3, 2, 2, 1, 1 ] combos=3
+stageB/st069.log:COMBO 69 [ 0, 2, 2, 1, 1 ] components=3 kept=0 (0.1s)
+stageB/st069.log:COMBO 69 [ 2, 1, 1, 1, 1 ] components=12 kept=8 (3.4s)
+stageB/st069.log:COMBO 69 [ 2, 2, 2, 0, 0 ] components=1 kept=1 (7.0E-2s)
+stageB/st069.log:STRATUM 69 DONE (3.6s)
+stageB/st070.log:STRATUM 70 NC=11 blocks=[ 4x4, 3x3, 3x3, 2x2, 2x2 ] granks=[ 4, 3, 3, 2, 2 ] caps=[ 3, 2, 2, 1, 1 ] combos=3
+stageB/st070.log:COMBO 70 [ 0, 2, 2, 1, 1 ] components=1 kept=0 (3.0E-2s)
+stageB/st070.log:COMBO 70 [ 2, 1, 1, 1, 1 ] components=10 kept=10 (1.1s)
+stageB/st070.log:COMBO 70 [ 2, 2, 2, 0, 0 ] components=4 kept=3 (0.1s)
+stageB/st070.log:STRATUM 70 DONE (1.2s)
+stageB/st071.log:STRATUM 71 NC=12 blocks=[ 3x4, 4x3, 3x3, 3x3, 3x3 ] granks=[ 3, 3, 3, 2, 3 ] caps=[ 2, 2, 2, 2, 2 ] combos=5
+stageB/st071.log:COMBO 71 [ 0, 0, 2, 2, 2 ] components=2 kept=0 (0.3s)
+stageB/st071.log:COMBO 71 [ 1, 1, 1, 2, 1 ] components=9 kept=7 (4.0s)
+stageB/st071.log:COMBO 71 [ 1, 1, 2, 0, 2 ] components=6 kept=6 (0.7s)
+stageB/st071.log:COMBO 71 [ 2, 2, 0, 2, 0 ] components=3 kept=3 (0.2s)
+stageB/st071.log:COMBO 71 [ 2, 2, 1, 0, 1 ] components=9 kept=8 (4.7s)
+stageB/st071.log:STRATUM 71 DONE (9.9s)
+stageB/st072.log:STRATUM 72 NC=12 blocks=[ 4x4, 4x4, 4x2, 2x4 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=2
+stageB/st072.log:COMBO 72 [ 2, 2, 1, 1 ] components=4 kept=4 (22.0s)
+stageB/st072.log:COMBO 72 [ 3, 3, 0, 0 ] components=1 kept=0 (3.0E-2s)
+stageB/st072.log:STRATUM 72 DONE (22.1s)
+stageB/st073_c2211.bad_m2b.log:COMBO 73 [ 2, 2, 1, 1 ] components=0 kept=0 (1.0E-2s, via Macaulay2 minimalPrimes)
+stageB/st073_c2211.bad_m2b.log:STRATUM 73 DONE (1.0E-2s)
+stageB/st073_c2211.eta0.log:STRATUM 73 NC=12 blocks=[ 4x4, 4x4, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st073_c2211.eta0.log:COMBO 73 [ 2, 2, 1, 1 ] components=4 kept=4 (0.6s, via Macaulay2 minimalPrimes at the torsion point eta0)
+stageB/st073_c2211.eta0.log:STRATUM 73 DONE (0.8s)
+stageB/st073_c2211.log:STRATUM 73 NC=12 blocks=[ 4x4, 4x4, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st073_c2211.log:COMBO 73 [ 2, 2, 1, 1 ] components=4 kept=4 (1.3s, via Macaulay2 minimalPrimes)
+stageB/st073_c2211.log:STRATUM 73 DONE (1.3s)
+stageB/st073_c2211.magma_timeout.log:STRATUM 73 NC=12 blocks=[ 4x4, 4x4, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st073_c3300.log:STRATUM 73 NC=12 blocks=[ 4x4, 4x4, 4x2, 2x4 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st073_c3300.log:COMBO 73 [ 3, 3, 0, 0 ] components=1 kept=0 (4.0E-2s)
+stageB/st073_c3300.log:STRATUM 73 DONE (6.0E-2s)
+stageB/st073.log:STRATUM 73 NC=12 blocks=[ 4x4, 4x4, 4x2, 2x4 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=2
+stageB/st074.log:STRATUM 74 NC=12 blocks=[ 4x4, 4x4, 2x2, 2x2, 2x2, 2x2 ] granks=[ 4, 4, 2, 2, 2, 2 ] caps=[ 3, 3, 1, 1, 1, 1 ] combos=4
+stageB/st074.log:COMBO 74 [ 1, 1, 1, 1, 1, 1 ] components=4 kept=0 (0.3s)
+stageB/st074.log:COMBO 74 [ 2, 2, 0, 1, 1, 0 ] components=12 kept=12 (2.4s)
+stageB/st074.log:COMBO 74 [ 2, 2, 1, 0, 0, 1 ] components=12 kept=12 (3.4s)
+stageB/st074.log:COMBO 74 [ 3, 3, 0, 0, 0, 0 ] components=2 kept=2 (4.0E-2s)
+stageB/st074.log:STRATUM 74 DONE (6.2s)
+stageB/st075.log:STRATUM 75 NC=12 blocks=[ 4x4, 4x4, 2x2, 2x2, 2x2, 2x2 ] granks=[ 4, 4, 2, 2, 2, 2 ] caps=[ 3, 3, 1, 1, 1, 1 ] combos=10
+stageB/st075.log:COMBO 75 [ 0, 2, 1, 1, 1, 1 ] components=4 kept=0 (0.1s)
+stageB/st075.log:COMBO 75 [ 1, 1, 1, 1, 1, 1 ] components=2 kept=0 (5.0E-2s)
+stageB/st075.log:COMBO 75 [ 1, 3, 0, 1, 0, 1 ] components=2 kept=0 (3.0E-2s)
+stageB/st075.log:COMBO 75 [ 1, 3, 1, 0, 1, 0 ] components=4 kept=0 (7.0E-2s)
+stageB/st075.log:COMBO 75 [ 2, 0, 1, 1, 1, 1 ] components=4 kept=0 (6.0E-2s)
+stageB/st075.log:COMBO 75 [ 2, 2, 0, 1, 0, 1 ] components=3 kept=3 (0.9s)
+stageB/st075.log:COMBO 75 [ 2, 2, 1, 0, 1, 0 ] components=13 kept=13 (0.8s)
+stageB/st075.log:COMBO 75 [ 3, 1, 0, 1, 0, 1 ] components=6 kept=0 (0.1s)
+stageB/st075.log:COMBO 75 [ 3, 1, 1, 0, 1, 0 ] components=4 kept=0 (8.0E-2s)
+stageB/st075.log:COMBO 75 [ 3, 3, 0, 0, 0, 0 ] components=6 kept=0 (0.2s)
+stageB/st075.log:STRATUM 75 DONE (2.4s)
+stageB/st076_c2211.cl_svar.log:STRATUM 76 NC=12 blocks=[ 4x4, 4x4, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st076_c2211.cl_svar.log:COMBO 76 [ 2, 2, 1, 1 ] components=3 kept=3 (2.5s, via Macaulay2 minimalPrimes)
+stageB/st076_c2211.cl_svar.log:STRATUM 76 DONE (2.6s)
+stageB/st076_c2211.eta0.log:STRATUM 76 NC=12 blocks=[ 4x4, 4x4, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st076_c2211.eta0.log:COMBO 76 [ 2, 2, 1, 1 ] components=3 kept=3 (1.4s, via Macaulay2 minimalPrimes at the torsion point eta0)
+stageB/st076_c2211.eta0.log:STRATUM 76 DONE (4.0s)
+stageB/st076_c2211.fin_svar.log:STRATUM 76 NC=12 blocks=[ 4x4, 4x4, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st076_c2211.fin_svar.log:COMBO 76 [ 2, 2, 1, 1 ] components=3 kept=3 (0.2s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st076_c2211.fin_svar.log:STRATUM 76 DONE (0.2s)
+stageB/st076_c2211.log:STRATUM 76 NC=12 blocks=[ 4x4, 4x4, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st076_c2211.log:COMBO 76 [ 2, 2, 1, 1 ] components=3 kept=3 (1.8s, via Macaulay2 minimalPrimes)
+stageB/st076_c2211.log:STRATUM 76 DONE (1.9s)
+stageB/st076_c2211.magma_timeout.log:STRATUM 76 NC=12 blocks=[ 4x4, 4x4, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st076_c3111.log:STRATUM 76 NC=12 blocks=[ 4x4, 4x4, 2x4, 4x2 ] ONLY combo=[ 3, 1, 1, 1 ] combos=1
+stageB/st076_c3111.log:COMBO 76 [ 3, 1, 1, 1 ] components=2 kept=0 (0.5s)
+stageB/st076_c3111.log:STRATUM 76 DONE (0.5s)
+stageB/st076_c3300.log:STRATUM 76 NC=12 blocks=[ 4x4, 4x4, 2x4, 4x2 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st076_c3300.log:COMBO 76 [ 3, 3, 0, 0 ] components=1 kept=0 (7.0E-2s)
+stageB/st076_c3300.log:STRATUM 76 DONE (9.0E-2s)
+stageB/st076.log:STRATUM 76 NC=12 blocks=[ 4x4, 4x4, 2x4, 4x2 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=4
+stageB/st076.log:COMBO 76 [ 1, 3, 1, 1 ] components=1 kept=0 (0.1s)
+stageB/st077.log:STRATUM 77 NC=12 blocks=[ 4x4, 3x3, 3x3, 3x3, 3x3 ] granks=[ 4, 3, 3, 3, 3 ] caps=[ 3, 2, 2, 2, 2 ] combos=5
+stageB/st077.log:COMBO 77 [ 0, 1, 2, 1, 2 ] components=6 kept=6 (0.2s)
+stageB/st077.log:COMBO 77 [ 0, 2, 1, 2, 1 ] components=6 kept=6 (0.2s)
+stageB/st077.log:COMBO 77 [ 2, 0, 2, 0, 2 ] components=5 kept=5 (0.2s)
+stageB/st077.log:COMBO 77 [ 2, 1, 1, 1, 1 ] components=15 kept=15 (8.5s)
+stageB/st077.log:COMBO 77 [ 2, 2, 0, 2, 0 ] components=5 kept=5 (0.2s)
+stageB/st077.log:STRATUM 77 DONE (9.2s)
+stageB/st078.log:STRATUM 78 NC=12 blocks=[ 4x4, 2x4, 2x4, 4x2, 4x2 ] granks=[ 4, 2, 2, 2, 2 ] caps=[ 3, 1, 1, 1, 1 ] combos=1
+stageB/st078.log:COMBO 78 [ 2, 1, 1, 1, 1 ] components=1 kept=0 (4.0E-2s)
+stageB/st078.log:STRATUM 78 DONE (8.0E-2s)
+stageB/st079.log:STRATUM 79 NC=13 blocks=[ 3x4, 4x3, 3x3, 3x3, 3x3 ] granks=[ 3, 3, 3, 3, 3 ] caps=[ 2, 2, 2, 2, 2 ] combos=5
+stageB/st079.log:COMBO 79 [ 0, 0, 2, 2, 2 ] components=2 kept=1 (0.1s)
+stageB/st079.log:COMBO 79 [ 1, 1, 0, 2, 2 ] components=5 kept=5 (0.2s)
+stageB/st079.log:COMBO 79 [ 1, 1, 2, 1, 1 ] components=12 kept=12 (5.3s)
+stageB/st079.log:COMBO 79 [ 2, 2, 0, 1, 1 ] components=6 kept=6 (2.0s)
+stageB/st079.log:COMBO 79 [ 2, 2, 2, 0, 0 ] components=7 kept=7 (0.6s)
+stageB/st079.log:STRATUM 79 DONE (8.3s)
+stageB/st080_c2211.eta0.log:STRATUM 80 NC=13 blocks=[ 4x4, 4x4, 5x2, 2x5 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st080_c2211.eta0.log:COMBO 80 [ 2, 2, 1, 1 ] components=6 kept=6 (0.7s, via Macaulay2 minimalPrimes at the torsion point eta0)
+stageB/st080_c2211.eta0.log:STRATUM 80 DONE (0.9s)
+stageB/st080_c2211.log:STRATUM 80 NC=13 blocks=[ 4x4, 4x4, 5x2, 2x5 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st080_c2211.log:COMBO 80 [ 2, 2, 1, 1 ] components=6 kept=6 (0.7s, via Macaulay2 minimalPrimes at the torsion point eta0)
+stageB/st080_c2211.log:STRATUM 80 DONE (0.9s)
+stageB/st080_c2211.magma_timeout.log:STRATUM 80 NC=13 blocks=[ 4x4, 4x4, 5x2, 2x5 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st080_c3300.log:STRATUM 80 NC=13 blocks=[ 4x4, 4x4, 5x2, 2x5 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st080_c3300.log:COMBO 80 [ 3, 3, 0, 0 ] components=1 kept=0 (5.0E-2s)
+stageB/st080_c3300.log:STRATUM 80 DONE (6.0E-2s)
+stageB/st080.log:STRATUM 80 NC=13 blocks=[ 4x4, 4x4, 5x2, 2x5 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=2
+stageB/st081_c2211.log:STRATUM 81 NC=13 blocks=[ 4x4, 4x4, 5x2, 2x5 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st081_c2211.log:COMBO 81 [ 2, 2, 1, 1 ] components=6 kept=6 (1.1s, via Macaulay2 minimalPrimes)
+stageB/st081_c2211.log:STRATUM 81 DONE (1.1s)
+stageB/st081_c2211.magma_timeout.log:STRATUM 81 NC=13 blocks=[ 4x4, 4x4, 5x2, 2x5 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st081_c3300.log:STRATUM 81 NC=13 blocks=[ 4x4, 4x4, 5x2, 2x5 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st081_c3300.log:COMBO 81 [ 3, 3, 0, 0 ] components=1 kept=0 (3.0E-2s)
+stageB/st081_c3300.log:STRATUM 81 DONE (5.0E-2s)
+stageB/st081.log:STRATUM 81 NC=13 blocks=[ 4x4, 4x4, 5x2, 2x5 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=2
+stageB/st082.log:STRATUM 82 NC=13 blocks=[ 5x4, 4x5, 4x4 ] granks=[ 4, 4, 4 ] caps=[ 3, 3, 3 ] combos=2
+stageB/st082.log:COMBO 82 [ 2, 2, 2 ] components=2 kept=0 (3.4s)
+stageB/st082.log:COMBO 82 [ 3, 3, 0 ] components=1 kept=0 (0.8s)
+stageB/st082.log:STRATUM 82 DONE (4.3s)
+stageB/st083.log:STRATUM 83 NC=13 blocks=[ 5x4, 4x5, 4x4 ] granks=[ 4, 4, 4 ] caps=[ 3, 3, 3 ] combos=2
+stageB/st083.log:COMBO 83 [ 2, 2, 2 ] components=2 kept=0 (2.3s)
+stageB/st083.log:COMBO 83 [ 3, 3, 0 ] components=1 kept=0 (0.4s)
+stageB/st083.log:STRATUM 83 DONE (2.7s)
+stageB/st084.log:STRATUM 84 NC=13 blocks=[ 5x4, 4x5, 4x4 ] granks=[ 4, 4, 4 ] caps=[ 3, 3, 3 ] combos=2
+stageB/st084.log:COMBO 84 [ 2, 2, 2 ] components=2 kept=0 (7.7s)
+stageB/st084.log:COMBO 84 [ 3, 3, 0 ] components=1 kept=0 (1.9s)
+stageB/st084.log:STRATUM 84 DONE (9.6s)
+stageB/st085.log:STRATUM 85 NC=14 blocks=[ 3x4, 4x3, 3x3, 3x3, 3x3 ] granks=[ 3, 3, 3, 3, 3 ] caps=[ 2, 2, 2, 2, 2 ] combos=5
+stageB/st085.log:COMBO 85 [ 0, 0, 2, 2, 2 ] components=5 kept=1 (7.0E-2s)
+stageB/st085.log:COMBO 85 [ 1, 1, 1, 1, 2 ] components=8 kept=7 (12.7s)
+stageB/st085.log:COMBO 85 [ 1, 1, 2, 2, 0 ] components=6 kept=6 (0.5s)
+stageB/st085.log:COMBO 85 [ 2, 2, 0, 0, 2 ] components=6 kept=6 (0.3s)
+stageB/st085.log:COMBO 85 [ 2, 2, 1, 1, 0 ] components=6 kept=6 (2.9s)
+stageB/st085.log:STRATUM 85 DONE (16.4s)
+stageB/st086_c21111.fin_svar.log:STRATUM 86 NC=14 blocks=[ 4x4, 3x3, 3x3, 3x3, 3x3 ] ONLY combo=[ 2, 1, 1, 1, 1 ] combos=1
+stageB/st086_c21111.fin_svar.log:COMBO 86 [ 2, 1, 1, 1, 1 ] components=49 kept=49 (0.4s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st086_c21111.fin_svar.log:STRATUM 86 DONE (0.5s)
+stageB/st086_c21111.log:STRATUM 86 NC=14 blocks=[ 4x4, 3x3, 3x3, 3x3, 3x3 ] ONLY combo=[ 2, 1, 1, 1, 1 ] combos=1
+stageB/st086_c21111.log:COMBO 86 [ 2, 1, 1, 1, 1 ] components=49 kept=49 (5.2s, via Macaulay2 minimalPrimes)
+stageB/st086_c21111.log:STRATUM 86 DONE (5.2s)
+stageB/st086_c21111.magma_timeout.log:STRATUM 86 NC=14 blocks=[ 4x4, 3x3, 3x3, 3x3, 3x3 ] ONLY combo=[ 2, 1, 1, 1, 1 ] combos=1
+stageB/st086_c22020.log:STRATUM 86 NC=14 blocks=[ 4x4, 3x3, 3x3, 3x3, 3x3 ] ONLY combo=[ 2, 2, 0, 2, 0 ] combos=1
+stageB/st086_c22020.log:COMBO 86 [ 2, 2, 0, 2, 0 ] components=8 kept=8 (0.4s)
+stageB/st086_c22020.log:STRATUM 86 DONE (0.4s)
+stageB/st086.log:STRATUM 86 NC=14 blocks=[ 4x4, 3x3, 3x3, 3x3, 3x3 ] granks=[ 4, 3, 3, 3, 3 ] caps=[ 3, 2, 2, 2, 2 ] combos=5
+stageB/st086.log:COMBO 86 [ 0, 1, 2, 1, 2 ] components=6 kept=6 (8.0E-2s)
+stageB/st086.log:COMBO 86 [ 0, 2, 1, 2, 1 ] components=6 kept=6 (8.0E-2s)
+stageB/st086.log:COMBO 86 [ 2, 0, 2, 0, 2 ] components=8 kept=8 (0.3s)
+stageB/st087_c21111.log:STRATUM 87 NC=14 blocks=[ 4x4, 3x3, 3x3, 3x3, 3x3 ] ONLY combo=[ 2, 1, 1, 1, 1 ] combos=1
+stageB/st087_c21111.log:COMBO 87 [ 2, 1, 1, 1, 1 ] components=34 kept=34 (4.4s, via Macaulay2 minimalPrimes)
+stageB/st087_c21111.log:STRATUM 87 DONE (4.5s)
+stageB/st087_c21111.magma_timeout.log:STRATUM 87 NC=14 blocks=[ 4x4, 3x3, 3x3, 3x3, 3x3 ] ONLY combo=[ 2, 1, 1, 1, 1 ] combos=1
+stageB/st087_c22020.log:STRATUM 87 NC=14 blocks=[ 4x4, 3x3, 3x3, 3x3, 3x3 ] ONLY combo=[ 2, 2, 0, 2, 0 ] combos=1
+stageB/st087_c22020.log:COMBO 87 [ 2, 2, 0, 2, 0 ] components=8 kept=8 (0.4s)
+stageB/st087_c22020.log:STRATUM 87 DONE (0.4s)
+stageB/st087.log:STRATUM 87 NC=14 blocks=[ 4x4, 3x3, 3x3, 3x3, 3x3 ] granks=[ 4, 3, 3, 3, 3 ] caps=[ 3, 2, 2, 2, 2 ] combos=5
+stageB/st087.log:COMBO 87 [ 0, 1, 2, 1, 2 ] components=6 kept=6 (8.0E-2s)
+stageB/st087.log:COMBO 87 [ 0, 2, 1, 2, 1 ] components=6 kept=6 (8.0E-2s)
+stageB/st087.log:COMBO 87 [ 2, 0, 2, 0, 2 ] components=8 kept=8 (0.3s)
+stageB/st088.log:STRATUM 88 NC=14 blocks=[ 4x4, 2x4, 2x4, 4x2, 4x2 ] granks=[ 4, 2, 2, 2, 2 ] caps=[ 3, 1, 1, 1, 1 ] combos=1
+stageB/st088.log:COMBO 88 [ 2, 1, 1, 1, 1 ] components=1 kept=0 (0.1s)
+stageB/st088.log:STRATUM 88 DONE (0.1s)
+stageB/st089_c2211.fin_svar.log:STRATUM 89 NC=14 blocks=[ 4x4, 4x4, 2x6, 6x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st089_c2211.fin_svar.log:COMBO 89 [ 2, 2, 1, 1 ] components=5 kept=3 (0.6s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st089_c2211.fin_svar.log:STRATUM 89 DONE (0.9s)
+stageB/st089_c2211.log:STRATUM 89 NC=14 blocks=[ 4x4, 4x4, 2x6, 6x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st089_c2211.log:COMBO 89 [ 2, 2, 1, 1 ] components=5 kept=3 (0.6s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st089_c2211.log:STRATUM 89 DONE (0.9s)
+stageB/st089_c2211.magma_timeout.log:STRATUM 89 NC=14 blocks=[ 4x4, 4x4, 2x6, 6x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st089_c3111.log:STRATUM 89 NC=14 blocks=[ 4x4, 4x4, 2x6, 6x2 ] ONLY combo=[ 3, 1, 1, 1 ] combos=1
+stageB/st089_c3111.log:COMBO 89 [ 3, 1, 1, 1 ] components=3 kept=0 (1.4s)
+stageB/st089_c3111.log:STRATUM 89 DONE (1.5s)
+stageB/st089_c3300.log:STRATUM 89 NC=14 blocks=[ 4x4, 4x4, 2x6, 6x2 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st089_c3300.log:COMBO 89 [ 3, 3, 0, 0 ] components=1 kept=0 (9.0E-2s)
+stageB/st089_c3300.log:STRATUM 89 DONE (0.1s)
+stageB/st089.log:STRATUM 89 NC=14 blocks=[ 4x4, 4x4, 2x6, 6x2 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=4
+stageB/st089.log:COMBO 89 [ 1, 3, 1, 1 ] components=2 kept=0 (0.3s)
+stageB/st090_c2211.cl_eta0.log:STRATUM 90 NC=14 blocks=[ 5x4, 4x5, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st090_c2211.cl_eta0.log:COMBO 90 [ 2, 2, 1, 1 ] components=10 kept=10 (3.5s, via Macaulay2 minimalPrimes at the torsion point eta0)
+stageB/st090_c2211.cl_eta0.log:STRATUM 90 DONE (3.6s)
+stageB/st090_c2211.eta0.log:STRATUM 90 NC=14 blocks=[ 5x4, 4x5, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st090_c2211.eta0.log:COMBO 90 [ 2, 2, 1, 1 ] components=10 kept=10 (2.7s, via Macaulay2 minimalPrimes at the torsion point eta0)
+stageB/st090_c2211.eta0.log:STRATUM 90 DONE (2.8s)
+stageB/st090_c2211.fin_eta0.log:STRATUM 90 NC=14 blocks=[ 5x4, 4x5, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st090_c2211.fin_eta0.log:COMBO 90 [ 2, 2, 1, 1 ] components=10 kept=10 (0.4s, via Macaulay2 minimalPrimes at the torsion point eta0 + M2 step 2)
+stageB/st090_c2211.fin_eta0.log:STRATUM 90 DONE (0.4s)
+stageB/st090_c2211.log:STRATUM 90 NC=14 blocks=[ 5x4, 4x5, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st090_c2211.log:COMBO 90 [ 2, 2, 1, 1 ] components=10 kept=10 (8.2s, via Macaulay2 minimalPrimes)
+stageB/st090_c2211.log:STRATUM 90 DONE (8.2s)
+stageB/st090_c2211.magma_timeout.log:STRATUM 90 NC=14 blocks=[ 5x4, 4x5, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st090_c3300.log:STRATUM 90 NC=14 blocks=[ 5x4, 4x5, 2x4, 4x2 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st090_c3300.log:COMBO 90 [ 3, 3, 0, 0 ] components=1 kept=1 (8.0E-2s)
+stageB/st090_c3300.log:STRATUM 90 DONE (0.1s)
+stageB/st090.log:STRATUM 90 NC=14 blocks=[ 5x4, 4x5, 2x4, 4x2 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=2
+stageB/st091_c2211.cl_eta0.log:STRATUM 91 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st091_c2211.eta0.log:STRATUM 91 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st091_c2211.fin_eta0.log:STRATUM 91 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st091_c2211.fin_eta0.log:COMBO 91 [ 2, 2, 1, 1 ] components=12 kept=12 (2.6s, via Macaulay2 minimalPrimes at the torsion point eta0 + M2 step 2)
+stageB/st091_c2211.fin_eta0.log:STRATUM 91 DONE (2.6s)
+stageB/st091_c2211.log:STRATUM 91 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st091_c2211.log:COMBO 91 [ 2, 2, 1, 1 ] components=12 kept=12 (2.6s, via Macaulay2 minimalPrimes at the torsion point eta0 + M2 step 2)
+stageB/st091_c2211.log:STRATUM 91 DONE (2.6s)
+stageB/st091_c2211.magma_timeout.log:STRATUM 91 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st091_c3300.log:STRATUM 91 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st091_c3300.log:COMBO 91 [ 3, 3, 0, 0 ] components=1 kept=1 (0.3s)
+stageB/st091_c3300.log:STRATUM 91 DONE (0.3s)
+stageB/st091.log:STRATUM 91 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=2
+stageB/st092_c2211.fin_svar.log:STRATUM 92 NC=14 blocks=[ 4x5, 5x4, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st092_c2211.fin_svar.log:COMBO 92 [ 2, 2, 1, 1 ] components=10 kept=10 (0.5s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st092_c2211.fin_svar.log:STRATUM 92 DONE (0.5s)
+stageB/st092_c2211.log:STRATUM 92 NC=14 blocks=[ 4x5, 5x4, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st092_c2211.log:COMBO 92 [ 2, 2, 1, 1 ] components=10 kept=10 (0.5s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st092_c2211.log:STRATUM 92 DONE (0.5s)
+stageB/st092_c2211.magma_timeout.log:STRATUM 92 NC=14 blocks=[ 4x5, 5x4, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st092_c3300.log:STRATUM 92 NC=14 blocks=[ 4x5, 5x4, 4x2, 2x4 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st092_c3300.log:COMBO 92 [ 3, 3, 0, 0 ] components=1 kept=1 (0.1s)
+stageB/st092_c3300.log:STRATUM 92 DONE (0.1s)
+stageB/st092.log:STRATUM 92 NC=14 blocks=[ 4x5, 5x4, 4x2, 2x4 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=2
+stageB/st093_c2211.cl_svar.log:STRATUM 93 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st093_c2211.cl_svar.log:COMBO 93 [ 2, 2, 1, 1 ] components=12 kept=12 (17.8s, via Macaulay2 minimalPrimes)
+stageB/st093_c2211.cl_svar.log:STRATUM 93 DONE (18.2s)
+stageB/st093_c2211.log:STRATUM 93 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st093_c2211.log:COMBO 93 [ 2, 2, 1, 1 ] components=12 kept=12 (17.8s, via Macaulay2 minimalPrimes)
+stageB/st093_c2211.log:STRATUM 93 DONE (18.2s)
+stageB/st093_c2211.magma_timeout.log:STRATUM 93 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st093_c3300.log:STRATUM 93 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st093_c3300.log:COMBO 93 [ 3, 3, 0, 0 ] components=1 kept=1 (0.2s)
+stageB/st093_c3300.log:STRATUM 93 DONE (0.2s)
+stageB/st093.log:STRATUM 93 NC=14 blocks=[ 5x4, 4x5, 4x2, 2x4 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=2
+stageB/st094.log:STRATUM 94 NC=15 blocks=[ 5x4, 4x5, 4x4 ] granks=[ 4, 4, 4 ] caps=[ 3, 3, 3 ] combos=2
+stageB/st094.log:COMBO 94 [ 2, 2, 2 ] components=4 kept=0 (46.3s)
+stageB/st094.log:COMBO 94 [ 3, 3, 0 ] components=1 kept=0 (0.2s)
+stageB/st094.log:STRATUM 94 DONE (46.6s)
+stageB/st095_c2211.fin_svar.log:STRATUM 95 NC=15 ONLY combo=[ 2, 2, 1, 1 ] combos=1 (M2 importer, interpolation results)
+stageB/st095_c2211.fin_svar.log:COMBO 95 [ 2, 2, 1, 1 ] components=15 kept=15 (.293182s, via Macaulay2 interpolation + M2 importer)
+stageB/st095_c2211.fin_svar.log:STRATUM 95 DONE (.293228s)
+stageB/st095_c2211.fin_svar.m2import.log:STRATUM 95 NC=15 ONLY combo=[ 2, 2, 1, 1 ] combos=1 (M2 importer, interpolation results)
+stageB/st095_c2211.fin_svar.m2import.log:COMBO 95 [ 2, 2, 1, 1 ] components=15 kept=15 (.293182s, via Macaulay2 interpolation + M2 importer)
+stageB/st095_c2211.fin_svar.m2import.log:STRATUM 95 DONE (.293228s)
+stageB/st095_c2211.fin_svar.magma_partial.log:STRATUM 95 NC=15 blocks=[ 5x4, 4x5, 5x2, 2x5 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st095_c2211.log:STRATUM 95 NC=15 ONLY combo=[ 2, 2, 1, 1 ] combos=1 (M2 importer, interpolation results)
+stageB/st095_c2211.log:COMBO 95 [ 2, 2, 1, 1 ] components=15 kept=15 (.293182s, via Macaulay2 interpolation + M2 importer)
+stageB/st095_c2211.log:STRATUM 95 DONE (.293228s)
+stageB/st095_c2211.magma_timeout.log:STRATUM 95 NC=15 blocks=[ 5x4, 4x5, 5x2, 2x5 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st095_c3300.log:STRATUM 95 NC=15 blocks=[ 5x4, 4x5, 5x2, 2x5 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st095_c3300.log:COMBO 95 [ 3, 3, 0, 0 ] components=1 kept=1 (0.2s)
+stageB/st095_c3300.log:STRATUM 95 DONE (0.3s)
+stageB/st095.log:STRATUM 95 NC=15 blocks=[ 5x4, 4x5, 5x2, 2x5 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=2
+stageB/st096_c2211.fin_svar.log:STRATUM 96 NC=15 ONLY combo=[ 2, 2, 1, 1 ] combos=1 (M2 importer, interpolation results)
+stageB/st096_c2211.fin_svar.log:COMBO 96 [ 2, 2, 1, 1 ] components=22 kept=22 (1.12711s, via Macaulay2 interpolation + M2 importer)
+stageB/st096_c2211.fin_svar.log:STRATUM 96 DONE (1.12717s)
+stageB/st096_c2211.fin_svar.m2import.log:STRATUM 96 NC=15 ONLY combo=[ 2, 2, 1, 1 ] combos=1 (M2 importer, interpolation results)
+stageB/st096_c2211.fin_svar.m2import.log:COMBO 96 [ 2, 2, 1, 1 ] components=22 kept=22 (1.12711s, via Macaulay2 interpolation + M2 importer)
+stageB/st096_c2211.fin_svar.m2import.log:STRATUM 96 DONE (1.12717s)
+stageB/st096_c2211.fin_svar.magma_partial.log:STRATUM 96 NC=15 blocks=[ 5x4, 4x5, 5x2, 2x5 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st096_c2211.log:STRATUM 96 NC=15 ONLY combo=[ 2, 2, 1, 1 ] combos=1 (M2 importer, interpolation results)
+stageB/st096_c2211.log:COMBO 96 [ 2, 2, 1, 1 ] components=22 kept=22 (1.12711s, via Macaulay2 interpolation + M2 importer)
+stageB/st096_c2211.log:STRATUM 96 DONE (1.12717s)
+stageB/st096_c2211.magma_timeout.log:STRATUM 96 NC=15 blocks=[ 5x4, 4x5, 5x2, 2x5 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st096_c3300.log:STRATUM 96 NC=15 blocks=[ 5x4, 4x5, 5x2, 2x5 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st096_c3300.log:COMBO 96 [ 3, 3, 0, 0 ] components=1 kept=1 (0.6s)
+stageB/st096_c3300.log:STRATUM 96 DONE (0.6s)
+stageB/st096.log:STRATUM 96 NC=15 blocks=[ 5x4, 4x5, 5x2, 2x5 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=2
+stageB/st097.log:STRATUM 97 NC=15 blocks=[ 5x4, 4x5, 4x4 ] granks=[ 4, 4, 4 ] caps=[ 3, 3, 3 ] combos=2
+stageB/st097.log:COMBO 97 [ 2, 2, 2 ] components=4 kept=0 (76.1s)
+stageB/st097.log:COMBO 97 [ 3, 3, 0 ] components=1 kept=0 (0.4s)
+stageB/st097.log:STRATUM 97 DONE (76.5s)
+stageB/st098.log:STRATUM 98 NC=15 blocks=[ 5x4, 4x5, 4x4 ] granks=[ 4, 4, 4 ] caps=[ 3, 3, 3 ] combos=2
+stageB/st098.log:COMBO 98 [ 2, 2, 2 ] components=4 kept=0 (137.9s)
+stageB/st098.log:COMBO 98 [ 3, 3, 0 ] components=1 kept=0 (0.4s)
+stageB/st098.log:STRATUM 98 DONE (138.4s)
+stageB/st099_c222.eta0.log:STRATUM 99 NC=15 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st099_c222.eta0.log:COMBO 99 [ 2, 2, 2 ] components=9 kept=9 (5.5s, via Macaulay2 minimalPrimes at the torsion point eta0)
+stageB/st099_c222.eta0.log:STRATUM 99 DONE (5.6s)
+stageB/st099_c222.log:STRATUM 99 NC=15 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st099_c222.log:COMBO 99 [ 2, 2, 2 ] components=9 kept=9 (19.2s, via Macaulay2 minimalPrimes)
+stageB/st099_c222.log:STRATUM 99 DONE (19.2s)
+stageB/st099_c222.magma_timeout.log:STRATUM 99 NC=15 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st099_c411.log:STRATUM 99 NC=15 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st099_c411.log:COMBO 99 [ 4, 1, 1 ] components=3 kept=3 (1.9s)
+stageB/st099_c411.log:STRATUM 99 DONE (2.0s)
+stageB/st099.log:STRATUM 99 NC=15 blocks=[ 6x6, 4x4, 4x4 ] granks=[ 6, 4, 4 ] caps=[ 5, 3, 3 ] combos=3
+stageB/st099.log:COMBO 99 [ 0, 3, 3 ] components=1 kept=0 (7.0E-2s)
+stageB/st100_c222.cl_svar.log:STRATUM 100 NC=15 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st100_c222.cl_svar.log:COMBO 100 [ 2, 2, 2 ] components=9 kept=9 (5.9s, via Macaulay2 minimalPrimes)
+stageB/st100_c222.cl_svar.log:STRATUM 100 DONE (5.9s)
+stageB/st100_c222.fin_svar.log:STRATUM 100 NC=15 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st100_c222.fin_svar.log:COMBO 100 [ 2, 2, 2 ] components=9 kept=9 (0.6s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st100_c222.fin_svar.log:STRATUM 100 DONE (0.6s)
+stageB/st100_c222.log:STRATUM 100 NC=15 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st100_c222.log:COMBO 100 [ 2, 2, 2 ] components=9 kept=9 (5.9s, via Macaulay2 minimalPrimes)
+stageB/st100_c222.log:STRATUM 100 DONE (5.9s)
+stageB/st100_c222.magma_timeout.log:STRATUM 100 NC=15 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st100_c411.log:STRATUM 100 NC=15 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st100_c411.log:COMBO 100 [ 4, 1, 1 ] components=3 kept=3 (1.4s)
+stageB/st100_c411.log:STRATUM 100 DONE (1.5s)
+stageB/st100.log:STRATUM 100 NC=15 blocks=[ 6x6, 4x4, 4x4 ] granks=[ 6, 4, 4 ] caps=[ 5, 3, 3 ] combos=3
+stageB/st100.log:COMBO 100 [ 0, 3, 3 ] components=1 kept=0 (6.0E-2s)
+stageB/st101.log:STRATUM 101 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] granks=[ 4, 4, 4, 4 ] caps=[ 3, 3, 3, 3 ] combos=8
+stageB/st101.log:COMBO 101 [ 0, 0, 3, 3 ] components=2 kept=2 (0.1s)
+stageB/st101.log:COMBO 101 [ 0, 2, 2, 2 ] components=20 kept=18 (15.3s)
+stageB/st101.log:COMBO 101 [ 1, 1, 2, 2 ] components=4 kept=0 (0.2s)
+stageB/st101.log:COMBO 101 [ 1, 3, 1, 1 ] components=4 kept=0 (0.1s)
+stageB/st101.log:COMBO 101 [ 2, 0, 2, 2 ] components=16 kept=16 (3.7s)
+stageB/st101.log:COMBO 101 [ 2, 2, 1, 1 ] components=8 kept=8 (11.2s)
+stageB/st101.log:COMBO 101 [ 3, 1, 1, 1 ] components=6 kept=0 (1.7s)
+stageB/st101.log:COMBO 101 [ 3, 3, 0, 0 ] components=2 kept=0 (8.0E-2s)
+stageB/st101.log:STRATUM 101 DONE (32.4s)
+stageB/st102_c1122.cl_svar.log:STRATUM 102 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 1, 1, 2, 2 ] combos=1
+stageB/st102_c1122.cl_svar.log:COMBO 102 [ 1, 1, 2, 2 ] components=46 kept=46 (16.8s, via Macaulay2 minimalPrimes)
+stageB/st102_c1122.cl_svar.log:STRATUM 102 DONE (17.0s)
+stageB/st102_c1122.fin_svar.log:STRATUM 102 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 1, 1, 2, 2 ] combos=1
+stageB/st102_c1122.fin_svar.log:COMBO 102 [ 1, 1, 2, 2 ] components=46 kept=46 (0.8s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st102_c1122.fin_svar.log:STRATUM 102 DONE (1.1s)
+stageB/st102_c1122.log:STRATUM 102 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 1, 1, 2, 2 ] combos=1
+stageB/st102_c1122.log:COMBO 102 [ 1, 1, 2, 2 ] components=46 kept=46 (16.8s, via Macaulay2 minimalPrimes)
+stageB/st102_c1122.log:STRATUM 102 DONE (17.0s)
+stageB/st102_c1122.magma_timeout.log:STRATUM 102 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 1, 1, 2, 2 ] combos=1
+stageB/st102_c2211.fin_svar.log:STRATUM 102 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st102_c2211.fin_svar.log:COMBO 102 [ 2, 2, 1, 1 ] components=46 kept=46 (0.3s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st102_c2211.fin_svar.log:STRATUM 102 DONE (0.3s)
+stageB/st102_c2211.log:STRATUM 102 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st102_c2211.log:COMBO 102 [ 2, 2, 1, 1 ] components=46 kept=46 (0.3s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st102_c2211.log:STRATUM 102 DONE (0.3s)
+stageB/st102_c2211.magma_timeout.log:STRATUM 102 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st102_c3300.log:STRATUM 102 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st102_c3300.log:COMBO 102 [ 3, 3, 0, 0 ] components=4 kept=4 (0.7s)
+stageB/st102_c3300.log:STRATUM 102 DONE (0.7s)
+stageB/st102.log:STRATUM 102 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] granks=[ 4, 4, 4, 4 ] caps=[ 3, 3, 3, 3 ] combos=4
+stageB/st102.log:COMBO 102 [ 0, 0, 3, 3 ] components=4 kept=4 (0.7s)
+stageB/st103_c1212.cl_svar.log:STRATUM 103 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 1, 2, 1, 2 ] combos=1
+stageB/st103_c1212.cl_svar.log:COMBO 103 [ 1, 2, 1, 2 ] components=39 kept=39 (5.9s, via Macaulay2 minimalPrimes)
+stageB/st103_c1212.cl_svar.log:STRATUM 103 DONE (6.0s)
+stageB/st103_c1212.fin_svar.log:STRATUM 103 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 1, 2, 1, 2 ] combos=1
+stageB/st103_c1212.fin_svar.log:COMBO 103 [ 1, 2, 1, 2 ] components=39 kept=39 (0.4s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st103_c1212.fin_svar.log:STRATUM 103 DONE (0.5s)
+stageB/st103_c1212.log:STRATUM 103 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 1, 2, 1, 2 ] combos=1
+stageB/st103_c1212.log:COMBO 103 [ 1, 2, 1, 2 ] components=39 kept=39 (5.9s, via Macaulay2 minimalPrimes)
+stageB/st103_c1212.log:STRATUM 103 DONE (6.0s)
+stageB/st103_c1212.magma_timeout.log:STRATUM 103 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 1, 2, 1, 2 ] combos=1
+stageB/st103_c1311.log:STRATUM 103 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 1, 3, 1, 1 ] combos=1
+stageB/st103_c1311.log:COMBO 103 [ 1, 3, 1, 1 ] components=14 kept=0 (0.6s)
+stageB/st103_c1311.log:STRATUM 103 DONE (0.6s)
+stageB/st103_c2022.log:STRATUM 103 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 2, 0, 2, 2 ] combos=1
+stageB/st103_c2022.log:COMBO 103 [ 2, 0, 2, 2 ] components=15 kept=15 (1.9s)
+stageB/st103_c2022.log:STRATUM 103 DONE (2.0s)
+stageB/st103_c2121.log:STRATUM 103 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 2, 1, 2, 1 ] combos=1
+stageB/st103_c2121.log:COMBO 103 [ 2, 1, 2, 1 ] components=10 kept=0 (0.6s)
+stageB/st103_c2121.log:STRATUM 103 DONE (0.6s)
+stageB/st103_c2220.log:STRATUM 103 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2, 0 ] combos=1
+stageB/st103_c2220.log:COMBO 103 [ 2, 2, 2, 0 ] components=37 kept=37 (8.0s)
+stageB/st103_c2220.log:STRATUM 103 DONE (8.0s)
+stageB/st103_c3030.log:STRATUM 103 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] ONLY combo=[ 3, 0, 3, 0 ] combos=1
+stageB/st103_c3030.log:COMBO 103 [ 3, 0, 3, 0 ] components=4 kept=4 (0.3s)
+stageB/st103_c3030.log:STRATUM 103 DONE (0.3s)
+stageB/st103.log:STRATUM 103 NC=16 blocks=[ 4x4, 4x4, 4x4, 4x4 ] granks=[ 4, 4, 4, 4 ] caps=[ 3, 3, 3, 3 ] combos=8
+stageB/st103.log:COMBO 103 [ 0, 3, 0, 3 ] components=6 kept=0 (0.6s)
+stageB/st103.log:COMBO 103 [ 1, 1, 1, 3 ] components=6 kept=0 (0.5s)
+stageB/st104_c2211.fin_svar.log:STRATUM 104 NC=16 ONLY combo=[ 2, 2, 1, 1 ] combos=1 (M2 importer, interpolation results)
+stageB/st104_c2211.fin_svar.log:COMBO 104 [ 2, 2, 1, 1 ] components=22 kept=22 (1.09699s, via Macaulay2 interpolation + M2 importer)
+stageB/st104_c2211.fin_svar.log:STRATUM 104 DONE (1.09702s)
+stageB/st104_c2211.fin_svar.m2.log:STRATUM 104 NC=16 ONLY combo=[ 2, 2, 1, 1 ] combos=1 (M2 importer, interpolation results)
+stageB/st104_c2211.fin_svar.m2.log:COMBO 104 [ 2, 2, 1, 1 ] components=22 kept=22 (1.09699s, via Macaulay2 interpolation + M2 importer)
+stageB/st104_c2211.fin_svar.m2.log:STRATUM 104 DONE (1.09702s)
+stageB/st104_c2211.fin_svar.magma_killed.log:STRATUM 104 NC=16 blocks=[ 4x6, 6x4, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st104_c2211.log:STRATUM 104 NC=16 ONLY combo=[ 2, 2, 1, 1 ] combos=1 (M2 importer, interpolation results)
+stageB/st104_c2211.log:COMBO 104 [ 2, 2, 1, 1 ] components=22 kept=22 (1.09699s, via Macaulay2 interpolation + M2 importer)
+stageB/st104_c2211.log:STRATUM 104 DONE (1.09702s)
+stageB/st104_c2211.magma_timeout.log:STRATUM 104 NC=16 blocks=[ 4x6, 6x4, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st104_c3300.cl_svar.log:STRATUM 104 NC=16 blocks=[ 4x6, 6x4, 2x4, 4x2 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st104_c3300.fin_svar.log:STRATUM 104 NC=16 blocks=[ 4x6, 6x4, 2x4, 4x2 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st104_c3300.fin_svar.log:COMBO 104 [ 3, 3, 0, 0 ] components=3 kept=3 (1.3s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st104_c3300.fin_svar.log:STRATUM 104 DONE (1.4s)
+stageB/st104_c3300.log:STRATUM 104 NC=16 blocks=[ 4x6, 6x4, 2x4, 4x2 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st104_c3300.log:COMBO 104 [ 3, 3, 0, 0 ] components=3 kept=3 (1.3s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st104_c3300.log:STRATUM 104 DONE (1.4s)
+stageB/st104_c3300.magma_timeout.log:STRATUM 104 NC=16 blocks=[ 4x6, 6x4, 2x4, 4x2 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st104.log:STRATUM 104 NC=16 blocks=[ 4x6, 6x4, 2x4, 4x2 ] granks=[ 4, 4, 2, 2 ] caps=[ 3, 3, 1, 1 ] combos=2
+stageB/st105.log:STRATUM 105 NC=16 blocks=[ 5x5, 5x5, 4x2, 2x4 ] granks=[ 4, 5, 2, 2 ] caps=[ 4, 4, 1, 1 ] combos=8
+stageB/st105.log:COMBO 105 [ 0, 4, 1, 1 ] components=3 kept=0 (0.2s)
+stageB/st105.log:COMBO 105 [ 1, 3, 1, 1 ] components=2 kept=0 (0.1s)
+stageB/st105.log:COMBO 105 [ 2, 2, 1, 1 ] components=7 kept=7 (1108.9s)
+stageB/st105.log:COMBO 105 [ 2, 4, 0, 0 ] components=2 kept=2 (0.8s)
+stageB/st105.log:COMBO 105 [ 3, 1, 1, 1 ] components=1 kept=0 (0.5s)
+stageB/st105.log:COMBO 105 [ 3, 3, 0, 0 ] components=2 kept=0 (19.4s)
+stageB/st105.log:COMBO 105 [ 4, 0, 1, 1 ] components=1 kept=1 (0.2s)
+stageB/st105.log:COMBO 105 [ 4, 2, 0, 0 ] components=2 kept=2 (0.4s)
+stageB/st105.log:STRATUM 105 DONE (1130.4s)
+stageB/st106_c2211.cl_svar.log:STRATUM 106 NC=16 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st106_c2211.cl_svar.log:COMBO 106 [ 2, 2, 1, 1 ] components=11 kept=10 (8.0s, via Macaulay2 minimalPrimes)
+stageB/st106_c2211.cl_svar.log:STRATUM 106 DONE (8.0s)
+stageB/st106_c2211.fin_svar.log:STRATUM 106 NC=16 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st106_c2211.fin_svar.log:COMBO 106 [ 2, 2, 1, 1 ] components=11 kept=10 (0.5s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st106_c2211.fin_svar.log:STRATUM 106 DONE (0.5s)
+stageB/st106_c2211.log:STRATUM 106 NC=16 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st106_c2211.log:COMBO 106 [ 2, 2, 1, 1 ] components=11 kept=10 (8.0s, via Macaulay2 minimalPrimes)
+stageB/st106_c2211.log:STRATUM 106 DONE (8.0s)
+stageB/st106_c2211.magma_timeout.log:STRATUM 106 NC=16 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st106_c2400.log:STRATUM 106 NC=16 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 2, 4, 0, 0 ] combos=1
+stageB/st106_c2400.log:COMBO 106 [ 2, 4, 0, 0 ] components=2 kept=2 (0.8s)
+stageB/st106_c2400.log:STRATUM 106 DONE (0.8s)
+stageB/st106_c3111.log:STRATUM 106 NC=16 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 3, 1, 1, 1 ] combos=1
+stageB/st106_c3111.log:COMBO 106 [ 3, 1, 1, 1 ] components=1 kept=0 (0.4s)
+stageB/st106_c3111.log:STRATUM 106 DONE (0.4s)
+stageB/st106_c3300.log:STRATUM 106 NC=16 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st106_c3300.log:COMBO 106 [ 3, 3, 0, 0 ] components=2 kept=0 (1.0s)
+stageB/st106_c3300.log:STRATUM 106 DONE (1.0s)
+stageB/st106_c4011.log:STRATUM 106 NC=16 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 4, 0, 1, 1 ] combos=1
+stageB/st106_c4011.log:COMBO 106 [ 4, 0, 1, 1 ] components=3 kept=3 (0.7s)
+stageB/st106_c4011.log:STRATUM 106 DONE (0.7s)
+stageB/st106_c4200.log:STRATUM 106 NC=16 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 4, 2, 0, 0 ] combos=1
+stageB/st106_c4200.log:COMBO 106 [ 4, 2, 0, 0 ] components=2 kept=2 (0.6s)
+stageB/st106_c4200.log:STRATUM 106 DONE (0.6s)
+stageB/st106.log:STRATUM 106 NC=16 blocks=[ 5x5, 5x5, 4x2, 2x4 ] granks=[ 5, 4, 2, 2 ] caps=[ 4, 4, 1, 1 ] combos=8
+stageB/st106.log:COMBO 106 [ 0, 4, 1, 1 ] components=1 kept=0 (5.0E-2s)
+stageB/st106.log:COMBO 106 [ 1, 3, 1, 1 ] components=1 kept=0 (0.4s)
+stageB/st107.log:STRATUM 107 NC=16 blocks=[ 4x8, 8x4 ] granks=[ 4, 4 ] caps=[ 3, 3 ] combos=1
+stageB/st107.log:COMBO 107 [ 3, 3 ] components=1 kept=0 (6.1s)
+stageB/st107.log:STRATUM 107 DONE (6.2s)
+stageB/st108_c2211.cl_svar.log:STRATUM 108 NC=17 blocks=[ 5x5, 5x5, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st108_c2211.cl_svar.log:COMBO 108 [ 2, 2, 1, 1 ] components=10 kept=10 (33.8s, via Macaulay2 minimalPrimes)
+stageB/st108_c2211.cl_svar.log:STRATUM 108 DONE (33.9s)
+stageB/st108_c2211.fin_svar.log:STRATUM 108 NC=17 blocks=[ 5x5, 5x5, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st108_c2211.fin_svar.log:COMBO 108 [ 2, 2, 1, 1 ] components=10 kept=10 (1.0s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st108_c2211.fin_svar.log:STRATUM 108 DONE (1.1s)
+stageB/st108_c2211.log:STRATUM 108 NC=17 blocks=[ 5x5, 5x5, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st108_c2211.log:COMBO 108 [ 2, 2, 1, 1 ] components=10 kept=10 (33.8s, via Macaulay2 minimalPrimes)
+stageB/st108_c2211.log:STRATUM 108 DONE (33.9s)
+stageB/st108_c2211.magma_timeout.log:STRATUM 108 NC=17 blocks=[ 5x5, 5x5, 2x4, 4x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st108_c2400.log:STRATUM 108 NC=17 blocks=[ 5x5, 5x5, 2x4, 4x2 ] ONLY combo=[ 2, 4, 0, 0 ] combos=1
+stageB/st108_c2400.log:COMBO 108 [ 2, 4, 0, 0 ] components=1 kept=1 (1.5s)
+stageB/st108_c2400.log:STRATUM 108 DONE (1.5s)
+stageB/st108_c3111.log:STRATUM 108 NC=17 blocks=[ 5x5, 5x5, 2x4, 4x2 ] ONLY combo=[ 3, 1, 1, 1 ] combos=1
+stageB/st108_c3111.log:COMBO 108 [ 3, 1, 1, 1 ] components=1 kept=0 (0.5s)
+stageB/st108_c3111.log:STRATUM 108 DONE (0.5s)
+stageB/st108_c3300.log:STRATUM 108 NC=17 blocks=[ 5x5, 5x5, 2x4, 4x2 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st108_c3300.log:COMBO 108 [ 3, 3, 0, 0 ] components=2 kept=0 (17.8s)
+stageB/st108_c3300.log:STRATUM 108 DONE (17.8s)
+stageB/st108_c4011.log:STRATUM 108 NC=17 blocks=[ 5x5, 5x5, 2x4, 4x2 ] ONLY combo=[ 4, 0, 1, 1 ] combos=1
+stageB/st108_c4011.log:COMBO 108 [ 4, 0, 1, 1 ] components=1 kept=1 (0.2s)
+stageB/st108_c4011.log:STRATUM 108 DONE (0.2s)
+stageB/st108_c4200.log:STRATUM 108 NC=17 blocks=[ 5x5, 5x5, 2x4, 4x2 ] ONLY combo=[ 4, 2, 0, 0 ] combos=1
+stageB/st108_c4200.log:COMBO 108 [ 4, 2, 0, 0 ] components=3 kept=3 (4.8s)
+stageB/st108_c4200.log:STRATUM 108 DONE (4.8s)
+stageB/st108.log:STRATUM 108 NC=17 blocks=[ 5x5, 5x5, 2x4, 4x2 ] granks=[ 4, 5, 2, 2 ] caps=[ 4, 4, 1, 1 ] combos=8
+stageB/st108.log:COMBO 108 [ 0, 4, 1, 1 ] components=1 kept=0 (5.0E-2s)
+stageB/st108.log:COMBO 108 [ 1, 3, 1, 1 ] components=2 kept=0 (0.2s)
+stageB/st109_c2211.cl_svar.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st109_c2211.cl_svar.log:COMBO 109 [ 2, 2, 1, 1 ] components=12 kept=12 (13.2s, via Macaulay2 minimalPrimes)
+stageB/st109_c2211.cl_svar.log:STRATUM 109 DONE (13.3s)
+stageB/st109_c2211.fin_svar.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st109_c2211.fin_svar.log:COMBO 109 [ 2, 2, 1, 1 ] components=12 kept=12 (0.6s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st109_c2211.fin_svar.log:STRATUM 109 DONE (0.7s)
+stageB/st109_c2211.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st109_c2211.log:COMBO 109 [ 2, 2, 1, 1 ] components=12 kept=12 (13.2s, via Macaulay2 minimalPrimes)
+stageB/st109_c2211.log:STRATUM 109 DONE (13.3s)
+stageB/st109_c2211.magma_timeout.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st109_c2400.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 2, 4, 0, 0 ] combos=1
+stageB/st109_c2400.log:COMBO 109 [ 2, 4, 0, 0 ] components=4 kept=4 (3338.4s)
+stageB/st109_c2400.log:STRATUM 109 DONE (3338.4s)
+stageB/st109_c3111.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 3, 1, 1, 1 ] combos=1
+stageB/st109_c3111.log:COMBO 109 [ 3, 1, 1, 1 ] components=1 kept=0 (6.2s)
+stageB/st109_c3111.log:STRATUM 109 DONE (6.2s)
+stageB/st109_c3300.cl_svar.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st109_c3300.cl_svar.log:COMBO 109 [ 3, 3, 0, 0 ] components=8 kept=0 (1.8s, via Macaulay2 minimalPrimes)
+stageB/st109_c3300.cl_svar.log:STRATUM 109 DONE (1.9s)
+stageB/st109_c3300.fin_svar.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st109_c3300.fin_svar.log:COMBO 109 [ 3, 3, 0, 0 ] components=8 kept=0 (0.2s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st109_c3300.fin_svar.log:STRATUM 109 DONE (0.3s)
+stageB/st109_c3300.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st109_c3300.log:COMBO 109 [ 3, 3, 0, 0 ] components=8 kept=0 (1.8s, via Macaulay2 minimalPrimes)
+stageB/st109_c3300.log:STRATUM 109 DONE (1.9s)
+stageB/st109_c3300.magma_timeout.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st109_c4011.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 4, 0, 1, 1 ] combos=1
+stageB/st109_c4011.log:COMBO 109 [ 4, 0, 1, 1 ] components=1 kept=0 (6.0E-2s)
+stageB/st109_c4011.log:STRATUM 109 DONE (7.0E-2s)
+stageB/st109_c4200.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 4, 2, 0, 0 ] combos=1
+stageB/st109_c4200.log:COMBO 109 [ 4, 2, 0, 0 ] components=3 kept=3 (4.2s)
+stageB/st109_c4200.log:STRATUM 109 DONE (4.2s)
+stageB/st109.log:STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] granks=[ 4, 5, 2, 2 ] caps=[ 4, 4, 1, 1 ] combos=8
+stageB/st109.log:COMBO 109 [ 0, 4, 1, 1 ] components=2 kept=2 (0.4s)
+stageB/st109.log:COMBO 109 [ 1, 3, 1, 1 ] components=1 kept=0 (0.7s)
+stageB/st110_c2211.fin_svar.log:STRATUM 110 NC=17 blocks=[ 5x5, 5x5, 4x4, 2x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st110_c2211.fin_svar.log:COMBO 110 [ 2, 2, 1, 1 ] components=9 kept=0 (0.2s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st110_c2211.fin_svar.log:STRATUM 110 DONE (0.2s)
+stageB/st110_c2211.log:STRATUM 110 NC=17 blocks=[ 5x5, 5x5, 4x4, 2x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st110_c2211.log:COMBO 110 [ 2, 2, 1, 1 ] components=9 kept=0 (0.2s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st110_c2211.log:STRATUM 110 DONE (0.2s)
+stageB/st110_c2211.magma_timeout.log:STRATUM 110 NC=17 blocks=[ 5x5, 5x5, 4x4, 2x2 ] ONLY combo=[ 2, 2, 1, 1 ] combos=1
+stageB/st110_c2220.fin_svar.log:STRATUM 110 NC=17 ONLY combo=[ 2, 2, 2, 0 ] combos=1 (M2 importer, interpolation results)
+stageB/st110_c2220.fin_svar.log:COMBO 110 [ 2, 2, 2, 0 ] components=13 kept=13 (1.11052s, via Macaulay2 interpolation + M2 importer)
+stageB/st110_c2220.fin_svar.log:STRATUM 110 DONE (1.11057s)
+stageB/st110_c2220.fin_svar.m2import.log:STRATUM 110 NC=17 ONLY combo=[ 2, 2, 2, 0 ] combos=1 (M2 importer, interpolation results)
+stageB/st110_c2220.fin_svar.m2import.log:COMBO 110 [ 2, 2, 2, 0 ] components=13 kept=13 (1.11052s, via Macaulay2 interpolation + M2 importer)
+stageB/st110_c2220.fin_svar.m2import.log:STRATUM 110 DONE (1.11057s)
+stageB/st110_c2220.fin_svar.magma_partial.log:STRATUM 110 NC=17 blocks=[ 5x5, 5x5, 4x4, 2x2 ] ONLY combo=[ 2, 2, 2, 0 ] combos=1
+stageB/st110_c2220.log:STRATUM 110 NC=17 ONLY combo=[ 2, 2, 2, 0 ] combos=1 (M2 importer, interpolation results)
+stageB/st110_c2220.log:COMBO 110 [ 2, 2, 2, 0 ] components=13 kept=13 (1.11052s, via Macaulay2 interpolation + M2 importer)
+stageB/st110_c2220.log:STRATUM 110 DONE (1.11057s)
+stageB/st110_c2220.magma_timeout.log:STRATUM 110 NC=17 blocks=[ 5x5, 5x5, 4x4, 2x2 ] ONLY combo=[ 2, 2, 2, 0 ] combos=1
+stageB/st110_c3300.log:STRATUM 110 NC=17 blocks=[ 5x5, 5x5, 4x4, 2x2 ] ONLY combo=[ 3, 3, 0, 0 ] combos=1
+stageB/st110_c3300.log:COMBO 110 [ 3, 3, 0, 0 ] components=1 kept=1 (52.3s)
+stageB/st110_c3300.log:STRATUM 110 DONE (52.3s)
+stageB/st110.log:STRATUM 110 NC=17 blocks=[ 5x5, 5x5, 4x4, 2x2 ] granks=[ 5, 5, 4, 2 ] caps=[ 4, 4, 3, 1 ] combos=4
+stageB/st110.log:COMBO 110 [ 1, 1, 3, 1 ] components=3 kept=0 (4.3s)
+stageB/st111_c222.fin_uncert.log:STRATUM 111 NC=17 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 importer, interpolation results)
+stageB/st111_c222.fin_uncert.log:COMBO 111 [ 2, 2, 2 ] components=26 kept=26 (1.62826s, via Macaulay2 interpolation + M2 importer)
+stageB/st111_c222.fin_uncert.log:STRATUM 111 DONE (1.62829s)
+stageB/st111_c222.fin_uncert.log:UNCERTIFIED_COVER interp5u 10-10: 26 exact primes over K (GB + reduction-lemma primality proved); completeness NOT checked yet: m2b_cover_modp rerunning in rorqual 22922915_9 (killed 10-10 at SAT 11-21 of 26), exact certificate there too
+stageB/st111_c222.log:STRATUM 111 NC=17 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 importer, interpolation results)
+stageB/st111_c222.log:COMBO 111 [ 2, 2, 2 ] components=26 kept=26 (1.62826s, via Macaulay2 interpolation + M2 importer)
+stageB/st111_c222.log:STRATUM 111 DONE (1.62829s)
+stageB/st111_c222.log:UNCERTIFIED_COVER interp5u 10-10: 26 exact primes over K (GB + reduction-lemma primality proved); completeness NOT checked yet: m2b_cover_modp rerunning in rorqual 22922915_9 (killed 10-10 at SAT 11-21 of 26), exact certificate there too
+stageB/st111_c222.magma_timeout.log:STRATUM 111 NC=17 blocks=[ 5x5, 5x5, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st111_c330.log:STRATUM 111 NC=17 blocks=[ 5x5, 5x5, 4x4 ] ONLY combo=[ 3, 3, 0 ] combos=1
+stageB/st111_c330.log:COMBO 111 [ 3, 3, 0 ] components=1 kept=1 (1.9s)
+stageB/st111_c330.log:STRATUM 111 DONE (1.9s)
+stageB/st111.log:STRATUM 111 NC=17 blocks=[ 5x5, 5x5, 4x4 ] granks=[ 5, 5, 4 ] caps=[ 4, 4, 3 ] combos=2
+stageB/st112_c222.eta0.log:STRATUM 112 NC=17 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st112_c222.log:STRATUM 112 NC=17 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st112_c222.log:COMBO 112 [ 2, 2, 2 ] components=10 kept=10 (12.7s, via Macaulay2 minimalPrimes)
+stageB/st112_c222.log:STRATUM 112 DONE (12.7s)
+stageB/st112_c222.magma_timeout.log:STRATUM 112 NC=17 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st112_c411.eta0.log:STRATUM 112 NC=17 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st112_c411.eta0.log:COMBO 112 [ 4, 1, 1 ] components=14 kept=14 (50.9s, via Macaulay2 minimalPrimes at the torsion point eta0)
+stageB/st112_c411.eta0.log:STRATUM 112 DONE (51.0s)
+stageB/st112_c411.log:STRATUM 112 NC=17 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st112_c411.log:COMBO 112 [ 4, 1, 1 ] components=14 kept=14 (50.9s, via Macaulay2 minimalPrimes at the torsion point eta0)
+stageB/st112_c411.log:STRATUM 112 DONE (51.0s)
+stageB/st112_c411.magma_timeout.log:STRATUM 112 NC=17 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st112.log:STRATUM 112 NC=17 blocks=[ 6x6, 4x4, 4x4 ] granks=[ 6, 4, 4 ] caps=[ 5, 3, 3 ] combos=3
+stageB/st112.log:COMBO 112 [ 0, 3, 3 ] components=1 kept=0 (8.0E-2s)
+stageB/st113.log:STRATUM 113 NC=19 blocks=[ 4x8, 8x4, 4x4 ] granks=[ 4, 4, 4 ] caps=[ 3, 3, 3 ] combos=2
+stageB/st113.log:COMBO 113 [ 2, 2, 2 ] components=1 kept=0 (5.7s)
+stageB/st113.log:COMBO 113 [ 3, 3, 0 ] components=1 kept=0 (5.7s)
+stageB/st113.log:STRATUM 113 DONE (11.5s)
+stageB/st114_c222.eta0.log:STRATUM 114 NC=19 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st114_c222.fin_eta0.log:STRATUM 114 NC=19 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 eta0 importer, final primes)
+stageB/st114_c222.fin_eta0.log:COMBO 114 [ 2, 2, 2 ] components=16 kept=16 (9.65208s, via Macaulay2 at the torsion point eta0 + M2 step 2 + M2 eta0 importer)
+stageB/st114_c222.fin_eta0.log:STRATUM 114 DONE (9.65211s)
+stageB/st114_c222.fin_eta0.m2.log:STRATUM 114 NC=19 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 eta0 importer, final primes)
+stageB/st114_c222.fin_eta0.m2.log:COMBO 114 [ 2, 2, 2 ] components=16 kept=16 (9.65208s, via Macaulay2 at the torsion point eta0 + M2 step 2 + M2 eta0 importer)
+stageB/st114_c222.fin_eta0.m2.log:STRATUM 114 DONE (9.65211s)
+stageB/st114_c222.fin_eta0.timeout12h.log:STRATUM 114 NC=19 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st114_c222.fin_eta0.timeout2h.log:STRATUM 114 NC=19 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st114_c222.log:STRATUM 114 NC=19 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 eta0 importer, final primes)
+stageB/st114_c222.log:COMBO 114 [ 2, 2, 2 ] components=16 kept=16 (9.65208s, via Macaulay2 at the torsion point eta0 + M2 step 2 + M2 eta0 importer)
+stageB/st114_c222.log:STRATUM 114 DONE (9.65211s)
+stageB/st114_c222.magma_timeout.log:STRATUM 114 NC=19 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st114_c411.log:STRATUM 114 NC=19 blocks=[ 6x6, 4x4, 4x4 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st114.log:STRATUM 114 NC=19 blocks=[ 6x6, 4x4, 4x4 ] granks=[ 6, 4, 4 ] caps=[ 5, 3, 3 ] combos=3
+stageB/st114.log:COMBO 114 [ 0, 3, 3 ] components=1 kept=0 (9.0E-2s)
+stageB/st115_c222.extM36.log:STRATUM 115 NC=20 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 importer, interpolation results)
+stageB/st115_c222.extM36.log:COMBO 115 [ 2, 2, 2 ] components=6 kept=6 (.716092s, via Macaulay2 interpolation + M2 importer)
+stageB/st115_c222.extM36.log:STRATUM 115 DONE (.716124s)
+stageB/st115_c222.extM60.log:STRATUM 115 NC=20 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 importer, interpolation results)
+stageB/st115_c222.extM60.log:COMBO 115 [ 2, 2, 2 ] components=4 kept=4 (.0858835s, via Macaulay2 interpolation + M2 importer)
+stageB/st115_c222.extM60.log:STRATUM 115 DONE (.0859129s)
+stageB/st115_c222.fin_partial.log:STRATUM 115 NC=20 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 importer, interpolation results)
+stageB/st115_c222.fin_partial.log:COMBO 115 [ 2, 2, 2 ] components=113 kept=113 (8.81216s, via Macaulay2 interpolation + M2 importer)
+stageB/st115_c222.fin_partial.log:STRATUM 115 DONE (8.81219s)
+stageB/st115_c222.fin_partial.log:PARTIAL_TREE interp5u 10-10 from nibi trees1/st115_c222 (8 trees, all 3233 boundary nodes done, ROOT TORUS NODE MISSING on all trees): decomposes only V(I+J2) /\ {some c_u = 0}; components meeting the torus are MISSING, and some of these 113 may be coordinate sections of them
+stageB/st115_c222.fin_partial.log:UNCERTIFIED_COVER 113 exact primes over K (GB + reduction-lemma primality at 32797 proved); completeness not checked
+stageB/st115_c222.fin_partial_v1.log:STRATUM 115 NC=20 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 importer, interpolation results)
+stageB/st115_c222.fin_partial_v1.log:COMBO 115 [ 2, 2, 2 ] components=113 kept=113 (8.81216s, via Macaulay2 interpolation + M2 importer)
+stageB/st115_c222.fin_partial_v1.log:STRATUM 115 DONE (8.81219s)
+stageB/st115_c222.fin_partial_v1.log:PARTIAL_TREE interp5u 10-10 from nibi trees1/st115_c222 (8 trees, all 3233 boundary nodes done, ROOT TORUS NODE MISSING on all trees): decomposes only V(I+J2) /\ {some c_u = 0}; components meeting the torus are MISSING, and some of these 113 may be coordinate sections of them
+stageB/st115_c222.fin_partial_v1.log:UNCERTIFIED_COVER 113 exact primes over K (GB + reduction-lemma primality at 32797 proved); completeness not checked
+stageB/st115_c222.fin_partialx.log:STRATUM 115 NC=20 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 importer, interpolation results)
+stageB/st115_c222.fin_partialx.log:COMBO 115 [ 2, 2, 2 ] components=115 kept=115 (8.78659s, via Macaulay2 interpolation + M2 importer)
+stageB/st115_c222.fin_partialx.log:STRATUM 115 DONE (8.78663s)
+stageB/st115_c222.fin_partialx.log:PARTIAL_TREE interp5x 10-10 from nibi trees1/st115_c222 (8 trees, all 3233 boundary nodes done, ROOT TORUS NODE MISSING on all trees): decomposes only V(I+J2) /\ {some c_u = 0}; components meeting the torus are MISSING, and some components here may be coordinate sections of them
+stageB/st115_c222.fin_partialx.log:UNCERTIFIED_COVER 115 exact primes over K (GB + reduction-lemma primality proved); completeness not checked
+stageB/st115_c222.log:STRATUM 115 NC=20 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 importer, interpolation results)
+stageB/st115_c222.log:COMBO 115 [ 2, 2, 2 ] components=115 kept=115 (8.78659s, via Macaulay2 interpolation + M2 importer)
+stageB/st115_c222.log:STRATUM 115 DONE (8.78663s)
+stageB/st115_c222.log:PARTIAL_TREE interp5x 10-10 from nibi trees1/st115_c222 (8 trees, all 3233 boundary nodes done, ROOT TORUS NODE MISSING on all trees): decomposes only V(I+J2) /\ {some c_u = 0}; components meeting the torus are MISSING, and some components here may be coordinate sections of them
+stageB/st115_c222.log:UNCERTIFIED_COVER 115 exact primes over K (GB + reduction-lemma primality proved); completeness not checked
+stageB/st115_c222.magma_timeout.log:STRATUM 115 NC=20 blocks=[ 5x6, 6x5, 5x5 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st115_c330.fin_svar.log:STRATUM 115 NC=20 ONLY combo=[ 3, 3, 0 ] combos=1 (M2 importer, interpolation results)
+stageB/st115_c330.fin_svar.log:COMBO 115 [ 3, 3, 0 ] components=11 kept=11 (1.42278s, via Macaulay2 interpolation + M2 importer)
+stageB/st115_c330.fin_svar.log:STRATUM 115 DONE (1.42281s)
+stageB/st115_c330.fin_svar.m2.log:STRATUM 115 NC=20 ONLY combo=[ 3, 3, 0 ] combos=1 (M2 importer, interpolation results)
+stageB/st115_c330.fin_svar.m2.log:COMBO 115 [ 3, 3, 0 ] components=11 kept=11 (1.42278s, via Macaulay2 interpolation + M2 importer)
+stageB/st115_c330.fin_svar.m2.log:STRATUM 115 DONE (1.42281s)
+stageB/st115_c330.fin_svar.magma_timeout.log:STRATUM 115 NC=20 blocks=[ 5x6, 6x5, 5x5 ] ONLY combo=[ 3, 3, 0 ] combos=1
+stageB/st115_c330.log:STRATUM 115 NC=20 ONLY combo=[ 3, 3, 0 ] combos=1 (M2 importer, interpolation results)
+stageB/st115_c330.log:COMBO 115 [ 3, 3, 0 ] components=11 kept=11 (1.42278s, via Macaulay2 interpolation + M2 importer)
+stageB/st115_c330.log:STRATUM 115 DONE (1.42281s)
+stageB/st115_c330.magma_timeout.log:STRATUM 115 NC=20 blocks=[ 5x6, 6x5, 5x5 ] ONLY combo=[ 3, 3, 0 ] combos=1
+stageB/st115.log:STRATUM 115 NC=20 blocks=[ 5x6, 6x5, 5x5 ] granks=[ 5, 5, 4 ] caps=[ 4, 4, 4 ] combos=3
+stageB/st115.log:COMBO 115 [ 1, 1, 4 ] components=5 kept=5 (8.5s)
+stageB/st116.log:STRATUM 116 NC=20 blocks=[ 4x8, 8x4, 4x4 ] granks=[ 4, 4, 4 ] caps=[ 3, 3, 3 ] combos=2
+stageB/st116.log:COMBO 116 [ 2, 2, 2 ] components=1 kept=0 (3.0s)
+stageB/st116.log:COMBO 116 [ 3, 3, 0 ] components=1 kept=0 (2.5s)
+stageB/st116.log:STRATUM 116 DONE (5.6s)
+stageB/st117_c222.fin_uncert.log:STRATUM 117 NC=20 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 importer, interpolation results)
+stageB/st117_c222.fin_uncert.log:COMBO 117 [ 2, 2, 2 ] components=32 kept=32 (4.25689s, via Macaulay2 interpolation + M2 importer)
+stageB/st117_c222.fin_uncert.log:STRATUM 117 DONE (4.25692s)
+stageB/st117_c222.fin_uncert.log:UNCERTIFIED_COVER interp5u 10-10: 32 exact primes over K (GB + reduction-lemma primality proved); completeness only by m2b_cover_modp OK on 8/8 (p,root); exact certificate (pc211 PID 831223) unfinished
+stageB/st117_c222.log:STRATUM 117 NC=20 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 importer, interpolation results)
+stageB/st117_c222.log:COMBO 117 [ 2, 2, 2 ] components=32 kept=32 (4.25689s, via Macaulay2 interpolation + M2 importer)
+stageB/st117_c222.log:STRATUM 117 DONE (4.25692s)
+stageB/st117_c222.log:UNCERTIFIED_COVER interp5u 10-10: 32 exact primes over K (GB + reduction-lemma primality proved); completeness only by m2b_cover_modp OK on 8/8 (p,root); exact certificate (pc211 PID 831223) unfinished
+stageB/st117_c222.magma_timeout.log:STRATUM 117 NC=20 blocks=[ 6x6, 5x5, 5x5 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st117_c411.cl_svar.log:STRATUM 117 NC=20 blocks=[ 6x6, 5x5, 5x5 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st117_c411.cl_svar.log:COMBO 117 [ 4, 1, 1 ] components=8 kept=8 (4.1s, via Macaulay2 minimalPrimes)
+stageB/st117_c411.cl_svar.log:STRATUM 117 DONE (4.1s)
+stageB/st117_c411.fin_svar.log:STRATUM 117 NC=20 blocks=[ 6x6, 5x5, 5x5 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st117_c411.fin_svar.log:COMBO 117 [ 4, 1, 1 ] components=8 kept=8 (0.4s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st117_c411.fin_svar.log:STRATUM 117 DONE (0.4s)
+stageB/st117_c411.log:STRATUM 117 NC=20 blocks=[ 6x6, 5x5, 5x5 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st117_c411.log:COMBO 117 [ 4, 1, 1 ] components=8 kept=8 (4.1s, via Macaulay2 minimalPrimes)
+stageB/st117_c411.log:STRATUM 117 DONE (4.1s)
+stageB/st117_c411.magma_timeout.log:STRATUM 117 NC=20 blocks=[ 6x6, 5x5, 5x5 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st117.log:STRATUM 117 NC=20 blocks=[ 6x6, 5x5, 5x5 ] granks=[ 6, 5, 5 ] caps=[ 5, 4, 4 ] combos=3
+stageB/st117.log:COMBO 117 [ 0, 3, 3 ] components=4 kept=4 (1.8s)
+stageB/st118_c222.log:STRATUM 118 NC=22 blocks=[ 5x6, 6x5, 5x5 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st118_c330.cl_svar.log:STRATUM 118 NC=22 blocks=[ 5x6, 6x5, 5x5 ] ONLY combo=[ 3, 3, 0 ] combos=1
+stageB/st118_c330.fin_svar.log:STRATUM 118 NC=22 blocks=[ 5x6, 6x5, 5x5 ] ONLY combo=[ 3, 3, 0 ] combos=1
+stageB/st118_c330.fin_svar.log:COMBO 118 [ 3, 3, 0 ] components=7 kept=7 (1.7s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st118_c330.fin_svar.log:STRATUM 118 DONE (1.8s)
+stageB/st118_c330.log:STRATUM 118 NC=22 blocks=[ 5x6, 6x5, 5x5 ] ONLY combo=[ 3, 3, 0 ] combos=1
+stageB/st118_c330.log:COMBO 118 [ 3, 3, 0 ] components=7 kept=7 (1.7s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st118_c330.log:STRATUM 118 DONE (1.8s)
+stageB/st118_c330.magma_timeout.log:STRATUM 118 NC=22 blocks=[ 5x6, 6x5, 5x5 ] ONLY combo=[ 3, 3, 0 ] combos=1
+stageB/st118.log:STRATUM 118 NC=22 blocks=[ 5x6, 6x5, 5x5 ] granks=[ 5, 5, 5 ] caps=[ 4, 4, 4 ] combos=3
+stageB/st118.log:COMBO 118 [ 1, 1, 4 ] components=7 kept=7 (10.0s)
+stageB/st119.log:STRATUM 119 NC=22 blocks=[ 4x8, 8x4, 4x4 ] granks=[ 4, 4, 4 ] caps=[ 3, 3, 3 ] combos=2
+stageB/st119.log:COMBO 119 [ 2, 2, 2 ] components=1 kept=0 (7.8s)
+stageB/st119.log:COMBO 119 [ 3, 3, 0 ] components=1 kept=0 (3.7s)
+stageB/st119.log:STRATUM 119 DONE (11.5s)
+stageB/st120_c222.fin_uncert.log:STRATUM 120 NC=22 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 importer, interpolation results)
+stageB/st120_c222.fin_uncert.log:COMBO 120 [ 2, 2, 2 ] components=52 kept=52 (3.29021s, via Macaulay2 interpolation + M2 importer)
+stageB/st120_c222.fin_uncert.log:STRATUM 120 DONE (3.29026s)
+stageB/st120_c222.log:STRATUM 120 NC=22 ONLY combo=[ 2, 2, 2 ] combos=1 (M2 importer, interpolation results)
+stageB/st120_c222.log:COMBO 120 [ 2, 2, 2 ] components=52 kept=52 (3.29021s, via Macaulay2 interpolation + M2 importer)
+stageB/st120_c222.log:STRATUM 120 DONE (3.29026s)
+stageB/st120_c222.log:UNCERTIFIED_COVER interp5x 10-11: 52 exact primes over K (GB + reduction-lemma primality proved); all 4 (p,root) node trees complete (nibi treeA3, 4th tree assembled on pc211); exact covering certificate not attempted
+stageB/st120_c222.magma_timeout.log:STRATUM 120 NC=22 blocks=[ 6x6, 5x5, 5x5 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st120_c411.fin_svar.log:STRATUM 120 NC=22 blocks=[ 6x6, 5x5, 5x5 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st120_c411.fin_svar.log:COMBO 120 [ 4, 1, 1 ] components=25 kept=25 (4.8s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st120_c411.fin_svar.log:STRATUM 120 DONE (5.0s)
+stageB/st120_c411.log:STRATUM 120 NC=22 blocks=[ 6x6, 5x5, 5x5 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st120_c411.log:COMBO 120 [ 4, 1, 1 ] components=25 kept=25 (4.8s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st120_c411.log:STRATUM 120 DONE (5.0s)
+stageB/st120_c411.magma_timeout.log:STRATUM 120 NC=22 blocks=[ 6x6, 5x5, 5x5 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st120.log:STRATUM 120 NC=22 blocks=[ 6x6, 5x5, 5x5 ] granks=[ 6, 5, 5 ] caps=[ 5, 4, 4 ] combos=3
+stageB/st120.log:COMBO 120 [ 0, 3, 3 ] components=4 kept=4 (1.4s)
+stageB/st121_c411.log:STRATUM 121 NC=22 blocks=[ 8x8, 4x4, 4x4 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st121_c600.log:STRATUM 121 NC=22 blocks=[ 8x8, 4x4, 4x4 ] ONLY combo=[ 6, 0, 0 ] combos=1
+stageB/st121_c600.log:COMBO 121 [ 6, 0, 0 ] components=1 kept=0 (20.5s)
+stageB/st121_c600.log:STRATUM 121 DONE (20.5s)
+stageB/st121.log:STRATUM 121 NC=22 blocks=[ 8x8, 4x4, 4x4 ] granks=[ 8, 4, 4 ] caps=[ 7, 3, 3 ] combos=4
+stageB/st121.log:COMBO 121 [ 0, 3, 3 ] components=1 kept=0 (3.0E-2s)
+stageB/st121.log:COMBO 121 [ 2, 2, 2 ] components=3 kept=0 (384.1s)
+stageB/st122_c114.cl_svar.log:STRATUM 122 NC=23 blocks=[ 6x5, 5x6, 5x5 ] ONLY combo=[ 1, 1, 4 ] combos=1
+stageB/st122_c114.cl_svar.log:COMBO 122 [ 1, 1, 4 ] components=6 kept=6 (4.2s, via Macaulay2 minimalPrimes)
+stageB/st122_c114.cl_svar.log:STRATUM 122 DONE (4.2s)
+stageB/st122_c114.fin_svar.log:STRATUM 122 NC=23 blocks=[ 6x5, 5x6, 5x5 ] ONLY combo=[ 1, 1, 4 ] combos=1
+stageB/st122_c114.fin_svar.log:COMBO 122 [ 1, 1, 4 ] components=6 kept=6 (0.2s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st122_c114.fin_svar.log:STRATUM 122 DONE (0.2s)
+stageB/st122_c114.log:STRATUM 122 NC=23 blocks=[ 6x5, 5x6, 5x5 ] ONLY combo=[ 1, 1, 4 ] combos=1
+stageB/st122_c114.log:COMBO 122 [ 1, 1, 4 ] components=6 kept=6 (4.2s, via Macaulay2 minimalPrimes)
+stageB/st122_c114.log:STRATUM 122 DONE (4.2s)
+stageB/st122_c114.magma_timeout.log:STRATUM 122 NC=23 blocks=[ 6x5, 5x6, 5x5 ] ONLY combo=[ 1, 1, 4 ] combos=1
+stageB/st122_c222.log:STRATUM 122 NC=23 blocks=[ 6x5, 5x6, 5x5 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st122_c330.fin_svar.log:STRATUM 122 NC=23 blocks=[ 6x5, 5x6, 5x5 ] ONLY combo=[ 3, 3, 0 ] combos=1
+stageB/st122_c330.fin_svar.log:COMBO 122 [ 3, 3, 0 ] components=8 kept=8 (12.8s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st122_c330.fin_svar.log:STRATUM 122 DONE (12.9s)
+stageB/st122_c330.log:STRATUM 122 NC=23 blocks=[ 6x5, 5x6, 5x5 ] ONLY combo=[ 3, 3, 0 ] combos=1
+stageB/st122_c330.log:COMBO 122 [ 3, 3, 0 ] components=8 kept=8 (12.8s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st122_c330.log:STRATUM 122 DONE (12.9s)
+stageB/st122_c330.magma_timeout.log:STRATUM 122 NC=23 blocks=[ 6x5, 5x6, 5x5 ] ONLY combo=[ 3, 3, 0 ] combos=1
+stageB/st122.log:STRATUM 122 NC=23 blocks=[ 6x5, 5x6, 5x5 ] granks=[ 5, 5, 5 ] caps=[ 4, 4, 4 ] combos=3
+stageB/st123_c222.log:STRATUM 123 NC=24 blocks=[ 6x6, 5x5, 5x5 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st123_c411.log:STRATUM 123 NC=24 blocks=[ 6x6, 5x5, 5x5 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st123.log:STRATUM 123 NC=24 blocks=[ 6x6, 5x5, 5x5 ] granks=[ 6, 5, 5 ] caps=[ 5, 4, 4 ] combos=3
+stageB/st123.log:COMBO 123 [ 0, 3, 3 ] components=4 kept=4 (1.9s)
+stageB/st124_c222.log:STRATUM 124 NC=26 blocks=[ 8x8, 4x4, 4x4 ] ONLY combo=[ 2, 2, 2 ] combos=1
+stageB/st124_c411.log:STRATUM 124 NC=26 blocks=[ 8x8, 4x4, 4x4 ] ONLY combo=[ 4, 1, 1 ] combos=1
+stageB/st124_c600.log:STRATUM 124 NC=26 blocks=[ 8x8, 4x4, 4x4 ] ONLY combo=[ 6, 0, 0 ] combos=1
+stageB/st124.log:STRATUM 124 NC=26 blocks=[ 8x8, 4x4, 4x4 ] granks=[ 8, 4, 4 ] caps=[ 7, 3, 3 ] combos=4
+stageB/st124.log:COMBO 124 [ 0, 3, 3 ] components=1 kept=0 (7.0E-2s)
+stageB/st125_c33.log:STRATUM 125 NC=27 blocks=[ 9x6, 6x9 ] ONLY combo=[ 3, 3 ] combos=1
+stageB/st125.log:STRATUM 125 NC=27 blocks=[ 9x6, 6x9 ] granks=[ 6, 6 ] caps=[ 5, 5 ] combos=1
+stageB/st126_c33.log:STRATUM 126 NC=27 blocks=[ 9x6, 6x9 ] ONLY combo=[ 3, 3 ] combos=1
+stageB/st126.log:STRATUM 126 NC=27 blocks=[ 9x6, 6x9 ] granks=[ 6, 6 ] caps=[ 5, 5 ] combos=1
+stageB/st127_c33.log:STRATUM 127 NC=30 blocks=[ 10x6, 6x10 ] ONLY combo=[ 3, 3 ] combos=1
+stageB/st127.log:STRATUM 127 NC=30 blocks=[ 10x6, 6x10 ] granks=[ 6, 6 ] caps=[ 5, 5 ] combos=1
+stageB/st128_c33.log:STRATUM 128 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 3, 3 ] combos=1
+stageB/st128.log:STRATUM 128 NC=32 blocks=[ 8x8, 8x8 ] granks=[ 8, 8 ] caps=[ 7, 7 ] combos=1
+stageB/st129_c24.log:STRATUM 129 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 2, 4 ] combos=1
+stageB/st129_c33.log:STRATUM 129 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 3, 3 ] combos=1
+stageB/st129_c42.log:STRATUM 129 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 4, 2 ] combos=1
+stageB/st129_c51.fin_svar.log:STRATUM 129 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 5, 1 ] combos=1
+stageB/st129_c51.fin_svar.log:COMBO 129 [ 5, 1 ] components=6 kept=0 (20.9s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st129_c51.fin_svar.log:STRATUM 129 DONE (20.9s)
+stageB/st129_c51.log:STRATUM 129 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 5, 1 ] combos=1
+stageB/st129_c51.log:COMBO 129 [ 5, 1 ] components=6 kept=0 (20.9s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st129_c51.log:STRATUM 129 DONE (20.9s)
+stageB/st129_c51.magma_timeout.log:STRATUM 129 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 5, 1 ] combos=1
+stageB/st129_c60.log:STRATUM 129 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 6, 0 ] combos=1
+stageB/st129_c60.log:COMBO 129 [ 6, 0 ] components=5 kept=5 (29.5s)
+stageB/st129_c60.log:STRATUM 129 DONE (29.5s)
+stageB/st129.log:STRATUM 129 NC=32 blocks=[ 8x8, 8x8 ] granks=[ 8, 8 ] caps=[ 7, 7 ] combos=7
+stageB/st129.log:COMBO 129 [ 0, 6 ] components=1 kept=0 (4.7s)
+stageB/st129.log:COMBO 129 [ 1, 5 ] components=1 kept=0 (47.0s)
+stageB/st130_c06.log:STRATUM 130 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 0, 6 ] combos=1
+stageB/st130_c15.log:STRATUM 130 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 1, 5 ] combos=1
+stageB/st130_c24.log:STRATUM 130 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 2, 4 ] combos=1
+stageB/st130_c33.log:STRATUM 130 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 3, 3 ] combos=1
+stageB/st130_c42.log:STRATUM 130 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 4, 2 ] combos=1
+stageB/st130_c51.log:STRATUM 130 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 5, 1 ] combos=1
+stageB/st130_c60.log:STRATUM 130 NC=32 blocks=[ 8x8, 8x8 ] ONLY combo=[ 6, 0 ] combos=1
+stageB/st130_c60.log:COMBO 130 [ 6, 0 ] components=2 kept=2 (7.5s)
+stageB/st130_c60.log:STRATUM 130 DONE (7.5s)
+stageB/st130.log:STRATUM 130 NC=32 blocks=[ 8x8, 8x8 ] granks=[ 8, 8 ] caps=[ 7, 7 ] combos=7
+stageB/st131_c24.log:STRATUM 131 NC=33 blocks=[ 10x10, 6x6 ] ONLY combo=[ 2, 4 ] combos=1
+stageB/st131_c24.log:STRATUM 131 DONE (44453.7s)
+stageB/st131_c33.log:STRATUM 131 NC=33 blocks=[ 10x10, 6x6 ] ONLY combo=[ 3, 3 ] combos=1
+stageB/st131_c42.log:STRATUM 131 NC=33 blocks=[ 10x10, 6x6 ] ONLY combo=[ 4, 2 ] combos=1
+stageB/st131_c51.log:STRATUM 131 NC=33 blocks=[ 10x10, 6x6 ] ONLY combo=[ 5, 1 ] combos=1
+stageB/st131_c60.log:STRATUM 131 NC=33 blocks=[ 10x10, 6x6 ] ONLY combo=[ 6, 0 ] combos=1
+stageB/st131_c60.log:STRATUM 131 DONE (11350.6s)
+stageB/st131.log:STRATUM 131 NC=33 blocks=[ 10x10, 6x6 ] granks=[ 10, 6 ] caps=[ 9, 5 ] combos=6
+stageB/st131.log:COMBO 131 [ 1, 5 ] components=1 kept=0 (2.2s)
+stageB/st132_c15.log:STRATUM 132 NC=34 blocks=[ 10x10, 6x6 ] ONLY combo=[ 1, 5 ] combos=1
+stageB/st132_c15.log:COMBO 132 [ 1, 5 ] components=1 kept=0 (1.7s)
+stageB/st132_c15.log:STRATUM 132 DONE (1.7s)
+stageB/st132_c24.fin_svar.log:STRATUM 132 NC=34 blocks=[ 10x10, 6x6 ] ONLY combo=[ 2, 4 ] combos=1
+stageB/st132_c24.fin_svar.log:COMBO 132 [ 2, 4 ] components=3 kept=3 (12035.5s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st132_c24.fin_svar.log:STRATUM 132 DONE (12035.5s)
+stageB/st132_c24.fin_svar.timeout2h.log:STRATUM 132 NC=34 blocks=[ 10x10, 6x6 ] ONLY combo=[ 2, 4 ] combos=1
+stageB/st132_c24.log:STRATUM 132 NC=34 blocks=[ 10x10, 6x6 ] ONLY combo=[ 2, 4 ] combos=1
+stageB/st132_c24.log:COMBO 132 [ 2, 4 ] components=3 kept=3 (12035.5s, via Macaulay2 minimalPrimes + M2 step 2)
+stageB/st132_c24.log:STRATUM 132 DONE (12035.5s)
+stageB/st132_c24.magma_oom_1002.log:STRATUM 132 NC=34 blocks=[ 10x10, 6x6 ] ONLY combo=[ 2, 4 ] combos=1
+stageB/st132_c24.magma_oom_1002.log:STRATUM 132 DONE (13068.8s)
+stageB/st132_c24.magma_timeout.log:STRATUM 132 NC=34 blocks=[ 10x10, 6x6 ] ONLY combo=[ 2, 4 ] combos=1
+stageB/st132_c33.log:STRATUM 132 NC=34 blocks=[ 10x10, 6x6 ] ONLY combo=[ 3, 3 ] combos=1
+stageB/st132_c42.log:STRATUM 132 NC=34 blocks=[ 10x10, 6x6 ] ONLY combo=[ 4, 2 ] combos=1
+stageB/st132_c51.log:STRATUM 132 NC=34 blocks=[ 10x10, 6x6 ] ONLY combo=[ 5, 1 ] combos=1
+stageB/st132_c60.log:STRATUM 132 NC=34 blocks=[ 10x10, 6x6 ] ONLY combo=[ 6, 0 ] combos=1
+stageB/st132_c60.log:STRATUM 132 DONE (10278.3s)
+stageB/st133_c15.log:STRATUM 133 NC=36 blocks=[ 10x10, 6x6 ] ONLY combo=[ 1, 5 ] combos=1
+stageB/st133_c15.log:COMBO 133 [ 1, 5 ] components=1 kept=0 (92.9s)
+stageB/st133_c15.log:STRATUM 133 DONE (92.9s)
+stageB/st133_c24.log:STRATUM 133 NC=36 blocks=[ 10x10, 6x6 ] ONLY combo=[ 2, 4 ] combos=1
+stageB/st133_c24.log:STRATUM 133 DONE (3727.7s)
+stageB/st133_c33.log:STRATUM 133 NC=36 blocks=[ 10x10, 6x6 ] ONLY combo=[ 3, 3 ] combos=1
+stageB/st133_c42.log:STRATUM 133 NC=36 blocks=[ 10x10, 6x6 ] ONLY combo=[ 4, 2 ] combos=1
+stageB/st133_c51.log:STRATUM 133 NC=36 blocks=[ 10x10, 6x6 ] ONLY combo=[ 5, 1 ] combos=1
+stageB/st133_c60.log:STRATUM 133 NC=36 blocks=[ 10x10, 6x6 ] ONLY combo=[ 6, 0 ] combos=1

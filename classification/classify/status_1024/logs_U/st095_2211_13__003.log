@@ -1,0 +1,39 @@
+Magma V2.25-7     Tue Oct  6 2026 20:14:49 on ottawa   [Seed = 448134714]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st095_2211_13__003.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 95 2211 13 CANDIDATE method=RATIONAL dims=[] (0.8s)
+REL 95 2211 13 x1*x2 + (z^6*$.1*$.5 - z^5*$.2*$.4)/($.1*$.5 - $.2*$.3)*x2*x1 + (z^6*$.1*$.3 - z^5*$.1*$.4)/($.1*$.5 - $.2*$.3)*x3*x1 + (-z^2*$.1^2*$.3 + z*$.1^2*$.4)/($.1*$.3*$.5 - z^7*$.1*$.4*$.5 - $.2*$.3^2 + z^7*$.2*$.3*$.4)*x4^2
+REL 95 2211 13 x1*x3 + (-2*z^6*$.1*$.2*$.5 + z^6*$.2^2*$.3 + z^5*$.2^2*$.4)/($.1^2*$.5 - $.1*$.2*$.3)*x2*x1 + (-z^6*$.1*$.5 + z^5*$.2*$.4)/($.1*$.5 - $.2*$.3)*x3*x1 + (2*z^2*$.1^2*$.5 - z^2*$.1*$.2*$.3 - z*$.1*$.2*$.4)/($.1*$.3*$.5 - z^7*$.1*$.4*$.5 - $.2*$.3^2 + z^7*$.2*$.3*$.4)*x4^2
+REL 95 2211 13 x1*x4 + -z^7*x4*x1
+REL 95 2211 13 x2^2 + (1/2*$.1^2*$.3*$.5 + 1/2*z^7*$.1^2*$.4*$.5)/($.1^2*$.5^2 - $.1*$.2*$.3*$.5 + z^7*$.1*$.2*$.4*$.5 + 1/2*$.2^2*$.3^2 - 1/2*z^7*$.2^2*$.3*$.4)*x2*x3 + (1/2*$.1^2*$.3*$.5 + 1/2*z^7*$.1^2*$.4*$.5)/($.1^2*$.5^2 - $.1*$.2*$.3*$.5 + z^7*$.1*$.2*$.4*$.5 + 1/2*$.2^2*$.3^2 - 1/2*z^7*$.2^2*$.3*$.4)*x3*x2 + (1/2*$.1^2*$.3^2 + 1/2*z^7*$.1^2*$.3*$.4)/($.1^2*$.5^2 - $.1*$.2*$.3*$.5 + z^7*$.1*$.2*$.4*$.5 + 1/2*$.2^2*$.3^2 - 1/2*z^7*$.2^2*$.3*$.4)*x3^2
+REL 95 2211 13 x2*x4 + (-z*$.1*$.5 + $.2*$.4)/($.1*$.5 - $.2*$.3)*x4*x2 + (-z*$.1*$.3 + $.1*$.4)/($.1*$.5 - $.2*$.3)*x4*x3
+REL 95 2211 13 x3*x4 + (2*z*$.1*$.2*$.5 - z*$.2^2*$.3 - $.2^2*$.4)/($.1^2*$.5 - $.1*$.2*$.3)*x4*x2 + (z*$.1*$.5 - $.2*$.4)/($.1*$.5 - $.2*$.3)*x4*x3
+MODULI 95 2211 13 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 95 2211 13 (0.8s)
+URESULT 95 2211 13 target_stratum 3 hits [] reasons { support } (2.0E-2s)
+UDONE 95 2211 13
+
+Total time: 1.320 seconds, Total memory usage: 32.09MB

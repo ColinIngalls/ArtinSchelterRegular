@@ -1,0 +1,42 @@
+Magma V2.25-7     Wed Sep 30 2026 09:14:50 on ottawa   [Seed = 1072193128]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st066_21111_11.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+VERDICT 66 21111 11 CANDIDATE method=BINOMIAL dims=[] (0.1s)
+REL 66 21111 11 x1*x2 + 1/2*$.1^4*$.3/$.4*x3*x4 + 1/2*$.1^5*$.3/$.4*x4*x3
+REL 66 21111 11 x1*x3 + 1/$.1^2*x3*x1 + $.1^3*$.3/$.2*x4^2
+REL 66 21111 11 x1*x4 + 1/$.1*x4*x1
+REL 66 21111 11 x2*x1 + 1/2*$.1^7*$.3/$.4*x3*x4 + 1/2*$.1^8*$.3/$.4*x4*x3
+REL 66 21111 11 x2*x3 + $.1*x3*x2
+REL 66 21111 11 x2*x4 + $.1^3*$.2/$.4*x3^2 + $.1^2*x4*x2
+MODULI 66 21111 11 fibre_dim=2 centraliser_dim=4 orbit_dim=2 moduli=0 family_dim=1
+DONE 66 21111 11 (0.1s)
+KOSZUL 66 21111 11 dual_relations=10
+KOSZUL 66 21111 11 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT 66 21111 11 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (0.1s, total 0.3s)
+RTEST_D 66 21111 11 FAIL initial_spaces=12 pbw=6 pbw_wrong_dual_hilbert=6 (0.8s)
+RTEST_O 66 21111 11 FAIL x1:projections_rank_3_3_4 x2:projections_rank_3_3_4 x3:xi^2_term x4:xi^2_term x1op:projections_rank_3_3_4 x2op:projections_rank_3_3_4 x3op:xi^2_term x4op:xi^2_term (0.8s)
+RVERDICT 66 21111 11 CERTIFIED_REGULAR (0.8s, total 1.0s)
+
+Total time: 1.980 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,59 @@
+Magma V2.25-7     Wed Sep 30 2026 10:38:40 on ottawa   [Seed = 3913194849]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st066_21111_1.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+  [66 21111 1] toric-solving...
+    ToricSolver: 5 equations, 10 variables, rank 5, nullity 5
+      all invariant factors are 1 -- no roots needed
+  [66 21111 1] STUCK after toric solve (3 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [66 21111 1] t-space round 1: relation 1 of 3 is linear in t1 -- eliminating (4 toric parameter(s) remain after this).
+  [66 21111 1] t-space elimination: all leftover relations vanished after 1 round(s) -- SOLVED
+VERDICT 66 21111 1 CANDIDATE method=TORIC_LINEAR dims=[] (8.0E-2s)
+REL 66 21111 1 x1*x2 + 1/s1^2*$.4/$.3*x2*x1 + (s1^2*$.1*$.3^2*$.4 + -s1*$.1*$.4^3)/($.3^4 + 1/s1*$.3^2*$.4^2)*x4*x3
+REL 66 21111 1 x1*x3 + 1/s1*x3*x1 + s1^3*$.2/$.3*x4^2
+REL 66 21111 1 x1*x4 + $.3/$.4*x4*x1
+REL 66 21111 1 x2*x3 + $.4/$.3*x3*x2
+REL 66 21111 1 x2*x4 + $.1/$.2*x3^2 + s1*x4*x2
+REL 66 21111 1 x3*x4 + $.4/$.3*x4*x3
+MODULI 66 21111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+DONE 66 21111 1 (0.1s)
+ISUPPORT 66 21111 1 [ 1, 2, 3, 4, 6, 7, 8, 9, 10, 11 ]
+IETA 66 21111 1 [
+s1^3,
+1/s1^3,
+1/s1,
+s1
+]
+ISTAB 66 21111 1 stabiliser [
+[ 1, 2, 3, 4 ],
+[ 2, 1, 4, 3 ]
+], galois [ 1 ], dimQ 4, others [ st066_21111_1, st066_21111_10, st066_21111_11, st066_21111_2, st066_21111_3, st066_21111_4, st066_21111_5, st066_21111_6, st066_21111_7, st066_21111_8, st066_21111_9 ] dims [ 4, 4, 3, 4, 4, 4, 4, 4, 4, 4, 4 ]
+ISAME 66 21111 1 id st066_21111_1 pi=[ 1, 2, 3, 4 ] k=1
+ISAME 66 21111 1 id st066_21111_1 pi=[ 2, 1, 4, 3 ] k=1
+IFAMILY 66 21111 1 matches [ st066_21111_1 ] (6.0E-2s)
+ITWIST 66 21111 1 G positive-dimensional (rank L = 2)
+ILAMBDA 66 21111 1 rank_Lambda=7 jacobian_rank_wrt_Ft_vars=1 method=TORIC_LINEAR (moduli of the fibre expected; BINOMIAL: + the s directions)
+IDONE 66 21111 1 (7.0E-2s)
+
+Total time: 1.109 seconds, Total memory usage: 32.09MB

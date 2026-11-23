@@ -1,0 +1,117 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [100 222 8] toric-solving...
+    ToricSolver: 8 equations, 15 variables, rank 5, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [100 222 8] STUCK after toric solve (68 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [100 222 8] t-space round 1: relation 1 of 68 is linear in t1 -- eliminating (9 toric parameter(s) remain after this).
+  [100 222 8] t-space round 2: relation 1 of 64 is linear in t3 -- eliminating (8 toric parameter(s) remain after this).
+  [100 222 8] t-space round 3: relation 1 of 58 is linear in t5 -- eliminating (7 toric parameter(s) remain after this).
+  [100 222 8] t-space round 4: relation 1 of 31 is linear in t1 -- eliminating (6 toric parameter(s) remain after this).
+  [100 222 8] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+VERDICT 100 222 8 CANDIDATE method=TORIC_LINEAR dims=[] (9.2s)
+REL 100 222 8 x1^2 + z*$.5/$.6*x2*x1 + -1/2*$.5^2/$.6^2*x2^2 + -$.3/$.6*x3*x4 + (1/2*$.1^2*$.2*$.3*$.5^2*$.6^2 - 1/2*$.1^2*$.3^2*$.5^3*$.6 + 1/2*$.1*$.2*$.3*$.4*$.5^3*$.6 + 1/4*(z - 1)*$.1*$.3^2*$.4*$.5^4 + 1/4*$.2*$.3*$.4^2*$.5^4)/($.2^3*$.6^5 + (-z - 2)*$.2^2*$.3*$.5*$.6^4 + 1/2*(3*z + 2)*$.2*$.3^2*$.5^2*$.6^3 - 1/2*z*$.3^3*$.5^3*$.6^2)*x4*x3
+REL 100 222 8 x1*x2 + -z*x2*x1 + $.5/$.6*x2^2 + (-2*$.2*$.6 + 2*$.3*$.5)/$.5^2*x3*x4 + ($.1^2*$.2*$.6^2 - $.1^2*$.3*$.5*$.6 + $.1*$.2*$.4*$.5*$.6 + 1/2*(z - 1)*$.1*$.3*$.4*$.5^2 + 1/2*$.2*$.4^2*$.5^2)/($.2^2*$.6^3 + (-z - 1)*$.2*$.3*$.5*$.6^2 + 1/2*z*$.3^2*$.5^2*$.6)*x4*x3
+REL 100 222 8 x1*x3 + (-1/2*z*$.1*$.3*$.5^2 - 1/2*$.2*$.4*$.5^2)/($.2^2*$.6^2 + (-z - 1)*$.2*$.3*$.5*$.6 + 1/2*z*$.3^2*$.5^2)*x3*x1 + (-1/2*z*$.1*$.2^2*$.5^2*$.6^2 + 1/2*z*$.1*$.2*$.3*$.5^3*$.6 - 1/2*z*$.2^2*$.4*$.5^3*$.6 + 1/4*z*$.2*$.3*$.4*$.5^4)/($.2^3*$.6^4 + (-z - 2)*$.2^2*$.3*$.5*$.6^3 + 1/2*(3*z + 2)*$.2*$.3^2*$.5^2*$.6^2 - 1/2*z*$.3^3*$.5^3*$.6)*x3*x2
+REL 100 222 8 x1*x4 + ($.1*$.2*$.3*$.6^2 - $.1*$.3^2*$.5*$.6 + z*$.2^2*$.4*$.6^2 + (-z + 1)*$.2*$.3*$.4*$.5*$.6 + 1/2*(z - 1)*$.3^2*$.4*$.5^2)/($.1^2*$.2*$.6^2 - $.1^2*$.3*$.5*$.6 + $.1*$.2*$.4*$.5*$.6 + 1/2*(z - 1)*$.1*$.3*$.4*$.5^2 + 1/2*$.2*$.4^2*$.5^2)*x4*x1 + ($.1*$.2^2*$.6^2 - $.1*$.2*$.3*$.5*$.6 + 1/2*z*$.2*$.3*$.4*$.5^2)/($.1^2*$.2*$.6^2 - $.1^2*$.3*$.5*$.6 + $.1*$.2*$.4*$.5*$.6 + 1/2*(z - 1)*$.1*$.3*$.4*$.5^2 + 1/2*$.2*$.4^2*$.5^2)*x4*x2
+REL 100 222 8 x2*x3 + (-z*$.1*$.2*$.6^2 + z*$.1*$.3*$.5*$.6 - z*$.2*$.4*$.5*$.6 + 1/2*z*$.3*$.4*$.5^2)/($.2^2*$.6^2 + (-z - 1)*$.2*$.3*$.5*$.6 + 1/2*z*$.3^2*$.5^2)*x3*x1 + ($.1*$.2^2*$.5*$.6^3 - 3/2*$.1*$.2*$.3*$.5^2*$.6^2 + 1/2*$.1*$.3^2*$.5^3*$.6 + 1/2*$.2^2*$.4*$.5^2*$.6^2 + 1/2*(z - 1)*$.2*$.3*$.4*$.5^3*$.6 + 1/4*(-z + 1)*$.3^2*$.4*$.5^4)/($.2^3*$.6^4 + (-z - 2)*$.2^2*$.3*$.5*$.6^3 + 1/2*(3*z + 2)*$.2*$.3^2*$.5^2*$.6^2 - 1/2*z*$.3^3*$.5^3*$.6)*x3*x2
+REL 100 222 8 x2*x4 + (2*$.1*$.2^2*$.6^4 - 4*$.1*$.2*$.3*$.5*$.6^3 + 2*$.1*$.3^2*$.5^2*$.6^2 + z*$.2*$.3*$.4*$.5^2*$.6^2 - z*$.3^2*$.4*$.5^3*$.6)/($.1^2*$.2*$.5^2*$.6^2 - $.1^2*$.3*$.5^3*$.6 + $.1*$.2*$.4*$.5^3*$.6 + 1/2*(z - 1)*$.1*$.3*$.4*$.5^4 + 1/2*$.2*$.4^2*$.5^4)*x4*x1 + (2*z*$.1*$.2^2*$.6^3 - 3*z*$.1*$.2*$.3*$.5*$.6^2 + z*$.1*$.3^2*$.5^2*$.6 + z*$.2^2*$.4*$.5*$.6^2 - z*$.2*$.3*$.4*$.5^2*$.6)/($.1^2*$.2*$.5*$.6^2 - $.1^2*$.3*$.5^2*$.6 + $.1*$.2*$.4*$.5^2*$.6 + 1/2*(z - 1)*$.1*$.3*$.4*$.5^3 + 1/2*$.2*$.4^2*$.5^3)*x4*x2
+GEN_S1 100 222 8 s_set_to_1=false rank=6
+GENLIE 100 222 8 dim=3 (1.0s)
+GENLIEBASIS 100 222 8 [
+-1,
+0,
+0,
+0,
+0,
+-1,
+0,
+0,
+0,
+0,
+-2,
+0,
+0,
+0,
+0,
+0
+]
+GENLIEBASIS 100 222 8 [
+0,
+-1,
+0,
+0,
+-1/2*$.2*$.5^2/($.2*$.6^2 - $.3*$.5*$.6),
+(-z*$.2*$.5*$.6 + 1/2*(z + 1)*$.3*$.5^2)/($.2*$.6^2 - $.3*$.5*$.6),
+0,
+0,
+0,
+0,
+(-z - 1)*$.5/$.6,
+0,
+0,
+0,
+0,
+0
+]
+GENLIEBASIS 100 222 8 [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+-1
+]
+GENBLOCK 100 222 8 block=[ 1, 2 ] minpoly_degree=2 factor_degrees=[ <1, 1>, <1, 1> ] squarefree=true
+GENBLOCK 100 222 8 block=[ 3 ] minpoly_degree=1 factor_degrees=[ <1, 1> ] squarefree=true
+GENBLOCK 100 222 8 block=[ 4 ] minpoly_degree=1 factor_degrees=[ <1, 1> ] squarefree=true
+GENEIGENBASIS 100 222 8 split_over_F1=true ok=true P=[
+1,
+1,
+0,
+0,
+1/2*(z + 1)*$.5/$.6,
+1/2*(z - 1)*$.2*$.5/($.2*$.6 - $.3*$.5),
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1
+]
+GENNEWSUPPORT 100 222 8 [ 1112, 1121, 1211, 1234, 1243, 1324, 1342, 1423, 1432, 2111, 2134, 2143, 2314, 2341, 2413, 2431, 3124, 3142, 3214, 3241, 3412, 3421, 4123, 4132, 4213, 4231, 4312, 4321 ]
+GENLIEDONE 100 222 8 (1.7s)

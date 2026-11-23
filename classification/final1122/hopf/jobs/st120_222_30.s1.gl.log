@@ -1,0 +1,63 @@
+Magma V2.25-7     Sun Nov 22 2026 19:51:58 on ottawa   [Seed = 107930604]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "../final1122/hopf/jobs/st120_222_30.s1.gl.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [120 222 30] toric-solving...
+    ToricSolver: 6 equations, 16 variables, rank 6, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [120 222 30] STUCK after toric solve (11 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [120 222 30] t-space round 1: relation 1 of 11 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [120 222 30] t-space round 2: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [120 222 30] t-space round 2: relation 1 of 10 is linear in t3 -- eliminating (8 toric parameter(s) remain after this).
+  [120 222 30] t-space round 3: relation 1 of 6 is linear in t1 -- eliminating (7 toric parameter(s) remain after this).
+  [120 222 30] t-space round 4: relation 1 of 3 is linear in t5 -- eliminating (6 toric parameter(s) remain after this).
+  [120 222 30] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+VERDICT 120 222 30 CANDIDATE method=TORIC_LINEAR dims=[] (1.5s)
+REL 120 222 30 x1*x2 + (-z*$.1*$.5^2*$.6 + $.1*$.6^3)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3^2 + (-z*$.1*$.4*$.5^2 + $.1*$.4*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3*x4 + (-z*$.1*$.2*$.5^2 + $.1*$.2*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x4*x3 + -z*$.1/($.2 - $.4)*x4^2
+REL 120 222 30 x1*x3 + (-$.3*$.5 + (-z + 1)*$.4*$.6)/($.3*$.6 - $.4*$.5)*x3*x1 + (-$.3^2 + (-z + 1)*$.4^2)/($.3*$.6 - $.4*$.5)*x4*x1
+REL 120 222 30 x1*x4 + ($.5^2 + (z - 1)*$.6^2)/($.3*$.6 - $.4*$.5)*x3*x1 + ($.3*$.5 + (z - 1)*$.4*$.6)/($.3*$.6 - $.4*$.5)*x4*x1
+REL 120 222 30 x2*x1 + ((-z + 1)*$.1*$.5^2*$.6 + z*$.1*$.6^3)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3^2 + ((-z + 1)*$.1*$.2*$.5^2 + z*$.1*$.2*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x3*x4 + ((-z + 1)*$.1*$.4*$.5^2 + z*$.1*$.4*$.6^2)/($.2^2*$.3*$.5 + (z - 1)*$.2^2*$.4*$.6 - $.2*$.3^2*$.6 + (-z + 1)*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 - $.3*$.4^2*$.5)*x4*x3 + (-z + 1)*$.1/($.2 - $.4)*x4^2
+REL 120 222 30 x2*x3 + ($.2*$.6 - z*$.3*$.5)/($.2*$.5 - $.3*$.6)*x3*x2 + ($.2^2 - z*$.3^2)/($.2*$.5 - $.3*$.6)*x4*x2
+REL 120 222 30 x2*x4 + (z*$.5^2 - $.6^2)/($.2*$.5 - $.3*$.6)*x3*x2 + (-$.2*$.6 + z*$.3*$.5)/($.2*$.5 - $.3*$.6)*x4*x2
+MODULI 120 222 30 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+DONE 120 222 30 (1.5s)
+SPECPOINT 120 222 30 [*
+[
+9,
+49,
+27,
+45,
+41,
+44
+]
+*]
+Loading "../final1122/hopf/glmef_lib.m"
+GLPOT 120 222 30 p=10009 dim(R V V cap V R V cap V V R)=1
+GLPOT 120 222 30 nondegenerate=true rank(d^2 f)=6 d^2f=R:true #terms=60
+  HOPF degree 5: GB size 6359 (2631.050s)
+  HOPF degree 6: GB size 25111 (3749.680s)
+GLVERDICT 120 222 30 NO_1_UP_TO_DEGREE field=GF(10009) degree=6 #GB=25111 time=3749.680s
+
+Total time: 3752.159 seconds, Total memory usage: 4429.22MB

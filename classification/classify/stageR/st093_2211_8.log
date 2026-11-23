@@ -1,0 +1,48 @@
+Magma V2.25-7     Fri Oct  2 2026 09:08:14 on ottawa   [Seed = 4280957225]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st093_2211_8.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+  [93 2211 8] toric-solving...
+    ToricSolver: 9 equations, 14 variables, rank 7, nullity 7
+      invariant factors > 1: [ 2 ]
+[93 2211 8] ELIM: U2 needs a root: adjoin $.1^2 - z, Ls -> 1; restarting
+[93 2211 8] ELIM: 9 steps (9 eliminations, transforms [ S2 ]), 5 free
+VERDICT 93 2211 8 CANDIDATE method=ELIM_EXT[$.1^2 - z;s=t^1]_SPLIT2 dims=[] (1.2s)
+REL 93 2211 8 x1^2 + (1/2*(-z + 1)*$.1*$.1 - 1/2*z*$.1*$.2)/$.5*x2*x3 + (1/2*(z - 1)*$.1*$.1 + 1/2*z*$.1*$.2)/$.5*x3*x2
+REL 93 2211 8 x1*x2 + $.4/$.5*x1*x3 + -z*$.1*x2*x1 + -z*$.1*$.4/$.5*x3*x1
+REL 93 2211 8 x1*x4 + $.1*x4*x1
+REL 93 2211 8 x2^2 + (-1/2*z*$.1 + 1/2*$.2)/$.3*x2*x3 + (-1/2*z*$.1 + 1/2*$.2)/$.3*x3*x2 + (1/2*(z - 1)*$.1^2*$.5 - 1/2*z*$.1*$.2*$.5 + 1/2*z*$.1*$.3*$.4 + 1/2*$.2*$.3*$.4)/($.3^2*$.5)*x3^2
+REL 93 2211 8 x2*x4 + ((-z + 1)*$.1*$.5 + z*$.3*$.4)/($.1*$.5 + (-z + 1)*$.3*$.4)*x4*x2 + (-2*z + 2)*$.1*$.4/($.1*$.5 + (-z + 1)*$.3*$.4)*x4*x3
+REL 93 2211 8 x3*x4 + -2*z*$.3*$.5/($.1*$.5 + (-z + 1)*$.3*$.4)*x4*x2 + ((z - 1)*$.1*$.5 - z*$.3*$.4)/($.1*$.5 + (-z + 1)*$.3*$.4)*x4*x3
+MODULI 93 2211 8 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+DONE 93 2211 8 (1.4s)
+KOSZUL 93 2211 8 dual_relations=10
+KOSZUL 93 2211 8 dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.3s)
+KVERDICT 93 2211 8 NOT_PBW no quadratic GB in 48 orders (3.6s, total 5.0s)
+RTEST_D 93 2211 8 FAIL initial_spaces=8 pbw=2 pbw_wrong_dual_hilbert=2 (10.7s)
+RTEST_O 93 2211 8 CERTIFIED x4 op=false ore[delta0=true B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] (11.7s)
+RVERDICT 93 2211 8 CERTIFIED_REGULAR_BY_ORE (11.7s, total 16.7s)
+
+Total time: 16.879 seconds, Total memory usage: 32.09MB

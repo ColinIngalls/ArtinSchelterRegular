@@ -1,0 +1,42 @@
+Magma V2.25-7     Fri Sep 25 2026 20:59:27 on ottawa   [Seed = 3490554471]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st077_21111_14.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 664, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 733, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 801, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 865, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+HILB 77 21111 14 degree 3 dim 20 expected 20 (0.1s)
+HILB 77 21111 14 degree 4 dim 35 expected 35 (0.1s)
+HILB 77 21111 14 degree 5 dim 56 expected 56 (0.2s)
+HILB 77 21111 14 degree 6 dim 84 expected 84 (0.7s)
+HILB 77 21111 14 degree 7 dim 120 expected 120 (2.6s)
+HILB 77 21111 14 degree 8 dim 165 expected 165 (8.9s)
+VERDICT 77 21111 14 CANDIDATE method=RATIONAL dims=[ <3, 20, 20>, <4, 35, 35>, <5, 56, 56>, <6, 84, 84>, <7, 120, 120>, <8, 165, 165> ] (8.9s)
+REL 77 21111 14 x1^2 + $.2/$.4*x2*x3 + $.3/$.4*x3*x2
+REL 77 21111 14 x1*x2 + z^2*$.3/$.2*x2*x1 + z^2*$.1/$.2*x4^2
+REL 77 21111 14 x1*x3 + (-z^6 + z^4 - z^2 + 1)*$.2/$.3*x3*x1
+REL 77 21111 14 x1*x4 + z^7*x4*x1
+REL 77 21111 14 x2*x4 + -z^3*x4*x2
+REL 77 21111 14 x3*x4 + z*x4*x3
+MODULI 77 21111 14 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+DONE 77 21111 14 (9.0s)
+
+Total time: 6.129 seconds, Total memory usage: 32.09MB

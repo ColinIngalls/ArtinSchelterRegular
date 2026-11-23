@@ -1,0 +1,99 @@
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+  [112 222 8g1] toric-solving...
+    ToricSolver: 6 equations, 16 variables, rank 6, nullity 10
+      all invariant factors are 1 -- no roots needed
+  [112 222 8g1] STUCK after toric solve (11 leftover relation(s) still >=3 terms) -- handing off to t-space linear elimination
+  [112 222 8g1] t-space round 1: relation 1 of 11 is linear in t4 -- eliminating (9 toric parameter(s) remain after this).
+  [112 222 8g1] t-space round 2: skipped 1 linear choice(s) whose coefficient vanishes on the component
+  [112 222 8g1] t-space round 2: relation 1 of 10 is linear in t3 -- eliminating (8 toric parameter(s) remain after this).
+  [112 222 8g1] t-space round 3: relation 1 of 6 is linear in t1 -- eliminating (7 toric parameter(s) remain after this).
+  [112 222 8g1] t-space round 4: relation 1 of 3 is linear in t5 -- eliminating (6 toric parameter(s) remain after this).
+  [112 222 8g1] t-space elimination: all leftover relations vanished after 4 round(s) -- SOLVED
+VERDICT 112 222 8g1 CANDIDATE method=TORIC_LINEAR dims=[] (2.1s)
+REL 112 222 8g1 x1*x2 + (-z*s1*$.1*$.5^2*$.6 + $.1*$.6^3)/($.2^2*$.3*$.5 + z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + -z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x3^2 + (-z*s1*$.1*$.4*$.5^2 + $.1*$.4*$.6^2)/($.2^2*$.3*$.5 + z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + -z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x3*x4 + (-z*s1*$.1*$.2*$.5^2 + $.1*$.2*$.6^2)/($.2^2*$.3*$.5 + z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + -z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x4*x3 + -z*s1*$.1/($.2 + -1*$.4)*x4^2
+REL 112 222 8g1 x1*x3 + (-1*$.3*$.5 + -z/s1*$.4*$.6)/($.3*$.6 + -1*$.4*$.5)*x3*x1 + (-1*$.3^2 + -z/s1*$.4^2)/($.3*$.6 + -1*$.4*$.5)*x4*x1
+REL 112 222 8g1 x1*x4 + ($.5^2 + z/s1*$.6^2)/($.3*$.6 + -1*$.4*$.5)*x3*x1 + ($.3*$.5 + z/s1*$.4*$.6)/($.3*$.6 + -1*$.4*$.5)*x4*x1
+REL 112 222 8g1 x2*x1 + (s1^2*$.1*$.5^2*$.6 + z*s1*$.1*$.6^3)/($.2^2*$.3*$.5 + z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + -z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x3^2 + (s1^2*$.1*$.2*$.5^2 + z*s1*$.1*$.2*$.6^2)/($.2^2*$.3*$.5 + z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + -z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x3*x4 + (s1^2*$.1*$.4*$.5^2 + z*s1*$.1*$.4*$.6^2)/($.2^2*$.3*$.5 + z/s1*$.2^2*$.4*$.6 + -1*$.2*$.3^2*$.6 + -z/s1*$.2*$.4^2*$.6 + $.3^2*$.4*$.6 + -1*$.3*$.4^2*$.5)*x4*x3 + s1^2*$.1/($.2 + -1*$.4)*x4^2
+REL 112 222 8g1 x2*x3 + ($.2*$.6 + -z*s1*$.3*$.5)/($.2*$.5 + -1*$.3*$.6)*x3*x2 + ($.2^2 + -z*s1*$.3^2)/($.2*$.5 + -1*$.3*$.6)*x4*x2
+REL 112 222 8g1 x2*x4 + (z*s1*$.5^2 + -1*$.6^2)/($.2*$.5 + -1*$.3*$.6)*x3*x2 + (-1*$.2*$.6 + z*s1*$.3*$.5)/($.2*$.5 + -1*$.3*$.6)*x4*x2
+SPEC_S1 112 222 8g1 stratum parameters set to 1
+LIE 112 222 8g1 dim=2
+LIEBASIS 112 222 8g1 [
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1/2,
+0,
+0,
+0,
+0,
+1/2
+]
+LIEBASIS 112 222 8g1 [
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1/2,
+0,
+0,
+0,
+0,
+1/2
+]
+MINPOLY 112 222 8g1 $.1^3 - 27/2*$.1^2 + 97/2*$.1 - 36 squarefree=true
+EIGENBASIS 112 222 8g1 ok=true P=[
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1
+]
+OMEGA 112 222 8g1 dim=1
+NEWSUPPORT 112 222 8g1 [ 1212, 1233, 1234, 1243, 1244, 1323, 1324, 1332, 1342, 1423, 1424, 1432, 1442, 2121, 2133, 2134, 2143, 2144, 2313, 2314, 2331, 2341, 2413, 2414, 2431, 2441, 3123, 3124, 3132, 3142, 3213, 3214, 3231, 3241, 3312, 3321, 3334, 3343, 3412, 3421, 3433, 3434, 3444, 4123, 4124, 4132, 4142, 4213, 4214, 4231, 4241, 4312, 4321, 4333, 4343, 4344, 4412, 4421, 4434, 4443 ]
+OLDSUPPORT 112 222 8g1 [ 1212, 1233, 1234, 1243, 1244, 1323, 1324, 1332, 1342, 1423, 1424, 1432, 1442, 2121, 2133, 2134, 2143, 2144, 2313, 2314, 2331, 2341, 2413, 2414, 2431, 2441, 3123, 3124, 3132, 3142, 3213, 3214, 3231, 3241, 3312, 3321, 3334, 3343, 3412, 3421, 3433, 3434, 3444, 4123, 4124, 4132, 4142, 4213, 4214, 4231, 4241, 4312, 4321, 4333, 4343, 4344, 4412, 4421, 4434, 4443 ]
+LIEDONE 112 222 8g1

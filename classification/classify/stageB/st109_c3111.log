@@ -1,0 +1,9 @@
+Magma V2.25-7     Sun Sep 27 2026 13:16:29 on ottawa   [Seed = 1468297849]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st109_c3111.m"
+STRATUM 109 NC=17 blocks=[ 5x5, 5x5, 4x2, 2x4 ] ONLY combo=[ 3, 1, 1, 1 ] combos=1
+COMBO 109 [ 3, 1, 1, 1 ] components=1 kept=0 (6.2s)
+STRATUM 109 DONE (6.2s)
+
+Total time: 6.559 seconds, Total memory usage: 32.09MB

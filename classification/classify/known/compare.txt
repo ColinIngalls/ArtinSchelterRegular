@@ -1,0 +1,664 @@
+# Known algebras -> stratum of their Nakayama -> candidates with the same X400
+AlgebraA                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:5,d0:10 | d1:3
+    exact: []
+    geom only: []
+AlgebraA5                        diag=T strata=[12]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+    exact: ['st012_111111_2', 'st012_111111_3', 'st012_111111_4', 'st012_111111_5']
+    geom only: []
+AlgebraB                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:16 | d1:2
+    exact: []
+    geom only: []
+AlgebraC                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:16 | d1:2
+    exact: []
+    geom only: []
+AlgebraCassidyVancliff1          diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraCassidyVancliff2          diag=T strata=[135]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 |  | 
+    exact: []
+    geom only: []
+AlgebraCassidyVancliff3Spec      diag=T strata=[135]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d0:11 | d0:2
+    exact: []
+    geom only: []
+AlgebraClifford                  diag=T strata=[135]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 |  | 
+    exact: []
+    geom only: []
+AlgebraColinBrent                diag=T strata=[135]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:3 | d1:3
+    exact: []
+    geom only: []
+AlgebraD                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:4,d0:12 | d1:4
+    exact: []
+    geom only: []
+AlgebraE                         diag=T strata=[74]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:2,d0:16 | d1:2
+    exact: ['st074_220110_5', 'st074_220110_6', 'st074_221001_11', 'st074_221001_12']
+    geom only: []
+AlgebraE3                        diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraF                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:17 | d1:2
+    exact: []
+    geom only: []
+AlgebraF1                        diag=T strata=[7]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:5,d0:5 | d1:5
+    exact: ['st007_111111_2']
+    geom only: []
+AlgebraF2                        diag=T strata=[42]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:5,d0:8 | d1:5
+    exact: ['st042_21111_2', 'st042_21111_3']
+    geom only: []
+AlgebraF3                        diag=T strata=[114]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraF4                        diag=T strata=[90]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:3,d0:17 | d1:3
+    exact: []
+    geom only: []
+AlgebraF5                        diag=T strata=[21]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:3,d0:16 | d1:3
+    exact: ['st021_111111_4']
+    geom only: []
+AlgebraG                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:4,d0:12 | d1:4
+    exact: []
+    geom only: []
+AlgebraH                         diag=F strata=[121]  STRATUM_UNFINISHED (mu not diagonalisable)
+    X400 geom: d2:4 | d2:3 | d2:1,d1:5 | d2:1,d1:1
+    exact: []
+    geom only: []
+AlgebraI                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:17 | d1:2
+    exact: []
+    geom only: []
+AlgebraJ                         diag=T strata=[74]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:2,d0:16 | d1:2
+    exact: ['st074_220110_5', 'st074_220110_6', 'st074_221001_11', 'st074_221001_12']
+    geom only: []
+AlgebraK                         diag=T strata=[3]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:6 | d1:6
+    exact: ['st003_111111_1', 'st003_111111_2']
+    geom only: []
+AlgebraKirkmanR                  diag=T strata=[135]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:16 | d1:2
+    exact: []
+    geom only: []
+AlgebraKirkmanS                  diag=T strata=[135]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d0:6 | d0:6
+    exact: []
+    geom only: []
+AlgebraKirkmanT                  diag=T strata=[135]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d0:2 | d0:2
+    exact: []
+    geom only: []
+AlgebraL                         diag=T strata=[72]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:6 | d1:6
+    exact: ['st072_2211_4']
+    geom only: []
+AlgebraL112                      diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraL112sigma                 diag=T strata=[114]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraM                         diag=T strata=[121]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:6 | d1:6
+    exact: []
+    geom only: []
+AlgebraN                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:16 | d1:2
+    exact: []
+    geom only: []
+AlgebraO                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:16 | d1:2
+    exact: []
+    geom only: []
+AlgebraP                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:16 | d1:2
+    exact: []
+    geom only: []
+AlgebraPolynomialRingDim4        diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraQ                         diag=T strata=[74]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:4,d0:12 | d1:4
+    exact: ['st074_220110_10', 'st074_220110_11', 'st074_220110_12', 'st074_220110_9', 'st074_221001_10', 'st074_221001_7', 'st074_221001_8', 'st074_221001_9']
+    geom only: []
+AlgebraR                         diag=T strata=[75]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:2,d0:16 | d1:2
+    exact: ['st075_221010_1']
+    geom only: []
+AlgebraR3a                       diag=F strata=[136]  STRATUM_UNFINISHED (mu not diagonalisable)
+    X400 geom: d2:4 | d2:3 | d2:1,d1:6 | d2:1
+    exact: []
+    geom only: []
+AlgebraS                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:18 | d1:2
+    exact: []
+    geom only: []
+AlgebraS23sigma                  diag=F strata=[136]  STRATUM_UNFINISHED (mu not diagonalisable)
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraSInfinity                 diag=T strata=[135]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 |  | 
+    exact: []
+    geom only: []
+AlgebraSInfinityTwist            diag=T strata=[135]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 |  | 
+    exact: []
+    geom only: []
+AlgebraSd1                       diag=T strata=[129]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:5 | d1:5
+    exact: []
+    geom only: []
+AlgebraSd1Twist                  diag=T strata=[135]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 |  | 
+    exact: []
+    geom only: []
+AlgebraSd2                       diag=T strata=[129]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:5 | d1:5
+    exact: []
+    geom only: []
+AlgebraSd2Twist                  diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraSd3                       diag=T strata=[129]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:5 | d1:5
+    exact: []
+    geom only: []
+AlgebraSd3Twist                  diag=T strata=[135]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 |  | 
+    exact: []
+    geom only: []
+AlgebraSd4                       diag=T strata=[129]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:5 | d1:5
+    exact: []
+    geom only: []
+AlgebraSd4Twist                  diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraSd5                       diag=T strata=[129]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:5 | d1:5
+    exact: []
+    geom only: []
+AlgebraSd5Twist                  diag=T strata=[135]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 |  | 
+    exact: []
+    geom only: []
+AlgebraSd6                       diag=T strata=[129]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:5 | d1:5
+    exact: []
+    geom only: []
+AlgebraSd6Twist                  diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraSheltonTingey             diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraSklyanin                  diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraSklyaninTwist             diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraStwothree                 diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+AlgebraT                         diag=T strata=[76]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:17 | d1:2
+    exact: []
+    geom only: []
+AlgebraTetrahedron               diag=T strata=[1]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:6 | d1:6
+    exact: ['st001_111111_1']
+    geom only: []
+AlgebraU                         diag=T strata=[76]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:17 | d1:2
+    exact: []
+    geom only: []
+AlgebraV                         diag=T strata=[74]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:4,d0:12 | d1:4
+    exact: ['st074_220110_10', 'st074_220110_11', 'st074_220110_12', 'st074_220110_9', 'st074_221001_10', 'st074_221001_7', 'st074_221001_8', 'st074_221001_9']
+    geom only: []
+AlgebraVancliff                  diag=T strata=[42]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:5,d0:8 | d1:5
+    exact: ['st042_21111_2', 'st042_21111_3']
+    geom only: []
+AlgebraVancliffTwist             diag=T strata=[42]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:5,d0:8 | d1:5
+    exact: ['st042_21111_2', 'st042_21111_3']
+    geom only: []
+AlgebraW                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:16 | d1:2
+    exact: []
+    geom only: []
+AlgebraX                         diag=F strata=[121]  STRATUM_UNFINISHED (mu not diagonalisable)
+    X400 geom: d2:4 | d2:3 | d2:1,d1:5 | d2:1,d1:1
+    exact: []
+    geom only: []
+AlgebraY                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:4,d0:12 | d1:4
+    exact: []
+    geom only: []
+AlgebraZ                         diag=T strata=[124]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:2,d0:16 | d1:2
+    exact: []
+    geom only: []
+CainesAlgebra                    diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+CentExtTypeB                     diag=T strata=[133]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+CentExtTypeE                     diag=T strata=[47]  NO_MATCH
+    X400 geom: zero
+    exact: []
+    geom only: []
+CentExtTypeH                     diag=T strata=[108]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+CentExtTypeS1                    diag=T strata=[2]  NO_MATCH
+    X400 geom: zero
+    exact: []
+    geom only: []
+CentExtTypeS1dash                diag=T strata=[114]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+CentExtTypeS2                    diag=T strata=[5]  NO_MATCH
+    X400 geom: zero
+    exact: []
+    geom only: []
+CentralExtensions                diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+LieAlgebra1                      diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+LieAlgebra2                      diag=F strata=[136]  STRATUM_UNFINISHED (mu not diagonalisable)
+    X400 geom: zero
+    exact: []
+    geom only: []
+LieAlgebra3                      diag=F strata=[136]  STRATUM_UNFINISHED (mu not diagonalisable)
+    X400 geom: zero
+    exact: []
+    geom only: []
+LieAlgebra4                      diag=F strata=[136]  STRATUM_UNFINISHED (mu not diagonalisable)
+    X400 geom: zero
+    exact: []
+    geom only: []
+LieAlgebrasl2                    diag=T strata=[136]  STRATUM_UNFINISHED
+    X400 geom: zero
+    exact: []
+    geom only: []
+OreExtTypeA1                     diag=T strata=[46]  NO_MATCH_C_TIMEOUT_IN_STRATUM
+    X400 geom: d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+    exact: []
+    geom only: []
+OreExtTypeA2                     diag=T strata=[46]  NO_MATCH_C_TIMEOUT_IN_STRATUM
+    X400 geom: d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+    exact: []
+    geom only: []
+OreExtTypeA3                     diag=T strata=[46]  NO_MATCH_C_TIMEOUT_IN_STRATUM
+    X400 geom: d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+    exact: []
+    geom only: []
+OreExtTypeB1                     diag=T strata=[125]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+    exact: []
+    geom only: []
+OreExtTypeE1                     diag=T strata=[45]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+    exact: ['st045_111111_1', 'st045_111111_2']
+    geom only: []
+OreExtTypeE2                     diag=T strata=[125]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+    exact: []
+    geom only: []
+OreExtTypeHI                     diag=T strata=[91]  STRATUM_UNFINISHED
+    X400 geom: d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+    exact: []
+    geom only: []
+OreExtTypeHII                    diag=T strata=[12]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+    exact: ['st012_111111_2', 'st012_111111_3', 'st012_111111_4', 'st012_111111_5']
+    geom only: []
+OreExtTypeS1dash                 diag=T strata=[7]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:5,d0:5 | d1:5
+    exact: ['st007_111111_2']
+    geom only: []
+OreExtTypeS2                     diag=T strata=[72]  MATCH_EXACT
+    X400 geom: d2:4 | d2:4 | d1:6 | d1:6
+    exact: ['st072_2211_4']
+    geom only: []
+
+# Summary (known algebras)
+   59  STRATUM_UNFINISHED
+   18  MATCH_EXACT
+    7  STRATUM_UNFINISHED (mu not diagonalisable)
+    3  NO_MATCH
+    3  NO_MATCH_C_TIMEOUT_IN_STRATUM
+
+# Candidates per stratum: X400 classes, and which known algebras share them
+
+st001  T=1 atoms  N=1  B=DONE  candidates=1  known=['AlgebraTetrahedron']
+  KNOWN    1 comp(s) moduli/family=[(3, 6)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1   = AlgebraTetrahedron
+
+st002  T=2 atoms  N=1  B=DONE  candidates=1  known=['CentExtTypeS1']
+  NEW?     1 comp(s) moduli/family=[(3, 5)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1
+
+st003  T=2 atoms  N=2  B=DONE  candidates=2  known=['AlgebraK']
+  KNOWN    2 comp(s) moduli/family=[(1, 3)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1 111111_2   = AlgebraK
+
+st004  T=3 atoms  N=2  B=DONE  candidates=1  known=[]
+  NEW?     1 comp(s) moduli/family=[(3, 5)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1
+
+st005  T=3 atoms  N=2  B=DONE  candidates=2  known=['CentExtTypeS2']
+  NEW?     2 comp(s) moduli/family=[(1, 2)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1 111111_2
+
+st006  T=4 atoms  N=2  B=DONE  candidates=1  known=[]
+  NEW?     1 comp(s) moduli/family=[(3, 4)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1
+
+st007  T=2 atoms  N=1  B=DONE  candidates=2  known=['AlgebraF1', 'OreExtTypeS1dash']
+  NEW?     1 comp(s) moduli/family=[(3, 5)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1
+  KNOWN    1 comp(s) moduli/family=[(2, 4)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          111111_2   = AlgebraF1, OreExtTypeS1dash
+
+st008  T=3 atoms  N=3  B=DONE  candidates=2  known=[]
+  NEW?     1 comp(s) moduli/family=[(3, 4)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1
+  NEW?     1 comp(s) moduli/family=[(2, 3)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          111111_2
+
+st009  T=3 atoms  N=1  B=DONE  candidates=2  known=[]
+  NEW?     1 comp(s) moduli/family=[(3, 4)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1
+  NEW?     1 comp(s) moduli/family=[(2, 3)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          111111_2
+
+st010  T=3 atoms  N=2  B=DONE  candidates=4  known=[]
+  NEW?     2 comp(s) moduli/family=[(1, 2)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1 111111_2
+  NEW?     2 comp(s) moduli/family=[(0, 1)]  X400 d2:4 | d2:4 | d1:3,d0:18 | d1:3
+          111111_3 111111_4
+
+st012  T=3 atoms  N=4  B=DONE  candidates=4  known=['AlgebraA5', 'OreExtTypeHII']
+  KNOWN    4 comp(s) moduli/family=[(0, 1)]  X400 d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+          111111_2 111111_3 111111_4 111111_5   = AlgebraA5, OreExtTypeHII
+
+st013  T=4 atoms  N=12  B=DONE  candidates=4  known=[]
+  NEW?     4 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+          111111_2 111111_3 111111_4 111111_5
+
+st015  T=4 atoms  N=10  B=DONE  candidates=4  known=[]
+  NEW?     2 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1 111111_2
+  NEW?     2 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:3,d0:18 | d1:3
+          111111_3 111111_4
+
+st021  T=3 atoms  N=1  B=DONE  candidates=4  known=['AlgebraF5']
+  NEW?     1 comp(s) moduli/family=[(3, 4)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1
+  NEW?     2 comp(s) moduli/family=[(2, 3)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          111111_2 111111_3
+  KNOWN    1 comp(s) moduli/family=[(1, 2)]  X400 d2:4 | d2:4 | d1:3,d0:16 | d1:3
+          111111_4   = AlgebraF5
+
+st022  T=4 atoms  N=9  B=DONE  candidates=4  known=[]
+  NEW?     1 comp(s) moduli/family=[(3, 3)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1
+  NEW?     2 comp(s) moduli/family=[(2, 2)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          111111_2 111111_3
+  NEW?     1 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:3,d0:17 | d1:3
+          111111_4
+
+st023  T=4 atoms  N=32  B=DONE  candidates=4  known=[]
+  NEW?     4 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+          111111_3 111111_4 111111_5 111111_6
+
+st024  T=3 atoms  N=8  B=DONE  candidates=3  known=[]
+  NEW?     1 comp(s) moduli/family=[(3, 4)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1
+  NEW?     2 comp(s) moduli/family=[(2, 3)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          111111_2 111111_3
+
+st025  T=4 atoms  N=8  B=DONE  candidates=2  known=[]
+  NEW?     2 comp(s) moduli/family=[(1, 2)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1 111111_2
+
+st028  T=4 atoms  N=8  B=DONE  candidates=3  known=[]
+  NEW?     1 comp(s) moduli/family=[(3, 3)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1
+  NEW?     2 comp(s) moduli/family=[(2, 2)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          111111_2 111111_3
+
+st029  T=5 atoms  N=8  B=DONE  candidates=2  known=[]
+  NEW?     2 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1 111111_2
+
+st042  T=5 atoms  N=1  B=DONE  candidates=3  known=['AlgebraF2', 'AlgebraVancliff', 'AlgebraVancliffTwist']
+  NEW?     1 comp(s) moduli/family=[(3, 5)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          21111_1
+  KNOWN    2 comp(s) moduli/family=[(2, 4)]  X400 d2:4 | d2:4 | d1:5,d0:8 | d1:5
+          21111_2 21111_3   = AlgebraF2, AlgebraVancliff, AlgebraVancliffTwist
+
+st043  T=5 atoms  N=4  B=DONE  candidates=2  known=[]
+  NEW?     2 comp(s) moduli/family=[(1, 2)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          211110_1 211110_2
+
+st044  T=6 atoms  N=2  B=DONE  candidates=4  known=[]
+  NEW?     2 comp(s) moduli/family=[(1, 2)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          21111_2 21111_3
+  NEW?     2 comp(s) moduli/family=[(0, 1)]  X400 d2:4 | d2:4 | d1:5,d0:6 | d1:5
+          21111_4 21111_5
+
+st045  T=3 atoms  N=3  B=DONE  candidates=2  known=['OreExtTypeE1']
+  KNOWN    2 comp(s) moduli/family=[(0, 1)]  X400 d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+          111111_1 111111_2   = OreExtTypeE1
+
+st046  T=4 atoms  N=3  B=DONE  candidates=4  known=['OreExtTypeA1', 'OreExtTypeA2', 'OreExtTypeA3']  C-timeouts=['st046_111111_1']
+  NEW?     1 comp(s) moduli/family=[(3, 4)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_2
+  NEW?     3 comp(s) moduli/family=[(2, 3)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          111111_3 111111_4 111111_5
+
+st047  T=4 atoms  N=9  B=DONE  candidates=6  known=['CentExtTypeE']
+  NEW?     6 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+          111111_5 111111_6 111111_7 111111_8 111111_10 111111_11
+
+st048  T=4 atoms  N=28  B=DONE  candidates=8  known=[]
+  NEW?     1 comp(s) moduli/family=[(3, 3)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1
+  NEW?     3 comp(s) moduli/family=[(2, 2)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          111111_2 111111_3 111111_5
+  NEW?     2 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:3,d0:17 | d1:3
+          111111_4 111111_6
+  NEW?     1 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:3,d0:16 | d1:3
+          111111_7
+  NEW?     1 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d0:19 | d0:1
+          111111_8
+
+st050  T=5 atoms  N=7  B=DONE  candidates=8  known=[]
+  NEW?     1 comp(s) moduli/family=[(3, 3)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_1
+  NEW?     3 comp(s) moduli/family=[(2, 2)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          111111_2 111111_3 111111_5
+  NEW?     3 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:3,d0:17 | d1:3
+          111111_4 111111_6 111111_7
+  NEW?     1 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d0:19 | d0:1
+          111111_8
+
+st052  T=5 atoms  N=2  B=DONE  candidates=4  known=[]
+  NEW?     1 comp(s) moduli/family=[(1, 2)]  X400 d2:4 | d2:4 | d1:1,d0:18 | d1:1
+          21111_1
+  NEW?     1 comp(s) moduli/family=[(3, 4)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          21111_2
+  NEW?     2 comp(s) moduli/family=[(2, 3)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          21111_3 21111_4
+
+st053  T=6 atoms  N=6  B=DONE  candidates=4  known=[]
+  NEW?     1 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:1,d0:18 | d1:1
+          21111_1
+  NEW?     1 comp(s) moduli/family=[(3, 3)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          21111_2
+  NEW?     2 comp(s) moduli/family=[(2, 2)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          21111_3 21111_4
+
+st055  T=4 atoms  N=24  B=DONE  candidates=2  known=[]
+  NEW?     2 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:3,d0:8 | d1:3,d0:1
+          111111_1 111111_2
+
+st056  T=5 atoms  N=24  B=DONE  candidates=7  known=[]  C-timeouts=['st056_111111_1']
+  NEW?     1 comp(s) moduli/family=[(3, 3)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_2
+  NEW?     4 comp(s) moduli/family=[(2, 2)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          111111_3 111111_4 111111_5 111111_6
+  NEW?     2 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:3,d0:17 | d1:3
+          111111_7 111111_8
+
+st057  T=6 atoms  N=24  B=DONE  candidates=6  known=[]
+  NEW?     2 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          111111_5 111111_6
+  NEW?     2 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:3,d0:16 | d1:3
+          111111_7 111111_8
+  NEW?     2 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:3,d0:18 | d1:3
+          111111_9 111111_10
+
+st066  T=7 atoms  N=1  B=DONE  candidates=11  known=[]
+  NEW?     1 comp(s) moduli/family=[(1, 2)]  X400 d2:4 | d2:4 | d1:1,d0:18 | d1:1
+          21111_1
+  NEW?     1 comp(s) moduli/family=[(3, 4)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          21111_2
+  NEW?     2 comp(s) moduli/family=[(2, 3)]  X400 d2:4 | d2:4 | d1:5,d0:8 | d1:5
+          21111_3 21111_8
+  NEW?     2 comp(s) moduli/family=[(2, 3)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          21111_4 21111_6
+  NEW?     1 comp(s) moduli/family=[(1, 2)]  X400 d2:4 | d2:4 | d1:4,d0:16 | d1:4
+          21111_5
+  NEW?     1 comp(s) moduli/family=[(1, 2)]  X400 d2:4 | d2:4 | d1:4,d0:12 | d1:4
+          21111_7
+  NEW?     2 comp(s) moduli/family=[(1, 2)]  X400 d2:4 | d2:4 | d1:3,d0:19 | d1:3
+          21111_9 21111_10
+  NEW?     1 comp(s) moduli/family=[(0, 1)]  X400 d2:4 | d2:4 | d0:20 | d0:2
+          21111_11
+
+st067  T=7 atoms  N=12  B=DONE  candidates=6  known=[]
+  NEW?     2 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          211110_3 211110_4
+  NEW?     4 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:3,d0:18 | d1:3
+          211110_5 211110_6 211110_7 211110_8
+
+st069  T=8 atoms  N=6  B=DONE  candidates=6  known=[]
+  NEW?     2 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:1,d0:15 | d1:1,d0:3
+          21111_2 21111_3
+  NEW?     2 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          21111_8 21111_9
+  NEW?     2 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:5,d0:6 | d1:5
+          21111_10 21111_11
+
+st070  T=8 atoms  N=6  B=DONE  candidates=8  known=[]
+  NEW?     4 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:3,d0:13 | d1:3
+          21111_3 21111_4 21111_5 21111_6
+  NEW?     2 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          21111_7 21111_8
+  NEW?     2 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:5,d0:6 | d1:5
+          21111_9 21111_10
+
+st072  T=3 atoms  N=1  B=DONE  candidates=1  known=['AlgebraL', 'OreExtTypeS2']  C-timeouts=['st072_2211_1']
+  KNOWN    1 comp(s) moduli/family=[(1, 3)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          2211_4   = AlgebraL, OreExtTypeS2
+
+st074  T=4 atoms  N=4  B=DONE  candidates=16  known=['AlgebraE', 'AlgebraJ', 'AlgebraQ', 'AlgebraV']
+  KNOWN    4 comp(s) moduli/family=[(0, 1)]  X400 d2:4 | d2:4 | d1:2,d0:16 | d1:2
+          220110_5 220110_6 221001_11 221001_12   = AlgebraE, AlgebraJ
+  NEW?     4 comp(s) moduli/family=[(1, 2)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          220110_7 220110_8 221001_5 221001_6
+  KNOWN    8 comp(s) moduli/family=[(0, 1)]  X400 d2:4 | d2:4 | d1:4,d0:12 | d1:4
+          220110_9 220110_10 220110_11 220110_12 221001_7 221001_8 221001_9 221001_10   = AlgebraQ, AlgebraV
+
+st075  T=7 atoms  N=2  B=DONE  candidates=4  known=['AlgebraR']
+  NEW?     1 comp(s) moduli/family=[(3, 4)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          220101_1
+  NEW?     2 comp(s) moduli/family=[(2, 3)]  X400 d2:4 | d2:4 | d1:5,d0:8 | d1:5
+          220101_2 220101_3
+  KNOWN    1 comp(s) moduli/family=[(0, 1)]  X400 d2:4 | d2:4 | d1:2,d0:16 | d1:2
+          221010_1   = AlgebraR
+
+st077  T=7 atoms  N=20  B=DONE  candidates=15  known=[]
+  NEW?     2 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:1,d0:18 | d1:1
+          21111_1 21111_4
+  NEW?     4 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d0:14 | d0:1
+          21111_2 21111_3 21111_5 21111_12
+  NEW?     1 comp(s) moduli/family=[(3, 3)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          21111_6
+  NEW?     4 comp(s) moduli/family=[(2, 2)]  X400 d2:4 | d2:4 | d1:5,d0:5 | d1:5
+          21111_7 21111_8 21111_10 21111_13
+  NEW?     3 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:3,d0:17 | d1:3
+          21111_9 21111_11 21111_14
+  NEW?     1 comp(s) moduli/family=[(1, 1)]  X400 d2:4 | d2:4 | d1:3,d0:16 | d1:3
+          21111_15
+
+st101  T=8 atoms  N=4  B=DONE  candidates=22  known=[]
+  NEW?     5 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:4,d0:12 | d1:4
+          0222_9 0222_13 0222_14 0222_17 0222_18
+  NEW?     1 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:2,d0:16 | d1:2
+          0222_10
+  NEW?     6 comp(s) moduli/family=[(0, 0), (1, 1)]  X400 d2:4 | d2:4 | d1:6 | d1:6
+          0222_11 0222_12 2022_5 2022_6 2022_9 2022_15
+  NEW?     2 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:5,d0:6 | d1:5
+          0222_15 0222_16
+  NEW?     6 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d1:6 | d1:3
+          2022_7 2022_8 2022_10 2022_12 2022_14 2022_16
+  NEW?     2 comp(s) moduli/family=[(0, 0)]  X400 zero
+          2022_11 2022_13
+
+st103  T=11 atoms  N=8  B=TIMEOUT  candidates=2  known=[]
+  NEW?     1 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d0:8 | d0:4
+          2022_1
+  NEW?     1 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:4 | d0:4 | d0:4
+          2220_15
+
+st105  T=10 atoms  N=4  B=DONE  candidates=4  known=[]
+  NEW?     2 comp(s) moduli/family=[(0, 0)]  X400 zero
+          2211_2 2211_4
+  NEW?     2 comp(s) moduli/family=[(0, 0)]  X400 d2:4 | d2:3 | d2:1,d1:5 | d2:1,d1:1
+          2211_3 2211_5
+
+# Summary (candidate components)
+  180  NEW?
+   27  KNOWN

@@ -1,0 +1,86 @@
+Magma V2.25-7     Sun Nov 22 2026 20:14:35 on ottawa   [Seed = 2296410242]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "st096_2211_21__012.ug.m"
+Loading "SolvePipeline.m"
+
+In file "SolvePipeline.m", line 682, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 751, column 57:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ EvalFFElt(RelationMatrices[z]
+                                                           ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 819, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+
+In file "SolvePipeline.m", line 883, column 55:
+>>         RelMatModP := [ Matrix(GFp, 16, 16, [ zetaHom(RelationMatrices[z][i
+                                                         ^
+User error: Identifier 'RelationMatrices' has not been declared or assigned
+Loading "param_elim.m"
+VERDICT 96 2211 21 CANDIDATE method=RATIONAL dims=[] (4.3s)
+REL 96 2211 21 x1^2 + (z^6*$.1^2*$.4^2*$.5^2 - z^5*$.1*$.2*$.4^2*$.5^2 + z^4*$.1*$.2*$.4*$.5^3 - z^3*$.2^2*$.4*$.5^3)/($.1*$.3*$.4^3*$.5 + z^7*$.1*$.3*$.4^2*$.5^2 + z^6*$.1*$.3*$.4*$.5^3 - z^5*$.1*$.3*$.5^4 + $.2*$.3*$.4^4 + z^4*$.2*$.3*$.5^4)*x2*x4 + (-z^7*$.1^2*$.4^3*$.5 + z^6*$.1*$.2*$.4^3*$.5 - z^5*$.1*$.2*$.4^2*$.5^2 + z^4*$.2^2*$.4^2*$.5^2)/($.1*$.3*$.4^3*$.5 + z^7*$.1*$.3*$.4^2*$.5^2 + z^6*$.1*$.3*$.4*$.5^3 - z^5*$.1*$.3*$.5^4 + $.2*$.3*$.4^4 + z^4*$.2*$.3*$.5^4)*x4*x2 + (-$.1 - z^7*$.2)/($.4 - z^7*$.5)*x4^2
+REL 96 2211 21 x1*x2 + -z^2*$.3/$.5*x1*x4 + z*$.4/$.5*x2*x1 + -z^3*$.3*$.4/$.5^2*x4*x1
+REL 96 2211 21 x1*x3 + z^6*$.5/$.4*x3*x1
+REL 96 2211 21 x2^2 + ($.1*$.3*$.5^2 - z*$.2*$.3*$.4^2)/($.1*$.4^2*$.5 + z^7*$.1*$.4*$.5^2 - z^6*$.2*$.4*$.5^2 + z^5*$.2*$.5^3)*x2*x4 + (-z^2*$.1*$.3*$.4^3 + $.1*$.3*$.4*$.5^2 + z^7*$.1*$.3*$.5^3 - z^6*$.2*$.3*$.5^3)/($.1*$.4^3*$.5 + z^7*$.1*$.4^2*$.5^2 - z^6*$.2*$.4^2*$.5^2 + z^5*$.2*$.4*$.5^3)*x4*x2 + (z^3*$.1*$.3^2*$.4*$.5 - z^2*$.1*$.3^2*$.5^2 + z^3*$.2*$.3^2*$.4^2 + z*$.2*$.3^2*$.5^2)/($.1*$.4^2*$.5^2 - z^6*$.2*$.4*$.5^3)*x4^2
+REL 96 2211 21 x2*x3 + (-$.1*$.3*$.4 - z^7*$.2*$.3*$.4)/($.1*$.4^2 - z^7*$.1*$.4*$.5 - z^6*$.2*$.4*$.5 - z^5*$.2*$.5^2)*x3*x4 + (-z*$.1*$.3*$.4*$.5 - z*$.2*$.3*$.4^2 - $.2*$.3*$.4*$.5 + z^7*$.2*$.3*$.5^2)/($.1*$.4^2*$.5 - z^7*$.1*$.4*$.5^2 - z^6*$.2*$.4*$.5^2 - z^5*$.2*$.5^3)*x4*x3
+REL 96 2211 21 x3*x2 + (-z^2*$.1*$.3*$.4^3 - z*$.1*$.3*$.4^2*$.5 - z^7*$.1*$.3*$.5^3 - $.2*$.3*$.4^2*$.5 + z^7*$.2*$.3*$.4*$.5^2 + z^6*$.2*$.3*$.5^3)/($.1*$.4^3*$.5 - z^7*$.1*$.4^2*$.5^2 - z^6*$.2*$.4^2*$.5^2 - z^5*$.2*$.4*$.5^3)*x3*x4 + (-z*$.1*$.3*$.5 + $.2*$.3*$.5)/($.1*$.4^2 - z^7*$.1*$.4*$.5 - z^6*$.2*$.4*$.5 - z^5*$.2*$.5^2)*x4*x3
+MODULI 96 2211 21 fibre_dim=4 centraliser_dim=6 orbit_dim=3 moduli=1 family_dim=1
+DONE 96 2211 21 (6.0s)
+UGBLOCKS 96 2211 21 eta blocks [
+[ 2, 4 ]
+] (unknowns 4 + det inverse)
+UGSOURCE 96 2211 21 field Multivariate rational function field of rank 5 over K
+Variables: $.1, $.2, $.3, $.4, $.5
+UGSOURCE 96 2211 21 eta [
+-z,
+z,
+-z^5,
+z
+]
+UGTARGET 96 2211 21 stratum 12 N=4 E=[ 1, 2, 0, 0 ] P=[
+[ 1, 1, -3, 1 ]
+] words [
+[ 3, 4, 4, 4 ],
+[ 2, 2, 3, 4 ],
+[ 2, 2, 4, 3 ],
+[ 2, 3, 2, 4 ],
+[ 1, 1, 2, 3 ],
+[ 1, 1, 3, 2 ],
+[ 1, 2, 1, 3 ]
+]
+UGCLOSURE 96 2211 21 st012_111111_2 in K[s_1..s_1, c_1..c_7] (saturated by the denominators and the s_j): [
+$.1*$.5 + $.3,
+$.1^2*$.5 + $.4,
+$.6 + $.8,
+$.1*$.7 - $.8
+]
+UGCLOSURE 96 2211 21 st012_111111_3 in K[s_1..s_1, c_1..c_7] (saturated by the denominators and the s_j): [
+$.1*$.5 + $.3,
+$.1^2*$.5 + $.4,
+$.6 - $.8,
+$.1*$.7 + $.8
+]
+UGCLOSURE 96 2211 21 st012_111111_4 in K[s_1..s_1, c_1..c_7] (saturated by the denominators and the s_j): [
+-$.1*$.5 + $.3,
+-$.1^2*$.5 + $.4,
+$.6 + z^4*$.8,
+$.1*$.7 + z^4*$.8
+]
+UGCLOSURE 96 2211 21 st012_111111_5 in K[s_1..s_1, c_1..c_7] (saturated by the denominators and the s_j): [
+-$.1*$.5 + $.3,
+-$.1^2*$.5 + $.4,
+$.6 - z^4*$.8,
+$.1*$.7 - z^4*$.8
+]
+UGRESULT 96 2211 21 target_stratum 12 hits [] reasons { eta_off_stratum } field Multivariate rational function field of rank 5 over K
+Variables: $.1, $.2, $.3, $.4, $.5 (1.1s)
+UGDONE 96 2211 21
+
+Total time: 8.150 seconds, Total memory usage: 32.09MB
