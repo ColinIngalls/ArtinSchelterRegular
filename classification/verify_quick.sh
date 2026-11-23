@@ -21,8 +21,10 @@ python3 classify/check_lemma61.py > "$OUT/lemma61.log" 2>&1
 check "Lemma 6.1 on 136 strata" "$OUT/lemma61.log" "strata checked: 136 x 2 points; failures: 0"
 
 # 3. Centraliser blocks (Section 9, repeated eigenvalues of eta).
-(cd classify && python3 check_centralizer_blocks.py) > "$OUT/centr.log" 2>&1
-check "centraliser blocks closed" "$OUT/centr.log" "blocks not closed under the centraliser in: none"
+(cd classify && python3 check_centralizer_blocks.py && python3 check_twogen_centralizer.py) > "$OUT/centr.log" 2>&1
+grep -q "blocks not closed under the centraliser in: none" "$OUT/centr.log" && grep -q "not a union of eigenvalue classes: none" "$OUT/centr.log" \
+  && grep -q "confined rows are not closed under the centraliser: none" "$OUT/centr.log" && echo "CENTRALISER OK" >> "$OUT/centr.log"
+check "centraliser blocks and two-generator condition C_eta-stable" "$OUT/centr.log" "^CENTRALISER OK"
 
 # 4. The four weight sets (Section 12).
 python3 classify/check_four_sets.py > "$OUT/four.log" 2>&1

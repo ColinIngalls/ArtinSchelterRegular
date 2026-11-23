@@ -322,27 +322,50 @@ def rel_tex(x):
     x = re.sub(r'\^(\d{2,})', r'^{\1}', x)            # braces on multi-digit exponents
     x = x.replace('*', '\\,').replace('+ -', '- ')   # thin space between factors
     return re.sub(r'(^|[\s(+-])1\\,(?=[A-Za-z\\(])', r'\1', x)
+# macro names as used in the paper (v39); values computed here, never by hand
+_famC = [f for f in fam_rows.values() if f['stratum_status'] == 'COMPLETE']
+_maxC = [f for f in _famC if f['maximal']]
+_srank = collections.Counter(s['rank'] for s in S.values())
+_weights = set(tuple(w) for s in S.values() for w in s['T'])
 with open(os.path.join(OUT, 'tex/macros.tex'), 'w') as fh:
-    for k, v in [('NumStrata', len(S)), ('NumStrataComplete', nst['COMPLETE']), ('NumStrataUncert', nst['COMPLETE_UNCERTIFIED']),
-                 ('NumStrataOpen', nst['EXCLUDED']), ('NumCandComps', len(cand)), ('NumFamiliesC', len(fam)),
+    for k, v in [('NumWeights', len(_weights)), ('NumStrata', len(S)),
+                 ('NumStrataRankOne', _srank[1]), ('NumStrataRankTwo', _srank[2]), ('NumStrataRankThree', _srank[3]),
+                 ('NumStrataRankFour', _srank[4]),
+                 ('NumStrataComplete', nst['COMPLETE']), ('NumStrataU', nst['COMPLETE_UNCERTIFIED']), ('NumStrataE', nst['EXCLUDED']),
+                 ('NumCompsB', summary['components_stageB']),
+                 ('NumCompsFinal', sum(1 for r in comp_rows if not r['final'].startswith('SPLIT'))),
+                 ('NumCandComps', len(cand)), ('NumFamilies', len(fam)),
                  ('NumFamiliesGal', len({cand[f]['galois'] for f in fam})),
+                 ('NumFamiliesCert', len(_famC)), ('NumFamiliesCertGal', len({f['galois_class'] for f in _famC})),
+                 ('NumUnclassCert', sum(1 for r in uncl if strat_status(r['stratum']) == 'COMPLETE')),
+                 ('NumUnclass', len(uncl)),
                  ('NumCertified', sum(1 for f in fam_rows.values() if f['certificate'])),
                  ('NumUncertified', sum(1 for f in fam_rows.values() if not f['certificate'])),
                  ('NumUnresolved', len(set(fam) - res)),
                  ('NumMaximal', len(mlist)), ('NumMaximalGal', len(glabel)), ('NumMaximalTwist', len(tlabel)),
                  ('NumMaximalCert', summary['maximal_certified']), ('NumMaximalUncert', len(summary['maximal_uncertified'])),
-                 ('NumMaximalKnown', summary['maximal_known']), ('NumUnclassified', len(uncl)),
+                 ('NumMaximalKnown', summary['maximal_known']),
+                 ('NumMaxThm', len(_maxC)), ('NumMaxThmGal', len({f['galois_class'] for f in _maxC})),
+                 ('NumMaxThmReg', sum(1 for f in _maxC if f['certificate'])),
+                 ('NumClosureExact', sum(1 for f in _famC if not f['maximal'] and f['resolved'])),
                  ('NumMaximalDomain', summary['maximal_domain']), ('NumClosureLinks', summary['closure_links']),
                  ('NumMaximalSkewPoly', sum(1 for r in mrows if 'skew' in r['domain']))]:
         fh.write('\\newcommand{\\%s}{%d}\n' % (k, v))
 with open(os.path.join(OUT, 'tex/tab_excluded.tex'), 'w') as fh:
-    fh.write('\\begin{longtable}{rrll}\n\\toprule\nstratum & rank & $\\eta$ & unfinished combinations\\\\\n\\midrule\\endhead\n')
+    fh.write('\\begin{longtable}{rrll}\n\\toprule\nstratum & rank & $\\eta$ & combinations\\\\\n\\midrule\\endhead\n'
+             '\\multicolumn{4}{l}{$\\mathcal{E}$: some rank combination not decomposed}\\\\\n')
     for r in excl:
         un = [k for k, v in strat_combo[r['stratum']].items() if v in ('NOT_COMPUTED', 'PARTIAL')]
         fh.write('%d & %d & %s & %s\\\\\n' % (r['stratum'], r['rank'], eta_tex(S[r['stratum']]), ', '.join(
                  ('$(%s)$' % ','.join(k)) + ('$^\\ast$' if strat_combo[r['stratum']][k] == 'PARTIAL' else '') for k in un)))
-    fh.write('\\bottomrule\n\\caption{The set $\\mathcal{E}$ of excluded strata (\\NumStrataOpen{} of \\NumStrata): rank combinations whose '
-             'fibre was not decomposed ($^\\ast$: decomposed only off the torus).}\\label{tab:excluded}\n\\end{longtable}\n')
+    fh.write('\\midrule\n\\multicolumn{4}{l}{$\\mathcal{U}$: exact primes, completeness checked modulo primes}\\\\\n')
+    for r in [r for r in strata_rows if r['status'] == 'COMPLETE_UNCERTIFIED']:
+        un = [k for k, v in strat_combo[r['stratum']].items() if v == 'COMPLETE_UNCERTIFIED']
+        fh.write('%d & %d & %s & %s\\\\\n' % (r['stratum'], r['rank'], eta_tex(S[r['stratum']]),
+                 ', '.join('$(%s)$ (mod $p$)' % ','.join(k) for k in un)))
+    fh.write('\\bottomrule\n\\caption{The set $\\mathcal{E}$ of excluded strata (\\NumStrataE{} of \\NumStrata): rank combinations whose '
+             'fibre was not decomposed ($^\\ast$: decomposed only off the torus); and the set $\\mathcal{U}$ (\\NumStrataU{} strata): '
+             'combinations decomposed into exact primes whose completeness was checked only modulo primes.}\\label{tab:excluded}\n\\end{longtable}\n')
 with open(os.path.join(OUT, 'tex/tab_maximal.tex'), 'w') as fh:
     fh.write('{\\scriptsize\\setlength{\\tabcolsep}{2pt}\n\\sloppy\\begin{longtable}{lllrrrrllp{3.3cm}}\n\\toprule\nfamily & component & stratum & \\#coeff & dim & moduli & $\\HH^2$ & '
              'certificate & Gal./tw. & known\\\\\n\\midrule\\endhead\n')

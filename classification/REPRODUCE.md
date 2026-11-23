@@ -22,7 +22,7 @@ Expected output: ten lines starting with `PASS` and exit code 0. The checks:
 |---|---|---|
 | 1 | recompute the 136 strata; compare with `classify/strata.json` | Lemma 4.1.2, Prop 4.2.2 |
 | 2 | Lemma 6.1 on all strata, plus negative controls | Lemma 6.1 |
-| 3 | centraliser blocks | Section 9 |
+| 3 | centraliser blocks; the implemented two-generator condition is C_η-stable (`check_twogen_centralizer.py`) | Lemma 10.1.1 |
 | 4 | the four weight sets | Section 12 |
 | 5 | 8 order-2 obstruction certificates and the single-torus-orbit check | Prop 9.1.1 |
 | 6 | Appendix B from the printed text, at 3 random points mod p | Appendix B |
