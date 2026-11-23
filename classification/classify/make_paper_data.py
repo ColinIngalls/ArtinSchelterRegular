@@ -319,8 +319,9 @@ def rel_tex(x):
     x = re.sub(r'\bu(\d)', r'u_\1', x)
     x = re.sub(r'\bp(\d)', r'p_\1', x)
     x = re.sub(r'\bz\b', r'\\zeta', x)
-    x = x.replace('*', ' ').replace('+ -', '- ')
-    return re.sub(r'(^|[\s(+-])1 (?=[A-Za-z\\(])', r'\1', x)
+    x = re.sub(r'\^(\d{2,})', r'^{\1}', x)            # braces on multi-digit exponents
+    x = x.replace('*', '\\,').replace('+ -', '- ')   # thin space between factors
+    return re.sub(r'(^|[\s(+-])1\\,(?=[A-Za-z\\(])', r'\1', x)
 with open(os.path.join(OUT, 'tex/macros.tex'), 'w') as fh:
     for k, v in [('NumStrata', len(S)), ('NumStrataComplete', nst['COMPLETE']), ('NumStrataUncert', nst['COMPLETE_UNCERTIFIED']),
                  ('NumStrataOpen', nst['EXCLUDED']), ('NumCandComps', len(cand)), ('NumFamiliesC', len(fam)),
@@ -343,7 +344,7 @@ with open(os.path.join(OUT, 'tex/tab_excluded.tex'), 'w') as fh:
     fh.write('\\bottomrule\n\\caption{The set $\\mathcal{E}$ of excluded strata (\\NumStrataOpen{} of \\NumStrata): rank combinations whose '
              'fibre was not decomposed ($^\\ast$: decomposed only off the torus).}\\label{tab:excluded}\n\\end{longtable}\n')
 with open(os.path.join(OUT, 'tex/tab_maximal.tex'), 'w') as fh:
-    fh.write('{\\footnotesize\\setlength{\\tabcolsep}{3.5pt}\n\\sloppy\\begin{longtable}{lllrrrrllp{3.3cm}}\n\\toprule\nfamily & component & stratum & \\#coeff & dim & moduli & $\\HH^2$ & '
+    fh.write('{\\scriptsize\\setlength{\\tabcolsep}{2pt}\n\\sloppy\\begin{longtable}{lllrrrrllp{3.3cm}}\n\\toprule\nfamily & component & stratum & \\#coeff & dim & moduli & $\\HH^2$ & '
              'certificate & Gal./tw. & known\\\\\n\\midrule\\endhead\n')
     for r in mrows:
         fh.write('$%s_{%s}$ & \\texttt{%s} & %d (c%s)%s & %d & %s & %s & %s & %s & %s/%s & %s\\\\\n' % (
@@ -379,10 +380,11 @@ with open(os.path.join(OUT, 'tex/tab_unclassified.tex'), 'w') as fh:
     fh.write('\\bottomrule\n\\end{tabular}\n')
 with open(os.path.join(OUT, 'tex/app_relations.tex'), 'w') as fh:
     for r in mrows:
-        fh.write('\\paragraph{$%s_{%s}$ (\\texttt{%s})} stratum %d, $\\eta=$%s, combination $(%s)$, certificate: %s.\n\\begin{enumerate}[label=(\\roman*),nosep]\n' % (
-            r['label'][0], r['label'][1:], tex(r['family']), r['stratum'], eta_tex(S[r['stratum']]), ','.join(r['combo']), r['certificate'] or 'none'))
+        fh.write('\\paragraph{$%s_{%s}$ (\\texttt{%s})} stratum %d, $\\eta=%s$, combination $(%s)$, certificate: %s.\n' % (
+            r['label'][0], r['label'][1:], tex(r['family']), r['stratum'], eta_tex(S[r['stratum']])[1:-1], ','.join(r['combo']), r['certificate'] or 'none'))
         fi = field_info(r['family'])
         if fi: fh.write('Here $' + '$, $'.join(rel_tex(x) for x in fi) + '$.\n')
+        fh.write('\\begin{enumerate}[label=(\\roman*),nosep]\n')
         rl = [rel_tex(x) for x in relations(r['family'])]
         fh.write(''.join('\\item $%s$\n' % x for x in rl) + '\\end{enumerate}\n')
 print(json.dumps(summary, indent=1))
