@@ -63,4 +63,4 @@ All three are therefore non-maximal and placed. Six jobs hit the 3 h cap (st095 
 91); they are not needed.
 
 ## Still open
-- st117_222_2 = F92: regularity certificate (GL screen: no 1 up to degree 5, degree 6 rerunning).
+- st117_222_2 = F92: regularity certificate (GL screen, mod p: no 1 in the GB up to degree 6, #GB 50012, 5.2 h).

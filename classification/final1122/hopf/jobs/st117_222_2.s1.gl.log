@@ -48,3 +48,7 @@ Loading "../final1122/hopf/glmef_lib.m"
 GLPOT 117 222 2 p=10009 dim(R V V cap V R V cap V V R)=1
 GLPOT 117 222 2 nondegenerate=true rank(d^2 f)=6 d^2f=R:true #terms=80
   HOPF degree 5: GB size 11548 (228.800s)
+  HOPF degree 6: GB size 50012 (18889.680s)
+GLVERDICT 117 222 2 NO_1_UP_TO_DEGREE field=GF(10009) degree=6 #GB=50012 time=18889.680s
+
+Total time: 18970.320 seconds, Total memory usage: 14867.06MB

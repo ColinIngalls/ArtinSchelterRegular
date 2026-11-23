@@ -47,3 +47,8 @@ SPECPOINT 120 222 6 [*
 Loading "../final1122/hopf/glmef_lib.m"
 GLPOT 120 222 6 p=10009 dim(R V V cap V R V cap V V R)=1
 GLPOT 120 222 6 nondegenerate=true rank(d^2 f)=6 d^2f=R:true #terms=66
+  HOPF degree 5: GB size 8791 (9665.570s)
+  HOPF degree 6: GB size 38173 (18108.870s)
+GLVERDICT 120 222 6 NO_1_UP_TO_DEGREE field=GF(10009) degree=6 #GB=38173 time=18108.870s
+
+Total time: 18111.180 seconds, Total memory usage: 12714.03MB

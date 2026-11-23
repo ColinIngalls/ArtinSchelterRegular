@@ -58,7 +58,7 @@ Typical times:
 - the certificates of Section 9: seconds (Macaulay2);
 - a closure test of Section 11.4: minutes;
 - a stage-C job: minutes to hours;
-- a bi-Galois run to degree 6: 4 minutes to 3 hours.
+- a bi-Galois run to degree 6: 4 minutes to 5 hours (up to 15 GB).
 
 ## 3. Regenerating the tables
 
