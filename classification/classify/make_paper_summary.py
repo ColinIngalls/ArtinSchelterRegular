@@ -75,6 +75,13 @@ for fn in glob.glob('ug_split/*.ugs.log'):
     if a not in famof: continue
     for m in re.finditer(r'^UGSCONTAINED \d+ \S+ \S+ (\S+) ', open(fn, errors='replace').read(), re.M):
         ulink[famof[a]].add((famof.get(m.group(1), m.group(1)), True))
+# final1122 item 3 (11-22): stage U (plain, exact) and Ug (exact) for the 3 formerly unclassified candidates
+for fn in glob.glob('../final1122/item3/U/stageU/*.log'):
+    a = os.path.basename(fn).split('__')[0]
+    if a not in famof or '.ub2.' in fn: continue      # ub2 = random point: not used here (none was run)
+    for tag in ('UCONTAINED', 'UGCONTAINED'):
+        for m in re.finditer(r'^%s \d+ \S+ \S+ (\S+) ' % tag, open(fn, errors='replace').read(), re.M):
+            ulink[famof[a]].add((famof.get(m.group(1), m.group(1)), True))
 par = {f['family']: [p for p in f['in_closure_of'].split()] for f in fams}
 up = {n: {famof.get(p, p) for p in ps} for n, ps in par.items()}   # parents (all links), for the tables
 exact_res = {f['family'] for f in fams if f['maximal'] == 'True'}

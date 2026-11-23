@@ -306,3 +306,6 @@ UGTEST 95 2211 9 st080_2211_5 pi=[ 4, 2, 1, 3 ] k=7 equations 103 GB 1 proper fa
 UGTEST 95 2211 9 st080_2211_6 pi=[ 4, 2, 1, 3 ] k=7 equations 88 GB 1 proper false (366.5s)
 UGTEST 95 2211 9 st080_2211_4 pi=[ 4, 2, 1, 3 ] k=9 equations 9 GB 1 proper false (0.0s)
 UGTEST 95 2211 9 st080_2211_5 pi=[ 4, 2, 1, 3 ] k=9 equations 103 GB 1 proper false (116.2s)
+UGTEST 95 2211 9 st080_2211_6 pi=[ 4, 2, 1, 3 ] k=9 equations 88 GB 1 proper false (365.6s)
+UGTEST 95 2211 9 st080_2211_4 pi=[ 4, 2, 1, 3 ] k=11 equations 9 GB 1 proper false (0.0s)
+UGTEST 95 2211 9 st080_2211_5 pi=[ 4, 2, 1, 3 ] k=11 equations 103 GB 1 proper false (110.8s)

@@ -89,3 +89,4 @@ F88 EXACTCHECK 120 222 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.830 seconds
 F89 EXACTCHECK 120 222 5 rankP 6 rankG 6 rankJ 6 OK Total time: 1.340 seconds
 F90 EXACTCHECK 120 222 12 rankP 6 rankG 6 rankJ 6 OK Total time: 1.330 seconds
 F91 EXACTCHECK 120 222 13 rankP 6 rankG 6 rankJ 6 OK Total time: 1.320 seconds
+F92 EXACTCHECK 117 222 2 rankP 6 rankG 6 rankJ 6 OK Total time: 64.959 seconds, Total memory usage: 32.09MB

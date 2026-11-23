@@ -32,15 +32,21 @@ ov['new_families'] = {
                       'final1122 item3: KS COMPONENT at an exact smooth point (Prop 9.2); Hilbert to degree 8 at a random point mod p; no certificate'),
 }
 ov['new_maximal'] = ['st117_222_2']
-# maximal up to twist (KS deficit filled by twist directions): stay unresolved
-ov['unresolved'] = ['st120_222_6', 'st095_2211_9', 'st096_2211_20', 'st096_2211_21']
+# st120_222_6: maximal up to twist (KS deficit filled by twist directions), no closure link: stays unresolved.
+# st095_2211_9, st096_2211_20/21: exact closure links found by stage U / Ug at the generic point
+# (final1122/item3/U/stageU/*.log, UCONTAINED / UGCONTAINED lines), see item3/README.md -> resolved, not maximal.
+ov['unresolved'] = ['st120_222_6']
 # ---- item 2: Ore-degeneration certificates (stageDOM_pt, exact at points; Thm 8.3.1)
 ov['family_certificate'] = {f: 'Ore degeneration' for f in ('st120_222_6', 'st120_222_48', 'st117_222_28')}
 # ---- item 4: split-piece links (classify/ug_split/AUDIT.md)
 ov['extra_parents'] = {'st120_222_30': ['st112_222_8g1', 'st112_222_8g2'],
                        'st120_222_16': ['st112_222_10g1', 'st112_222_10g2'],
-                       'st120_222_17': ['st112_222_10g1', 'st112_222_10g2']}
-ov['resolved'] = ['st120_222_30']
+                       'st120_222_17': ['st112_222_10g1', 'st112_222_10g2'],
+                       # item 3 stage U / Ug (final1122/item3/U/stageU), exact at the generic point
+                       'st095_2211_9':  ['st007_111111_2', 'st021_111111_2', 'st090_2211_7'],
+                       'st096_2211_20': ['st003_111111_1', 'st003_111111_2', 'st010_111111_2', 'st091_2211_11'],
+                       'st096_2211_21': ['st003_111111_1', 'st003_111111_2', 'st010_111111_1', 'st091_2211_10']}
+ov['resolved'] = ['st120_222_30', 'st095_2211_9', 'st096_2211_20', 'st096_2211_21']
 # ---- item 5: domain certificates at the generic point of the maximal families
 dom = {}
 for lab, f, t, lam, r in json.load(open(H + '/item5/domgen_summary.json')):

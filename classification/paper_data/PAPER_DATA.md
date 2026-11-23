@@ -33,17 +33,17 @@ Moreover, among these 389 families:
   4 of them instead an HH2 class obstructed at order 2: exact certificates in classify/obcert, Prop. 9.1.1 of the paper).
   The generic member of 82 of them is certified AS-regular
   (QGB 37, Ore 22, normal 12, known 4, Koszul complex 4, skew Clifford 3).
-- 302 non-maximal families lie in the closure of a maximal family by an exact
+- 305 non-maximal families lie in the closure of a maximal family by an exact
   computation (containment of the generic point in the exact closure, chained to a maximal family);
   0 more do so by evidence only (a link tested only at random points);
-  3 are not known to lie in the closure of a maximal family.
+  0 are not known to lie in the closure of a maximal family.
 - KS "not a component" is exact for 298 of the
   305 non-maximal families, and evidence (random point, 2 seeds) for the rest.
 
 **Conjecture (all computations, certified or not).**  If `eta(A)` is not in E (19 strata), then up to GL_4,
 continuous diagonal twists and a unipotent Zhang twist, `A` lies in the closure of one of the **92 maximal
 families F1-F92** (68 up to Galois conjugation, 61 up to twist; Section 3), or on one of
-the **4 unresolved families** (Section 5) or one of the **0 unclassified
+the **1 unresolved families** (Section 5) or one of the **0 unclassified
 components** (Section 6).  The generic member of every maximal family is AS-regular (89 certified;
 the 3 uncertified ones are F71 (st103_2022_1), F72 (st103_2220_15), F92 (st117_222_2)).
 
@@ -53,8 +53,8 @@ uncertified maximal families, KS verdicts "not a component" at random points.
 outside the closures of F1-F92.
 
 Status counts: {'COMPLETE': 114, 'COMPLETE_UNCERTIFIED': 3, 'EXCLUDED': 19}; 464 candidate components -> 439 families
-(310 up to Galois, 286 up to twist); 435 resolved
-(maximal or in the closure of a maximal family), 4 unresolved.
+(310 up to Galois, 286 up to twist); 438 resolved
+(maximal or in the closure of a maximal family), 1 unresolved.
 
 ## 2. Uncomputed strata
 
@@ -581,7 +581,7 @@ Up to Galois (one row per G class):
 | st095_2211_4 |  | 1 | 4 | N=16 e=(5,13,13,1) | 2 | NOT_COMPONENT_TANGENT | generic | Ore | exact | st007_111111_2 st021_111111_3 | COMPLETE |
 | st095_2211_7 |  | 1 | 4 | N=16 e=(5,13,13,1) | 1 | NOT_COMPONENT_TANGENT | generic | normal | exact | st021_111111_4 | COMPLETE |
 | st095_2211_8 |  | 1 | 4 | N=16 e=(5,13,13,1) | 3 | NOT_COMPONENT_TANGENT | generic | Ore | exact | st072_2211_1 st080_2211_4 st090_2211_5 | COMPLETE |
-| st095_2211_9 |  | 1 | 4 | N=16 e=(5,13,13,1) | 2 | NOT_COMPONENT_TANGENT | generic | Ore | none |  | COMPLETE |
+| st095_2211_9 |  | 1 | 4 | N=16 e=(5,13,13,1) | 2 | NOT_COMPONENT_TANGENT | generic | Ore | exact | st007_111111_2 st021_111111_2 st090_2211_7 | COMPLETE |
 | st095_2211_12 |  | 1 | 4 | N=16 e=(5,13,13,1) | 0 | NOT_COMPONENT_TANGENT | generic | Ore | exact | st080_2211_5 | COMPLETE |
 | st095_2211_13 |  | 1 | 4 | N=16 e=(5,13,13,1) | 0 | NOT_COMPONENT_TANGENT | generic | Ore | exact | st090_2211_10 | COMPLETE |
 | st095_2211_15 |  | 1 | 4 | N=16 e=(5,13,13,1) | 1 | NOT_COMPONENT_TANGENT | generic | Ore | exact | st072_2211_4 st080_2211_6 st090_2211_8 | COMPLETE |
@@ -593,8 +593,8 @@ Up to Galois (one row per G class):
 | st096_2211_12 |  | 1 | 4 | N=16 e=(9,1,13,1) | 0 | NOT_COMPONENT_TANGENT | generic | Ore | exact | st091_2211_7 | COMPLETE |
 | st096_2211_13 |  | 1 | 4 | N=16 e=(9,1,13,1) | 0 | NOT_COMPONENT_TANGENT | generic | normal | exact | st010_111111_4 | COMPLETE |
 | st096_2211_14 |  | 1 | 4 | N=16 e=(9,1,13,1) | 0 | NOT_COMPONENT_TANGENT | generic | normal | exact | st010_111111_3 | COMPLETE |
-| st096_2211_20 |  | 1 | 4 | N=16 e=(9,1,13,1) | 1 | NOT_COMPONENT_TANGENT | generic | Ore | none |  | COMPLETE |
-| st096_2211_21 |  | 1 | 4 | N=16 e=(9,1,13,1) | 1 | NOT_COMPONENT_TANGENT | generic | Ore | none |  | COMPLETE |
+| st096_2211_20 |  | 1 | 4 | N=16 e=(9,1,13,1) | 1 | NOT_COMPONENT_TANGENT | generic | Ore | exact | st003_111111_2 st010_111111_2 st091_2211_11 | COMPLETE |
+| st096_2211_21 |  | 1 | 4 | N=16 e=(9,1,13,1) | 1 | NOT_COMPONENT_TANGENT | generic | Ore | exact | st003_111111_2 st010_111111_1 st091_2211_10 | COMPLETE |
 | st099_222_7 |  | 1 | 3 | N=4 e=(0,2,1,1) | 3 | NOT_COMPONENT_TANGENT | generic | Ore | exact | st072_2211_1 | COMPLETE |
 | st099_222_8 |  | 1 | 3 | N=4 e=(0,2,1,1) | 2 | NOT_COMPONENT_TANGENT | point | Ore | exact | st007_111111_2 | COMPLETE |
 | st099_222_9 |  | 1 | 3 | N=4 e=(0,2,1,1) | 1 | NOT_COMPONENT_TANGENT | generic | Ore | exact | st072_2211_4 | COMPLETE |
@@ -702,13 +702,10 @@ Up to Galois (one row per G class):
 | st120_222_48 |  | 1 | 4 | N=6 e=(5,1,3,3) | 1 | NOT_COMPONENT_TANGENT | point | Ore degeneration | exact | st066_21111_1 | COMPLETE_UNCERTIFIED |
 | st120_222_52 |  | 1 | 4 | N=6 e=(5,1,3,3) | 0 | NOT_COMPONENT_TANGENT | generic | NONE | exact | st066_21111_11 | COMPLETE_UNCERTIFIED |
 
-## 5. Unresolved families (4): not maximal, no closure link to a maximal family found
+## 5. Unresolved families (1): not maximal, no closure link to a maximal family found
 
 | family | members | stratum | moduli | HH2 | KSrank | KS | KS_source | certificate | hilbert_deg |
 |---|---|---|---|---|---|---|---|---|---|
-| st095_2211_9 | st095_2211_9 | 95 | 2 | 4 | 2 | NOT_COMPONENT_TANGENT | generic | Ore | 8 |
-| st096_2211_20 | st096_2211_20 | 96 | 1 | 3 | 1 | NOT_COMPONENT_TANGENT | generic | Ore | 8 |
-| st096_2211_21 | st096_2211_21 | 96 | 1 | 3 | 1 | NOT_COMPONENT_TANGENT | generic | Ore | 8 |
 | st120_222_6 | st120_222_6 | 120 | 2 | 3 | 2 | NOT_COMPONENT_TANGENT | point | Ore degeneration | 7 |
 
 ## 6. Unclassified components (0, strata not in E)

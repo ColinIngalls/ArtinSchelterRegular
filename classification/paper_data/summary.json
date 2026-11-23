@@ -35,12 +35,9 @@
   "Ore degeneration": 9,
   "Ore degeneration (normal-element basis)": 9
  },
- "closure_links": 343,
- "resolved": 435,
+ "closure_links": 346,
+ "resolved": 438,
  "unresolved": [
-  "st095_2211_9",
-  "st096_2211_20",
-  "st096_2211_21",
   "st120_222_6"
  ],
  "unclassified_in_computed_strata": [],

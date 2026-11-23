@@ -48,10 +48,19 @@ Notes:
   generically smooth; only its small K-rational points are singular.
 - The st110 and st111 deaths come from stage C's own two-generator lemma, now evaluated on the prime itself.
 
+## Stage U / Ug for the 3 candidates (handoff 3(c)), DONE 11-22 night: `U/`
+Targets (`U/targets.json`): the strata reached by the twists. Jobs come from `U/make_U.sh`, which writes copies of
+make_stageU.py / make_stageU_ub2.py with the forced generic-point coordinates; the Ug jobs add stageUg_tail.m. The
+logs are in `U/stageU/*.log`. Both tests are exact at the generic point.
+
+| family | parents (exact) |
+|---|---|
+| st095_2211_9 | **F3 = st007_111111_2** (Ug), st021_111111_2 (Ug), st090_2211_7 (U, Ug) |
+| st096_2211_20 | **F2 = st003_111111_2** (Ug), st010_111111_2 (Ug), st091_2211_11 (U) |
+| st096_2211_21 | **F2** (Ug), st010_111111_1 (Ug), st091_2211_10 (U) |
+
+All three are therefore non-maximal and placed. Six jobs hit the 3 h cap (st095 targets 72/80 Ug, st096 target
+91); they are not needed.
+
 ## Still open
-- st095_2211_9, st096_2211_20/21 are maximal up to twist; the extra tangent directions are twists that move η.
-  Their maximality needs the exact Ug test against the families of the stratum T' reached by the twists, as was done
-  for st120_222_30. The twists are non-diagonal in the η₂ = η₄ block, so twist_analysis.py does not see them.
-  This is not done yet.
-- st117_222_2 needs stage I (Galois/twist identification) before it is counted as F92, and a regularity
-  certificate.
+- st117_222_2 = F92: regularity certificate (GL screen: no 1 up to degree 5, degree 6 rerunning).

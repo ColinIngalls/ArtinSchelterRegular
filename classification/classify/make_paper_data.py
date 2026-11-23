@@ -356,9 +356,9 @@ with open(os.path.join(OUT, 'tex/tab_maximal.tex'), 'w') as fh:
              '$^\\dagger$: stratum complete with a probabilistic covering check; $^\\ddagger$: found in an excluded stratum. '
              'Relations: Appendix~\\ref{app:relations}.}\\label{tab:maximal}\n\\end{longtable}}\n')
 OUTCOME = {  # final1122 item 3: the components that were unclassified in status_1024
- 'st095_2211_9': ('candidate', 'Ore, normal element; maximal up to twist'),
- 'st096_2211_20': ('candidate', 'Ore, normal element; maximal up to twist'),
- 'st096_2211_21': ('candidate', 'Ore, normal element; maximal up to twist'),
+ 'st095_2211_9': ('candidate', 'Ore, normal element; in the closure of $F_{3}$ (exact)'),
+ 'st096_2211_20': ('candidate', 'Ore, normal element; in the closure of $F_{2}$ (exact)'),
+ 'st096_2211_21': ('candidate', 'Ore, normal element; in the closure of $F_{2}$ (exact)'),
  'st096_2211_22': ('dead', 'Hilbert: $\\dim A_3 = 22$ at the generic point'),
  'st110_2220_6': ('dead', 'two generators $x_1, x_2$ (exact on the prime)'),
  'st111_222_19': ('dead', 'two generators $x_2, x_3$ (exact on the prime)'),

@@ -89,4 +89,5 @@ F88  st120_222_4        OK   syms=p1,p2,p3,p4,p5,p6,p7
 F89  st120_222_5        OK   syms=p1,p2,p3,p4,p5,p6,p7  
 F90  st120_222_12       OK   syms=p1,p2,p3,p4,p5,p6  
 F91  st120_222_13       OK   syms=p1,p2,p3,p4,p5,p6  
-families 91 failing 0
+F92  st117_222_2        OK   syms=p1,p2,p3,p4,p5,p6,p7  
+families 92 failing 0
