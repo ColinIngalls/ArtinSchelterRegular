@@ -1,0 +1,6 @@
+Loading "nf_lib.m"
+NFCERT F60 OK invariants 8 jacobian 2/2 eta [ true ]
+coordinates X(p) = [
+s1,
+(-p4 + p5 - 2*L)/(p4 - p5 - 2*L)
+]

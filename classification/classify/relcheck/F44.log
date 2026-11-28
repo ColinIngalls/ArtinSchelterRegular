@@ -1,4 +1,4 @@
-Magma V2.25-7     Sun Nov 22 2026 07:10:40 on ottawa   [Seed = 2014431372]
+Magma V2.25-7     Sat Nov 28 2026 11:30:28 on ottawa   [Seed = 3417022783]
 Type ? for help.  Type <Ctrl>-D to quit.
 
 Loading file "../relcheck/F44.m"
@@ -33,4 +33,4 @@ RELN 86 21111 4 x2*x4 + z*x4*x2
 RELN 86 21111 4 x3*x4 + z^3*x4*x3
 EXACTCHECK 86 21111 4 rankP 6 rankG 6 rankJ 6 OK
 
-Total time: 0.600 seconds, Total memory usage: 32.09MB
+Total time: 0.490 seconds, Total memory usage: 32.09MB

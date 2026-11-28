@@ -1,0 +1,86 @@
+ -- setting random seed to 3
+point (alpha,beta,d1,d2) = {4420, 3605, -666, 3259}
+  S1(v) ~ S1(u) some u, GL2xGL2 [.14627 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+2545*uu_2-892, uu_3^2+3967*uu_3+4962, uu_2^2-3261*uu_2+996}
+  S1(v) ~ S2(u) some u, GL2xGL2 [.182859 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+2545*uu_2-892, uu_3^2+3738*uu_3+4733, uu_2^2-3261*uu_2+996}
+  S1(v) ~ S3(u) some u, GL2xGL2 [.22966 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+4507*uu_2-3374, uu_2*uu_3+3227*uu_3^2-1451*uu_2-3437*uu_3-2641, uu_2^2+1168}
+  S1(v) ~ S4(u) some u, GL2xGL2 [.199391 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+4507*uu_2-3374, uu_2*uu_3+407*uu_3^2+1859*uu_2-3437*uu_3+314, uu_2^2+1168}
+  S1(v) ~ S5(u) some u, GL2xGL2 [.144224 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-uu_2-3261, uu_2*uu_3+1012*uu_3^2-1451*uu_2-uu_3-1013, uu_2^2+3261*uu_2+996}
+  S1(v) ~ S6(u) some u, GL2xGL2 [.242538 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-uu_2-3261, uu_2*uu_3+2702*uu_3^2+1859*uu_2-uu_3-2703, uu_2^2+3261*uu_2+996}
+  S2(v) ~ S1(u) some u, GL2xGL2 [.140833 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+2545*uu_2-892, uu_3^2+3738*uu_3+4733, uu_2^2-3261*uu_2+996}
+  S2(v) ~ S2(u) some u, GL2xGL2 [.245644 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+2545*uu_2-892, uu_3^2+3967*uu_3+4962, uu_2^2-3261*uu_2+996}
+  S2(v) ~ S3(u) some u, GL2xGL2 [.16849 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+4507*uu_2-3374, uu_2*uu_3+407*uu_3^2+1859*uu_2-3437*uu_3+314, uu_2^2+1168}
+  S2(v) ~ S4(u) some u, GL2xGL2 [.201018 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+4507*uu_2-3374, uu_2*uu_3+3227*uu_3^2-1451*uu_2-3437*uu_3-2641, uu_2^2+1168}
+  S2(v) ~ S5(u) some u, GL2xGL2 [.206325 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-uu_2-3261, uu_2*uu_3+2702*uu_3^2+1859*uu_2-uu_3-2703, uu_2^2+3261*uu_2+996}
+  S2(v) ~ S6(u) some u, GL2xGL2 [.177597 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-uu_2-3261, uu_2*uu_3+1012*uu_3^2-1451*uu_2-uu_3-1013, uu_2^2+3261*uu_2+996}
+  S3(v) ~ S1(u) some u, GL2xGL2 [.140156 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+1986*uu_2+3832, uu_3^2+534*uu_3+1421, uu_2^2+4076*uu_2+888}
+  S3(v) ~ S2(u) some u, GL2xGL2 [.242254 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+1986*uu_2+3832, uu_3^2-3662*uu_3-2775, uu_2^2+4076*uu_2+888}
+  S3(v) ~ S3(u) some u, GL2xGL2 [.169321 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+4561*uu_2-2038, uu_2*uu_3+2849*uu_3^2-39*uu_2+1846*uu_3-4148, uu_2^2-4343}
+  S3(v) ~ S4(u) some u, GL2xGL2 [.266588 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+4561*uu_2-2038, uu_2*uu_3-2848*uu_3^2+4319*uu_2+1846*uu_3-3616, uu_2^2-4343}
+  S3(v) ~ S5(u) some u, GL2xGL2 [.147628 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-uu_2+4076, uu_2*uu_3+2607*uu_3^2-39*uu_2-uu_3-2608, uu_2^2-4076*uu_2+888}
+  S3(v) ~ S6(u) some u, GL2xGL2 [.180021 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-uu_2+4076, uu_2*uu_3+1954*uu_3^2+4319*uu_2-uu_3-1955, uu_2^2-4076*uu_2+888}
+  S4(v) ~ S1(u) some u, GL2xGL2 [.203668 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+1986*uu_2+3832, uu_3^2-3662*uu_3-2775, uu_2^2+4076*uu_2+888}
+  S4(v) ~ S2(u) some u, GL2xGL2 [.181264 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+1986*uu_2+3832, uu_3^2+534*uu_3+1421, uu_2^2+4076*uu_2+888}
+  S4(v) ~ S3(u) some u, GL2xGL2 [.172846 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+4561*uu_2-2038, uu_2*uu_3-2848*uu_3^2+4319*uu_2+1846*uu_3-3616, uu_2^2-4343}
+  S4(v) ~ S4(u) some u, GL2xGL2 [.263562 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+4561*uu_2-2038, uu_2*uu_3+2849*uu_3^2-39*uu_2+1846*uu_3-4148, uu_2^2-4343}
+  S4(v) ~ S5(u) some u, GL2xGL2 [.147255 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-uu_2+4076, uu_2*uu_3+1954*uu_3^2+4319*uu_2-uu_3-1955, uu_2^2-4076*uu_2+888}
+  S4(v) ~ S6(u) some u, GL2xGL2 [.240334 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-uu_2+4076, uu_2*uu_3+2607*uu_3^2-39*uu_2-uu_3-2608, uu_2^2-4076*uu_2+888}
+  S5(v) ~ S1(u) some u, GL2xGL2 [.142546 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-4762*uu_2-1231, uu_3^2-1610*uu_3-1383, uu_2^2-815*uu_2+228}
+  S5(v) ~ S2(u) some u, GL2xGL2 [.181622 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-4762*uu_2-1231, uu_3^2+3009*uu_3+3236, uu_2^2-815*uu_2+228}
+  S5(v) ~ S3(u) some u, GL2xGL2 [.233042 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+4891*uu_2-4597, uu_2*uu_3+3929*uu_3^2-4979*uu_2+3531*uu_3+4474, uu_2^2+1772}
+  S5(v) ~ S4(u) some u, GL2xGL2 [.20039 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+4891*uu_2-4597, uu_2*uu_3+4607*uu_3^2+1741*uu_2+3531*uu_3-1090, uu_2^2+1772}
+  S5(v) ~ S5(u) some u, GL2xGL2 [.14356 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-uu_2-815, uu_2*uu_3-541*uu_3^2-4979*uu_2-uu_3+540, uu_2^2+815*uu_2+228}
+  S5(v) ~ S6(u) some u, GL2xGL2 [.241485 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-uu_2-815, uu_2*uu_3+2578*uu_3^2+1741*uu_2-uu_3-2579, uu_2^2+815*uu_2+228}
+  S6(v) ~ S1(u) some u, GL2xGL2 [.143386 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-4762*uu_2-1231, uu_3^2+3009*uu_3+3236, uu_2^2-815*uu_2+228}
+  S6(v) ~ S2(u) some u, GL2xGL2 [.246351 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-4762*uu_2-1231, uu_3^2-1610*uu_3-1383, uu_2^2-815*uu_2+228}
+  S6(v) ~ S3(u) some u, GL2xGL2 [.170663 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+4891*uu_2-4597, uu_2*uu_3+4607*uu_3^2+1741*uu_2+3531*uu_3-1090, uu_2^2+1772}
+  S6(v) ~ S4(u) some u, GL2xGL2 [.201856 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+4891*uu_2-4597, uu_2*uu_3+3929*uu_3^2-4979*uu_2+3531*uu_3+4474, uu_2^2+1772}
+  S6(v) ~ S5(u) some u, GL2xGL2 [.208335 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-uu_2-815, uu_2*uu_3+2578*uu_3^2+1741*uu_2-uu_3-2579, uu_2^2+815*uu_2+228}
+  S6(v) ~ S6(u) some u, GL2xGL2 [.180069 s]: I != (1), dim 1 degree 16  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1-uu_2-815, uu_2*uu_3-541*uu_3^2-4979*uu_2-uu_3+540, uu_2^2+815*uu_2+228}
+A point (a,b,c,d) = {-1463, 1462, 1374, -2945}
+  A1(w) ~ A1(u) some u, full GL4: I != (1), dim 2 degree 27  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+90*uu_2, uu_3^3+1444, uu_2^3+3595}
+  A1(w) ~ A2(u) some u, full GL4: I != (1), dim 2 degree 27  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+2616*uu_2+309, uu_3^3+1444, uu_2^3-1109*uu_2^2-257*uu_2-4925}
+  A1(w) ~ A3(u) some u, full GL4: I != (1), dim 2 degree 27  -> ISOMORPHIC (solutions exist)
+      parameter locus: {uu_1+88*uu_2+2924, uu_3^3+1444, uu_2^3-2212*uu_2^2-1108*uu_2-400}
+GL4 cross-check, same parameters, S_i vs S_(i+2):
+  S1(v) ~ S3(v), GL4: I = (1)  -> NOT ISOMORPHIC
+  S2(v) ~ S4(v), GL4: I = (1)  -> NOT ISOMORPHIC
+  S3(v) ~ S5(v), GL4: I = (1)  -> NOT ISOMORPHIC
+  S4(v) ~ S6(v), GL4: I = (1)  -> NOT ISOMORPHIC

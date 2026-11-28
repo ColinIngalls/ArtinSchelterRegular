@@ -7,6 +7,15 @@ generated from them for the paper.  Every number below is in `summary.json`.
 **For writing the paper start with `PAPER_DATA.md`** (one self-contained document: current theorem and conjecture,
 uncomputed strata, strata overview, maximal families and all families up to Galois / twist).
 
+**Update 2026-11-28 (normal forms; F83 = F84 merged).**  The torsion-split pieces st112_222_8g2 and st112_222_10g2 are
+the u1 -> -u1 images of 8g1 and 10g1 (`classify/normal_forms/f83f84/`), so they are no longer separate families
+(`MERGED` in `make_paper_data.py`).  Now: **91 maximal families** (67 up to Galois, 60 up to twist), labels F1..F91
+(old F85..F92 = new F84..F91; G and T labels shift by one from G62/T55 on); **89 certified** (uncertified F71, F72;
+F91 = `st117_222_2` certified by Ore on its normal form); **80** noetherian domains at the generic point, **38** with a
+skew-polynomial degeneration; 437 families, 462 candidate components, 345 linked non-maximal families.  26 maximal
+families are printed in Appendix B in a normal form (`classify/normal_forms/README.md`).  Labels in the dated text
+below are those of their date.
+
 **Update 2026-11-22 (final1122, item 8).** Regenerated with `final1122/item8/overrides.json` (exact results of
 `final1122/` items 2-5; `status_1024/` unchanged).  Now: **92 maximal families** (68 up to Galois, 61 up to twist),
 89 certified (uncertified F71, F72 and the new **F92 = st117_222_2**, over U); **0 unclassified components** in computed
@@ -59,7 +68,7 @@ are unresolved (item 2).
 | stage-B decomposition, 3 `COMPLETE_UNCERTIFIED` strata (st111, st117, st120, combination 222) | primes exact (GB + reduction-lemma primality); **completeness probabilistic**: st117 covering checked mod p (8/8 (p, root)); st111 and st120 node trees complete mod p, covering certificate unfinished |
 | `DEAD_HILBERT` | exact (the generic point fails `dim A_d` for some d <= 8; upper semicontinuity) |
 | regularity certificates | exact (stage KM: exactness of the Koszul complex in all degrees at one point with random integer parameter values, computed exactly over the number field Q(zeta_N) (or its extension) in characteristic 0 -- no reduction mod p, from finite module Groebner bases; the generic point follows by semicontinuity, see `notes/koszul_complex_certificate_20261024.md`) |
-| KS = COMPONENT / NOT_COMPONENT | exact at the generic point, with three exceptions: 24 components decided at random specialisations (stage KSp, seeds 1, 2; among the maximal families F83, F84, F85, F86, F87), 4 st086 families made COMPONENT because their HH^2 class is obstructed at order 2 (stage Ob; F45, F47, F49, F51), and 2 components that take the verdict of their Galois conjugate (st120_222_5 from _4, so F89; st120_222_22 from _23) |
+| KS = COMPONENT / NOT_COMPONENT | exact at the generic point, with three exceptions: 24 components decided at random specialisations (stage KSp, seeds 1, 2; among the maximal families F83, F84, F85, F86; 22 since the 11-28 merge), 4 st086 families made COMPONENT because their HH^2 class is obstructed at order 2 (stage Ob; F45, F47, F49, F51), and 2 components that take the verdict of their Galois conjugate (st120_222_5 from _4, so F88; st120_222_22 from _23) |
 | closure links (stage U) | rigid families: exact; positive-dimensional families: at 2 random points (evidence) |
 | Galois / iso / finite-twist classes (stage I) | exact |
 
@@ -110,7 +119,7 @@ are unresolved (item 2).
 
 - **E** = the strata st114, st115, st118, st121–st136.  st115 is excluded although every combination ran: its
   (2,2,2) tree is missing the root torus node, so components meeting the torus are missing.  E contains one
-  maximal family, F85 = `st114_222_5`, from the finished combination (2,2,2) of st114 (marked with ‡ in
+  maximal family, F84 = `st114_222_5`, from the finished combination (2,2,2) of st114 (marked with ‡ in
   `tab_maximal`).  Known algebras lie over st121, st124, st125, st129, st132, st135 and st136 (see
   `notes/status_20261011.md`).
 - st134–st136 (one 16x16 block of rank 6): only upper bounds on the dimensions of fixed loci of diagonal

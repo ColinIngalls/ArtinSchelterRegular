@@ -1,0 +1,7 @@
+Loading "nf_lib.m"
+NFCERT F30 OK invariants 6 jacobian 3/3 eta [ true, true ]
+coordinates X(p) = [
+s1,
+s2,
+-L
+]

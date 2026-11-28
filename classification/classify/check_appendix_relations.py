@@ -8,6 +8,7 @@ root of the printed polynomial, s_j = u_j^L when printed, all other symbols rand
   (4) omega is eta-twisted for the eta of the stratum: Phi_eta(w1w2w3w4) = eta(w4) w4w1w2w3 fixes omega, with
       eta_i = z^e_i prod_j s_j^P_ji  (the convention of Section 2.2);
   (5) every symbol printed in the relations is used (no parameter silently constant) -- reported, not an error.
+Normal-form families (line "normal form, ..."): the coordinates are random, s_j from the printed line "s_j = <expr>".
 Each family is tested at NPTS random points (default 2).  Usage: python3 classify/check_appendix_relations.py [NPTS]"""
 import re, sys, json, random, itertools, math
 def lit(expr): return re.sub(r'(?<!\*\*)\b(\d+)\b', r'F(\1)', expr.replace('^', '**'))
@@ -114,8 +115,8 @@ def check(fam):
     for l in fam['notes']:
         m = re.match(r'(r|a)\^?.* = 0$', l)
         if m: polys[m.group(1)] = l[:-4]
-        m = re.match(r'(s\d) = (u\d)\^(\d+)$', l)
-        if m: polys[m.group(1)] = (m.group(2), int(m.group(3)))
+        m = re.match(r'(s\d) = (.+)$', l)          # s_j in the printed symbols: "s1 = u1^2", normal forms "s1 = -1/lam^4"
+        if m: polys[m.group(1)] = ('expr', m.group(2))
     results = []
     Nz = 4 if 'z^2 + 1 = 0' in fam['notes'] else N          # torsion-split pieces: z = zeta_4, zeta_N = z^(4/N)
     for p in primes_1_mod(Nz if Nz > 1 else 2):
@@ -141,7 +142,7 @@ def check(fam):
             if x not in env or t > 0 and x not in ('r', 'a'):
                 if x not in ('r', 'a'): env[x] = F(random.randrange(2, P - 1))
         for sj, val in polys.items():
-            if isinstance(val, tuple): env[sj] = env[val[0]] ** val[1]
+            if isinstance(val, tuple): env[sj] = eval(lit(val[1]), {'F': F}, env)
         for i in range(1, 5): env['x%d' % i] = NC({(i - 1,): 1})
         rels = [eval(lit(r), {'F': F}, env).d for r in fam['rels']]
         R = np.zeros((6, 16), dtype=np.int64)

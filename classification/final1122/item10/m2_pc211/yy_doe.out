@@ -1,0 +1,52 @@
+F71 p=(1,1,1,1) chart {0, 1} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+   comp deg 16: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F71 p=(1,1,1,1) chart {0, 2} dim(locus) = 0
+   comp deg 16: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F71 p=(1,1,1,1) chart {1, 2} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+   comp deg 16: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F71 p=(1,1,1,1) chart {0, 3} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+   comp deg 16: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F71 p=(1,1,1,1) chart {1, 3} dim(locus) = 0
+   comp deg 16: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F71 p=(1,1,1,1) chart {2, 3} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+   comp deg 16: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F71 p=(2,3,5,7) chart {0, 1} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+   comp deg 16: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F71 p=(2,3,5,7) chart {0, 2} dim(locus) = 0
+   comp deg 16: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F71 p=(2,3,5,7) chart {1, 2} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+   comp deg 16: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F71 p=(2,3,5,7) chart {0, 3} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+   comp deg 16: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F71 p=(2,3,5,7) chart {1, 3} dim(locus) = 0
+   comp deg 16: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F71 p=(2,3,5,7) chart {2, 3} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+   comp deg 16: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F72 p=(1,1,1,1) chart {0, 1} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F72 p=(1,1,1,1) chart {0, 2} dim(locus) = -1
+F72 p=(1,1,1,1) chart {1, 2} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F72 p=(1,1,1,1) chart {0, 3} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F72 p=(1,1,1,1) chart {1, 3} dim(locus) = -1
+F72 p=(1,1,1,1) chart {2, 3} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F72 p=(2,3,5,7) chart {0, 1} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F72 p=(2,3,5,7) chart {0, 2} dim(locus) = -1
+F72 p=(2,3,5,7) chart {1, 2} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F72 p=(2,3,5,7) chart {0, 3} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)
+F72 p=(2,3,5,7) chart {1, 3} dim(locus) = -1
+F72 p=(2,3,5,7) chart {2, 3} dim(locus) = 0
+   comp deg 8: DOE/TTP-left dim -1, right dim -1; rank pi(R) generic: (-1,-1)

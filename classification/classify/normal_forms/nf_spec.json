@@ -1,0 +1,3107 @@
+{
+ "F91": {
+  "kind": "gl2",
+  "a": 1,
+  "flags": [],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <1, 14>, <2, 15>, <4, 6> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t^4-t^2+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6",
+   "p7"
+  ],
+  "subst": {},
+  "coords": [
+   "mu"
+  ],
+  "defs": [
+   "z^2*(1-z^3)*(p4*(p3 - z^3*p5) - (1-z^3)*p2*p6)/((p3-p5)*(p3 - z^3*p5))"
+  ],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     8,
+     "(C_mu - z^3)*C_mu"
+    ],
+    [
+     14,
+     "(C_mu - z^3)*z^5"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     12,
+     "-z"
+    ],
+    [
+     15,
+     "z*z^3"
+    ],
+    [
+     16,
+     "-z"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "-z"
+    ],
+    [
+     6,
+     "C_mu - z^3"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "-z*C_mu"
+    ],
+    [
+     6,
+     "z^3*(C_mu + 1)"
+    ]
+   ],
+   [
+    [
+     5,
+     "1"
+    ],
+    [
+     2,
+     "-z*C_mu"
+    ],
+    [
+     16,
+     "-z^2*C_mu*(C_mu - 1)"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "z^11"
+    ],
+    [
+     8,
+     "C_mu"
+    ],
+    [
+     14,
+     "z^2"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [
+   "mu"
+  ],
+  "family_dim": 1,
+  "moduli": 1,
+  "text": [
+   "x1^2 + (mu^2 - z^3*mu)*x2*x4 + (z^5*mu + z^2)*x4*x2",
+   "x1*x2 - z*x3*x4 + z^4*x4*x3 - z*x4^2",
+   "x1*x3 + (mu - z^3)*x2^2 - z*x3*x1",
+   "x1*x4 + (z^3*mu + z^3)*x2^2 - z*mu*x4*x1",
+   "x2*x1 - z*mu*x1*x2 + (-z^2*mu^2 + z^2*mu)*x4^2",
+   "x2*x3 + mu*x2*x4 - z^5*x3*x2 + z^2*x4*x2"
+  ],
+  "uses_r": false
+ },
+ "F86": {
+  "kind": "gl2",
+  "a": 1,
+  "flags": [],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <1, 14>, <2, 15>, <5, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t^2-t+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6",
+   "p7",
+   "p8"
+  ],
+  "subst": {},
+  "coords": [
+   "alpha",
+   "beta"
+  ],
+  "defs": [
+   "Iv(2, 11)/z",
+   "Iv(4, 6)"
+  ],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     1,
+     "C_alpha + 1"
+    ],
+    [
+     14,
+     "C_alpha + 1"
+    ],
+    [
+     8,
+     "z*(C_alpha - 1)"
+    ],
+    [
+     10,
+     "2*z*C_alpha"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     11,
+     "z*C_alpha"
+    ],
+    [
+     12,
+     "-1"
+    ],
+    [
+     15,
+     "1"
+    ],
+    [
+     16,
+     "z - 1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "z"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "-z"
+    ],
+    [
+     6,
+     "C_beta"
+    ]
+   ],
+   [
+    [
+     5,
+     "1"
+    ],
+    [
+     11,
+     "-z^2*C_alpha"
+    ],
+    [
+     12,
+     "-z"
+    ],
+    [
+     15,
+     "z"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     8,
+     "1 - z"
+    ],
+    [
+     10,
+     "1 - z"
+    ],
+    [
+     14,
+     "-z"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [
+   "alpha",
+   "beta"
+  ],
+  "family_dim": 2,
+  "moduli": 2,
+  "text": [
+   "(alpha + 1)*x1^2 + (z*alpha - z)*x2*x4 + 2*z*alpha*x3*x2 + (alpha + 1)*x4*x2",
+   "x1*x2 + z*alpha*x3^2 - x3*x4 + x4*x3 + z^2*x4^2",
+   "x1*x3 + z*x3*x1",
+   "x1*x4 + beta*x2^2 - z*x4*x1",
+   "x2*x1 - z^2*alpha*x3^2 - z*x3*x4 + z*x4*x3 + x4^2",
+   "x2*x3 - z^2*x2*x4 - z^2*x3*x2 - z*x4*x2"
+  ],
+  "uses_r": false
+ },
+ "F85": {
+  "kind": "gl2",
+  "a": 1,
+  "flags": [],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <1, 8>, <2, 15>, <4, 6> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t^2-t+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6",
+   "p7",
+   "p8",
+   "p9"
+  ],
+  "subst": {},
+  "coords": [
+   "alpha",
+   "beta",
+   "gamma"
+  ],
+  "defs": [
+   "Iv(2, 5)",
+   "Iv(2, 11)",
+   "Iv(2, 16)"
+  ],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "(C_alpha)/(1)"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "C_alpha"
+    ],
+    [
+     11,
+     "C_beta"
+    ],
+    [
+     15,
+     "1"
+    ],
+    [
+     16,
+     "C_gamma"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "z"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     6,
+     "1"
+    ],
+    [
+     13,
+     "(1)/(C_alpha)"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "-z + 1"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "-1"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [
+   "alpha",
+   "beta",
+   "gamma"
+  ],
+  "family_dim": 3,
+  "moduli": 3,
+  "text": [
+   "x1^2 + x2*x4 + alpha*x4*x2",
+   "x1*x2 + alpha*x2*x1 + beta*x3^2 + x4*x3 + gamma*x4^2",
+   "x1*x3 + z*x3*x1",
+   "x1*x4 + x2^2 + 1/alpha*x4*x1",
+   "x2*x3 - z^2*x3*x2",
+   "x3*x4 - x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F84": {
+  "kind": "gl2",
+  "a": 1,
+  "flags": [],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <1, 11>, <1, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t-1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p3",
+   "p4",
+   "p5",
+   "p6",
+   "p7",
+   "s1",
+   "L"
+  ],
+  "subst": {
+   "p2": "((p1*p5-p3*p7)/(p5*L^2)-p1*p5^2+2*p3*p5*p7)/p7^2"
+  },
+  "coords": [
+   "s1",
+   "lam",
+   "alpha"
+  ],
+  "defs": [
+   "s1",
+   "evF[1]",
+   "Iv(1, 5)"
+  ],
+  "s_expr": {
+   "s1": "C_s1"
+  },
+  "rows": [
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "C_alpha"
+    ],
+    [
+     11,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(C_lam)/(1)"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "(1)/(C_s1*C_lam*C_alpha)"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "(1)/(C_lam)"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "(C_s1*C_lam*C_alpha)/(1)"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "1"
+    ]
+   ]
+  ],
+  "branch": [
+   "s1"
+  ],
+  "moduli_coords": [
+   "lam",
+   "alpha"
+  ],
+  "family_dim": 3,
+  "moduli": 2,
+  "text": [
+   "x1*x2 + alpha*x2*x1 + x3^2 + x4^2",
+   "x1*x3 + lam*x3*x1",
+   "x1*x4 + 1/(s1*lam*alpha)*x4*x1",
+   "x2*x3 + 1/lam*x3*x2",
+   "x2*x4 + s1*lam*alpha*x4*x2",
+   "x3*x4 + x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F83": {
+  "kind": "gl2",
+  "a": 1,
+  "flags": [
+   "nos"
+  ],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <4, 15>, <6, 10> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t^2 + 1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6",
+   "L"
+  ],
+  "subst": {
+   "u1": "-z/L^2",
+   "s1": "u1^2"
+  },
+  "coords": [
+   "lam",
+   "alpha"
+  ],
+  "defs": [
+   "evF[1]",
+   "Iv(6, 14)"
+  ],
+  "s_expr": {
+   "s1": "-1/C_lam^4"
+  },
+  "rows": [
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     11,
+     "(C_lam^3)/(-C_lam*C_alpha + 1)"
+    ],
+    [
+     12,
+     "(C_lam^2)/(1)"
+    ],
+    [
+     15,
+     "(C_lam^2)/(-1)"
+    ],
+    [
+     16,
+     "(C_lam^2*C_alpha + C_lam)/(1)"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(C_lam)/(1)"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "(C_lam)/(-1)"
+    ]
+   ],
+   [
+    [
+     5,
+     "1"
+    ],
+    [
+     11,
+     "(C_lam)/(-C_lam*C_alpha + 1)"
+    ],
+    [
+     12,
+     "-1"
+    ],
+    [
+     15,
+     "1"
+    ],
+    [
+     16,
+     "(C_lam*C_alpha + 1)/(C_lam)"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "(C_alpha)/(-1)"
+    ],
+    [
+     14,
+     "(-C_lam^2*C_alpha^2 + 1)/(C_lam^2)"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     10,
+     "1"
+    ],
+    [
+     14,
+     "C_alpha"
+    ]
+   ]
+  ],
+  "branch": [
+   "lam"
+  ],
+  "moduli_coords": [
+   "alpha"
+  ],
+  "family_dim": 2,
+  "moduli": 1,
+  "text": [
+   "x1*x2 - lam^3/(lam*alpha - 1)*x3^2 + lam^2*x3*x4 - lam^2*x4*x3 + (lam^2*alpha + lam)*x4^2",
+   "x1*x3 + lam*x3*x1",
+   "x1*x4 - lam*x4*x1",
+   "x2*x1 - lam/(lam*alpha - 1)*x3^2 - x3*x4 + x4*x3 + (lam*alpha + 1)/lam*x4^2",
+   "x2*x3 - alpha*x3*x2 + (-lam^2*alpha^2 + 1)/lam^2*x4*x2",
+   "x2*x4 + x3*x2 + alpha*x4*x2"
+  ],
+  "uses_r": false
+ },
+ "F82": {
+  "kind": "gl2",
+  "a": 1,
+  "flags": [],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <1, 12>, <6, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p5",
+   "p6",
+   "s1",
+   "L"
+  ],
+  "subst": {
+   "p4": "L^2*p6"
+  },
+  "coords": [
+   "s1",
+   "lam"
+  ],
+  "defs": [
+   "s1",
+   "evF[1]"
+  ],
+  "s_expr": {
+   "s1": "C_s1"
+  },
+  "rows": [
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "(1)/(C_s1*C_lam^2)"
+    ],
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "-1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(C_lam)/(1)"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "(C_lam)/(-1)"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "(1)/(-C_lam)"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "(1)/(C_lam)"
+    ]
+   ],
+   [
+    [
+     11,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ]
+  ],
+  "branch": [
+   "s1"
+  ],
+  "moduli_coords": [
+   "lam"
+  ],
+  "family_dim": 2,
+  "moduli": 1,
+  "text": [
+   "x1*x2 + 1/(s1*lam^2)*x2*x1 + x3*x4 - x4*x3",
+   "x1*x3 + lam*x3*x1",
+   "x1*x4 - lam*x4*x1",
+   "x2*x3 - 1/lam*x3*x2",
+   "x2*x4 + 1/lam*x4*x2",
+   "x3^2 + x4^2"
+  ],
+  "uses_r": false
+ },
+ "F81": {
+  "kind": "gl2",
+  "a": 1,
+  "flags": [],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <1, 15>, <1, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p6",
+   "p7",
+   "p8",
+   "s1",
+   "L"
+  ],
+  "subst": {
+   "p5": "((p6-p8)^2-L^2)/(4*p7)"
+  },
+  "coords": [
+   "s1",
+   "lam",
+   "alpha",
+   "beta"
+  ],
+  "defs": [
+   "s1",
+   "evF[1]",
+   "Iv(1, 11)",
+   "Iv(3, 13)"
+  ],
+  "s_expr": {
+   "s1": "C_s1"
+  },
+  "rows": [
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "(1)/(C_s1*C_lam*C_beta)"
+    ],
+    [
+     11,
+     "C_alpha"
+    ],
+    [
+     15,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(C_lam)/(1)"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "C_beta"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "(1)/(C_lam)"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "(1)/(C_beta)"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "-1"
+    ]
+   ]
+  ],
+  "branch": [
+   "s1"
+  ],
+  "moduli_coords": [
+   "lam",
+   "alpha",
+   "beta"
+  ],
+  "family_dim": 4,
+  "moduli": 3,
+  "text": [
+   "x1*x2 + 1/(s1*lam*beta)*x2*x1 + alpha*x3^2 + x4*x3 + x4^2",
+   "x1*x3 + lam*x3*x1",
+   "x1*x4 + beta*x4*x1",
+   "x2*x3 + 1/lam*x3*x2",
+   "x2*x4 + 1/beta*x4*x2",
+   "x3*x4 - x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F30": {
+  "kind": "gl2",
+  "a": 3,
+  "flags": [],
+  "pair": [
+   1,
+   4
+  ],
+  "Sn": "[ <1, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t-1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p4",
+   "p5",
+   "s1",
+   "s2",
+   "L"
+  ],
+  "subst": {
+   "p3": "L^2*p1"
+  },
+  "coords": [
+   "s1",
+   "s2",
+   "lam"
+  ],
+  "defs": [
+   "s1",
+   "s2",
+   "evF[1]"
+  ],
+  "s_expr": {
+   "s1": "C_s1",
+   "s2": "C_s2"
+  },
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "(C_lam)/(C_s2)"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(1)/(C_lam)"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "(C_s1*C_lam^2)/(1)"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "(C_s2)/(-C_lam)"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "(C_lam)/(-1)"
+    ]
+   ]
+  ],
+  "branch": [
+   "s1",
+   "s2"
+  ],
+  "moduli_coords": [
+   "lam"
+  ],
+  "family_dim": 3,
+  "moduli": 1,
+  "text": [
+   "x1^2 + x4^2",
+   "x1*x2 + lam/s2*x2*x1",
+   "x1*x3 + 1/lam*x3*x1",
+   "x2*x3 + s1*lam^2*x3*x2",
+   "x2*x4 - s2/lam*x4*x2",
+   "x3*x4 - lam*x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F60": {
+  "kind": "gl2",
+  "a": 1,
+  "flags": [
+   "nolam"
+  ],
+  "pair": [
+   2,
+   3
+  ],
+  "Sn": "[ <1, 16>, <2, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t-1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p4",
+   "p5",
+   "p6",
+   "s1",
+   "L"
+  ],
+  "subst": {
+   "p3": "((p4+p5)^2/4-L^2)/p6"
+  },
+  "coords": [
+   "s1",
+   "alpha"
+  ],
+  "defs": [
+   "s1",
+   "Iv(4, 10)"
+  ],
+  "s_expr": {
+   "s1": "C_s1"
+  },
+  "rows": [
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "(C_alpha)/(C_s1^2)"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(1)/(C_s1^2*C_alpha)"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "(1)/(C_s1)"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "C_alpha"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "(C_s1)/(1)"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "(C_s1)/(1)"
+    ]
+   ]
+  ],
+  "branch": [
+   "s1"
+  ],
+  "moduli_coords": [
+   "alpha"
+  ],
+  "family_dim": 2,
+  "moduli": 1,
+  "text": [
+   "x1*x2 + alpha/s1^2*x2*x1 + x4^2",
+   "x1*x3 + 1/(s1^2*alpha)*x3*x1 + x4^2",
+   "x1*x4 + 1/s1*x4*x1",
+   "x2*x3 + alpha*x3*x2",
+   "x2*x4 + s1*x4*x2",
+   "x3*x4 + s1*x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F87": {
+  "kind": "gl2",
+  "a": 1,
+  "flags": [],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <2, 6>, <3, 6>, <4, 15> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t^2-t+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p5",
+   "p6",
+   "p7",
+   "L"
+  ],
+  "subst": {
+   "p4": "((p5+p6)^2/4-L^2)/p7"
+  },
+  "coords": [
+   "lam"
+  ],
+  "defs": [
+   "evF[1]"
+  ],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     12,
+     "(1)/(C_lam)"
+    ],
+    [
+     15,
+     "z - 1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     6,
+     "1"
+    ],
+    [
+     9,
+     "(C_lam)/(1)"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     6,
+     "1"
+    ],
+    [
+     13,
+     "(1)/(-z*C_lam)"
+    ]
+   ],
+   [
+    [
+     5,
+     "1"
+    ],
+    [
+     12,
+     "(1)/((z - 1)*C_lam)"
+    ],
+    [
+     15,
+     "1"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "-z + 1"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "-z + 1"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [
+   "lam"
+  ],
+  "family_dim": 1,
+  "moduli": 1,
+  "text": [
+   "x1*x2 + 1/lam*x3*x4 + z^2*x4*x3",
+   "x1*x3 + x2^2 + lam*x3*x1",
+   "x1*x4 + x2^2 + z^2/lam*x4*x1",
+   "x2*x1 - z/lam*x3*x4 + x4*x3",
+   "x2*x3 - z^2*x3*x2",
+   "x2*x4 - z^2*x4*x2"
+  ],
+  "uses_r": false
+ },
+ "F88": {
+  "kind": "gl2",
+  "a": 2,
+  "flags": [],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <1, 8>, <2, 15>, <6, 14> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t^2-t+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p3",
+   "p4",
+   "p5",
+   "p6",
+   "p7",
+   "L"
+  ],
+  "subst": {
+   "p2": "((p3+p4)^2/4-L^2)/p5"
+  },
+  "coords": [
+   "lam"
+  ],
+  "defs": [
+   "evF[1]"
+  ],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "(1)/((z - 1)*C_lam)"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     12,
+     "(1)/(-z*C_lam)"
+    ],
+    [
+     15,
+     "1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "z"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "z"
+    ]
+   ],
+   [
+    [
+     5,
+     "1"
+    ],
+    [
+     12,
+     "(1)/(C_lam)"
+    ],
+    [
+     15,
+     "-z"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     8,
+     "(C_lam)/(-z)"
+    ],
+    [
+     10,
+     "(C_lam)/(1)"
+    ],
+    [
+     14,
+     "1"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [
+   "lam"
+  ],
+  "family_dim": 1,
+  "moduli": 1,
+  "text": [
+   "x1^2 + x2*x4 - z/lam*x4*x2",
+   "x1*x2 + z^2/lam*x3*x4 + x4*x3",
+   "x1*x3 + z*x3*x1",
+   "x1*x4 + z*x4*x1",
+   "x2*x1 + 1/lam*x3*x4 - z*x4*x3",
+   "x2*x3 + z^2*lam*x2*x4 + lam*x3*x2 + x4*x2"
+  ],
+  "uses_r": false
+ },
+ "F61": {
+  "kind": "gl2",
+  "a": 1,
+  "flags": [],
+  "pair": [
+   2,
+   3
+  ],
+  "Sn": "[ <1, 16>, <4, 11> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t-1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "s1"
+  ],
+  "subst": {},
+  "coords": [
+   "s1"
+  ],
+  "defs": [
+   "s1"
+  ],
+  "s_expr": {
+   "s1": "C_s1"
+  },
+  "rows": [
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "(1)/(C_s1^2)"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(1)/(-C_s1^2)"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "(1)/(C_s1)"
+    ]
+   ],
+   [
+    [
+     6,
+     "1"
+    ],
+    [
+     11,
+     "1"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "(C_s1)/(1)"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "(C_s1)/(-1)"
+    ]
+   ]
+  ],
+  "branch": [
+   "s1"
+  ],
+  "moduli_coords": [],
+  "family_dim": 1,
+  "moduli": 0,
+  "text": [
+   "x1*x2 + 1/s1^2*x2*x1 + x4^2",
+   "x1*x3 - 1/s1^2*x3*x1",
+   "x1*x4 + 1/s1*x4*x1",
+   "x2^2 + x3^2",
+   "x2*x4 + s1*x4*x2",
+   "x3*x4 - s1*x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F40": {
+  "kind": "gl2",
+  "a": 3,
+  "flags": [],
+  "pair": [
+   1,
+   2
+  ],
+  "Sn": "[ <1, 6>, <1, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "s1"
+  ],
+  "subst": {},
+  "coords": [
+   "s1"
+  ],
+  "defs": [
+   "s1"
+  ],
+  "s_expr": {
+   "s1": "C_s1"
+  },
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     6,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(1)/(C_s1)"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "-1"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "(1)/(-C_s1)"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "1"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "(C_s1)/(1)"
+    ]
+   ]
+  ],
+  "branch": [
+   "s1"
+  ],
+  "moduli_coords": [],
+  "family_dim": 1,
+  "moduli": 0,
+  "text": [
+   "x1^2 + x2^2 + x4^2",
+   "x1*x3 + 1/s1*x3*x1",
+   "x1*x4 - x4*x1",
+   "x2*x3 - 1/s1*x3*x2",
+   "x2*x4 + x4*x2",
+   "x3*x4 + s1*x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F35": {
+  "kind": "gl2",
+  "a": 1,
+  "flags": [
+   "usq"
+  ],
+  "pair": [
+   2,
+   3
+  ],
+  "Sn": "[ <1, 16>, <5, 15> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\npr := Polynomial(K1, [1/4, 0, 1]); if IsIrreducible(pr) then K<r> := ext<K1 | pr>; z := K!z; else K := K1; r := Roots(pr)[1][1]; end if;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "u"
+  ],
+  "subst": {
+   "s1": "u^2"
+  },
+  "coords": [
+   "u1"
+  ],
+  "defs": [
+   "u"
+  ],
+  "s_expr": {
+   "s1": "C_u1^2"
+  },
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "(C_u1 + 1)/(C_u1^2 + C_u1)"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(C_u1 + 1)/(-C_u1^2 - C_u1)"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "1"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     15,
+     "1"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     14,
+     "(C_u1^2)/(1)"
+    ]
+   ]
+  ],
+  "branch": [
+   "u1"
+  ],
+  "moduli_coords": [],
+  "family_dim": 1,
+  "moduli": 0,
+  "text": [
+   "x1^2 + x4^2",
+   "x1*x2 + 1/u1*x2*x1",
+   "x1*x3 - 1/u1*x3*x1",
+   "x2*x3 + x3*x2",
+   "x2*x4 + x4*x3",
+   "x3*x4 + u1^2*x4*x2"
+  ],
+  "uses_r": false
+ },
+ "F64": {
+  "kind": "gl2",
+  "a": 3,
+  "flags": [],
+  "pair": [
+   2,
+   4
+  ],
+  "Sn": "[ <1, 6>, <1, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "s1"
+  ],
+  "subst": {},
+  "coords": [
+   "s1"
+  ],
+  "defs": [
+   "s1"
+  ],
+  "s_expr": {
+   "s1": "C_s1"
+  },
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     6,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(1)/(-C_s1)"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "(1)/(C_s1)"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "-1"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "(C_s1)/(-1)"
+    ]
+   ]
+  ],
+  "branch": [
+   "s1"
+  ],
+  "moduli_coords": [],
+  "family_dim": 1,
+  "moduli": 0,
+  "text": [
+   "x1^2 + x2^2 + x4^2",
+   "x1*x2 + x2*x1",
+   "x1*x3 - 1/s1*x3*x1",
+   "x2*x3 + 1/s1*x3*x2",
+   "x2*x4 - x4*x2",
+   "x3*x4 - s1*x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F65": {
+  "kind": "gl2",
+  "a": 3,
+  "flags": [],
+  "pair": [
+   2,
+   4
+  ],
+  "Sn": "[ <1, 6>, <1, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "s1"
+  ],
+  "subst": {},
+  "coords": [
+   "s1"
+  ],
+  "defs": [
+   "s1"
+  ],
+  "s_expr": {
+   "s1": "C_s1"
+  },
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     6,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "-1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(1)/(C_s1)"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "(1)/(C_s1)"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "-1"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "(C_s1)/(-1)"
+    ]
+   ]
+  ],
+  "branch": [
+   "s1"
+  ],
+  "moduli_coords": [],
+  "family_dim": 1,
+  "moduli": 0,
+  "text": [
+   "x1^2 + x2^2 + x4^2",
+   "x1*x2 - x2*x1",
+   "x1*x3 + 1/s1*x3*x1",
+   "x2*x3 + 1/s1*x3*x2",
+   "x2*x4 - x4*x2",
+   "x3*x4 - s1*x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F66": {
+  "kind": "gl2",
+  "a": 3,
+  "flags": [],
+  "pair": [
+   2,
+   4
+  ],
+  "Sn": "[ <1, 14>, <4, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\npr := Polynomial(K1, [1, 0, 1]); if IsIrreducible(pr) then K<r> := ext<K1 | pr>; z := K!z; else K := K1; r := Roots(pr)[1][1]; end if;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "s1"
+  ],
+  "subst": {},
+  "coords": [
+   "s1"
+  ],
+  "defs": [
+   "s1"
+  ],
+  "s_expr": {
+   "s1": "C_s1"
+  },
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     8,
+     "-1"
+    ],
+    [
+     14,
+     "1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(1)/(-r*C_s1)"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "r"
+    ]
+   ],
+   [
+    [
+     6,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "(1)/(C_s1)"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "(C_s1)/(-1)"
+    ]
+   ]
+  ],
+  "branch": [
+   "s1"
+  ],
+  "moduli_coords": [],
+  "family_dim": 1,
+  "moduli": 0,
+  "text": [
+   "x1^2 - x2*x4 + x4*x2",
+   "x1*x3 + r/s1*x3*x1",
+   "x1*x4 + r*x4*x1",
+   "x2^2 + x4^2",
+   "x2*x3 + 1/s1*x3*x2",
+   "x3*x4 - s1*x4*x3"
+  ],
+  "uses_r": true
+ },
+ "F77": {
+  "kind": "gl2",
+  "a": 2,
+  "flags": [],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <1, 10>, <4, 11>, <4, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t^2+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6"
+  ],
+  "subst": {},
+  "coords": [],
+  "defs": [],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "1"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "-1"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "z"
+    ]
+   ],
+   [
+    [
+     6,
+     "1"
+    ],
+    [
+     11,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "-1"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "1"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [],
+  "family_dim": 0,
+  "moduli": 0,
+  "text": [
+   "x1^2 + x2*x3 + x3*x2",
+   "x1*x2 - x2*x1",
+   "x1*x4 + z*x4*x1",
+   "x2^2 + x3^2 + x4^2",
+   "x2*x4 - x4*x2",
+   "x3*x4 + x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F78": {
+  "kind": "gl2",
+  "a": 2,
+  "flags": [],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <1, 10>, <4, 11>, <4, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t^2+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6"
+  ],
+  "subst": {},
+  "coords": [],
+  "defs": [],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "1"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "1"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "-z"
+    ]
+   ],
+   [
+    [
+     6,
+     "1"
+    ],
+    [
+     11,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     14,
+     "-1"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "1"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [],
+  "family_dim": 0,
+  "moduli": 0,
+  "text": [
+   "x1^2 + x2*x3 + x3*x2",
+   "x1*x2 + x2*x1",
+   "x1*x4 - z*x4*x1",
+   "x2^2 + x3^2 + x4^2",
+   "x2*x4 - x4*x2",
+   "x3*x4 + x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F79": {
+  "kind": "gl2",
+  "a": 2,
+  "flags": [],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <1, 14>, <4, 11>, <4, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t^2+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6"
+  ],
+  "subst": {},
+  "coords": [],
+  "defs": [],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     8,
+     "-1"
+    ],
+    [
+     14,
+     "1"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "-z"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "1"
+    ]
+   ],
+   [
+    [
+     6,
+     "1"
+    ],
+    [
+     11,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "1"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "1"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [],
+  "family_dim": 0,
+  "moduli": 0,
+  "text": [
+   "x1^2 - x2*x4 + x4*x2",
+   "x1*x2 - z*x2*x1",
+   "x1*x3 + x3*x1",
+   "x2^2 + x3^2 + x4^2",
+   "x2*x3 + x3*x2",
+   "x3*x4 + x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F80": {
+  "kind": "gl2",
+  "a": 2,
+  "flags": [],
+  "pair": [
+   3,
+   4
+  ],
+  "Sn": "[ <1, 14>, <4, 11>, <4, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(Evaluate(Polynomial([0,1]), t)*0 + (t^2+1))[1][1];\nif Degree(fz) gt 1 then K1<z> := NumberField(fz); else K1 := Rationals(); z := K1!Roots(fz)[1][1]; end if;\nK := K1;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6"
+  ],
+  "subst": {},
+  "coords": [],
+  "defs": [],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     8,
+     "-1"
+    ],
+    [
+     14,
+     "1"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "z"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "-1"
+    ]
+   ],
+   [
+    [
+     6,
+     "1"
+    ],
+    [
+     11,
+     "1"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "1"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "1"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [],
+  "family_dim": 0,
+  "moduli": 0,
+  "text": [
+   "x1^2 - x2*x4 + x4*x2",
+   "x1*x2 + z*x2*x1",
+   "x1*x3 - x3*x1",
+   "x2^2 + x3^2 + x4^2",
+   "x2*x3 + x3*x2",
+   "x3*x4 + x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F23": {
+  "kind": "torus",
+  "a": null,
+  "flags": [],
+  "pair": [],
+  "Sn": "[ <1, 15>, <6, 11> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(t-1)[1][1];\nif Degree(fz) gt 1 then K<z> := NumberField(fz); else K := Rationals(); z := K!Roots(fz)[1][1]; end if;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "u1"
+  ],
+  "subst": {
+   "s1": "u1^2"
+  },
+  "coords": [
+   "u1"
+  ],
+  "defs": [
+   "u1"
+  ],
+  "s_expr": {
+   "s1": "C_u1^2"
+  },
+  "rows": [
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     12,
+     "(1)/(C_u1)"
+    ],
+    [
+     15,
+     "1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "(1)/(C_u1^2)"
+    ],
+    [
+     16,
+     "(C_u1)/(1/2)"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     13,
+     "(1)/(C_u1)"
+    ]
+   ],
+   [
+    [
+     5,
+     "1"
+    ],
+    [
+     12,
+     "(C_u1^2)/(1)"
+    ],
+    [
+     15,
+     "(C_u1^3)/(1)"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     10,
+     "(C_u1)/(1)"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     11,
+     "1"
+    ],
+    [
+     14,
+     "(C_u1^2)/(1)"
+    ]
+   ]
+  ],
+  "branch": [
+   "u1"
+  ],
+  "moduli_coords": [],
+  "family_dim": 1,
+  "moduli": 0,
+  "text": [
+   "x1*x2 + 1/u1*x3*x4 + x4*x3",
+   "x1*x3 + 1/u1^2*x3*x1 + 2*u1*x4^2",
+   "x1*x4 + 1/u1*x4*x1",
+   "x2*x1 + u1^2*x3*x4 + u1^3*x4*x3",
+   "x2*x3 + u1*x3*x2",
+   "x2*x4 + x3^2 + u1^2*x4*x2"
+  ],
+  "uses_r": false
+ },
+ "F54": {
+  "kind": "torus",
+  "a": null,
+  "flags": [],
+  "pair": [],
+  "Sn": "[ <3, 16>, <4, 6>, <5, 11> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(t^4-t^3+t^2-t+1)[1][1];\nif Degree(fz) gt 1 then K<z> := NumberField(fz); else K := Rationals(); z := K!Roots(fz)[1][1]; end if;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5"
+  ],
+  "subst": {},
+  "coords": [
+   "alpha"
+  ],
+  "defs": [
+   "Iv(1, 7)"
+  ],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     7,
+     "C_alpha"
+    ],
+    [
+     10,
+     "(C_alpha)/(z^3 - z^2 + z - 1)"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     5,
+     "z^2"
+    ],
+    [
+     15,
+     "(C_alpha)/(-1/2*z)"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "-z^3"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     6,
+     "1"
+    ],
+    [
+     13,
+     "z^3 - z^2 + z - 1"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     11,
+     "1"
+    ],
+    [
+     14,
+     "z^2"
+    ]
+   ],
+   [
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "z"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [
+   "alpha"
+  ],
+  "family_dim": 1,
+  "moduli": 1,
+  "text": [
+   "x1^2 + alpha*x2*x3 - z*alpha*x3*x2",
+   "x1*x2 + z^2*x2*x1 + 2*z^4*alpha*x4*x3",
+   "x1*x3 - z^3*x3*x1 + x4^2",
+   "x1*x4 + x2^2 + z^4*x4*x1",
+   "x2*x4 + x3^2 + z^2*x4*x2",
+   "x3*x4 + z*x4*x3"
+  ],
+  "uses_r": false
+ },
+ "F55": {
+  "kind": "torus",
+  "a": null,
+  "flags": [],
+  "pair": [],
+  "Sn": "[ <2, 12>, <3, 16>, <4, 6> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(t^4-t^3+t^2-t+1)[1][1];\nif Degree(fz) gt 1 then K<z> := NumberField(fz); else K := Rationals(); z := K!Roots(fz)[1][1]; end if;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5"
+  ],
+  "subst": {},
+  "coords": [
+   "alpha"
+  ],
+  "defs": [
+   "Iv(1, 7)"
+  ],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     7,
+     "C_alpha"
+    ],
+    [
+     10,
+     "(C_alpha)/(z^3 - z^2 + z - 1)"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     12,
+     "1"
+    ],
+    [
+     15,
+     "-z"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "-z^3"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     6,
+     "1"
+    ],
+    [
+     13,
+     "z^3 - z^2 + z - 1"
+    ]
+   ],
+   [
+    [
+     5,
+     "1"
+    ],
+    [
+     12,
+     "-z^3"
+    ],
+    [
+     15,
+     "z^3 - z^2 + z - 1"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     11,
+     "2*z^2"
+    ],
+    [
+     14,
+     "z^2"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [
+   "alpha"
+  ],
+  "family_dim": 1,
+  "moduli": 1,
+  "text": [
+   "x1^2 + alpha*x2*x3 - z*alpha*x3*x2",
+   "x1*x2 + x3*x4 - z*x4*x3",
+   "x1*x3 - z^3*x3*x1 + x4^2",
+   "x1*x4 + x2^2 + z^4*x4*x1",
+   "x2*x1 - z^3*x3*x4 + z^4*x4*x3",
+   "x2*x4 + 2*z^2*x3^2 + z^2*x4*x2"
+  ],
+  "uses_r": false
+ },
+ "F71": {
+  "kind": "torus",
+  "a": null,
+  "flags": [],
+  "pair": [],
+  "Sn": "[ <1, 11>, <2, 16>, <5, 13> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(t^4+1)[1][1];\nif Degree(fz) gt 1 then K<z> := NumberField(fz); else K := Rationals(); z := K!Roots(fz)[1][1]; end if;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4"
+  ],
+  "subst": {},
+  "coords": [],
+  "defs": [],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     11,
+     "1"
+    ],
+    [
+     14,
+     "-z"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "-z"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     4,
+     "1"
+    ],
+    [
+     10,
+     "1"
+    ]
+   ],
+   [
+    [
+     6,
+     "1"
+    ],
+    [
+     9,
+     "z^3 + z"
+    ],
+    [
+     16,
+     "-z^2"
+    ]
+   ],
+   [
+    [
+     7,
+     "1"
+    ],
+    [
+     13,
+     "1"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     11,
+     "-z^2 + 1"
+    ],
+    [
+     14,
+     "z^3"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [],
+  "family_dim": 0,
+  "moduli": 0,
+  "text": [
+   "x1^2 + x3^2 - z*x4*x2",
+   "x1*x3 - z*x3*x1 + x4^2",
+   "x1*x4 + x3*x2",
+   "x2^2 + (z^3 + z)*x3*x1 - z^2*x4^2",
+   "x2*x3 + x4*x1",
+   "x2*x4 + (-z^2 + 1)*x3^2 + z^3*x4*x2"
+  ],
+  "uses_r": false
+ },
+ "F72": {
+  "kind": "torus",
+  "a": null,
+  "flags": [],
+  "pair": [],
+  "Sn": "[ <2, 12>, <3, 16>, <5, 16> ]",
+  "field": "Qx<t> := PolynomialRing(Rationals()); fz := Factorization(t^4+1)[1][1];\nif Degree(fz) gt 1 then K<z> := NumberField(fz); else K := Rationals(); z := K!Roots(fz)[1][1]; end if;",
+  "free": [
+   "p1",
+   "p2",
+   "p3",
+   "p4"
+  ],
+  "subst": {},
+  "coords": [],
+  "defs": [],
+  "s_expr": {},
+  "rows": [
+   [
+    [
+     1,
+     "1"
+    ],
+    [
+     11,
+     "-1"
+    ],
+    [
+     14,
+     "z^2"
+    ]
+   ],
+   [
+    [
+     2,
+     "1"
+    ],
+    [
+     12,
+     "1"
+    ]
+   ],
+   [
+    [
+     3,
+     "1"
+    ],
+    [
+     9,
+     "-z^3"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     5,
+     "1"
+    ],
+    [
+     15,
+     "-1"
+    ]
+   ],
+   [
+    [
+     6,
+     "1"
+    ],
+    [
+     9,
+     "-z^3 + z"
+    ],
+    [
+     16,
+     "1"
+    ]
+   ],
+   [
+    [
+     8,
+     "1"
+    ],
+    [
+     11,
+     "z^3 + z"
+    ],
+    [
+     14,
+     "z"
+    ]
+   ]
+  ],
+  "branch": [],
+  "moduli_coords": [],
+  "family_dim": 0,
+  "moduli": 0,
+  "text": [
+   "x1^2 - x3^2 + z^2*x4*x2",
+   "x1*x2 + x3*x4",
+   "x1*x3 - z^3*x3*x1 + x4^2",
+   "x2*x1 - x4*x3",
+   "x2^2 + (-z^3 + z)*x3*x1 + x4^2",
+   "x2*x4 + (z^3 + z)*x3^2 + z*x4*x2"
+  ],
+  "uses_r": false
+ }
+}

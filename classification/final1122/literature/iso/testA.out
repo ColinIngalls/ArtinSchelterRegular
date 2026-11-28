@@ -1,0 +1,19 @@
+ -- setting random seed to 1
+point {-3911, -682, 1627, -387}
+  control A2(v) ~ A1(Lv), torus: I != (1), dim 3 degree 3  -> ISOMORPHIC (solutions exist)
+  A1(v) ~ A2(v), torus: I = (1)  -> NOT ISOMORPHIC
+  control A1(v) ~ A1(v), torus: I != (1), dim 3 degree 3  -> ISOMORPHIC (solutions exist)
+  A1(v) ~ A2(v), full GL4: I = (1)  -> NOT ISOMORPHIC
+  A1(v) ~ A3(v), full GL4: I = (1)  -> NOT ISOMORPHIC
+point {651, -428, 3119, -685}
+  control A2(v) ~ A1(Lv), torus: I != (1), dim 3 degree 3  -> ISOMORPHIC (solutions exist)
+  A1(v) ~ A2(v), torus: I = (1)  -> NOT ISOMORPHIC
+  control A1(v) ~ A1(v), torus: I != (1), dim 3 degree 3  -> ISOMORPHIC (solutions exist)
+  A1(v) ~ A2(v), full GL4: I = (1)  -> NOT ISOMORPHIC
+  A1(v) ~ A3(v), full GL4: I = (1)  -> NOT ISOMORPHIC
+point {-4234, -1662, -4530, -1633}
+  control A2(v) ~ A1(Lv), torus: I != (1), dim 3 degree 3  -> ISOMORPHIC (solutions exist)
+  A1(v) ~ A2(v), torus: I = (1)  -> NOT ISOMORPHIC
+  control A1(v) ~ A1(v), torus: I != (1), dim 3 degree 3  -> ISOMORPHIC (solutions exist)
+  A1(v) ~ A2(v), full GL4: I = (1)  -> NOT ISOMORPHIC
+  A1(v) ~ A3(v), full GL4: I = (1)  -> NOT ISOMORPHIC

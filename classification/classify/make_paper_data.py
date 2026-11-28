@@ -30,6 +30,14 @@ if OVR:
     unr = set(OVR['unresolved'])
     resj = dict(resj, resolved=sorted((set(resj['resolved']) | set(OVR['resolved']) | set(OVR['new_families'])) - unr))
     for f, ps in OVR['extra_parents'].items(): cand[f]['closure_of'] = sorted(set(cand[f]['closure_of']) | set(ps))
+# The torsion-split pieces st112_222_8g2 and st112_222_10g2 are the u1 -> -u1 images of 8g1 and 10g1 (equal prime
+# ideals after u1 -> -u1, where the chart parameter u1 has s = u1^2; exact, normal_forms/f83f84/).  So st112_222_8 and
+# st112_222_10 are one component each, counted once, through the pieces 8g1 and 10g1.
+MERGED = {'st112_222_8g2': 'st112_222_8g1', 'st112_222_10g2': 'st112_222_10g1'}
+for n in MERGED: cand.pop(n, None)
+for r in cand.values(): r['closure_of'] = sorted({MERGED.get(t, t) for t in r['closure_of']})
+maxj = dict(maxj, maximal=[f for f in maxj['maximal'] if f not in MERGED])
+resj = dict(resj, resolved=[f for f in resj['resolved'] if f not in MERGED])
 
 # ---------------------------------------------------------------- stage B: combos per stratum
 dual = {int(re.search(r'st(\d+)\.m', l).group(1)): [tuple(map(int, p)) for p in re.findall(r'<(\d+),\s*(\d+)>', l)]
@@ -100,6 +108,7 @@ if os.path.exists(D + '/tg2_raw.txt'):
 pieces = collections.defaultdict(list)
 for n in sorted(set(cand) | set(C)):             # C: pieces killed in stage C (st115 x60, DEAD_HILBERT) are not in cand
     if n in ('st091_2211_7g1', 'st091_2211_7g2'): continue   # = DUP below: duplicates of st091_2211_7, not pieces
+    if n in MERGED: continue                                 # the u1 -> -u1 image of another piece (above)
     m = re.match(r'(st\d+_\d+_\d+)(g\d+|_x\d+_\d+)$', n) or re.match(r'(st\d+_\d+)_(x\d+_\d+)$', n)
     if m: pieces[m.group(1)].append(n)
 DUP = {'st091_2211_7g1', 'st091_2211_7g2'}       # duplicates of st091_2211_7 (status_table_1006)
@@ -204,9 +213,18 @@ for f, v in sorted(fam.items()):
 if OVR:
     for f, c in OVR['family_certificate'].items():
         if not fam_rows[f]['certificate']: fam_rows[f]['certificate'] = c
+# 2026-11-28: certificates found on the normal forms (normal_forms/nf_certificates.json; battery logs normal_forms/battery/)
+NFC = 'normal_forms/nf_certificates.json'
+if os.path.exists(NFC):
+    for f, c in json.load(open(NFC)).items():
+        if 'certificate' in c and not fam_rows[f]['certificate']: fam_rows[f]['certificate'] = c['certificate']
+        if 'domain' in c and not fam_rows[f]['domain'] and fam_rows[f]['maximal']: fam_rows[f]['domain'] = c['domain']
+        # a skew-polynomial weight degeneration found in the normal-form basis (battery/*_skew.m.log)
+        if c.get('skewpoly') and fam_rows[f]['domain'] and 'skew' not in fam_rows[f]['domain']:
+            fam_rows[f]['domain'] += ' (skew polynomial)'
 # label the maximal families F_1..F_M by (stratum, combo, comp)
 key = lambda f: (cand[f]['stratum'], f.split('_')[1], [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', f.split('_', 2)[2])])
-mlist = sorted(maximal - set(NEWMAX), key=key) + [f for f in NEWMAX if f in maximal]   # F1..F91 fixed; new ones appended
+mlist = sorted(maximal - set(NEWMAX), key=key) + [f for f in NEWMAX if f in maximal]   # new ones (final1122) appended
 label = {f: 'F%d' % (i + 1) for i, f in enumerate(mlist)}
 glabel, tlabel = {}, {}
 for f in mlist:
@@ -239,7 +257,32 @@ for RN in (D + '/rel_named.txt', '../final1122/item8/rel_named_final1122.txt'):
 # their relations z = zeta_4 = i and the printed s1 is u1 with s1(stratum) = u1^2 (found 11-21 by
 # check_appendix_relations.py: read with the stratum's z = -1 they fail the Hilbert test).
 SPLIT = {n: (4, 2) for n in ('st112_222_8g1', 'st112_222_8g2', 'st112_222_10g1', 'st112_222_10g2')}
+# Normal forms (2026-11-28, normal_forms/README.md): 27 maximal families are printed in a normal form (eigenbasis of the
+# canonical endomorphism N_a of the 2-dim eta-eigenspace + torus normalisation, or torus normalisation alone when the
+# eigenvalues of eta are distinct) instead of the stage-C generic point.  Coordinates: s1, s2 (stratum parameters),
+# u1 (s1 = u1^2), lam (eigenvalue of N_a), mu, alpha, beta, gamma (torus invariants); #coordinates = family dim,
+# #non-branch coordinates = moduli.  Exact certificate: normal_forms/make_nfcert.py (g(p).A(p) = NF(X(p)) identically
+# over the function field of the generic point, X dominant); the generic relations it starts from are kept in
+# normal_forms/generic_relations.txt.
+NFF = 'normal_forms/nf_spec.json'
+NFS = json.load(open(NFF)) if os.path.exists(NFF) else {}
+def nfspec(n): return NFS.get(label.get(n, ''))
+def nf_smono(e):   # 'C_s1' | 'C_u1^2' | '-1/C_lam^4' -> (sign, coordinate, exponent)
+    m = re.fullmatch(r'(-?)(1/)?C_(\w+)(\^(\d+))?', e)
+    return (-1 if m.group(1) else 1, m.group(3), int(m.group(5) or 1) * (-1 if m.group(2) else 1))
+def nf_notes(n):
+    sp = nfspec(n)
+    out = [x for x in field_info0(n) if x.startswith('r') and sp['uses_r']]
+    out += ['%s = %s' % (sj, e.replace('C_', '')) for sj, e in sorted(sp['s_expr'].items()) if e and e != 'C_' + sj]
+    if sp['coords']:
+        out.append('normal form, coordinates %s (branch: %s; moduli: %s)' % (', '.join(sp['coords']),
+                   ', '.join(sp['branch']) or 'none', ', '.join(sp['moduli_coords']) or 'none'))
+    else:
+        out.append('normal form, rigid (no coordinates)')
+    return out
 def field_info(n):
+    return nf_notes(n) if nfspec(n) else field_info0(n)
+def field_info0(n):
     if n in SPLIT: return ['z^2 + 1 = 0', 's1 = u1^2']
     out = []
     for f in fieldl.get(n, []):
@@ -247,6 +290,7 @@ def field_info(n):
         out.append('%s = 0' % m.group(2).replace('$.1', m.group(1)))
     return out + [x for x in simgl.get(n, []) if not re.match(r'(s\d+) = \1$', x)]
 def relations(n):
+    if nfspec(n): return nfspec(n)['text']
     if n in SPLIT: return [re.sub(r'\bs1\b', 'u1', x) for x in relations0(n)]
     return relations0(n)
 def relations0(n):
@@ -280,10 +324,14 @@ wcsv('excluded_strata.csv', excl, ['stratum', 'rank', 'N', 'e', 'P', 'n_coeffs',
 wcsv('unclassified_components.csv', uncl, ['component', 'stratum', 'combo', 'dim', 'zero', 'combo_status', 'stageC', 'hilbert_deg', 'TG2'])
 with open(os.path.join(OUT, 'maximal_relations.txt'), 'w') as fh:
     fh.write('# Generic relations of the maximal families (stage C generic point).  x1..x4 the generators, z = primitive N-th\n'
-             '# root of unity unless a line "z^2 + 1 = 0" says otherwise (torsion-split pieces F83, F84: z = i),\n'
+             '# root of unity unless a line "z^2 + 1 = 0" says otherwise,\n'
              '# s_j the branch coordinates of the stratum, u_j with s_j = u_j^L where the generic point needs\n'
              '# roots of the s_j (line "s1 = u1^2"), p_k the free parameters of the generic point, r, a adjoined algebraic\n'
-             '# numbers (line "r^2 + 1 = 0": r is one root; its conjugates give the Galois-conjugate families).\n')
+             '# numbers (line "r^2 + 1 = 0": r is one root; its conjugates give the Galois-conjugate families).\n'
+             '# Families with a line "normal form, coordinates ..." are printed in a normal form instead (normal_forms/):\n'
+             '# coordinates s1, s2 (stratum parameters), u1 (s1 = u1^2), lam (eigenvalue of N_a), mu, alpha, beta, gamma;\n'
+             '# a line "s1 = <expr>" gives the stratum parameter in the coordinates.  The normal form is isomorphic to the\n'
+             '# generic point (exact, normal_forms/make_nfcert.py); its relation space is NOT the stage-C one.\n')
     for r in mrows:
         fh.write('\n%s  %s  stratum %d  %s  combo %s  certificate %s\n' % (r['label'], r['family'], r['stratum'], r['eta'], r['combo'], r['certificate'] or 'NONE'))
         for x in field_info(r['family']): fh.write('  # ' + x + '\n')
@@ -312,6 +360,33 @@ def eta_tex(s):
             if p[i]: t.append('s_{%d}%s' % (j + 1, '' if p[i] == 1 else '^{%d}' % p[i]) if len(s['P']) > 1 else 's%s' % ('' if p[i] == 1 else '^{%d}' % p[i]))
         out.append(''.join(t) or '1')
     return '$(' + ','.join(out) + ')$'
+def eta_tex_nf(s, sp):
+    # eta of the stratum with each s_j replaced by its expression in the normal-form coordinates
+    mono = {('s%d' % (j + 1)): nf_smono(sp['s_expr']['s%d' % (j + 1)]) for j in range(len(s['P']))}
+    out = []
+    for i in range(4):
+        sign, pw = 1, collections.OrderedDict()
+        for j, p in enumerate(s['P']):
+            if p[i]:
+                sg, c, k = mono['s%d' % (j + 1)]
+                sign *= sg ** (p[i] % 2); pw[c] = pw.get(c, 0) + k * p[i]
+        t = ''
+        if s['e'][i]: t += '\\zeta_{%d}%s' % (s['N'], '' if s['e'][i] == 1 else '^{%d}' % s['e'][i])
+        for c, k in pw.items():
+            if k: t += rel_tex(c) + ('' if k == 1 else '^{%d}' % k)
+        out.append(('-' if sign < 0 else '') + (t or '1'))
+    return '$(' + ','.join(out) + ')$'
+def nf_here(n):
+    sp = nfspec(n)
+    co = lambda L: ', '.join(rel_tex(c) for c in L)
+    parts = [rel_tex(x) for x in field_info0(n) if x.startswith('r') and sp['uses_r']]
+    parts += ['%s = %s' % (rel_tex(sj), rel_tex(e.replace('C_', ''))) for sj, e in sorted(sp['s_expr'].items()) if e and e != 'C_' + sj]
+    head = 'Here $' + '$, $'.join(parts) + '$; normal form' if parts else 'Here: normal form'
+    if not sp['coords']: return head + ', rigid (no coordinates).'
+    t = head + (' in the coordinate $%s$' if len(sp['coords']) == 1 else ' in the coordinates $%s$') % co(sp['coords'])
+    b, m = sp['branch'], sp['moduli_coords']
+    t += ' (%s)' % '; '.join(x for x in [('branch $%s$' % co(b)) if b else '', (('modulus $%s$' if len(m) == 1 else 'moduli $%s$') % co(m)) if m else ''] if x)
+    return t + '.'
 def rel_tex(x):
     x = re.sub(r'\$\.(\d+)', r't_{\1}', x)
     x = re.sub(r'\bx(\d)', r'x_\1', x)
@@ -319,6 +394,7 @@ def rel_tex(x):
     x = re.sub(r'\bu(\d)', r'u_\1', x)
     x = re.sub(r'\bp(\d)', r'p_\1', x)
     x = re.sub(r'\bz\b', r'\\zeta', x)
+    x = re.sub(r'\b(lam|mu|alpha|beta|gamma|delta)\b', lambda m: '\\lambda' if m.group(1) == 'lam' else '\\' + m.group(1), x)
     x = re.sub(r'\^(\d{2,})', r'^{\1}', x)            # braces on multi-digit exponents
     x = x.replace('*', '\\,').replace('+ -', '- ')   # thin space between factors
     return re.sub(r'(^|[\s(+-])1\\,(?=[A-Za-z\\(])', r'\1', x)
@@ -379,15 +455,16 @@ with open(os.path.join(OUT, 'tex/tab_maximal.tex'), 'w') as fh:
              'up to twisting by automorphisms); \\NumMaximalCert{} have a certificate of regularity. '
              '$^\\dagger$: stratum complete with a probabilistic covering check; $^\\ddagger$: found in an excluded stratum. '
              'Relations: Appendix~\\ref{app:relations}.}\\label{tab:maximal}\n\\end{longtable}}\n')
-OUTCOME = {  # final1122 item 3: the components that were unclassified in status_1024
- 'st095_2211_9': ('candidate', 'Ore, normal element; in the closure of $F_{3}$ (exact)'),
- 'st096_2211_20': ('candidate', 'Ore, normal element; in the closure of $F_{2}$ (exact)'),
- 'st096_2211_21': ('candidate', 'Ore, normal element; in the closure of $F_{2}$ (exact)'),
+FT = lambda f: '$F_{%s}$' % label[f][1:]
+OUTCOME = {  # final1122 item 3: the components that were unclassified in status_1024 (no dates in generated paper text)
+ 'st095_2211_9': ('candidate', 'Ore, normal element; in the closure of %s (exact)' % FT('st007_111111_2')),
+ 'st096_2211_20': ('candidate', 'Ore, normal element; in the closure of %s (exact)' % FT('st003_111111_2')),
+ 'st096_2211_21': ('candidate', 'Ore, normal element; in the closure of %s (exact)' % FT('st003_111111_2')),
  'st096_2211_22': ('dead', 'Hilbert: $\\dim A_3 = 22$ at the generic point'),
  'st110_2220_6': ('dead', 'two generators $x_1, x_2$ (exact on the prime)'),
  'st111_222_19': ('dead', 'two generators $x_2, x_3$ (exact on the prime)'),
  'st111_222_21': ('dead', 'two generators $x_2, x_3$ (exact on the prime)'),
- 'st117_222_2': ('maximal', '$F_{92}$, KS component at a smooth point; uncertified'),
+ 'st117_222_2': ('maximal', '%s, KS component at a smooth point; Ore (normal form)' % FT('st117_222_2')),
 }
 if OVR:
     with open(os.path.join(OUT, 'tex/tab_formerly_unclassified.tex'), 'w') as fh:
@@ -403,10 +480,15 @@ with open(os.path.join(OUT, 'tex/tab_unclassified.tex'), 'w') as fh:
     fh.write('\\bottomrule\n\\end{tabular}\n')
 with open(os.path.join(OUT, 'tex/app_relations.tex'), 'w') as fh:
     for r in mrows:
+        sp = nfspec(r['family'])
         fh.write('\\paragraph{$%s_{%s}$ (\\texttt{%s})} stratum %d, $\\eta=%s$, combination $(%s)$, certificate: %s.\n' % (
-            r['label'][0], r['label'][1:], tex(r['family']), r['stratum'], eta_tex(S[r['stratum']])[1:-1], ','.join(r['combo']), r['certificate'] or 'none'))
-        fi = field_info(r['family'])
-        if fi: fh.write('Here $' + '$, $'.join(rel_tex(x) for x in fi) + '$.\n')
+            r['label'][0], r['label'][1:], tex(r['family']), r['stratum'], (eta_tex_nf(S[r['stratum']], sp) if sp else eta_tex(S[r['stratum']]))[1:-1],
+            ','.join(r['combo']), r['certificate'] or 'none'))
+        if sp:
+            fh.write(nf_here(r['family']) + '\n')
+        else:
+            fi = field_info(r['family'])
+            if fi: fh.write('Here $' + '$, $'.join(rel_tex(x) for x in fi) + '$.\n')
         fh.write('\\begin{enumerate}[label=(\\roman*),nosep]\n')
         rl = [rel_tex(x) for x in relations(r['family'])]
         fh.write(''.join('\\item $%s$\n' % x for x in rl) + '\\end{enumerate}\n')

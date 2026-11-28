@@ -1,0 +1,7 @@
+KOSZUL F23NF dual_relations=10
+KOSZUL F23NF dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT F23NF CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (0.1s, total 
+0.1s)
+RVERDICT F23NF CERTIFIED_REGULAR (0.0s, total 0.1s)
+DOMGEN F23NF initial_spaces_tried=13 skewpoly=false
+DOMGENVERDICT F23NF DOM_FAIL  (0.2s)

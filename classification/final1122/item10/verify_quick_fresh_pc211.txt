@@ -1,0 +1,23 @@
+# verify_quick.sh on a fresh clone, 2026-11-23 08:40:53 EST
+commit 2cb8c3ef7fe51c0d373b8cb7296d0901951b6fa4
+host adm1 / Linux 6.17.0-41-generic x86_64
+PRETTY_NAME="Ubuntu 25.10"
+Python 3.13.7
+numpy 2.2.4
+1.25.06
+
+PASS  stage A: 136 strata, identical to classify/strata.json
+PASS  Lemma 6.1 on 136 strata
+PASS  centraliser blocks and two-generator condition C_eta-stable
+PASS  every relevant stratum contains one of the four sets
+PASS  8 obstruction certificates verify
+PASS  F45/F47/F49/F51: GL4.F = GL4.q (single torus orbit)
+PASS  Appendix B: all printed families pass
+PASS  paper_data/ regenerated identically (except the snapshot date)
+PASS  Section 13 bound, dimension 4: max v_2 = 5
+PASS  Section 13 bound, dimension 3: max v_3 = 2
+logs in /tmp/tmp.vLZLDUUKqH
+
+real	0m58.325s
+user	0m59.448s
+sys	0m2.098s

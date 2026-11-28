@@ -1,92 +1,91 @@
-F1 EXACTCHECK 1 111111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 1.260 seconds
-F2 EXACTCHECK 3 111111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.620 seconds
-F3 EXACTCHECK 7 111111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.439 seconds
-F4 EXACTCHECK 10 111111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.310 seconds
-F5 EXACTCHECK 10 111111 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.360 seconds
-F6 EXACTCHECK 12 111111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.300 seconds
-F7 EXACTCHECK 12 111111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.450 seconds
-F8 EXACTCHECK 12 111111 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.560 seconds
-F9 EXACTCHECK 12 111111 5 rankP 6 rankG 6 rankJ 6 OK Total time: 0.310 seconds
-F10 EXACTCHECK 21 111111 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.260 seconds
-F11 EXACTCHECK 42 21111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.399 seconds
-F12 EXACTCHECK 44 21111 5 rankP 6 rankG 6 rankJ 6 OK Total time: 1.080 seconds
-F13 EXACTCHECK 45 111111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.770 seconds
-F14 EXACTCHECK 45 111111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.880 seconds
-F15 EXACTCHECK 46 111111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.420 seconds
-F16 EXACTCHECK 48 111111 8 rankP 6 rankG 6 rankJ 6 OK Total time: 0.520 seconds
-F17 EXACTCHECK 49 111111 8 rankP 6 rankG 6 rankJ 6 OK Total time: 0.580 seconds
-F18 EXACTCHECK 50 111111 8 rankP 6 rankG 6 rankJ 6 OK Total time: 0.460 seconds
-F19 EXACTCHECK 52 21111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.530 seconds
-F20 EXACTCHECK 66 21111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 1.149 seconds
-F21 EXACTCHECK 66 21111 7 rankP 6 rankG 6 rankJ 6 OK Total time: 0.669 seconds
-F22 EXACTCHECK 66 21111 9 rankP 6 rankG 6 rankJ 6 OK Total time: 0.730 seconds
-F23 EXACTCHECK 66 21111 11 rankP 6 rankG 6 rankJ 6 OK Total time: 0.810 seconds
-F24 EXACTCHECK 69 21111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.660 seconds
-F25 EXACTCHECK 69 21111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.660 seconds
-F26 EXACTCHECK 70 21111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.590 seconds
-F27 EXACTCHECK 70 21111 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.610 seconds
-F28 EXACTCHECK 70 21111 5 rankP 6 rankG 6 rankJ 6 OK Total time: 0.600 seconds
-F29 EXACTCHECK 70 21111 6 rankP 6 rankG 6 rankJ 6 OK Total time: 0.480 seconds
-F30 EXACTCHECK 72 2211 4 rankP 6 rankG 6 rankJ 6 OK Total time: 1.070 seconds
-F31 EXACTCHECK 74 221001 8 rankP 6 rankG 6 rankJ 6 OK Total time: 0.550 seconds
-F32 EXACTCHECK 74 221001 9 rankP 6 rankG 6 rankJ 6 OK Total time: 0.550 seconds
-F33 EXACTCHECK 74 221001 12 rankP 6 rankG 6 rankJ 6 OK Total time: 0.500 seconds
-F34 EXACTCHECK 75 221010 1 rankP 6 rankG 6 rankJ 6 OK Total time: 1.360 seconds
-F35 EXACTCHECK 76 2211 2 rankP 6 rankG 6 rankJ 6 OK Total time: 1.879 seconds
-F36 EXACTCHECK 77 21111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.760 seconds
-F37 EXACTCHECK 77 21111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.670 seconds
-F38 EXACTCHECK 77 21111 5 rankP 6 rankG 6 rankJ 6 OK Total time: 0.580 seconds
-F39 EXACTCHECK 77 21111 12 rankP 6 rankG 6 rankJ 6 OK Total time: 0.600 seconds
-F40 EXACTCHECK 80 2211 5 rankP 6 rankG 6 rankJ 6 OK Total time: 1.550 seconds
-F41 EXACTCHECK 86 21111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.700 seconds
-F42 EXACTCHECK 86 21111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.700 seconds
-F43 EXACTCHECK 86 21111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.590 seconds
-F44 EXACTCHECK 86 21111 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.600 seconds
-F45 EXACTCHECK 86 21111 7 rankP 6 rankG 6 rankJ 6 OK Total time: 0.770 seconds
-F46 EXACTCHECK 86 21111 12 rankP 6 rankG 6 rankJ 6 OK Total time: 0.940 seconds
-F47 EXACTCHECK 86 21111 13 rankP 6 rankG 6 rankJ 6 OK Total time: 0.640 seconds
-F48 EXACTCHECK 86 21111 15 rankP 6 rankG 6 rankJ 6 OK Total time: 0.630 seconds
-F49 EXACTCHECK 86 21111 34 rankP 6 rankG 6 rankJ 6 OK Total time: 0.760 seconds
-F50 EXACTCHECK 86 21111 35 rankP 6 rankG 6 rankJ 6 OK Total time: 0.550 seconds
-F51 EXACTCHECK 86 21111 36 rankP 6 rankG 6 rankJ 6 OK Total time: 0.530 seconds
-F52 EXACTCHECK 86 21111 38 rankP 6 rankG 6 rankJ 6 OK Total time: 0.650 seconds
-F53 EXACTCHECK 87 21111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.700 seconds
-F54 EXACTCHECK 87 21111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.660 seconds
-F55 EXACTCHECK 87 21111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.900 seconds
-F56 EXACTCHECK 87 21111 9 rankP 6 rankG 6 rankJ 6 OK Total time: 0.740 seconds
-F57 EXACTCHECK 87 21111 17 rankP 6 rankG 6 rankJ 6 OK Total time: 0.830 seconds
-F58 EXACTCHECK 87 21111 24 rankP 6 rankG 6 rankJ 6 OK Total time: 0.750 seconds
-F59 EXACTCHECK 87 21111 29 rankP 6 rankG 6 rankJ 6 OK Total time: 0.700 seconds
-F60 EXACTCHECK 90 2211 6 rankP 6 rankG 6 rankJ 6 OK Total time: 0.840 seconds
-F61 EXACTCHECK 90 2211 10 rankP 6 rankG 6 rankJ 6 OK Total time: 4.849 seconds
-F62 EXACTCHECK 91 2211 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.700 seconds
-F63 EXACTCHECK 91 2211 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.670 seconds
-F64 EXACTCHECK 91 2211 5 rankP 6 rankG 6 rankJ 6 OK Total time: 1.020 seconds
-F65 EXACTCHECK 91 2211 6 rankP 6 rankG 6 rankJ 6 OK Total time: 1.060 seconds
-F66 EXACTCHECK 91 2211 7 rankP 6 rankG 6 rankJ 6 OK Total time: 2.899 seconds
-F67 EXACTCHECK 103 1212 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.840 seconds
-F68 EXACTCHECK 103 1212 5 rankP 6 rankG 6 rankJ 6 OK Total time: 0.870 seconds
-F69 EXACTCHECK 103 1212 29 rankP 6 rankG 6 rankJ 6 OK Total time: 1.139 seconds
-F70 EXACTCHECK 103 1212 30 rankP 6 rankG 6 rankJ 6 OK Total time: 1.080 seconds
-F71 EXACTCHECK 103 2022 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.750 seconds
-F72 EXACTCHECK 103 2220 15 rankP 6 rankG 6 rankJ 6 OK Total time: 1.149 seconds
-F73 EXACTCHECK 105 2211 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.730 seconds
-F74 EXACTCHECK 105 2211 3 rankP 6 rankG 6 rankJ 6 OK Total time: 1.120 seconds
-F75 EXACTCHECK 105 2211 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.690 seconds
-F76 EXACTCHECK 105 2211 5 rankP 6 rankG 6 rankJ 6 OK Total time: 0.470 seconds
-F77 EXACTCHECK 108 2211 2 rankP 6 rankG 6 rankJ 6 OK Total time: 45.780 seconds
-F78 EXACTCHECK 108 2211 3 rankP 6 rankG 6 rankJ 6 OK Total time: 46.969 seconds
-F79 EXACTCHECK 108 2211 4 rankP 6 rankG 6 rankJ 6 OK Total time: 47.020 seconds
-F80 EXACTCHECK 108 2211 5 rankP 6 rankG 6 rankJ 6 OK Total time: 47.359 seconds
-F81 EXACTCHECK 112 222 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.760 seconds
-F82 EXACTCHECK 112 222 6 rankP 6 rankG 6 rankJ 6 OK Total time: 1.449 seconds
-F83 EXACTCHECK 112 222 8g1 rankP 6 rankG 6 rankJ 6 OK Total time: 2.839 seconds
-F84 EXACTCHECK 112 222 8g2 rankP 6 rankG 6 rankJ 6 OK Total time: 2.830 seconds
-F85 EXACTCHECK 114 222 5 rankP 6 rankG 6 rankJ 6 OK Total time: 106.540 seconds
-F86 EXACTCHECK 120 222 1 rankP 6 rankG 6 rankJ 6 OK Total time: 1.109 seconds
-F87 EXACTCHECK 120 222 3 rankP 6 rankG 6 rankJ 6 OK Total time: 22.800 seconds
-F88 EXACTCHECK 120 222 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.830 seconds
-F89 EXACTCHECK 120 222 5 rankP 6 rankG 6 rankJ 6 OK Total time: 1.340 seconds
-F90 EXACTCHECK 120 222 12 rankP 6 rankG 6 rankJ 6 OK Total time: 1.330 seconds
-F91 EXACTCHECK 120 222 13 rankP 6 rankG 6 rankJ 6 OK Total time: 1.320 seconds
-F92 EXACTCHECK 117 222 2 rankP 6 rankG 6 rankJ 6 OK Total time: 64.959 seconds, Total memory usage: 32.09MB
+F1 EXACTCHECK 1 111111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.500 seconds
+F2 EXACTCHECK 3 111111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.410 seconds
+F3 EXACTCHECK 7 111111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.350 seconds
+F4 EXACTCHECK 10 111111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.399 seconds
+F5 EXACTCHECK 10 111111 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.310 seconds
+F6 EXACTCHECK 12 111111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.490 seconds
+F7 EXACTCHECK 12 111111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.330 seconds
+F8 EXACTCHECK 12 111111 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.320 seconds
+F9 EXACTCHECK 12 111111 5 rankP 6 rankG 6 rankJ 6 OK Total time: 0.350 seconds
+F10 EXACTCHECK 21 111111 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.360 seconds
+F11 EXACTCHECK 42 21111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.580 seconds
+F12 EXACTCHECK 44 21111 5 rankP 6 rankG 6 rankJ 6 OK Total time: 0.440 seconds
+F13 EXACTCHECK 45 111111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.870 seconds
+F14 EXACTCHECK 45 111111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.890 seconds
+F15 EXACTCHECK 46 111111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.550 seconds
+F16 EXACTCHECK 48 111111 8 rankP 6 rankG 6 rankJ 6 OK Total time: 0.490 seconds
+F17 EXACTCHECK 49 111111 8 rankP 6 rankG 6 rankJ 6 OK Total time: 0.559 seconds
+F18 EXACTCHECK 50 111111 8 rankP 6 rankG 6 rankJ 6 OK Total time: 0.520 seconds
+F19 EXACTCHECK 52 21111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.580 seconds
+F20 EXACTCHECK 66 21111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.670 seconds
+F21 EXACTCHECK 66 21111 7 rankP 6 rankG 6 rankJ 6 OK Total time: 0.740 seconds
+F22 EXACTCHECK 66 21111 9 rankP 6 rankG 6 rankJ 6 OK Total time: 0.610 seconds
+F23 NFCERT F23 OK invariants 10 jacobian 1/1 eta [ true ]
+F24 EXACTCHECK 69 21111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.650 seconds
+F25 EXACTCHECK 69 21111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.730 seconds
+F26 EXACTCHECK 70 21111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.740 seconds
+F27 EXACTCHECK 70 21111 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.640 seconds
+F28 EXACTCHECK 70 21111 5 rankP 6 rankG 6 rankJ 6 OK Total time: 0.450 seconds
+F29 EXACTCHECK 70 21111 6 rankP 6 rankG 6 rankJ 6 OK Total time: 0.430 seconds
+F30 NFCERT F30 OK invariants 6 jacobian 3/3 eta [ true, true ]
+F31 EXACTCHECK 74 221001 8 rankP 6 rankG 6 rankJ 6 OK Total time: 0.780 seconds
+F32 EXACTCHECK 74 221001 9 rankP 6 rankG 6 rankJ 6 OK Total time: 0.680 seconds
+F33 EXACTCHECK 74 221001 12 rankP 6 rankG 6 rankJ 6 OK Total time: 0.660 seconds
+F34 EXACTCHECK 75 221010 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.730 seconds
+F35 NFCERT F35 OK invariants 6 jacobian 1/1 eta [ true ]
+F36 EXACTCHECK 77 21111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.620 seconds
+F37 EXACTCHECK 77 21111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.860 seconds
+F38 EXACTCHECK 77 21111 5 rankP 6 rankG 6 rankJ 6 OK Total time: 0.670 seconds
+F39 EXACTCHECK 77 21111 12 rankP 6 rankG 6 rankJ 6 OK Total time: 0.640 seconds
+F40 NFCERT F40 OK invariants 7 jacobian 1/1 eta [ true ]
+F41 EXACTCHECK 86 21111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.620 seconds
+F42 EXACTCHECK 86 21111 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.620 seconds
+F43 EXACTCHECK 86 21111 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.549 seconds
+F44 EXACTCHECK 86 21111 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.490 seconds
+F45 EXACTCHECK 86 21111 7 rankP 6 rankG 6 rankJ 6 OK Total time: 0.470 seconds
+F46 EXACTCHECK 86 21111 12 rankP 6 rankG 6 rankJ 6 OK Total time: 0.400 seconds
+F47 EXACTCHECK 86 21111 13 rankP 6 rankG 6 rankJ 6 OK Total time: 0.430 seconds
+F48 EXACTCHECK 86 21111 15 rankP 6 rankG 6 rankJ 6 OK Total time: 0.390 seconds
+F49 EXACTCHECK 86 21111 34 rankP 6 rankG 6 rankJ 6 OK Total time: 0.380 seconds
+F50 EXACTCHECK 86 21111 35 rankP 6 rankG 6 rankJ 6 OK Total time: 0.440 seconds
+F51 EXACTCHECK 86 21111 36 rankP 6 rankG 6 rankJ 6 OK Total time: 0.750 seconds
+F52 EXACTCHECK 86 21111 38 rankP 6 rankG 6 rankJ 6 OK Total time: 0.580 seconds
+F53 EXACTCHECK 87 21111 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.710 seconds
+F54 NFCERT F54 OK invariants 11 jacobian 1/1 eta none
+F55 NFCERT F55 OK invariants 12 jacobian 1/1 eta none
+F56 EXACTCHECK 87 21111 9 rankP 6 rankG 6 rankJ 6 OK Total time: 0.790 seconds
+F57 EXACTCHECK 87 21111 17 rankP 6 rankG 6 rankJ 6 OK Total time: 0.550 seconds
+F58 EXACTCHECK 87 21111 24 rankP 6 rankG 6 rankJ 6 OK Total time: 0.670 seconds
+F59 EXACTCHECK 87 21111 29 rankP 6 rankG 6 rankJ 6 OK Total time: 0.630 seconds
+F60 NFCERT F60 OK invariants 8 jacobian 2/2 eta [ true ]
+F61 NFCERT F61 OK invariants 7 jacobian 1/1 eta [ true ]
+F62 EXACTCHECK 91 2211 1 rankP 6 rankG 6 rankJ 6 OK Total time: 0.690 seconds
+F63 EXACTCHECK 91 2211 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.580 seconds
+F64 NFCERT F64 OK invariants 7 jacobian 1/1 eta [ true ]
+F65 NFCERT F65 OK invariants 7 jacobian 1/1 eta [ true ]
+F66 NFCERT F66 OK invariants 7 jacobian 1/1 eta [ true ]
+F67 EXACTCHECK 103 1212 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.610 seconds
+F68 EXACTCHECK 103 1212 5 rankP 6 rankG 6 rankJ 6 OK Total time: 0.559 seconds
+F69 EXACTCHECK 103 1212 29 rankP 6 rankG 6 rankJ 6 OK Total time: 0.690 seconds
+F70 EXACTCHECK 103 1212 30 rankP 6 rankG 6 rankJ 6 OK Total time: 0.620 seconds
+F71 NFCERT F71 OK invariants 10 jacobian 0/0 eta none
+F72 NFCERT F72 OK invariants 10 jacobian 0/0 eta none
+F73 EXACTCHECK 105 2211 2 rankP 6 rankG 6 rankJ 6 OK Total time: 0.570 seconds
+F74 EXACTCHECK 105 2211 3 rankP 6 rankG 6 rankJ 6 OK Total time: 0.870 seconds
+F75 EXACTCHECK 105 2211 4 rankP 6 rankG 6 rankJ 6 OK Total time: 0.720 seconds
+F76 EXACTCHECK 105 2211 5 rankP 6 rankG 6 rankJ 6 OK Total time: 0.820 seconds
+F77 NFCERT F77 OK invariants 8 jacobian 0/0 eta none
+F78 NFCERT F78 OK invariants 8 jacobian 0/0 eta none
+F79 NFCERT F79 OK invariants 8 jacobian 0/0 eta none
+F80 NFCERT F80 OK invariants 8 jacobian 0/0 eta none
+F81 NFCERT F81 OK invariants 9 jacobian 4/4 eta [ true ]
+F82 NFCERT F82 OK invariants 8 jacobian 2/2 eta [ true ]
+F83 NFCERT F83 OK invariants 14 jacobian 2/2 eta [ true ]
+F84 NFCERT F84 OK invariants 8 jacobian 3/3 eta [ true ]
+F85 NFCERT F85 OK invariants 11 jacobian 3/3 eta none
+F86 NFCERT F86 OK invariants 17 jacobian 2/2 eta none
+F87 NFCERT F87 OK invariants 10 jacobian 1/1 eta none
+F88 NFCERT F88 OK invariants 11 jacobian 1/1 eta none
+F89 EXACTCHECK 120 222 12 rankP 6 rankG 6 rankJ 6 OK Total time: 0.780 seconds
+F90 EXACTCHECK 120 222 13 rankP 6 rankG 6 rankJ 6 OK Total time: 1.179 seconds
+F91 NFCERT F91 OK invariants 15 jacobian 1/1 eta none

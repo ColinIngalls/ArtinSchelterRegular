@@ -1,0 +1,9 @@
+KOSZUL F72NF dual_relations=10
+KOSZUL F72NF dual hilbert [ 1, 4, 6, 4, 1, 0 ] (9.0E-2s)
+KVERDICT F72NF NOT_PBW no quadratic GB in 48 orders (0.3s, total 0.3s)
+RTEST_D F72NF FAIL initial_spaces=58 pbw=6 pbw_wrong_dual_hilbert=6 (2.7s)
+RTEST_O F72NF FAIL x1:xi^2_term x2:xi^2_term x3:xi^2_term x4:xi^2_term 
+x1op:xi^2_term x2op:xi^2_term x3op:xi^2_term x4op:xi^2_term (2.7s)
+RVERDICT F72NF NOT_PBW_NO_CERTIFICATE (2.7s, total 2.9s)
+QCTEST F72NF not_mu_symmetric_pairs=12,13,24,34
+QCVERDICT F72NF QC_FAIL (0.0s, total 2.9s)

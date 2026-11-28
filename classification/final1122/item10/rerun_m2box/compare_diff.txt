@@ -1,0 +1,2546 @@
+### final1122/item3/genjobs/st096_2211_21.ob2.s2.m
+--- shipped
+VERDICT 96 2211 21 CANDIDATE method=RATIONAL dims=[ <3, 20, 20>, <4, 35, 35>, <5, 56, 56>, <6, 84, 84>, <7, 120, 120>, <8, 165, 165> ] (<T>)
+MODULI 96 2211 21 fibre_dim=4 centraliser_dim=6 orbit_dim=3 moduli=1 family_dim=1
+OB2DIMS 96 2211 21 dimZ=16 dimB=13 KSrank=1 HH2=3 extra=2 (dim H incl Hom=50)
++++ rerun
+VERDICT 96 2211 21 CANDIDATE method=RATIONAL dims=[ <3, 20, 20>, <4, 35, 35>, <5, 56, 56>, <6, 84, 84>, <7, 120, 120>, <8, 165, 165> ] (<T>)
+MODULI 96 2211 21 fibre_dim=4 centraliser_dim=6 orbit_dim=3 moduli=1 family_dim=1
+OB2DIMS 96 2211 21 dimZ=16 dimB=13 KSrank=1 HH2=3 extra=2 (dim H incl Hom=50)
+OB2VERDICT 96 2211 21 UNOBSTRUCTED_ORDER2 extra=2 HH2=3 KSrank=1 (<T>)
+
+### final1122/item3/genjobs/st095_2211_9.ob2.s1.m
+--- shipped
+VERDICT 95 2211 9 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 95 2211 9 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+OB2DIMS 95 2211 9 dimZ=17 dimB=13 KSrank=2 HH2=4 extra=2 (dim H incl Hom=51)
+OB2VERDICT 95 2211 9 UNOBSTRUCTED_ORDER2 extra=2 HH2=4 KSrank=2 (<T>)
++++ rerun
+VERDICT 95 2211 9 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 95 2211 9 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+OB2DIMS 95 2211 9 dimZ=17 dimB=13 KSrank=2 HH2=4 extra=2 (dim H incl Hom=51)
+
+### stageC/st110_2220_5.m
+--- shipped
+VERDICT 110 2220 5 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 20, 20>, <4, 42, 35> ] (<T>)
++++ rerun
+VERDICT 110 2220 5 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageU/st095_2211_7__021.ub2.m
+--- shipped
+VERDICT 95 2211 7 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 95 2211 7 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+OB2DIMS 95 2211 7 dimZ=16 dimB=14 KSrank=1 HH2=2 extra=1 (dim H incl Hom=51)
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 3, 1, 2 ] k=1
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 3, 1, 2 ] k=3
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 3, 1, 2 ] k=5
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 3, 1, 2 ] k=7
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 3, 1, 2 ] k=9
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 3, 1, 2 ] k=11
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 3, 1, 2 ] k=13
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 3, 1, 2 ] k=15
+URESULT 95 2211 7 target_stratum 21 hits [ st021_111111_4:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
++++ rerun
+VERDICT 95 2211 7 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 95 2211 7 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+OB2DIMS 95 2211 7 dimZ=16 dimB=14 KSrank=1 HH2=2 extra=1 (dim H incl Hom=51)
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 1, 2, 3, 4 ] k=1
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 1, 2, 3, 4 ] k=3
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 1, 2, 3, 4 ] k=5
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 1, 2, 3, 4 ] k=7
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 1, 2, 3, 4 ] k=9
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 1, 2, 3, 4 ] k=11
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 1, 2, 3, 4 ] k=13
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 1, 2, 3, 4 ] k=15
+URESULT 95 2211 7 target_stratum 21 hits [ st021_111111_4:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
+
+### stageU/st095_2211_7__021.ub2s2.m
+--- shipped
+VERDICT 95 2211 7 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 95 2211 7 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+OB2DIMS 95 2211 7 dimZ=16 dimB=14 KSrank=1 HH2=2 extra=1 (dim H incl Hom=51)
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=1
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=3
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=5
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=7
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=9
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=11
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=13
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=15
+URESULT 95 2211 7 target_stratum 21 hits [ st021_111111_4:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
++++ rerun
+VERDICT 95 2211 7 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 95 2211 7 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+OB2DIMS 95 2211 7 dimZ=16 dimB=14 KSrank=1 HH2=2 extra=1 (dim H incl Hom=51)
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 3, 4, 1, 2 ] k=1
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 3, 4, 1, 2 ] k=3
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 3, 4, 1, 2 ] k=5
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 3, 4, 1, 2 ] k=7
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 3, 4, 1, 2 ] k=9
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 3, 4, 1, 2 ] k=11
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 3, 4, 1, 2 ] k=13
+UCONTAINED 95 2211 7 st021_111111_4 CANDIDATE pi=[ 3, 4, 1, 2 ] k=15
+URESULT 95 2211 7 target_stratum 21 hits [ st021_111111_4:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
+
+### stageU/st104_2211_19__012.ub2.m
+--- shipped
+VERDICT 104 2211 19 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 104 2211 19 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 104 2211 19 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 104 2211 19 st012_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=3
+UCONTAINED 104 2211 19 st012_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=7
+UCONTAINED 104 2211 19 st012_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=11
+UCONTAINED 104 2211 19 st012_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=15
+URESULT 104 2211 19 target_stratum 12 hits [ st012_111111_2:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 104 2211 19 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 104 2211 19 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 104 2211 19 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 104 2211 19 st012_111111_2 CANDIDATE pi=[ 1, 3, 4, 2 ] k=3
+UCONTAINED 104 2211 19 st012_111111_2 CANDIDATE pi=[ 1, 3, 4, 2 ] k=7
+UCONTAINED 104 2211 19 st012_111111_2 CANDIDATE pi=[ 1, 3, 4, 2 ] k=11
+UCONTAINED 104 2211 19 st012_111111_2 CANDIDATE pi=[ 1, 3, 4, 2 ] k=15
+URESULT 104 2211 19 target_stratum 12 hits [ st012_111111_2:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st095_2211_4__021.ub2.m
+--- shipped
+VERDICT 95 2211 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 95 2211 4 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+OB2DIMS 95 2211 4 dimZ=17 dimB=13 KSrank=2 HH2=4 extra=2 (dim H incl Hom=51)
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=1
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=3
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=5
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=7
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=9
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=11
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=13
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=15
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=1
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=3
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=5
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=7
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=9
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=11
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=13
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=15
+URESULT 95 2211 4 target_stratum 21 hits [ st021_111111_3:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 95 2211 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 95 2211 4 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+OB2DIMS 95 2211 4 dimZ=17 dimB=13 KSrank=2 HH2=4 extra=2 (dim H incl Hom=51)
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 1, 2, 3 ] k=1
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 1, 2, 3 ] k=3
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 1, 2, 3 ] k=5
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 1, 2, 3 ] k=7
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 1, 2, 3 ] k=9
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 1, 2, 3 ] k=11
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 1, 2, 3 ] k=13
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 1, 2, 3 ] k=15
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 2, 1, 3 ] k=1
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 2, 1, 3 ] k=3
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 2, 1, 3 ] k=5
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 2, 1, 3 ] k=7
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 2, 1, 3 ] k=9
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 2, 1, 3 ] k=11
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 2, 1, 3 ] k=13
+UCONTAINED 95 2211 4 st021_111111_3 CANDIDATE pi=[ 4, 2, 1, 3 ] k=15
+URESULT 95 2211 4 target_stratum 21 hits [ st021_111111_3:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st104_2211_22__012.ub2.m
+--- shipped
+VERDICT 104 2211 22 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 104 2211 22 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 104 2211 22 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 104 2211 22 st012_111111_5 CANDIDATE pi=[ 1, 3, 2, 4 ] k=3
+UCONTAINED 104 2211 22 st012_111111_5 CANDIDATE pi=[ 1, 3, 2, 4 ] k=7
+UCONTAINED 104 2211 22 st012_111111_5 CANDIDATE pi=[ 1, 3, 2, 4 ] k=11
+UCONTAINED 104 2211 22 st012_111111_5 CANDIDATE pi=[ 1, 3, 2, 4 ] k=15
+URESULT 104 2211 22 target_stratum 12 hits [ st012_111111_5:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 104 2211 22 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 104 2211 22 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 104 2211 22 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 104 2211 22 st012_111111_5 CANDIDATE pi=[ 4, 1, 3, 2 ] k=3
+UCONTAINED 104 2211 22 st012_111111_5 CANDIDATE pi=[ 4, 1, 3, 2 ] k=7
+UCONTAINED 104 2211 22 st012_111111_5 CANDIDATE pi=[ 4, 1, 3, 2 ] k=11
+UCONTAINED 104 2211 22 st012_111111_5 CANDIDATE pi=[ 4, 1, 3, 2 ] k=15
+URESULT 104 2211 22 target_stratum 12 hits [ st012_111111_5:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st104_2211_21__012.ub2.m
+--- shipped
+VERDICT 104 2211 21 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 104 2211 21 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 104 2211 21 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 104 2211 21 st012_111111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=3
+UCONTAINED 104 2211 21 st012_111111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=7
+UCONTAINED 104 2211 21 st012_111111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=11
+UCONTAINED 104 2211 21 st012_111111_3 CANDIDATE pi=[ 2, 1, 3, 4 ] k=15
+URESULT 104 2211 21 target_stratum 12 hits [ st012_111111_3:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 104 2211 21 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 104 2211 21 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 104 2211 21 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 104 2211 21 st012_111111_3 CANDIDATE pi=[ 4, 2, 1, 3 ] k=3
+UCONTAINED 104 2211 21 st012_111111_3 CANDIDATE pi=[ 4, 2, 1, 3 ] k=7
+UCONTAINED 104 2211 21 st012_111111_3 CANDIDATE pi=[ 4, 2, 1, 3 ] k=11
+UCONTAINED 104 2211 21 st012_111111_3 CANDIDATE pi=[ 4, 2, 1, 3 ] k=15
+URESULT 104 2211 21 target_stratum 12 hits [ st012_111111_3:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st095_2211_4__007.ub2.m
+--- shipped
+VERDICT 95 2211 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 95 2211 4 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+OB2DIMS 95 2211 4 dimZ=17 dimB=13 KSrank=2 HH2=4 extra=2 (dim H incl Hom=51)
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 1, 2 ] k=1
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 1, 2 ] k=3
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 1, 2 ] k=5
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 1, 2 ] k=7
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 1, 2 ] k=9
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 1, 2 ] k=11
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 1, 2 ] k=13
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 1, 2 ] k=15
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 2, 1 ] k=1
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 2, 1 ] k=3
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 2, 1 ] k=5
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 2, 1 ] k=7
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 2, 1 ] k=9
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 2, 1 ] k=11
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 2, 1 ] k=13
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 3, 4, 2, 1 ] k=15
+URESULT 95 2211 4 target_stratum 7 hits [ st007_111111_2:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
++++ rerun
+VERDICT 95 2211 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 95 2211 4 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+OB2DIMS 95 2211 4 dimZ=17 dimB=13 KSrank=2 HH2=4 extra=2 (dim H incl Hom=51)
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 1, 2, 3 ] k=1
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 1, 2, 3 ] k=3
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 1, 2, 3 ] k=5
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 1, 2, 3 ] k=7
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 1, 2, 3 ] k=9
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 1, 2, 3 ] k=11
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 1, 2, 3 ] k=13
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 1, 2, 3 ] k=15
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=1
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=3
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=5
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=7
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=9
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=11
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=13
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 2, 1, 3 ] k=15
+URESULT 95 2211 4 target_stratum 7 hits [ st007_111111_2:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
+
+### stageU/st095_2211_4__007.ub2s2.m
+--- shipped
+VERDICT 95 2211 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 95 2211 4 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+OB2DIMS 95 2211 4 dimZ=17 dimB=13 KSrank=2 HH2=4 extra=2 (dim H incl Hom=51)
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 1, 2, 4, 3 ] k=1
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 1, 2, 4, 3 ] k=3
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 1, 2, 4, 3 ] k=5
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 1, 2, 4, 3 ] k=7
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 1, 2, 4, 3 ] k=9
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 1, 2, 4, 3 ] k=11
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 1, 2, 4, 3 ] k=13
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 1, 2, 4, 3 ] k=15
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 2, 1, 4, 3 ] k=1
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 2, 1, 4, 3 ] k=3
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 2, 1, 4, 3 ] k=5
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 2, 1, 4, 3 ] k=7
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 2, 1, 4, 3 ] k=9
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 2, 1, 4, 3 ] k=11
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 2, 1, 4, 3 ] k=13
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 2, 1, 4, 3 ] k=15
+URESULT 95 2211 4 target_stratum 7 hits [ st007_111111_2:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
++++ rerun
+VERDICT 95 2211 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 95 2211 4 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+OB2DIMS 95 2211 4 dimZ=17 dimB=13 KSrank=2 HH2=4 extra=2 (dim H incl Hom=51)
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 1, 2 ] k=1
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 1, 2 ] k=3
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 1, 2 ] k=5
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 1, 2 ] k=7
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 1, 2 ] k=9
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 1, 2 ] k=11
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 1, 2 ] k=13
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 1, 2 ] k=15
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 2, 1 ] k=1
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 2, 1 ] k=3
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 2, 1 ] k=5
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 2, 1 ] k=7
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 2, 1 ] k=9
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 2, 1 ] k=11
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 2, 1 ] k=13
+UCONTAINED 95 2211 4 st007_111111_2 CANDIDATE pi=[ 4, 3, 2, 1 ] k=15
+URESULT 95 2211 4 target_stratum 7 hits [ st007_111111_2:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
+
+### stageU/st096_2211_14__010.ub2.m
+--- shipped
+VERDICT 96 2211 14 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 96 2211 14 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 96 2211 14 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=1
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=3
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=5
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=7
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=9
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=11
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=13
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 3, 4 ] k=15
+URESULT 96 2211 14 target_stratum 10 hits [ st010_111111_3:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
++++ rerun
+VERDICT 96 2211 14 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 96 2211 14 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 96 2211 14 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 4, 3 ] k=1
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 4, 3 ] k=3
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 4, 3 ] k=5
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 4, 3 ] k=7
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 4, 3 ] k=9
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 4, 3 ] k=11
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 4, 3 ] k=13
+UCONTAINED 96 2211 14 st010_111111_3 CANDIDATE pi=[ 1, 2, 4, 3 ] k=15
+URESULT 96 2211 14 target_stratum 10 hits [ st010_111111_3:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
+
+### stageU/st110_2220_12__012.ub2.m
+--- shipped
+VERDICT 110 2220 12 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 110 2220 12 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 110 2220 12 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 110 2220 12 st012_111111_2 CANDIDATE pi=[ 4, 1, 3, 2 ] k=3
+UCONTAINED 110 2220 12 st012_111111_2 CANDIDATE pi=[ 4, 1, 3, 2 ] k=7
+URESULT 110 2220 12 target_stratum 12 hits [ st012_111111_2:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 110 2220 12 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 110 2220 12 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 110 2220 12 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 110 2220 12 st012_111111_2 CANDIDATE pi=[ 3, 2, 1, 4 ] k=3
+UCONTAINED 110 2220 12 st012_111111_2 CANDIDATE pi=[ 3, 2, 1, 4 ] k=7
+URESULT 110 2220 12 target_stratum 12 hits [ st012_111111_2:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st096_2211_13__010.ub2.m
+--- shipped
+VERDICT 96 2211 13 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 96 2211 13 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 96 2211 13 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 4, 3 ] k=1
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 4, 3 ] k=3
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 4, 3 ] k=5
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 4, 3 ] k=7
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 4, 3 ] k=9
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 4, 3 ] k=11
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 4, 3 ] k=13
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 4, 3 ] k=15
+URESULT 96 2211 13 target_stratum 10 hits [ st010_111111_4:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
++++ rerun
+VERDICT 96 2211 13 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 96 2211 13 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 96 2211 13 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 3, 4 ] k=1
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 3, 4 ] k=3
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 3, 4 ] k=5
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 3, 4 ] k=7
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 3, 4 ] k=9
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 3, 4 ] k=11
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 3, 4 ] k=13
+UCONTAINED 96 2211 13 st010_111111_4 CANDIDATE pi=[ 2, 1, 3, 4 ] k=15
+URESULT 96 2211 13 target_stratum 10 hits [ st010_111111_4:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
+
+### stageU/st110_2220_11__012.ub2.m
+--- shipped
+VERDICT 110 2220 11 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 110 2220 11 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 110 2220 11 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 110 2220 11 st012_111111_3 CANDIDATE pi=[ 3, 2, 1, 4 ] k=3
+UCONTAINED 110 2220 11 st012_111111_3 CANDIDATE pi=[ 3, 2, 1, 4 ] k=7
+URESULT 110 2220 11 target_stratum 12 hits [ st012_111111_3:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 110 2220 11 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 110 2220 11 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 110 2220 11 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 110 2220 11 st012_111111_3 CANDIDATE pi=[ 1, 3, 2, 4 ] k=3
+UCONTAINED 110 2220 11 st012_111111_3 CANDIDATE pi=[ 1, 3, 2, 4 ] k=7
+URESULT 110 2220 11 target_stratum 12 hits [ st012_111111_3:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st110_2220_10__012.ub2.m
+--- shipped
+VERDICT 110 2220 10 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 110 2220 10 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 110 2220 10 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 110 2220 10 st012_111111_5 CANDIDATE pi=[ 4, 1, 2, 3 ] k=3
+UCONTAINED 110 2220 10 st012_111111_5 CANDIDATE pi=[ 4, 1, 2, 3 ] k=7
+URESULT 110 2220 10 target_stratum 12 hits [ st012_111111_5:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 110 2220 10 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 110 2220 10 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 110 2220 10 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 110 2220 10 st012_111111_5 CANDIDATE pi=[ 4, 2, 3, 1 ] k=3
+UCONTAINED 110 2220 10 st012_111111_5 CANDIDATE pi=[ 4, 2, 3, 1 ] k=7
+URESULT 110 2220 10 target_stratum 12 hits [ st012_111111_5:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st111_222_25__012.ub2.m
+--- shipped
+VERDICT 111 222 25 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 25 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 25 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 25 st012_111111_4 CANDIDATE pi=[ 2, 3, 4, 1 ] k=3
+UCONTAINED 111 222 25 st012_111111_4 CANDIDATE pi=[ 2, 3, 4, 1 ] k=7
+URESULT 111 222 25 target_stratum 12 hits [ st012_111111_4:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 111 222 25 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 25 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 25 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 25 st012_111111_4 CANDIDATE pi=[ 2, 3, 1, 4 ] k=3
+UCONTAINED 111 222 25 st012_111111_4 CANDIDATE pi=[ 2, 3, 1, 4 ] k=7
+URESULT 111 222 25 target_stratum 12 hits [ st012_111111_4:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st111_222_24__012.ub2.m
+--- shipped
+VERDICT 111 222 24 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 24 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 24 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 24 st012_111111_5 CANDIDATE pi=[ 2, 3, 4, 1 ] k=3
+UCONTAINED 111 222 24 st012_111111_5 CANDIDATE pi=[ 2, 3, 4, 1 ] k=7
+URESULT 111 222 24 target_stratum 12 hits [ st012_111111_5:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 111 222 24 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 24 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 24 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 24 st012_111111_5 CANDIDATE pi=[ 1, 4, 2, 3 ] k=3
+UCONTAINED 111 222 24 st012_111111_5 CANDIDATE pi=[ 1, 4, 2, 3 ] k=7
+URESULT 111 222 24 target_stratum 12 hits [ st012_111111_5:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st111_222_23__012.ub2.m
+--- shipped
+VERDICT 111 222 23 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 23 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 23 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 23 st012_111111_3 CANDIDATE pi=[ 1, 4, 3, 2 ] k=3
+UCONTAINED 111 222 23 st012_111111_3 CANDIDATE pi=[ 1, 4, 3, 2 ] k=7
+URESULT 111 222 23 target_stratum 12 hits [ st012_111111_3:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 111 222 23 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 23 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 23 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 23 st012_111111_3 CANDIDATE pi=[ 4, 1, 3, 2 ] k=3
+UCONTAINED 111 222 23 st012_111111_3 CANDIDATE pi=[ 4, 1, 3, 2 ] k=7
+URESULT 111 222 23 target_stratum 12 hits [ st012_111111_3:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st111_222_25__012.ub2s2.m
+--- shipped
+VERDICT 111 222 25 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 25 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 25 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 25 st012_111111_4 CANDIDATE pi=[ 2, 3, 1, 4 ] k=3
+UCONTAINED 111 222 25 st012_111111_4 CANDIDATE pi=[ 2, 3, 1, 4 ] k=7
+URESULT 111 222 25 target_stratum 12 hits [ st012_111111_4:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 111 222 25 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 25 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 25 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 25 st012_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=3
+UCONTAINED 111 222 25 st012_111111_4 CANDIDATE pi=[ 4, 1, 2, 3 ] k=7
+URESULT 111 222 25 target_stratum 12 hits [ st012_111111_4:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st111_222_22__012.ub2s2.m
+--- shipped
+VERDICT 111 222 22 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 22 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 22 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 22 st012_111111_2 CANDIDATE pi=[ 4, 1, 3, 2 ] k=3
+UCONTAINED 111 222 22 st012_111111_2 CANDIDATE pi=[ 4, 1, 3, 2 ] k=7
+URESULT 111 222 22 target_stratum 12 hits [ st012_111111_2:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 111 222 22 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 22 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 22 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 22 st012_111111_2 CANDIDATE pi=[ 3, 2, 1, 4 ] k=3
+UCONTAINED 111 222 22 st012_111111_2 CANDIDATE pi=[ 3, 2, 1, 4 ] k=7
+URESULT 111 222 22 target_stratum 12 hits [ st012_111111_2:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st111_222_24__012.ub2s2.m
+--- shipped
+VERDICT 111 222 24 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 24 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 24 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 24 st012_111111_5 CANDIDATE pi=[ 4, 1, 2, 3 ] k=3
+UCONTAINED 111 222 24 st012_111111_5 CANDIDATE pi=[ 4, 1, 2, 3 ] k=7
+URESULT 111 222 24 target_stratum 12 hits [ st012_111111_5:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 111 222 24 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 24 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 24 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 24 st012_111111_5 CANDIDATE pi=[ 2, 3, 4, 1 ] k=3
+UCONTAINED 111 222 24 st012_111111_5 CANDIDATE pi=[ 2, 3, 4, 1 ] k=7
+URESULT 111 222 24 target_stratum 12 hits [ st012_111111_5:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageU/st111_222_23__012.ub2s2.m
+--- shipped
+VERDICT 111 222 23 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 23 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 23 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 23 st012_111111_3 CANDIDATE pi=[ 3, 2, 1, 4 ] k=3
+UCONTAINED 111 222 23 st012_111111_3 CANDIDATE pi=[ 3, 2, 1, 4 ] k=7
+URESULT 111 222 23 target_stratum 12 hits [ st012_111111_3:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
++++ rerun
+VERDICT 111 222 23 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 111 222 23 fibre_dim=4 centraliser_dim=6 orbit_dim=4 moduli=0 family_dim=0
+OB2DIMS 111 222 23 dimZ=15 dimB=14 KSrank=0 HH2=1 extra=1 (dim H incl Hom=50)
+UCONTAINED 111 222 23 st012_111111_3 CANDIDATE pi=[ 3, 2, 4, 1 ] k=3
+UCONTAINED 111 222 23 st012_111111_3 CANDIDATE pi=[ 3, 2, 4, 1 ] k=7
+URESULT 111 222 23 target_stratum 12 hits [ st012_111111_3:CANDIDATE ] reasons { support, CONTAINED, eta_off_stratum, not_contained } (<T>)
+
+### stageC/st112_411_12.m
+--- shipped
+VERDICT 112 411 12 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 20, 20>, <4, 40, 35> ] (<T>)
++++ rerun
+VERDICT 112 411 12 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageC/st112_411_14.m
+--- shipped
+VERDICT 112 411 14 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 20, 20>, <4, 40, 35> ] (<T>)
++++ rerun
+VERDICT 112 411 14 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageC/st112_411_2.m
+--- shipped
+VERDICT 112 411 2 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 112 411 2 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st112_411_4.m
+--- shipped
+VERDICT 112 411 4 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 112 411 4 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageR/st077_21111_5.m
+--- shipped
+VERDICT 77 21111 5 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KVERDICT 77 21111 5 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 5 CERTIFIED lam=[ 1, 1, 1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=29 (<T>)
+RTEST_O 77 21111 5 CERTIFIED x4 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 5 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 5 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KVERDICT 77 21111 5 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 5 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st120_411_15.m
+--- shipped
+VERDICT 120 411 15 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 15 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st120_411_14.m
+--- shipped
+VERDICT 120 411 14 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 14 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st120_411_25.m
+--- shipped
+VERDICT 120 411 25 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 20, 20>, <4, 40, 35> ] (<T>)
++++ rerun
+VERDICT 120 411 25 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageR/st050_111111_8.m
+--- shipped
+VERDICT 50 111111 8 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 8 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KVERDICT 50 111111 8 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 50 111111 8 CERTIFIED lam=[ 1, 1, 1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=17 (<T>)
+RTEST_O 50 111111 8 CERTIFIED x4 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 50 111111 8 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 50 111111 8 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 8 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KVERDICT 50 111111 8 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 50 111111 8 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st120_411_24.m
+--- shipped
+VERDICT 120 411 24 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 20, 20>, <4, 40, 35> ] (<T>)
++++ rerun
+VERDICT 120 411 24 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageR/st024_111111_1.m
+--- shipped
+VERDICT 24 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 24 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 24 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 24 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 24 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 24 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 24 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 24 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 24 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st066_21111_5.m
+--- shipped
+VERDICT 66 21111 5 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 66 21111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 66 21111 5 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 66 21111 5 CERTIFIED lam=[ -1, 3, 2, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=6 (<T>)
+RTEST_O 66 21111 5 CERTIFIED x4 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 66 21111 5 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 66 21111 5 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 66 21111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 66 21111 5 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 66 21111 5 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st077_21111_12.m
+--- shipped
+VERDICT 77 21111 12 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 12 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KVERDICT 77 21111 12 CERTIFIED_REGULAR order=[ 3, 4, 1, 2 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 12 CERTIFIED lam=[ -2, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=9 (<T>)
+RTEST_O 77 21111 12 CERTIFIED x2 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 12 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 12 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 12 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KVERDICT 77 21111 12 CERTIFIED_REGULAR order=[ 3, 4, 1, 2 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 12 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st077_21111_4.m
+--- shipped
+VERDICT 77 21111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 77 21111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 4 CERTIFIED lam=[ -1, -3, 0, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=10 (<T>)
+RTEST_O 77 21111 4 CERTIFIED x2 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 4 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 77 21111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 4 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st077_21111_2.m
+--- shipped
+VERDICT 77 21111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KVERDICT 77 21111 2 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 2 CERTIFIED lam=[ -2, -1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=10 (<T>)
+RTEST_O 77 21111 2 CERTIFIED x3 op=false ore[delta0=false B'(3):pbw order=[ 2, 3, 1 ] op=false] (<T>)
+RVERDICT 77 21111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KVERDICT 77 21111 2 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st052_21111_2.m
+--- shipped
+VERDICT 52 21111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 52 21111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 52 21111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 52 21111 2 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 52 21111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 52 21111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 52 21111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 52 21111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 52 21111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st050_111111_6.m
+--- shipped
+VERDICT 50 111111 6 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 6 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 50 111111 6 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 50 111111 6 CERTIFIED lam=[ -1, -3, 0, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=5 (<T>)
+RTEST_O 50 111111 6 CERTIFIED x2 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 50 111111 6 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 50 111111 6 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 6 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 50 111111 6 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 50 111111 6 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st021_111111_1.m
+--- shipped
+VERDICT 21 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 21 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 21 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 21 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 21 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 21 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 21 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 21 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 21 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st053_21111_1.m
+--- shipped
+VERDICT 53 21111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 53 21111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 53 21111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 53 21111 1 CERTIFIED lam=[ 0, -1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=10 (<T>)
+RTEST_O 53 21111 1 CERTIFIED x3 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 53 21111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 53 21111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 53 21111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 53 21111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 53 21111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st008_111111_1.m
+--- shipped
+VERDICT 8 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 8 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 8 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 8 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 8 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 8 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 8 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 8 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 8 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st075_220101_1.m
+--- shipped
+VERDICT 75 220101 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 75 220101 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 75 220101 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 75 220101 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 75 220101 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 75 220101 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 75 220101 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 75 220101 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 75 220101 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st042_21111_1.m
+--- shipped
+VERDICT 42 21111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 42 21111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=5
+KVERDICT 42 21111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 42 21111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 42 21111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 42 21111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 42 21111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=5
+KVERDICT 42 21111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 42 21111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st066_21111_2.m
+--- shipped
+VERDICT 66 21111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 66 21111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 66 21111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 66 21111 2 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 66 21111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 66 21111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 66 21111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 66 21111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 66 21111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st066_21111_7.m
+--- shipped
+VERDICT 66 21111 7 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 66 21111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 66 21111 7 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 66 21111 7 CERTIFIED lam=[ -3, 0, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=3 (<T>)
+RTEST_O 66 21111 7 CERTIFIED x3 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 66 21111 7 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 66 21111 7 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 66 21111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 66 21111 7 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 66 21111 7 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st077_21111_6.m
+--- shipped
+VERDICT 77 21111 6 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 6 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 77 21111 6 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 77 21111 6 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 6 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 6 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 6 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 77 21111 6 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 6 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st056_111111_2.m
+--- shipped
+VERDICT 56 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 56 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 56 111111 2 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 56 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 56 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 56 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 56 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st004_111111_1.m
+--- shipped
+VERDICT 4 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 4 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=5
+KVERDICT 4 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 4 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 4 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 4 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 4 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=5
+KVERDICT 4 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 4 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st007_111111_1.m
+--- shipped
+VERDICT 7 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 7 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=5
+KVERDICT 7 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 7 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 7 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 7 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 7 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=5
+KVERDICT 7 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 7 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st050_111111_4.m
+--- shipped
+VERDICT 50 111111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 50 111111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 50 111111 4 CERTIFIED lam=[ 0, -1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=6 (<T>)
+RTEST_O 50 111111 4 CERTIFIED x3 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 50 111111 4 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 50 111111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 50 111111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 50 111111 4 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st077_21111_9.m
+--- shipped
+VERDICT 77 21111 9 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 9 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 77 21111 9 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 9 CERTIFIED lam=[ -2, -1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=6 (<T>)
+RTEST_O 77 21111 9 CERTIFIED x3 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 9 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 9 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 9 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 77 21111 9 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 9 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st009_111111_1.m
+--- shipped
+VERDICT 9 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 9 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 9 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 9 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 9 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 9 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 9 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 9 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 9 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st046_111111_2.m
+--- shipped
+VERDICT 46 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 46 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 46 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 46 111111 2 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 46 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 46 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 46 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 46 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 46 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st120_411_19.m
+--- shipped
+VERDICT 120 411 19 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 20, 20>, <4, 38, 35> ] (<T>)
++++ rerun
+VERDICT 120 411 19 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageR/st028_111111_1.m
+--- shipped
+VERDICT 28 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 28 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 28 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 28 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 28 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 28 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 28 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 28 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 28 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st112_411_8.m
+--- shipped
+VERDICT 112 411 8 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 112 411 8 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageR/st077_21111_11.m
+--- shipped
+VERDICT 77 21111 11 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 11 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 77 21111 11 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 11 CERTIFIED lam=[ -3, 0, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=5 (<T>)
+RTEST_O 77 21111 11 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 11 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 11 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 11 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 77 21111 11 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 11 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st117_411_5.m
+--- shipped
+VERDICT 117 411 5 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 117 411 5 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageR/st077_21111_3.m
+--- shipped
+VERDICT 77 21111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KVERDICT 77 21111 3 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 3 CERTIFIED lam=[ -3, 0, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=7 (<T>)
+RTEST_O 77 21111 3 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KVERDICT 77 21111 3 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st001_111111_1.m
+--- shipped
+VERDICT 1 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 1 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=6
+KVERDICT 1 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 1 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 1 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 1 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 1 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=6
+KVERDICT 1 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 1 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st046_111111_3.m
+--- shipped
+VERDICT 46 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 46 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 46 111111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 46 111111 3 CERTIFIED lam=[ -1, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 46 111111 3 CERTIFIED x2 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 46 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 46 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 46 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 46 111111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 46 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st050_111111_2.m
+--- shipped
+VERDICT 50 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 50 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 50 111111 2 CERTIFIED lam=[ -1, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 50 111111 2 CERTIFIED x2 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 50 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 50 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 50 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 50 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st120_411_20.m
+--- shipped
+VERDICT 120 411 20 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 20, 20>, <4, 38, 35> ] (<T>)
++++ rerun
+VERDICT 120 411 20 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageR/st056_111111_3.m
+--- shipped
+VERDICT 56 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 56 111111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 56 111111 3 CERTIFIED lam=[ -2, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 56 111111 3 CERTIFIED x2 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 56 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 56 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 56 111111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 56 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st077_21111_15.m
+--- shipped
+VERDICT 77 21111 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 15 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 77 21111 15 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 15 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 77 21111 15 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 15 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 15 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 77 21111 15 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 15 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st075_220101_3.m
+--- shipped
+VERDICT 75 220101 3 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 75 220101 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 75 220101 3 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 75 220101 3 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 75 220101 3 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 75 220101 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 75 220101 3 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 75 220101 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 75 220101 3 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 75 220101 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st112_411_7.m
+--- shipped
+VERDICT 112 411 7 DEAD_HILBERT method=BINOMIAL dims=[ <3, 21, 20> ] (<T>)
++++ rerun
+VERDICT 112 411 7 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageR/st066_21111_8.m
+--- shipped
+VERDICT 66 21111 8 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 66 21111 8 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 66 21111 8 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 66 21111 8 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 66 21111 8 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 66 21111 8 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 66 21111 8 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 66 21111 8 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 66 21111 8 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 66 21111 8 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st077_21111_1.m
+--- shipped
+VERDICT 77 21111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 77 21111 1 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 1 CERTIFIED lam=[ -3, -1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=4 (<T>)
+RTEST_O 77 21111 1 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 77 21111 1 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st048_111111_1.m
+--- shipped
+VERDICT 48 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 48 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 48 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 48 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 48 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 48 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 48 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st048_111111_4.m
+--- shipped
+VERDICT 48 111111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 48 111111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 48 111111 4 CERTIFIED lam=[ -3, -2, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=5 (<T>)
+RTEST_O 48 111111 4 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 48 111111 4 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 48 111111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 48 111111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 48 111111 4 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st052_21111_1.m
+--- shipped
+VERDICT 52 21111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 52 21111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 52 21111 1 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 52 21111 1 CERTIFIED lam=[ -3, -1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=4 (<T>)
+RTEST_O 52 21111 1 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 52 21111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 52 21111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 52 21111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 52 21111 1 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 52 21111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st048_111111_3.m
+--- shipped
+VERDICT 48 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 48 111111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 48 111111 3 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 48 111111 3 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 48 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 48 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 48 111111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 48 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st048_111111_8.m
+--- shipped
+VERDICT 48 111111 8 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 8 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KVERDICT 48 111111 8 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RTEST_D 48 111111 8 CERTIFIED lam=[ -3, -2, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=5 (<T>)
+RTEST_O 48 111111 8 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 48 111111 8 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 48 111111 8 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 8 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KVERDICT 48 111111 8 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RVERDICT 48 111111 8 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st050_111111_7.m
+--- shipped
+VERDICT 50 111111 7 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 50 111111 7 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 50 111111 7 CERTIFIED lam=[ -3, 0, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=5 (<T>)
+RTEST_O 50 111111 7 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 50 111111 7 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 50 111111 7 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 50 111111 7 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 50 111111 7 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st066_21111_1.m
+--- shipped
+VERDICT 66 21111 1 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 66 21111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 66 21111 1 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RTEST_D 66 21111 1 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 66 21111 1 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 66 21111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 66 21111 1 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 66 21111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 66 21111 1 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RVERDICT 66 21111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st077_21111_14.m
+--- shipped
+VERDICT 77 21111 14 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 14 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 77 21111 14 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 14 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 77 21111 14 CERTIFIED x2 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 14 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 14 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 14 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 77 21111 14 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 14 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st006_111111_1.m
+--- shipped
+VERDICT 6 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 6 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 6 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 6 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 6 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 6 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 6 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=4
+KVERDICT 6 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 6 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st052_21111_3.m
+--- shipped
+VERDICT 52 21111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 52 21111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 52 21111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 52 21111 3 CERTIFIED lam=[ -3, -1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 52 21111 3 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 52 21111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 52 21111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 52 21111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 52 21111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 52 21111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st007_111111_2.m
+--- shipped
+VERDICT 7 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 7 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=4
+KVERDICT 7 111111 2 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 7 111111 2 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 7 111111 2 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 7 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 7 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 7 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=4
+KVERDICT 7 111111 2 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 7 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st021_111111_3.m
+--- shipped
+VERDICT 21 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 21 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 21 111111 3 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 21 111111 3 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 21 111111 3 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 21 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 21 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 21 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 21 111111 3 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 21 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st024_111111_3.m
+--- shipped
+VERDICT 24 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 24 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 24 111111 3 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 24 111111 3 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 24 111111 3 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 24 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 24 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 24 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 24 111111 3 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 24 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st112_411_6.m
+--- shipped
+VERDICT 112 411 6 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 112 411 6 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageR/st002_111111_1.m
+--- shipped
+VERDICT 2 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 2 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=5
+KVERDICT 2 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 2 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 2 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 2 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 2 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=5
+KVERDICT 2 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 2 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st077_21111_8.m
+--- shipped
+VERDICT 77 21111 8 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 8 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 77 21111 8 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 8 CERTIFIED lam=[ -2, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 77 21111 8 CERTIFIED x2 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 8 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 8 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 8 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 77 21111 8 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 8 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st022_111111_4.m
+--- shipped
+VERDICT 22 111111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 22 111111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 22 111111 4 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RTEST_D 22 111111 4 CERTIFIED lam=[ -3, -1, -2, 0 ] order=[ 4, 1, 2, 3 ] op=false initial_spaces_tried=5 (<T>)
+RTEST_O 22 111111 4 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 22 111111 4 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 22 111111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 22 111111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 22 111111 4 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RVERDICT 22 111111 4 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st053_21111_2.m
+--- shipped
+VERDICT 53 21111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 53 21111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 53 21111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 53 21111 2 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 53 21111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 53 21111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 53 21111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 53 21111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 53 21111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st053_21111_3.m
+--- shipped
+VERDICT 53 21111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 53 21111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 53 21111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 53 21111 3 CERTIFIED lam=[ -1, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 53 21111 3 CERTIFIED x2 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 53 21111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 53 21111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 53 21111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 53 21111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 53 21111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st056_111111_5.m
+--- shipped
+VERDICT 56 111111 5 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 56 111111 5 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RTEST_D 56 111111 5 CERTIFIED lam=[ -3, -3, -2, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 56 111111 5 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 56 111111 5 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 56 111111 5 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 56 111111 5 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RVERDICT 56 111111 5 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st028_111111_3.m
+--- shipped
+VERDICT 28 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 28 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 28 111111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 28 111111 3 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 28 111111 3 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 28 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 28 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 28 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 28 111111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 28 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st042_21111_3.m
+--- shipped
+VERDICT 42 21111 3 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 42 21111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=4
+KVERDICT 42 21111 3 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 42 21111 3 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 42 21111 3 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 42 21111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 42 21111 3 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 42 21111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=4
+KVERDICT 42 21111 3 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 42 21111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st046_111111_4.m
+--- shipped
+VERDICT 46 111111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 46 111111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 46 111111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 46 111111 4 CERTIFIED lam=[ -3, -1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 46 111111 4 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 46 111111 4 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 46 111111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 46 111111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 46 111111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 46 111111 4 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st048_111111_6.m
+--- shipped
+VERDICT 48 111111 6 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 6 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 48 111111 6 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 48 111111 6 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 48 111111 6 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 48 111111 6 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 48 111111 6 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 6 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 48 111111 6 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 48 111111 6 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st048_111111_2.m
+--- shipped
+VERDICT 48 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 48 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 48 111111 2 CERTIFIED lam=[ -3, -2, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 48 111111 2 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 48 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 48 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 48 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 48 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st050_111111_1.m
+--- shipped
+VERDICT 50 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 50 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 50 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 50 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 50 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 50 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 50 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st056_111111_7.m
+--- shipped
+VERDICT 56 111111 7 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 56 111111 7 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 56 111111 7 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 56 111111 7 CERTIFIED x2 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 56 111111 7 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 56 111111 7 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 56 111111 7 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 56 111111 7 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st066_21111_3.m
+--- shipped
+VERDICT 66 21111 3 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 66 21111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 66 21111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 66 21111 3 CERTIFIED lam=[ -3, 1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 66 21111 3 CERTIFIED x3 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 66 21111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 66 21111 3 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 66 21111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 66 21111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 66 21111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st075_220101_2.m
+--- shipped
+VERDICT 75 220101 2 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 75 220101 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 75 220101 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 75 220101 2 CERTIFIED lam=[ -3, 1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 75 220101 2 CERTIFIED x3 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 75 220101 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 75 220101 2 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 75 220101 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 75 220101 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 75 220101 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st008_111111_2.m
+--- shipped
+VERDICT 8 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 8 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 8 111111 2 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RTEST_D 8 111111 2 CERTIFIED lam=[ -3, -3, -2, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 8 111111 2 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 8 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 8 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 8 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 8 111111 2 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RVERDICT 8 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st042_21111_2.m
+--- shipped
+VERDICT 42 21111 2 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 42 21111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=4
+KVERDICT 42 21111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 42 21111 2 CERTIFIED lam=[ -3, 1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 42 21111 2 CERTIFIED x3 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 42 21111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 42 21111 2 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 42 21111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=4
+KVERDICT 42 21111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 42 21111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st021_111111_2.m
+--- shipped
+VERDICT 21 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 21 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 21 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 21 111111 2 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 21 111111 2 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 21 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 21 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 21 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 21 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 21 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st077_21111_7.m
+--- shipped
+VERDICT 77 21111 7 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 77 21111 7 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 7 CERTIFIED lam=[ -3, -1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 77 21111 7 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 7 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 7 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 77 21111 7 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 7 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st066_21111_4.m
+--- shipped
+VERDICT 66 21111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 66 21111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 66 21111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 66 21111 4 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 66 21111 4 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 66 21111 4 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 66 21111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 66 21111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 66 21111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 66 21111 4 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st056_111111_8.m
+--- shipped
+VERDICT 56 111111 8 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 8 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 56 111111 8 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 56 111111 8 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 56 111111 8 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 56 111111 8 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 56 111111 8 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 8 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 56 111111 8 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 56 111111 8 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st028_111111_2.m
+--- shipped
+VERDICT 28 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 28 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 28 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 28 111111 2 CERTIFIED lam=[ -3, -1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 28 111111 2 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 28 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 28 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 28 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 28 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 28 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st024_111111_2.m
+--- shipped
+VERDICT 24 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 24 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 24 111111 2 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RTEST_D 24 111111 2 CERTIFIED lam=[ -3, -3, -2, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 24 111111 2 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 24 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 24 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 24 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 24 111111 2 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RVERDICT 24 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st056_111111_6.m
+--- shipped
+VERDICT 56 111111 6 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 6 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 56 111111 6 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 56 111111 6 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 56 111111 6 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 56 111111 6 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 56 111111 6 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 6 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 56 111111 6 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 56 111111 6 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st077_21111_10.m
+--- shipped
+VERDICT 77 21111 10 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 10 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 77 21111 10 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 10 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 77 21111 10 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 10 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 10 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 10 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 77 21111 10 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 10 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st022_111111_1.m
+--- shipped
+VERDICT 22 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 22 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 22 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_O 22 111111 1 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 22 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 22 111111 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 22 111111 1 fibre_dim=3 centraliser_dim=4 orbit_dim=0 moduli=3 family_dim=3
+KVERDICT 22 111111 1 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 22 111111 1 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st048_111111_5.m
+--- shipped
+VERDICT 48 111111 5 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 48 111111 5 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 48 111111 5 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 48 111111 5 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 48 111111 5 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 48 111111 5 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 48 111111 5 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 48 111111 5 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st056_111111_4.m
+--- shipped
+VERDICT 56 111111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 56 111111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 56 111111 4 CERTIFIED lam=[ -3, -2, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 56 111111 4 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 56 111111 4 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 56 111111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 56 111111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 56 111111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 56 111111 4 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st050_111111_5.m
+--- shipped
+VERDICT 50 111111 5 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 50 111111 5 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 50 111111 5 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 50 111111 5 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 50 111111 5 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 50 111111 5 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 50 111111 5 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 50 111111 5 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st112_411_5.m
+--- shipped
+VERDICT 112 411 5 DEAD_HILBERT method=RATIONAL dims=[ <3, 23, 20> ] (<T>)
++++ rerun
+VERDICT 112 411 5 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageR/st009_111111_2.m
+--- shipped
+VERDICT 9 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 9 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 9 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 9 111111 2 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 9 111111 2 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 9 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 9 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 9 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 9 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 9 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st090_2211_9.m
+--- shipped
+VERDICT 90 2211 9 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 90 2211 9 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageR/st077_21111_13.m
+--- shipped
+VERDICT 77 21111 13 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 13 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 77 21111 13 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 77 21111 13 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 77 21111 13 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 77 21111 13 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 77 21111 13 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 77 21111 13 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 77 21111 13 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 77 21111 13 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st066_21111_9.m
+--- shipped
+VERDICT 66 21111 9 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 66 21111 9 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 66 21111 9 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RTEST_D 66 21111 9 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 66 21111 9 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 66 21111 9 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 66 21111 9 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 66 21111 9 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 66 21111 9 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RVERDICT 66 21111 9 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st048_111111_7.m
+--- shipped
+VERDICT 48 111111 7 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 48 111111 7 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RTEST_D 48 111111 7 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 48 111111 7 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 48 111111 7 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 48 111111 7 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 48 111111 7 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=1
+KVERDICT 48 111111 7 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RVERDICT 48 111111 7 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st052_21111_4.m
+--- shipped
+VERDICT 52 21111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 52 21111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 52 21111 4 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 52 21111 4 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 52 21111 4 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 52 21111 4 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 52 21111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 52 21111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 52 21111 4 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 52 21111 4 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st091_2211_8.m
+--- shipped
+VERDICT 91 2211 8 DEAD_HILBERT method=BINOMIAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 91 2211 8 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 3 ] confined_relations=2 (<T>)
+
+### stageR/st066_21111_10.m
+--- shipped
+VERDICT 66 21111 10 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 66 21111 10 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 66 21111 10 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 66 21111 10 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 66 21111 10 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 66 21111 10 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 66 21111 10 CANDIDATE method=BINOMIAL dims=[] (<T>)
+MODULI 66 21111 10 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 66 21111 10 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 66 21111 10 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageR/st053_21111_4.m
+--- shipped
+VERDICT 53 21111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 53 21111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 53 21111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 53 21111 4 CERTIFIED lam=[ -3, -2, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 53 21111 4 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 53 21111 4 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 53 21111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 53 21111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 53 21111 4 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 53 21111 4 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st112_411_13.m
+--- shipped
+VERDICT 112 411 13 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 112 411 13 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageR/st066_21111_6.m
+--- shipped
+VERDICT 66 21111 6 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 66 21111 6 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 66 21111 6 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 66 21111 6 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 66 21111 6 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 66 21111 6 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 66 21111 6 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 66 21111 6 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 66 21111 6 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 66 21111 6 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st120_033_2.m
+--- shipped
+VERDICT 120 033 2 DEAD_HILBERT method=RATIONAL dims=[ <3, 25, 20> ] (<T>)
++++ rerun
+VERDICT 120 033 2 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 3 ] confined_relations=2 (<T>)
+
+### stageR/st022_111111_3.m
+--- shipped
+VERDICT 22 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 22 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 22 111111 3 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RTEST_D 22 111111 3 CERTIFIED lam=[ -3, -3, -2, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 22 111111 3 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 22 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 22 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 22 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 22 111111 3 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RVERDICT 22 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st120_033_3.m
+--- shipped
+VERDICT 120 033 3 DEAD_HILBERT method=RATIONAL dims=[ <3, 25, 20> ] (<T>)
++++ rerun
+VERDICT 120 033 3 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 3 ] confined_relations=2 (<T>)
+
+### stageC/st099_411_1.m
+--- shipped
+VERDICT 99 411 1 DEAD_HILBERT method=RATIONAL dims=[ <3, 23, 20> ] (<T>)
++++ rerun
+VERDICT 99 411 1 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st120_033_4.m
+--- shipped
+VERDICT 120 033 4 DEAD_HILBERT method=RATIONAL dims=[ <3, 23, 20> ] (<T>)
++++ rerun
+VERDICT 120 033 4 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 3 ] confined_relations=2 (<T>)
+
+### stageR/st021_111111_4.m
+--- shipped
+VERDICT 21 111111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 21 111111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 21 111111 4 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RTEST_D 21 111111 4 CERTIFIED lam=[ -3, -3, -1, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 21 111111 4 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 21 111111 4 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 21 111111 4 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 21 111111 4 fibre_dim=3 centraliser_dim=4 orbit_dim=2 moduli=1 family_dim=2
+KVERDICT 21 111111 4 CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (<T>, total <T>)
+RVERDICT 21 111111 4 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st117_411_4.m
+--- shipped
+VERDICT 117 411 4 DEAD_HILBERT method=RATIONAL dims=[ <3, 23, 20> ] (<T>)
++++ rerun
+VERDICT 117 411 4 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageR/st046_111111_5.m
+--- shipped
+VERDICT 46 111111 5 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 46 111111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 46 111111 5 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RTEST_D 46 111111 5 CERTIFIED lam=[ -3, -3, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=1 (<T>)
+RTEST_O 46 111111 5 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 46 111111 5 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 46 111111 5 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 46 111111 5 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=3
+KVERDICT 46 111111 5 CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (<T>, total <T>)
+RVERDICT 46 111111 5 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st117_411_2.m
+--- shipped
+VERDICT 117 411 2 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 117 411 2 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st117_411_6.m
+--- shipped
+VERDICT 117 411 6 DEAD_HILBERT method=RATIONAL dims=[ <3, 23, 20> ] (<T>)
++++ rerun
+VERDICT 117 411 6 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st090_3300_1.m
+--- shipped
+VERDICT 90 3300 1 DEAD_HILBERT method=RATIONAL dims=[ <3, 25, 20> ] (<T>)
++++ rerun
+VERDICT 90 3300 1 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 4 ] confined_relations=2 (<T>)
+
+### stageC/st117_411_3.m
+--- shipped
+VERDICT 117 411 3 DEAD_HILBERT method=RATIONAL dims=[ <3, 23, 20> ] (<T>)
++++ rerun
+VERDICT 117 411 3 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st117_411_1.m
+--- shipped
+VERDICT 117 411 1 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 117 411 1 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageR/st022_111111_2.m
+--- shipped
+VERDICT 22 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 22 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 22 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 22 111111 2 CERTIFIED lam=[ -3, -1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 22 111111 2 CERTIFIED x1 op=false ore[delta0=false B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 22 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 22 111111 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 22 111111 2 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 22 111111 2 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 22 111111 2 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st093_2211_7.m
+--- shipped
+VERDICT 93 2211 7 DEAD_HILBERT method=BINOMIAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 93 2211 7 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st120_033_1.m
+--- shipped
+VERDICT 120 033 1 DEAD_HILBERT method=RATIONAL dims=[ <3, 23, 20> ] (<T>)
++++ rerun
+VERDICT 120 033 1 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 3 ] confined_relations=2 (<T>)
+
+### stageC/st055_111111_14.m
+--- shipped
+VERDICT 55 111111 14 DEAD_HILBERT method=BINOMIAL dims=[ <3, 21, 20> ] (<T>)
++++ rerun
+VERDICT 55 111111 14 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st112_411_1.m
+--- shipped
+VERDICT 112 411 1 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 112 411 1 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st106_2211_9.m
+--- shipped
+VERDICT 106 2211 9 DEAD_HILBERT method=BINOMIAL dims=[ <3, 21, 20> ] (<T>)
++++ rerun
+VERDICT 106 2211 9 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 2, 3 ] confined_relations=2 (<T>)
+
+### stageC/st062_411_2.m
+--- shipped
+VERDICT 62 411 2 DEAD_HILBERT method=BINOMIAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 62 411 2 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageC/st110_2220_2.m
+--- shipped
+VERDICT 110 2220 2 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 110 2220 2 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st059_1111110_4.m
+--- shipped
+VERDICT 59 1111110 4 DEAD_HILBERT method=BINOMIAL dims=[ <3, 21, 20> ] (<T>)
++++ rerun
+VERDICT 59 1111110 4 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st120_411_7.m
+--- shipped
+VERDICT 120 411 7 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 7 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st095_2211_11.m
+--- shipped
+VERDICT 95 2211 11 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 95 2211 11 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st110_2220_4.m
+--- shipped
+VERDICT 110 2220 4 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 110 2220 4 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st120_411_18.m
+--- shipped
+VERDICT 120 411 18 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 18 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageC/st120_411_3.m
+--- shipped
+VERDICT 120 411 3 DEAD_HILBERT method=RATIONAL dims=[ <3, 21, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 3 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageR/st050_111111_3.m
+--- shipped
+VERDICT 50 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 50 111111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RTEST_D 50 111111 3 CERTIFIED lam=[ -3, -1, -3, 0 ] order=[ 1, 2, 3, 4 ] op=false initial_spaces_tried=2 (<T>)
+RTEST_O 50 111111 3 CERTIFIED x1 op=false ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (<T>)
+RVERDICT 50 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
++++ rerun
+VERDICT 50 111111 3 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 50 111111 3 fibre_dim=3 centraliser_dim=4 orbit_dim=1 moduli=2 family_dim=2
+KVERDICT 50 111111 3 CERTIFIED_REGULAR order=[ 1, 2, 3, 4 ] op=false (<T>, total <T>)
+RVERDICT 50 111111 3 CERTIFIED_REGULAR (<T>, total <T>)
+
+### stageC/st120_411_17.m
+--- shipped
+VERDICT 120 411 17 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 17 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st112_411_11.m
+--- shipped
+VERDICT 112 411 11 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 112 411 11 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st063_111111_8.m
+--- shipped
+VERDICT 63 111111 8 DEAD_HILBERT method=BINOMIAL dims=[ <3, 21, 20> ] (<T>)
++++ rerun
+VERDICT 63 111111 8 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st110_2220_3.m
+--- shipped
+VERDICT 110 2220 3 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 110 2220 3 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st120_411_9.m
+--- shipped
+VERDICT 120 411 9 DEAD_HILBERT method=BINOMIAL dims=[ <3, 21, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 9 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageC/st112_411_3.m
+--- shipped
+VERDICT 112 411 3 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 112 411 3 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st109_2211_2.m
+--- shipped
+VERDICT 109 2211 2 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 109 2211 2 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st123_033_2.m
+--- shipped
+VERDICT 123 033 2 DEAD_HILBERT method=RATIONAL dims=[ <3, 25, 20> ] (<T>)
++++ rerun
+VERDICT 123 033 2 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 3 ] confined_relations=2 (<T>)
+
+### stageC/st123_033_3.m
+--- shipped
+VERDICT 123 033 3 DEAD_HILBERT method=RATIONAL dims=[ <3, 25, 20> ] (<T>)
++++ rerun
+VERDICT 123 033 3 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 3 ] confined_relations=2 (<T>)
+
+### stageC/st115_114_3.m
+--- shipped
+VERDICT 115 114 3 DEAD_HILBERT method=RATIONAL dims=[ <3, 26, 20> ] (<T>)
++++ rerun
+VERDICT 115 114 3 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st063_111111_9.m
+--- shipped
+VERDICT 63 111111 9 DEAD_HILBERT method=BINOMIAL dims=[ <3, 21, 20> ] (<T>)
++++ rerun
+VERDICT 63 111111 9 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st102_1122_6.m
+--- shipped
+VERDICT 102 1122 6 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 1122 6 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 4 ] confined_relations=3 (<T>)
+
+### stageC/st102_2211_6.m
+--- shipped
+VERDICT 102 2211 6 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 2211 6 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 4 ] confined_relations=3 (<T>)
+
+### stageC/st054_411_1.m
+--- shipped
+VERDICT 54 411 1 DEAD_HILBERT method=BINOMIAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 54 411 1 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st059_1111110_3.m
+--- shipped
+VERDICT 59 1111110 3 DEAD_HILBERT method=BINOMIAL dims=[ <3, 21, 20> ] (<T>)
++++ rerun
+VERDICT 59 1111110 3 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st092_2211_9.m
+--- shipped
+VERDICT 92 2211 9 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 92 2211 9 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 4 ] confined_relations=2 (<T>)
+
+### stageC/st102_1122_2.m
+--- shipped
+VERDICT 102 1122 2 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 1122 2 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 3 ] confined_relations=3 (<T>)
+
+### stageC/st104_2211_14.m
+--- shipped
+VERDICT 104 2211 14 DEAD_HILBERT method=RATIONAL dims=[ <3, 23, 20> ] (<T>)
++++ rerun
+VERDICT 104 2211 14 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 4 ] confined_relations=3 (<T>)
+
+### stageC/st118_114_2.m
+--- shipped
+VERDICT 118 114 2 DEAD_HILBERT method=RATIONAL dims=[ <3, 26, 20> ] (<T>)
++++ rerun
+VERDICT 118 114 2 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 4 ] confined_relations=2 (<T>)
+
+### stageC/st120_411_4.m
+--- shipped
+VERDICT 120 411 4 DEAD_HILBERT method=RATIONAL dims=[ <3, 21, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 4 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageC/st100_411_3.m
+--- shipped
+VERDICT 100 411 3 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 100 411 3 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 2 ] confined_relations=3 (<T>)
+
+### stageC/st102_1122_37.m
+--- shipped
+VERDICT 102 1122 37 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 1122 37 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 3 ] confined_relations=2 (<T>)
+
+### stageC/st120_411_23.m
+--- shipped
+VERDICT 120 411 23 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 23 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st095_2211_10.m
+--- shipped
+VERDICT 95 2211 10 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 95 2211 10 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st100_411_1.m
+--- shipped
+VERDICT 100 411 1 DEAD_HILBERT method=BINOMIAL dims=[ <3, 23, 20> ] (<T>)
++++ rerun
+VERDICT 100 411 1 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 2 ] confined_relations=3 (<T>)
+
+### stageC/st102_1122_34.m
+--- shipped
+VERDICT 102 1122 34 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 1122 34 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st102_1122_38.m
+--- shipped
+VERDICT 102 1122 38 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 1122 38 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 3 ] confined_relations=2 (<T>)
+
+### stageC/st122_114_5.m
+--- shipped
+VERDICT 122 114 5 DEAD_HILBERT method=BINOMIAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 122 114 5 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageC/st096_2211_19.m
+--- shipped
+VERDICT 96 2211 19 DEAD_HILBERT method=BINOMIAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 96 2211 19 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 3 ] confined_relations=2 (<T>)
+
+### stageC/st102_1122_13.m
+--- shipped
+VERDICT 102 1122 13 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 1122 13 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 4 ] confined_relations=2 (<T>)
+
+### stageC/st102_1122_36.m
+--- shipped
+VERDICT 102 1122 36 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 1122 36 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 3 ] confined_relations=2 (<T>)
+
+### stageC/st102_2211_5.m
+--- shipped
+VERDICT 102 2211 5 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 2211 5 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 3 ] confined_relations=3 (<T>)
+
+### stageC/st118_114_5.m
+--- shipped
+VERDICT 118 114 5 DEAD_HILBERT method=BINOMIAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 118 114 5 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st055_111111_13.m
+--- shipped
+VERDICT 55 111111 13 DEAD_HILBERT method=BINOMIAL dims=[ <3, 21, 20> ] (<T>)
++++ rerun
+VERDICT 55 111111 13 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st095_3300_1.m
+--- shipped
+VERDICT 95 3300 1 DEAD_HILBERT method=RATIONAL dims=[ <3, 25, 20> ] (<T>)
++++ rerun
+VERDICT 95 3300 1 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 4 ] confined_relations=2 (<T>)
+
+### stageC/st102_1122_35.m
+--- shipped
+VERDICT 102 1122 35 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 1122 35 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st106_4011_1.m
+--- shipped
+VERDICT 106 4011 1 DEAD_HILBERT method=BINOMIAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 106 4011 1 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st114_222_7.m
+--- shipped
+VERDICT 114 222 7 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 114 222 7 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageC/st092_3300_1.m
+--- shipped
+VERDICT 92 3300 1 DEAD_HILBERT method=RATIONAL dims=[ <3, 25, 20> ] (<T>)
++++ rerun
+VERDICT 92 3300 1 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st120_411_8.m
+--- shipped
+VERDICT 120 411 8 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 8 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st099_411_2.m
+--- shipped
+VERDICT 99 411 2 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 99 411 2 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st095_2211_14.m
+--- shipped
+VERDICT 95 2211 14 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 95 2211 14 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st096_2211_5.m
+--- shipped
+VERDICT 96 2211 5 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 96 2211 5 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 3 ] confined_relations=2 (<T>)
+
+### stageC/st104_2211_17.m
+--- shipped
+VERDICT 104 2211 17 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 104 2211 17 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st120_411_12.m
+--- shipped
+VERDICT 120 411 12 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 12 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st120_411_22.m
+--- shipped
+VERDICT 120 411 22 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 22 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st100_411_2.m
+--- shipped
+VERDICT 100 411 2 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 100 411 2 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 2 ] confined_relations=3 (<T>)
+
+### stageC/st102_2211_23.m
+--- shipped
+VERDICT 102 2211 23 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 2211 23 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 3 ] confined_relations=2 (<T>)
+
+### stageC/st109_0411_2.m
+--- shipped
+VERDICT 109 0411 2 DEAD_HILBERT method=BINOMIAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 109 0411 2 DEAD_TWO_GENERATOR method=BINOMIAL pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageC/st120_411_13.m
+--- shipped
+VERDICT 120 411 13 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 13 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st099_411_3.m
+--- shipped
+VERDICT 99 411 3 DEAD_HILBERT method=RATIONAL dims=[ <3, 24, 20> ] (<T>)
++++ rerun
+VERDICT 99 411 3 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st120_411_16.m
+--- shipped
+VERDICT 120 411 16 DEAD_HILBERT method=RATIONAL dims=[ <3, 23, 20> ] (<T>)
++++ rerun
+VERDICT 120 411 16 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=3 (<T>)
+
+### stageC/st114_222_1.m
+--- shipped
+VERDICT 114 222 1 DEAD_HILBERT method=TORIC_LINEAR dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 114 222 1 DEAD_TWO_GENERATOR method=TORIC_LINEAR pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageC/st102_2211_33.m
+--- shipped
+VERDICT 102 2211 33 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 2211 33 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st104_2211_18.m
+--- shipped
+VERDICT 104 2211 18 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 104 2211 18 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 4 ] confined_relations=2 (<T>)
+
+### stageC/st102_2211_30.m
+--- shipped
+VERDICT 102 2211 30 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 2211 30 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st102_2211_26.m
+--- shipped
+VERDICT 102 2211 26 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 2211 26 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 3, 4 ] confined_relations=2 (<T>)
+
+### stageC/st102_2211_31.m
+--- shipped
+VERDICT 102 2211 31 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 2211 31 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 2 ] confined_relations=2 (<T>)
+
+### stageC/st102_2211_24.m
+--- shipped
+VERDICT 102 2211 24 DEAD_HILBERT method=RATIONAL dims=[ <3, 22, 20> ] (<T>)
++++ rerun
+VERDICT 102 2211 24 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 3 ] confined_relations=2 (<T>)
+
+### stageC/st117_033_2.m
+--- shipped
+VERDICT 117 033 2 DEAD_HILBERT method=RATIONAL dims=[ <3, 25, 20> ] (<T>)
++++ rerun
+VERDICT 117 033 2 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 1, 3 ] confined_relations=2 (<T>)
+
+### stageC/st117_033_3.m
+--- shipped
+VERDICT 117 033 3 DEAD_HILBERT method=RATIONAL dims=[ <3, 25, 20> ] (<T>)
++++ rerun
+VERDICT 117 033 3 DEAD_TWO_GENERATOR method=RATIONAL pair=[ 2, 3 ] confined_relations=2 (<T>)
+
+### stageK/st114_222_13.m
+--- shipped
+VERDICT 114 222 13 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 114 222 13 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=3
+KVERDICT 114 222 13 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
++++ rerun
+VERDICT 114 222 13 CANDIDATE method=TORIC_LINEAR dims=[] (<T>)
+MODULI 114 222 13 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=3
+KVERDICT 114 222 13 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
+KSVERDICT 114 222 13 NOT_COMPONENT_TANGENT HH2=4 KSrank=3 params=7 dimZ=17 dimB=13 homRR=36 (<T>)
+
+### stageK/st117_222_26.m
+--- shipped
+VERDICT 117 222 26 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 117 222 26 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+KVERDICT 117 222 26 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
++++ rerun
+VERDICT 117 222 26 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 117 222 26 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+KVERDICT 117 222 26 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
+KSVERDICT 117 222 26 NOT_COMPONENT_TANGENT HH2=4 KSrank=2 params=6 dimZ=17 dimB=13 homRR=36 (<T>)
+
+### stageK/st120_222_46.m
+--- shipped
+VERDICT 120 222 46 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 120 222 46 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+KVERDICT 120 222 46 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
++++ rerun
+VERDICT 120 222 46 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 120 222 46 fibre_dim=5 centraliser_dim=6 orbit_dim=3 moduli=2 family_dim=2
+KVERDICT 120 222 46 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
+KSVERDICT 120 222 46 NOT_COMPONENT_TANGENT HH2=4 KSrank=2 params=6 dimZ=17 dimB=13 homRR=36 (<T>)
+
+### stageU/st093_2211_11__091.m
+--- shipped
+VERDICT 93 2211 11 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 93 2211 11 fibre_dim=4 centraliser_dim=6 orbit_dim=3 moduli=1 family_dim=1
+UCONTAINED 93 2211 11 st091_2211_11 CANDIDATE pi=[ 1, 4, 2, 3 ] k=1
+UCONTAINED 93 2211 11 st091_2211_11 CANDIDATE pi=[ 1, 4, 2, 3 ] k=5
++++ rerun
+VERDICT 93 2211 11 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 93 2211 11 fibre_dim=4 centraliser_dim=6 orbit_dim=3 moduli=1 family_dim=1
+UCONTAINED 93 2211 11 st091_2211_11 CANDIDATE pi=[ 1, 4, 2, 3 ] k=1
+UCONTAINED 93 2211 11 st091_2211_11 CANDIDATE pi=[ 1, 4, 2, 3 ] k=5
+UCONTAINED 93 2211 11 st091_2211_11 CANDIDATE pi=[ 1, 2, 4, 3 ] k=1
+UCONTAINED 93 2211 11 st091_2211_11 CANDIDATE pi=[ 1, 2, 4, 3 ] k=5
+URESULT 93 2211 11 target_stratum 91 hits [ st091_2211_11:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
+
+### stageU/st093_2211_12__091.m
+--- shipped
+VERDICT 93 2211 12 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 93 2211 12 fibre_dim=4 centraliser_dim=6 orbit_dim=3 moduli=1 family_dim=1
+UCONTAINED 93 2211 12 st091_2211_10 CANDIDATE pi=[ 1, 4, 2, 3 ] k=1
+UCONTAINED 93 2211 12 st091_2211_10 CANDIDATE pi=[ 1, 4, 2, 3 ] k=5
++++ rerun
+VERDICT 93 2211 12 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 93 2211 12 fibre_dim=4 centraliser_dim=6 orbit_dim=3 moduli=1 family_dim=1
+UCONTAINED 93 2211 12 st091_2211_10 CANDIDATE pi=[ 1, 4, 2, 3 ] k=1
+UCONTAINED 93 2211 12 st091_2211_10 CANDIDATE pi=[ 1, 4, 2, 3 ] k=5
+UCONTAINED 93 2211 12 st091_2211_10 CANDIDATE pi=[ 1, 2, 4, 3 ] k=1
+UCONTAINED 93 2211 12 st091_2211_10 CANDIDATE pi=[ 1, 2, 4, 3 ] k=5
+URESULT 93 2211 12 target_stratum 91 hits [ st091_2211_10:CANDIDATE ] reasons { support, CONTAINED, not_contained } (<T>)
+
+### stageKM/st103_2022_1.b1-4_-1.m
+--- shipped
+VERDICT 103 2022 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2022 1 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
++++ rerun
+VERDICT 103 2022 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2022 1 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KMVERDICT 103 2022 1 NO_FINITE_GB seed=1 (<T>)
+
+### stageKM/st103_2022_1.b1-4_1.m
+--- shipped
+VERDICT 103 2022 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2022 1 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
++++ rerun
+VERDICT 103 2022 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2022 1 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KMVERDICT 103 2022 1 NO_FINITE_GB seed=1 (<T>)
+
+### stageKM/st103_2022_1.b1-4_2.m
+--- shipped
+VERDICT 103 2022 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2022 1 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
++++ rerun
+VERDICT 103 2022 1 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2022 1 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KMVERDICT 103 2022 1 NO_FINITE_GB seed=1 (<T>)
+
+### stageKM/st103_2220_15.b1-2_-1.m
+--- shipped
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
++++ rerun
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KMVERDICT 103 2220 15 NO_FINITE_GB seed=1 (<T>)
+
+### stageKM/st103_2220_15.b1-2_1.m
+--- shipped
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
++++ rerun
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KMVERDICT 103 2220 15 NO_FINITE_GB seed=1 (<T>)
+
+### stageKM/st103_2220_15.b1-2_2.m
+--- shipped
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
++++ rerun
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KMVERDICT 103 2220 15 NO_FINITE_GB seed=1 (<T>)
+
+### stageKM/st103_2220_15.b2-1_-1.m
+--- shipped
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
++++ rerun
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KMVERDICT 103 2220 15 NO_FINITE_GB seed=1 (<T>)
+
+### stageKM/st103_2220_15.b2-1_1.m
+--- shipped
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
++++ rerun
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KMVERDICT 103 2220 15 NO_FINITE_GB seed=1 (<T>)
+
+### stageKM/st103_2220_15.b2-1_2.m
+--- shipped
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
++++ rerun
+VERDICT 103 2220 15 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 103 2220 15 fibre_dim=3 centraliser_dim=4 orbit_dim=3 moduli=0 family_dim=0
+KMVERDICT 103 2220 15 NO_FINITE_GB seed=1 (<T>)
+
+### final1122/item3/gen/st117_222_2.m
+--- shipped
+VERDICT 117 222 2 CANDIDATE method=RATIONAL dims=[ <3, 20, 20>, <4, 35, 35>, <5, 56, 56>, <6, 84, 84>, <7, 120, 120>, <8, 165, 165> ] hilbert_at=random[ 51, 43, -27, 10, 49, 34, 33 ][]_mod11317 (<T>)
+MODULI 117 222 2 fibre_dim=6 centraliser_dim=6 orbit_dim=5 moduli=1 family_dim=1
+KVERDICT 117 222 2 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
++++ rerun
+VERDICT 117 222 2 CANDIDATE method=RATIONAL dims=[ <3, 20, 20>, <4, 35, 35>, <5, 56, 56>, <6, 84, 84>, <7, 120, 120>, <8, 165, 165> ] hilbert_at=random[ 51, 43, -27, 10, 49, 34, 33 ][]_mod11317 (<T>)
+MODULI 117 222 2 fibre_dim=6 centraliser_dim=6 orbit_dim=5 moduli=1 family_dim=1
+KVERDICT 117 222 2 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
+RVERDICT 117 222 2 NOT_PBW_NO_CERTIFICATE (<T>, total <T>)
+
+### final1122/item3/genjobs/st117_222_2.domgen.m
+--- shipped
+VERDICT 117 222 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 117 222 2 fibre_dim=6 centraliser_dim=6 orbit_dim=5 moduli=1 family_dim=1
+KVERDICT 117 222 2 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
++++ rerun
+VERDICT 117 222 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 117 222 2 fibre_dim=6 centraliser_dim=6 orbit_dim=5 moduli=1 family_dim=1
+KVERDICT 117 222 2 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
+RVERDICT 117 222 2 NOT_PBW_NO_CERTIFICATE (<T>, total <T>)
+DOMGENVERDICT 117 222 2 DOM_FAIL  (<T>)
+
+### final1122/item3/genjobs/st117_222_2.ne.m
+--- shipped
+VERDICT 117 222 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 117 222 2 fibre_dim=6 centraliser_dim=6 orbit_dim=5 moduli=1 family_dim=1
+KVERDICT 117 222 2 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
++++ rerun
+VERDICT 117 222 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 117 222 2 fibre_dim=6 centraliser_dim=6 orbit_dim=5 moduli=1 family_dim=1
+KVERDICT 117 222 2 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
+RVERDICT 117 222 2 NOT_PBW_NO_CERTIFICATE (<T>, total <T>)
+NEVERDICT 117 222 2 NE_FAIL (<T>, total <T>)
+
+### final1122/item3/genjobs/st117_222_2.qc.m
+--- shipped
+VERDICT 117 222 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 117 222 2 fibre_dim=6 centraliser_dim=6 orbit_dim=5 moduli=1 family_dim=1
+KVERDICT 117 222 2 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
++++ rerun
+VERDICT 117 222 2 CANDIDATE method=RATIONAL dims=[] (<T>)
+MODULI 117 222 2 fibre_dim=6 centraliser_dim=6 orbit_dim=5 moduli=1 family_dim=1
+KVERDICT 117 222 2 NOT_PBW no quadratic GB in 48 orders (<T>, total <T>)
+RVERDICT 117 222 2 NOT_PBW_NO_CERTIFICATE (<T>, total <T>)
+QCVERDICT 117 222 2 QC_FAIL (<T>, total <T>)
+
+### final1122/item3/ptjobs/st111_222_21.ob2.m
+--- shipped
+VERDICT 111 222 21 DEAD_TWO_GENERATOR method=POINT pair=[ 2, 3 ] confined_relations=2 (<T>)
+VERDICT 111 222 21 CANDIDATE method=POINT dims=[] (<T>)
+MODULI 111 222 21 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+OB2DIMS 111 222 21 dimZ=22 dimB=14 KSrank=1 HH2=8 extra=7 (dim H incl Hom=51)
++++ rerun
+VERDICT 111 222 21 DEAD_TWO_GENERATOR method=POINT pair=[ 2, 3 ] confined_relations=2 (<T>)
+VERDICT 111 222 21 CANDIDATE method=POINT dims=[] (<T>)
+MODULI 111 222 21 fibre_dim=5 centraliser_dim=6 orbit_dim=4 moduli=1 family_dim=1
+OB2DIMS 111 222 21 dimZ=22 dimB=14 KSrank=1 HH2=8 extra=7 (dim H incl Hom=51)
+OB2VERDICT 111 222 21 UNOBSTRUCTED_ORDER2 extra=7 HH2=8 KSrank=1 (<T>)

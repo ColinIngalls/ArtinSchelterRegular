@@ -1,0 +1,5 @@
+Loading "nf_lib.m"
+NFCERT F55 OK invariants 12 jacobian 1/1 eta none
+coordinates X(p) = [
+-2*z^2*p2^2*p4^2/(p1^3*p5 - 2*p2^2*p4^2)
+]

@@ -1,0 +1,37 @@
+{
+ "st117_222_2": {
+  "label": "F91",
+  "certificate": "Ore",
+  "domain": "Ore",
+  "note": "normal form (coordinate mu): A = B'[x3; sigma, delta] at the generic point, B' 3-dim regular by ATV (RTEST_O, RVERDICT CERTIFIED_REGULAR_BY_ORE); hence also a noetherian domain (DOMGENVERDICT lam = 0); no skew-polynomial degeneration with weights in [0..5]^4 (F91_skew.m.log, SKEWONLY)",
+  "logs": [
+   "normal_forms/battery/F91_dom.m.log",
+   "normal_forms/battery/F91_qc.m.log",
+   "normal_forms/battery/F91_skew.m.log"
+  ]
+ },
+ "st090_2211_6": {
+  "label": "F60",
+  "skewpoly": true,
+  "note": "normal form: weight lam = (0,0,0,1) gives gr A = O_q (skew polynomial ring) at the generic point (SKEWONLY, LMAX 5, exact over the field of the normal form)",
+  "logs": [
+   "normal_forms/battery/F60_skew.m.log"
+  ]
+ },
+ "st112_222_1": {
+  "label": "F81",
+  "skewpoly": true,
+  "note": "normal form: weight lam = (0,0,1,1) gives gr A = O_q (skew polynomial ring) at the generic point (SKEWONLY, LMAX 5, exact over the field of the normal form)",
+  "logs": [
+   "normal_forms/battery/F81_skew.m.log"
+  ]
+ },
+ "st114_222_5": {
+  "label": "F84",
+  "skewpoly": true,
+  "note": "normal form: weight lam = (0,0,1,1) gives gr A = O_q (skew polynomial ring) at the generic point (SKEWONLY, LMAX 5, exact over the field of the normal form)",
+  "logs": [
+   "normal_forms/battery/F84_skew.m.log"
+  ]
+ }
+}

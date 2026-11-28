@@ -15,7 +15,7 @@ Code, logs and data for C. Ingalls, *Koszul AS-regular algebras of dimension fou
 | `twist2/` | Section 13: minimal orders of the Nakayama automorphism up to twist |
 
 Results are exact unless labelled "mod p" (a screen) or "point" (proved at an explicit point); `MANIFEST.md` says
-which. Families are named `stNNN_COMBO_k` (stratum, rank combination, component); the paper's labels F1–F92 are in
+which. Families are named `stNNN_COMBO_k` (stratum, rank combination, component); the paper's labels F1–F91 are in
 `paper_data/maximal_families.csv`.
 
 Code: MIT licence. Data and logs: CC BY 4.0 (see the repository root).

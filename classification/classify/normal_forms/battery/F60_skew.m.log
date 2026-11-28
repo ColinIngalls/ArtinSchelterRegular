@@ -1,0 +1,8 @@
+KOSZUL F60NF dual_relations=10
+KOSZUL F60NF dual hilbert [ 1, 4, 6, 4, 1, 0 ] (8.0E-2s)
+KVERDICT F60NF CERTIFIED_REGULAR order=[ 2, 3, 4, 1 ] op=false (8.0E-2s, total 
+9.0E-2s)
+RVERDICT F60NF CERTIFIED_REGULAR (1.0E-2s, total 0.1s)
+DOMGEN F60NF initial_spaces_tried=2 skewpoly=true
+DOMGENVERDICT F60NF NOETHERIAN_DOMAIN_BY_SKEWPOLY_DEGENERATION lam=[ 0, 0, 0, 1 
+] x1 A ore[delta0=true B'(3):pbw order=[ 1, 2, 3 ] op=false] (1.0E-2s)

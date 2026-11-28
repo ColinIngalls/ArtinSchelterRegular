@@ -1,0 +1,231 @@
+=== (a) Caines' 5 excluded values (pp. 45-47)
+Q = (z24,z24^9,z24^13,z24^21)   eta = Q^-1 = exp 2 pi i (23/24, 5/8, 11/24, 1/8)   |S(eta)| = 6
+   stratum of eta (= stratum of Q): st058 [completed, rank 4, N=24 e=[13, 1, 9, 21] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+Q = (z24,z24^13,z24^17,z24^21)   eta = Q^-1 = exp 2 pi i (23/24, 11/24, 7/24, 1/8)   |S(eta)| = 5
+   stratum of eta (= stratum of Q): st063 [completed, rank 4, N=24 e=[17, 5, 21, 1] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+Q = (z16,z16^5,z16^13,z16^15)   eta = Q^-1 = exp 2 pi i (15/16, 11/16, 3/16, 1/16)   |S(eta)| = 6
+   stratum of eta (= stratum of Q): st059 [completed, rank 4, N=16 e=[5, 13, 15, 1] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+Q = (z12,z12^3,z12^5,z12^11)   eta = Q^-1 = exp 2 pi i (11/12, 3/4, 7/12, 1/12)   |S(eta)| = 6
+   stratum of eta (= stratum of Q): st060 [completed, rank 4, N=12 e=[7, 9, 11, 1] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+Q = (z8,z8^2,z8^3,z8^7)   eta = Q^-1 = exp 2 pi i (7/8, 3/4, 5/8, 1/8)   |S(eta)| = 6
+   stratum of eta (= stratum of Q): st036 [completed, rank 4, N=8 e=[6, 5, 7, 1] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+
+=== (b) Caines' 10 discrete values (Prop 4.0.10)
+Q = (1,1,z3,z3)   eta = Q^-1 = exp 2 pi i (0, 0, 2/3, 2/3)   |S(eta)| = 14
+   stratum of eta (= stratum of Q): st119 [completed, rank 4, N=3 e=[1, 1, 0, 0] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+Q = (1,z5,z5^2,z5^4)   eta = Q^-1 = exp 2 pi i (0, 4/5, 3/5, 1/5)   |S(eta)| = 8
+   stratum of eta (= stratum of Q): st085 [completed, rank 4, N=5 e=[3, 4, 1, 0] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+Q = (1,1,z6^2,z6^5)   eta = Q^-1 = exp 2 pi i (0, 0, 2/3, 1/6)   |S(eta)| = 10
+   stratum of eta (= stratum of Q): st088 [completed, rank 4, N=6 e=[1, 4, 0, 0] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+Q = (z6,z6^3,z6^3,z6^5)   eta = Q^-1 = exp 2 pi i (5/6, 1/2, 1/2, 1/6)   |S(eta)| = 13
+   stratum of eta (= stratum of Q): st120 [in U, rank 4, N=6 e=[5, 1, 3, 3] P=[]]: 22 candidate fam, 20 certified, maximal F86 F87 F88 F89 F90 F91
+   branch closure through eta: st001 [completed, rank 1, N=1 e=[0, 0, 0, 0] P=[[-1, 1, 0, 0], [-1, 0, 1, 0], [-1, 0, 0, 1]]]: 1 candidate fam, 1 certified, maximal F1
+   branch closure through eta: st007 [completed, rank 2, N=1 e=[0, 0, 0, 0] P=[[1, -1, 0, 0], [0, 2, -3, 1]]]: 2 candidate fam, 2 certified, maximal F3
+   branch closure through eta: st021 [completed, rank 3, N=1 e=[0, 0, 0, 0] P=[[-7, 9, -3, 1]]]: 4 candidate fam, 4 certified, maximal F10
+   branch closure through eta: st042 [completed, rank 2, N=1 e=[0, 0, 0, 0] P=[[1, -1, 0, 0], [0, 0, -1, 1]]]: 2 candidate fam, 2 certified, maximal F11
+   branch closure through eta: st046 [completed, rank 3, N=3 e=[1, 2, 0, 0] P=[[1, 1, -3, 1]]]: 3 candidate fam, 3 certified, maximal F15
+   branch closure through eta: st066 [completed, rank 3, N=1 e=[0, 0, 0, 0] P=[[3, -3, -1, 1]]]: 8 candidate fam, 8 certified, maximal F20 F21 F22 F23
+   branch closure through eta: st072 [completed, rank 2, N=1 e=[0, 0, 0, 0] P=[[0, -1, 1, 0], [1, -2, 0, 1]]]: 2 candidate fam, 2 certified, maximal F30
+   branch closure through eta: st090 [completed, rank 3, N=1 e=[0, 0, 0, 0] P=[[5, -3, -3, 1]]]: 5 candidate fam, 5 certified, maximal F60 F61
+   branch closure through eta: st112 [completed, rank 3, N=2 e=[0, 0, 1, 1] P=[[1, -1, 0, 0]]]: 8 candidate fam, 8 certified, maximal F81 F82 F83 F84
+Q = (z6,z6,z6^3,z6^3)   eta = Q^-1 = exp 2 pi i (5/6, 5/6, 1/2, 1/2)   |S(eta)| = 12
+   stratum of eta (= stratum of Q): st116 [completed, rank 4, N=6 e=[1, 1, 3, 3] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+Q = (z6^2,z6^2,z6^3,z6^3)   eta = Q^-1 = exp 2 pi i (2/3, 2/3, 1/2, 1/2)   |S(eta)| = 4
+   S(eta) is not one of the 136 strata: fibre EMPTY (killed by L1/L2, Prop 4.2.2)
+   no candidate family of another stratum has eta in the closure of its branch
+Q = (z10,z10^5,z10^7,z10^9)   eta = Q^-1 = exp 2 pi i (9/10, 1/2, 3/10, 1/10)   |S(eta)| = 7
+   stratum of eta (= stratum of Q): st079 [completed, rank 4, N=10 e=[5, 7, 9, 1] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+Q = (z12,z12,z12^9,z12^9)   eta = Q^-1 = exp 2 pi i (11/12, 11/12, 1/4, 1/4)   |S(eta)| = 11
+   stratum of eta (= stratum of Q): st113 [completed, rank 4, N=12 e=[1, 1, 9, 9] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+Q = (z12,z12^3,z12^3,z12^7)   eta = Q^-1 = exp 2 pi i (11/12, 3/4, 3/4, 5/12)   |S(eta)| = 7
+   stratum of eta (= stratum of Q): st068 [completed, rank 4, N=12 e=[7, 1, 9, 9] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+Q = (z20,z20^5,z20^9,z20^17)   eta = Q^-1 = exp 2 pi i (19/20, 3/4, 11/20, 3/20)   |S(eta)| = 6
+   stratum of eta (= stratum of Q): st071 [completed, rank 4, N=20 e=[9, 5, 17, 1] P=[]]: 0 candidate fam, 0 certified, maximal -
+   no candidate family of another stratum has eta in the closure of its branch
+
+=== (b) Caines' 5 parametric families: generic stratum, and every stratum met by the locus
+Q = (d, z3 d, z3^2 d, z3^2/d^3)  dim 1
+   generic eta: st045 [completed, rank 3, N=3 e=[2, 2, 1, 0] P=[[1, -3, 1, 1]]]: 2 candidate fam, 2 certified, maximal F13 F14
+   strata met by the locus: 6 (6 contain a whole branch of the stratum); with candidate families: 4
+     WHOLE-BRANCH st045 [completed, rank 3, N=3 e=[2, 2, 1, 0] P=[[1, -3, 1, 1]]]: 2 candidate fam, 2 certified, maximal F13 F14
+     WHOLE-BRANCH st115 [in E, rank 4, N=12 e=[5, 1, 9, 1] P=[]]: 6 candidate fam, 6 certified, maximal -
+     WHOLE-BRANCH st055 [completed, rank 4, N=24 e=[13, 5, 21, 1] P=[]]: 2 candidate fam, 2 certified, maximal -
+     WHOLE-BRANCH st047 [completed, rank 4, N=9 e=[4, 7, 1, 0] P=[]]: 6 candidate fam, 6 certified, maximal -
+Q = (d, -d, i d, 1/d^3)  dim 1
+   generic eta: st012 [completed, rank 3, N=4 e=[1, 2, 0, 0] P=[[1, 1, -3, 1]]]: 4 candidate fam, 4 certified, maximal F6 F7 F8 F9
+   strata met by the locus: 11 (11 contain a whole branch of the stratum); with candidate families: 11
+     WHOLE-BRANCH st012 [completed, rank 3, N=4 e=[1, 2, 0, 0] P=[[1, 1, -3, 1]]]: 4 candidate fam, 4 certified, maximal F6 F7 F8 F9
+     WHOLE-BRANCH st111 [in U, rank 4, N=8 e=[3, 7, 7, 1] P=[]]: 4 candidate fam, 4 certified, maximal -
+     WHOLE-BRANCH st110 [completed, rank 4, N=8 e=[5, 5, 7, 1] P=[]]: 4 candidate fam, 4 certified, maximal -
+     WHOLE-BRANCH st104 [completed, rank 4, N=16 e=[9, 13, 13, 1] P=[]]: 4 candidate fam, 4 certified, maximal -
+     WHOLE-BRANCH st108 [completed, rank 4, N=4 e=[1, 2, 0, 0] P=[]]: 4 candidate fam, 4 certified, maximal F77 F78 F79 F80
+     WHOLE-BRANCH st106 [completed, rank 4, N=4 e=[2, 3, 3, 1] P=[]]: 4 candidate fam, 4 certified, maximal -
+     WHOLE-BRANCH st105 [completed, rank 4, N=4 e=[1, 2, 2, 0] P=[]]: 4 candidate fam, 4 certified, maximal F73 F74 F75 F76
+     WHOLE-BRANCH st109 [completed, rank 4, N=4 e=[1, 1, 3, 0] P=[]]: 4 candidate fam, 4 certified, maximal -
+     WHOLE-BRANCH st102 [completed, rank 4, N=16 e=[9, 5, 13, 1] P=[]]: 16 candidate fam, 16 certified, maximal -
+     WHOLE-BRANCH st023 [completed, rank 4, N=32 e=[21, 5, 29, 1] P=[]]: 4 candidate fam, 4 certified, maximal -
+     WHOLE-BRANCH st013 [completed, rank 4, N=12 e=[1, 10, 4, 0] P=[]]: 4 candidate fam, 4 certified, maximal -
+Q = (d, d, -d, 1/d^3)  dim 1
+   generic eta: st091 [completed, rank 3, N=2 e=[1, 0, 0, 0] P=[[1, 1, -3, 1]]]: 7 candidate fam, 7 certified, maximal F62 F63 F64 F65 F66
+   strata met by the locus: 7 (7 contain a whole branch of the stratum); with candidate families: 3
+     WHOLE-BRANCH st091 [completed, rank 3, N=2 e=[1, 0, 0, 0] P=[[1, 1, -3, 1]]]: 7 candidate fam, 7 certified, maximal F62 F63 F64 F65 F66
+     WHOLE-BRANCH st096 [completed, rank 4, N=16 e=[9, 1, 13, 1] P=[]]: 10 candidate fam, 10 certified, maximal -
+     WHOLE-BRANCH st093 [completed, rank 4, N=6 e=[1, 4, 4, 0] P=[]]: 7 candidate fam, 7 certified, maximal -
+Q = (c, -c, d, 1/(c^2 d))  dim 2
+   generic eta: st003 [completed, rank 2, N=2 e=[1, 0, 0, 0] P=[[0, -1, 1, 0], [1, -2, 0, 1]]]: 1 candidate fam, 1 certified, maximal F2
+   strata met by the locus: 23 (23 contain a whole branch of the stratum); with candidate families: 19
+     WHOLE-BRANCH st003 [completed, rank 2, N=2 e=[1, 0, 0, 0] P=[[0, -1, 1, 0], [1, -2, 0, 1]]]: 1 candidate fam, 1 certified, maximal F2
+     WHOLE-BRANCH st025 [completed, rank 3, N=8 e=[0, 6, 5, 1] P=[[1, -1, 0, 0]]]: 1 candidate fam, 1 certified, maximal -
+     WHOLE-BRANCH st089 [completed, rank 4, N=8 e=[5, 7, 7, 1] P=[]]: 2 candidate fam, 1 certified, maximal -
+     WHOLE-BRANCH st057 [completed, rank 4, N=24 e=[5, 1, 9, 21] P=[]]: 6 candidate fam, 6 certified, maximal -
+     WHOLE-BRANCH st029 [completed, rank 4, N=8 e=[5, 6, 1, 0] P=[]]: 2 candidate fam, 2 certified, maximal -
+     WHOLE-BRANCH st091 [completed, rank 3, N=2 e=[1, 0, 0, 0] P=[[1, 1, -3, 1]]]: 7 candidate fam, 7 certified, maximal F62 F63 F64 F65 F66
+     WHOLE-BRANCH st096 [completed, rank 4, N=16 e=[9, 1, 13, 1] P=[]]: 10 candidate fam, 10 certified, maximal -
+     WHOLE-BRANCH st093 [completed, rank 4, N=6 e=[1, 4, 4, 0] P=[]]: 7 candidate fam, 7 certified, maximal -
+     WHOLE-BRANCH st044 [completed, rank 3, N=2 e=[0, 0, 1, 0] P=[[1, -1, 0, 0]]]: 2 candidate fam, 2 certified, maximal F12
+     WHOLE-BRANCH st101 [completed, rank 4, N=4 e=[1, 3, 2, 0] P=[]]: 22 candidate fam, 18 certified, maximal -
+     WHOLE-BRANCH st069 [completed, rank 4, N=6 e=[2, 4, 3, 0] P=[]]: 6 candidate fam, 6 certified, maximal F24 F25
+     WHOLE-BRANCH st070 [completed, rank 4, N=6 e=[1, 5, 3, 0] P=[]]: 8 candidate fam, 8 certified, maximal F26 F27 F28 F29
+     WHOLE-BRANCH st043 [completed, rank 3, N=4 e=[0, 2, 3, 1] P=[[1, -1, 0, 0]]]: 1 candidate fam, 1 certified, maximal -
+     WHOLE-BRANCH st067 [completed, rank 4, N=12 e=[5, 1, 3, 9] P=[]]: 6 candidate fam, 6 certified, maximal -
+     WHOLE-BRANCH st076 [completed, rank 3, N=2 e=[1, 0, 0, 0] P=[[1, -1, -1, 1]]]: 2 candidate fam, 2 certified, maximal F35
+     WHOLE-BRANCH st074 [completed, rank 3, N=4 e=[2, 3, 1, 0] P=[[1, -1, -1, 1]]]: 4 candidate fam, 4 certified, maximal F31 F32 F33
+     WHOLE-BRANCH st010 [completed, rank 3, N=2 e=[1, 0, 0, 0] P=[[-3, 5, -3, 1]]]: 4 candidate fam, 4 certified, maximal F4 F5
+     WHOLE-BRANCH st015 [completed, rank 4, N=10 e=[1, 8, 6, 0] P=[]]: 4 candidate fam, 4 certified, maximal -
+     WHOLE-BRANCH st005 [completed, rank 3, N=2 e=[0, 0, 1, 0] P=[[1, -2, 1, 0]]]: 2 candidate fam, 2 certified, maximal -
+Q = (b, c, d, 1/(bcd))  dim 3
+   generic eta: st001 [completed, rank 1, N=1 e=[0, 0, 0, 0] P=[[-1, 1, 0, 0], [-1, 0, 1, 0], [-1, 0, 0, 1]]]: 1 candidate fam, 1 certified, maximal F1
+   strata met by the locus: 49 (49 contain a whole branch of the stratum); with candidate families: 38
+     WHOLE-BRANCH st001 [completed, rank 1, N=1 e=[0, 0, 0, 0] P=[[-1, 1, 0, 0], [-1, 0, 1, 0], [-1, 0, 0, 1]]]: 1 candidate fam, 1 certified, maximal F1
+     WHOLE-BRANCH st007 [completed, rank 2, N=1 e=[0, 0, 0, 0] P=[[1, -1, 0, 0], [0, 2, -3, 1]]]: 2 candidate fam, 2 certified, maximal F3
+     WHOLE-BRANCH st090 [completed, rank 3, N=1 e=[0, 0, 0, 0] P=[[5, -3, -3, 1]]]: 5 candidate fam, 5 certified, maximal F60 F61
+     WHOLE-BRANCH st117 [in U, rank 4, N=12 e=[5, 1, 9, 9] P=[]]: 14 candidate fam, 13 certified, maximal F92(uncert)
+     WHOLE-BRANCH st120 [in U, rank 4, N=6 e=[5, 1, 3, 3] P=[]]: 22 candidate fam, 20 certified, maximal F86 F87 F88 F89 F90 F91
+     WHOLE-BRANCH st095 [completed, rank 4, N=16 e=[5, 13, 13, 1] P=[]]: 8 candidate fam, 8 certified, maximal -
+     WHOLE-BRANCH st092 [completed, rank 4, N=5 e=[1, 3, 1, 0] P=[]]: 5 candidate fam, 5 certified, maximal -
+     WHOLE-BRANCH st099 [completed, rank 3, N=4 e=[0, 2, 1, 1] P=[[1, -1, 0, 0]]]: 3 candidate fam, 3 certified, maximal -
+     WHOLE-BRANCH st100 [completed, rank 4, N=4 e=[1, 1, 2, 0] P=[]]: 3 candidate fam, 3 certified, maximal -
+     WHOLE-BRANCH st112 [completed, rank 3, N=2 e=[0, 0, 1, 1] P=[[1, -1, 0, 0]]]: 8 candidate fam, 8 certified, maximal F81 F82 F83 F84
+     WHOLE-BRANCH st114 [in E, rank 3, N=1 e=[0, 0, 0, 0] P=[[1, -1, 0, 0]]]: 4 candidate fam, 4 certified, maximal F85
+     WHOLE-BRANCH st052 [completed, rank 3, N=2 e=[1, 1, 0, 0] P=[[3, -1, -3, 1]]]: 3 candidate fam, 3 certified, maximal F19
+     WHOLE-BRANCH st103 [completed, rank 4, N=8 e=[3, 5, 7, 1] P=[]]: 29 candidate fam, 25 certified, maximal F67 F68 F69 F70 F71(uncert) F72(uncert)
+     WHOLE-BRANCH st077 [completed, rank 4, N=20 e=[13, 9, 17, 1] P=[]]: 15 candidate fam, 15 certified, maximal F36 F37 F38 F39
+     WHOLE-BRANCH st053 [completed, rank 4, N=6 e=[1, 2, 3, 0] P=[]]: 4 candidate fam, 4 certified, maximal -
+     WHOLE-BRANCH st066 [completed, rank 3, N=1 e=[0, 0, 0, 0] P=[[3, -3, -1, 1]]]: 8 candidate fam, 8 certified, maximal F20 F21 F22 F23
+     WHOLE-BRANCH st086 [completed, rank 4, N=10 e=[3, 7, 9, 1] P=[]]: 33 candidate fam, 33 certified, maximal F41 F42 F43 F44 F45 F46 F47 F48 F49 F50 F51 F52
+     WHOLE-BRANCH st087 [completed, rank 4, N=10 e=[6, 4, 8, 2] P=[]]: 30 candidate fam, 30 certified, maximal F53 F54 F55 F56 F57 F58 F59
+     WHOLE-BRANCH st024 [completed, rank 3, N=8 e=[0, 2, 5, 1] P=[[1, -1, 0, 0]]]: 3 candidate fam, 3 certified, maximal -
+     WHOLE-BRANCH st056 [completed, rank 4, N=24 e=[17, 1, 9, 21] P=[]]: 8 candidate fam, 8 certified, maximal -
+     WHOLE-BRANCH st028 [completed, rank 4, N=8 e=[2, 5, 1, 0] P=[]]: 3 candidate fam, 3 certified, maximal -
+     WHOLE-BRANCH st080 [completed, rank 3, N=2 e=[1, 1, 0, 0] P=[[1, 1, -3, 1]]]: 4 candidate fam, 4 certified, maximal F40
+     WHOLE-BRANCH st081 [completed, rank 4, N=6 e=[1, 1, 4, 0] P=[]]: 4 candidate fam, 4 certified, maximal -
+     WHOLE-BRANCH st021 [completed, rank 3, N=1 e=[0, 0, 0, 0] P=[[-7, 9, -3, 1]]]: 4 candidate fam, 4 certified, maximal F10
+     WHOLE-BRANCH st048 [completed, rank 4, N=28 e=[21, 9, 25, 1] P=[]]: 8 candidate fam, 8 certified, maximal F16
+     WHOLE-BRANCH st049 [completed, rank 4, N=28 e=[14, 18, 22, 2] P=[]]: 8 candidate fam, 8 certified, maximal F17
+     WHOLE-BRANCH st050 [completed, rank 4, N=7 e=[2, 4, 1, 0] P=[]]: 8 candidate fam, 8 certified, maximal F18
+     WHOLE-BRANCH st022 [completed, rank 4, N=9 e=[2, 1, 6, 0] P=[]]: 4 candidate fam, 4 certified, maximal -
+     WHOLE-BRANCH st046 [completed, rank 3, N=3 e=[1, 2, 0, 0] P=[[1, 1, -3, 1]]]: 3 candidate fam, 3 certified, maximal F15
+     WHOLE-BRANCH st008 [completed, rank 3, N=3 e=[0, 2, 1, 0] P=[[1, -1, 0, 0]]]: 2 candidate fam, 2 certified, maximal -
+     WHOLE-BRANCH st009 [completed, rank 3, N=1 e=[0, 0, 0, 0] P=[[2, -3, 1, 0]]]: 2 candidate fam, 2 certified, maximal -
+     WHOLE-BRANCH st004 [completed, rank 2, N=2 e=[1, 0, 1, 0] P=[[-1, 1, 0, 0], [0, 0, -1, 1]]]: 1 candidate fam, 1 certified, maximal -
+     WHOLE-BRANCH st075 [completed, rank 3, N=2 e=[1, 1, 0, 0] P=[[1, -1, -1, 1]]]: 3 candidate fam, 3 certified, maximal F34
+     WHOLE-BRANCH st006 [completed, rank 3, N=2 e=[0, 1, 1, 0] P=[[1, -1, 0, 0]]]: 1 candidate fam, 1 certified, maximal -
+     WHOLE-BRANCH st042 [completed, rank 2, N=1 e=[0, 0, 0, 0] P=[[1, -1, 0, 0], [0, 0, -1, 1]]]: 2 candidate fam, 2 certified, maximal F11
+     WHOLE-BRANCH st072 [completed, rank 2, N=1 e=[0, 0, 0, 0] P=[[0, -1, 1, 0], [1, -2, 0, 1]]]: 2 candidate fam, 2 certified, maximal F30
+     WHOLE-BRANCH st073 [completed, rank 3, N=1 e=[0, 0, 0, 0] P=[[1, -2, 1, 0]]]: 2 candidate fam, 2 certified, maximal -
+     WHOLE-BRANCH st002 [completed, rank 2, N=1 e=[0, 0, 0, 0] P=[[0, -1, 1, 0], [1, -1, 0, 0]]]: 1 candidate fam, 1 certified, maximal -
+
+=== Ours in his: is the generic eta of each stratum with candidate families on one of his cases?
+  st001 completed   1 candidate fam, 1 certified, maximal F1         covered by: b, c, d, 1/(bcd)
+  st002 completed   1 candidate fam, 1 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st003 completed   1 candidate fam, 1 certified, maximal F2         covered by: c, -c, d, 1/(c^2 d)
+  st004 completed   1 candidate fam, 1 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st005 completed   2 candidate fam, 2 certified, maximal -          covered by: c, -c, d, 1/(c^2 d)
+  st006 completed   1 candidate fam, 1 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st007 completed   2 candidate fam, 2 certified, maximal F3         covered by: b, c, d, 1/(bcd)
+  st008 completed   2 candidate fam, 2 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st009 completed   2 candidate fam, 2 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st010 completed   4 candidate fam, 4 certified, maximal F4 F5      covered by: c, -c, d, 1/(c^2 d)
+  st012 completed   4 candidate fam, 4 certified, maximal F6 F7 F8 F9 covered by: d, -d, i d, 1/d^3
+  st013 completed   4 candidate fam, 4 certified, maximal -          covered by: d, -d, i d, 1/d^3
+  st015 completed   4 candidate fam, 4 certified, maximal -          covered by: c, -c, d, 1/(c^2 d)
+  st021 completed   4 candidate fam, 4 certified, maximal F10        covered by: b, c, d, 1/(bcd)
+  st022 completed   4 candidate fam, 4 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st023 completed   4 candidate fam, 4 certified, maximal -          covered by: d, -d, i d, 1/d^3
+  st024 completed   3 candidate fam, 3 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st025 completed   1 candidate fam, 1 certified, maximal -          covered by: c, -c, d, 1/(c^2 d)
+  st028 completed   3 candidate fam, 3 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st029 completed   2 candidate fam, 2 certified, maximal -          covered by: c, -c, d, 1/(c^2 d)
+  st042 completed   2 candidate fam, 2 certified, maximal F11        covered by: b, c, d, 1/(bcd)
+  st043 completed   1 candidate fam, 1 certified, maximal -          covered by: c, -c, d, 1/(c^2 d)
+  st044 completed   2 candidate fam, 2 certified, maximal F12        covered by: c, -c, d, 1/(c^2 d)
+  st045 completed   2 candidate fam, 2 certified, maximal F13 F14    covered by: d, z3 d, z3^2 d, z3^2/d^3
+  st046 completed   3 candidate fam, 3 certified, maximal F15        covered by: b, c, d, 1/(bcd)
+  st047 completed   6 candidate fam, 6 certified, maximal -          covered by: d, z3 d, z3^2 d, z3^2/d^3
+  st048 completed   8 candidate fam, 8 certified, maximal F16        covered by: b, c, d, 1/(bcd)
+  st049 completed   8 candidate fam, 8 certified, maximal F17        covered by: b, c, d, 1/(bcd)
+  st050 completed   8 candidate fam, 8 certified, maximal F18        covered by: b, c, d, 1/(bcd)
+  st052 completed   3 candidate fam, 3 certified, maximal F19        covered by: b, c, d, 1/(bcd)
+  st053 completed   4 candidate fam, 4 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st055 completed   2 candidate fam, 2 certified, maximal -          covered by: d, z3 d, z3^2 d, z3^2/d^3
+  st056 completed   8 candidate fam, 8 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st057 completed   6 candidate fam, 6 certified, maximal -          covered by: c, -c, d, 1/(c^2 d)
+  st066 completed   8 candidate fam, 8 certified, maximal F20 F21 F22 F23 covered by: b, c, d, 1/(bcd)
+  st067 completed   6 candidate fam, 6 certified, maximal -          covered by: c, -c, d, 1/(c^2 d)
+  st069 completed   6 candidate fam, 6 certified, maximal F24 F25    covered by: c, -c, d, 1/(c^2 d)
+  st070 completed   8 candidate fam, 8 certified, maximal F26 F27 F28 F29 covered by: c, -c, d, 1/(c^2 d)
+  st072 completed   2 candidate fam, 2 certified, maximal F30        covered by: b, c, d, 1/(bcd)
+  st073 completed   2 candidate fam, 2 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st074 completed   4 candidate fam, 4 certified, maximal F31 F32 F33 covered by: c, -c, d, 1/(c^2 d)
+  st075 completed   3 candidate fam, 3 certified, maximal F34        covered by: b, c, d, 1/(bcd)
+  st076 completed   2 candidate fam, 2 certified, maximal F35        covered by: c, -c, d, 1/(c^2 d)
+  st077 completed   15 candidate fam, 15 certified, maximal F36 F37 F38 F39 covered by: b, c, d, 1/(bcd)
+  st080 completed   4 candidate fam, 4 certified, maximal F40        covered by: b, c, d, 1/(bcd)
+  st081 completed   4 candidate fam, 4 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st086 completed   33 candidate fam, 33 certified, maximal F41 F42 F43 F44 F45 F46 F47 F48 F49 F50 F51 F52 covered by: b, c, d, 1/(bcd)
+  st087 completed   30 candidate fam, 30 certified, maximal F53 F54 F55 F56 F57 F58 F59 covered by: b, c, d, 1/(bcd)
+  st089 completed   2 candidate fam, 1 certified, maximal -          covered by: c, -c, d, 1/(c^2 d)
+  st090 completed   5 candidate fam, 5 certified, maximal F60 F61    covered by: b, c, d, 1/(bcd)
+  st091 completed   7 candidate fam, 7 certified, maximal F62 F63 F64 F65 F66 covered by: d, d, -d, 1/d^3; c, -c, d, 1/(c^2 d)
+  st092 completed   5 candidate fam, 5 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st093 completed   7 candidate fam, 7 certified, maximal -          covered by: d, d, -d, 1/d^3; c, -c, d, 1/(c^2 d)
+  st095 completed   8 candidate fam, 8 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st096 completed   10 candidate fam, 10 certified, maximal -        covered by: d, d, -d, 1/d^3; c, -c, d, 1/(c^2 d)
+  st099 completed   3 candidate fam, 3 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st100 completed   3 candidate fam, 3 certified, maximal -          covered by: b, c, d, 1/(bcd)
+  st101 completed   22 candidate fam, 18 certified, maximal -        covered by: c, -c, d, 1/(c^2 d)
+  st102 completed   16 candidate fam, 16 certified, maximal -        covered by: d, -d, i d, 1/d^3
+  st103 completed   29 candidate fam, 25 certified, maximal F67 F68 F69 F70 F71(uncert) F72(uncert) covered by: b, c, d, 1/(bcd)
+  st104 completed   4 candidate fam, 4 certified, maximal -          covered by: d, -d, i d, 1/d^3
+  st105 completed   4 candidate fam, 4 certified, maximal F73 F74 F75 F76 covered by: d, -d, i d, 1/d^3
+  st106 completed   4 candidate fam, 4 certified, maximal -          covered by: d, -d, i d, 1/d^3
+  st108 completed   4 candidate fam, 4 certified, maximal F77 F78 F79 F80 covered by: d, -d, i d, 1/d^3
+  st109 completed   4 candidate fam, 4 certified, maximal -          covered by: d, -d, i d, 1/d^3
+  st110 completed   4 candidate fam, 4 certified, maximal -          covered by: d, -d, i d, 1/d^3
+  st111 in U        4 candidate fam, 4 certified, maximal -          covered by: d, -d, i d, 1/d^3
+  st112 completed   8 candidate fam, 8 certified, maximal F81 F82 F83 F84 covered by: b, c, d, 1/(bcd)
+  st114 in E        4 candidate fam, 4 certified, maximal F85        covered by: b, c, d, 1/(bcd)
+  st115 in E        6 candidate fam, 6 certified, maximal -          covered by: d, z3 d, z3^2 d, z3^2/d^3
+  st117 in U        14 candidate fam, 13 certified, maximal F92(uncert) covered by: b, c, d, 1/(bcd)
+  st120 in U        22 candidate fam, 20 certified, maximal F86 F87 F88 F89 F90 F91 covered by: z6,z6^3,z6^3,z6^5; b, c, d, 1/(bcd)
+NOT COVERED: 0 
+  of which with a certified family: 
+  of which with a maximal family: 
+
+=== det eta on the branches (det = 1 identically <=> branch inside his case (b,c,d,1/(bcd)))
+  all 136 strata             136 strata, det eta != 1 on  87: 
+  with candidate families     72 strata, det eta != 1 on  34: st003 st005 st010 st012 st013 st015 st023 st025 st029 st043 st044 st045 st047 st055 st057 st067 st069 st070 st074 st076 st089 st091 st093 st096 st101 st102 st104 st105 st106 st108 st109 st110 st111 st115
+  with certified families     72 strata, det eta != 1 on  34: st003 st005 st010 st012 st013 st015 st023 st025 st029 st043 st044 st045 st047 st055 st057 st067 st069 st070 st074 st076 st089 st091 st093 st096 st101 st102 st104 st105 st106 st108 st109 st110 st111 st115
+  with maximal families       34 strata, det eta != 1 on  12: st003 st010 st012 st044 st045 st069 st070 st074 st076 st091 st105 st108

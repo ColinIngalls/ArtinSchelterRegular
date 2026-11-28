@@ -1,0 +1,3 @@
+ -- setting random seed to 3
+st111_222_19 rows {4, 5, 9, 11, 14, 15} independent at the generic point (minor on cols {4, 5, 7, 9, 13, 15} not in Q)
+st111_222_19 pair {1, 3}: 288 5x5 minors, 288 not in Q  => generic confined relations <= 1 (.0644605s)

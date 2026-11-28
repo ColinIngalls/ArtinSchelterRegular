@@ -1,0 +1,7 @@
+KOSZUL F23NF dual_relations=10
+KOSZUL F23NF dual hilbert [ 1, 4, 6, 4, 1, 0 ] (7.0E-2s)
+KVERDICT F23NF CERTIFIED_REGULAR order=[ 4, 1, 2, 3 ] op=false (7.0E-2s, total 
+8.0E-2s)
+RVERDICT F23NF CERTIFIED_REGULAR (0.0s, total 8.0E-2s)
+QCTEST F23NF not_mu_symmetric_pairs=12
+QCVERDICT F23NF QC_FAIL (1.0E-2s, total 9.0E-2s)

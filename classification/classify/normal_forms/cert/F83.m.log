@@ -1,0 +1,8 @@
+Loading "nf_lib.m"
+NFCERT F83 OK invariants 14 jacobian 2/2 eta [ true ]
+coordinates X(p) = [
+-L,
+(1/2*p2^2*p5^2 - 1/2*p2^2*p6^2*L^2 - p2*p3*p5*p6 + p2*p4*p6^2*L^2 + p3^2*p6^2 - 
+p3*p4*p5*p6 + 1/2*p4^2*p5^2 - 1/2*p4^2*p6^2*L^2)/(p2*p3*p5*p6*L - p2*p4*p5^2*L -
+p3^2*p6^2*L + p3*p4*p5*p6*L)
+]

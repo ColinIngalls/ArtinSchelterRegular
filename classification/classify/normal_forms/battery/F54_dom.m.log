@@ -1,0 +1,9 @@
+KOSZUL F54NF dual_relations=10
+KOSZUL F54NF dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT F54NF NOT_PBW no quadratic GB in 48 orders (0.3s, total 0.3s)
+RTEST_D F54NF FAIL initial_spaces=54 pbw=19 pbw_wrong_dual_hilbert=19 (2.6s)
+RTEST_O F54NF FAIL x1:xi^2_term x2:xi^2_term x3:xi^2_term x4:xi^2_term 
+x1op:xi^2_term x2op:xi^2_term x3op:xi^2_term x4op:xi^2_term (2.6s)
+RVERDICT F54NF NOT_PBW_NO_CERTIFICATE (2.6s, total 2.9s)
+DOMGEN F54NF initial_spaces_tried=51 skewpoly=false
+DOMGENVERDICT F54NF DOM_FAIL  (0.5s)

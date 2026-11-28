@@ -1,0 +1,9 @@
+Loading "nf_lib.m"
+NFCERT F86 OK invariants 17 jacobian 2/2 eta none
+coordinates X(p) = [
+(p1^2*p7^4 - 4*p2*p3*p7^4)/(p2^4*p6^2),
+(-4*p1*p2^3*p4*p5*p7^3*p8 + 4*p2^4*p5^2*p7^3*p8 + 
+4*p2^3*p3*p4^2*p7^3*p8)/(p1^3*p4*p7^6 + p1^2*p2^2*p4*p6*p7^4 - 2*p1^2*p2*p5*p7^6
++ p1*p2^4*p4*p6^2*p7^2 - 4*p1*p2*p3*p4*p7^6 + p2^6*p4*p6^3 - 2*p2^5*p5*p6^2*p7^2
+- 4*p2^3*p3*p4*p6*p7^4 + 8*p2^2*p3*p5*p7^6)
+]

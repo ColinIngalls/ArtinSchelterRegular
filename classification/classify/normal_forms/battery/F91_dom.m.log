@@ -1,0 +1,11 @@
+KOSZUL F92NF dual_relations=10
+KOSZUL F92NF dual hilbert [ 1, 4, 6, 4, 1, 0 ] (6.0E-2s)
+KVERDICT F92NF NOT_PBW no quadratic GB in 48 orders (0.4s, total 0.4s)
+RTEST_D F92NF FAIL initial_spaces=54 pbw=19 pbw_wrong_dual_hilbert=19 (3.9s)
+RTEST_O F92NF CERTIFIED x3 op=false ore[delta0=false B'(3):atv_nondegenerate 
+rank<=1_loci_affine_dims=0,0] (3.9s)
+RVERDICT F92NF CERTIFIED_REGULAR_BY_ORE (4.0s, total 4.4s)
+DOMGEN F92NF initial_spaces_tried=1 skewpoly=false
+DOMGENVERDICT F92NF NOETHERIAN_DOMAIN_BY_ORE_DEGENERATION lam=[ 0, 0, 0, 0 ] x3 
+A ore[delta0=false B'(3):atv_nondegenerate rank<=1_loci_affine_dims=0,0] 
+(8.0E-2s)

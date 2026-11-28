@@ -1,0 +1,12 @@
+CTRL_skewpoly p=(1,1,1,1) chart {0, 1} dim(locus) = 0
+   comp deg 4: DOE/TTP-left dim 0, right dim 0; rank pi(R) generic: (-1,-1)
+CTRL_skewpoly p=(1,1,1,1) chart {0, 2} dim(locus) = 0
+   comp deg 4: DOE/TTP-left dim 0, right dim 0; rank pi(R) generic: (-1,-1)
+CTRL_skewpoly p=(1,1,1,1) chart {1, 2} dim(locus) = 0
+   comp deg 4: DOE/TTP-left dim 0, right dim 0; rank pi(R) generic: (-1,-1)
+CTRL_skewpoly p=(1,1,1,1) chart {0, 3} dim(locus) = 0
+   comp deg 4: DOE/TTP-left dim 0, right dim 0; rank pi(R) generic: (-1,-1)
+CTRL_skewpoly p=(1,1,1,1) chart {1, 3} dim(locus) = 0
+   comp deg 4: DOE/TTP-left dim 0, right dim 0; rank pi(R) generic: (-1,-1)
+CTRL_skewpoly p=(1,1,1,1) chart {2, 3} dim(locus) = 0
+   comp deg 4: DOE/TTP-left dim 0, right dim 0; rank pi(R) generic: (-1,-1)

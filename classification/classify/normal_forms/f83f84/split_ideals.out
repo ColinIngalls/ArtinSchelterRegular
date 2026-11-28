@@ -1,0 +1,2 @@
+st112_222_8: (8|10)g1 with s1 -> -s1 equals g2: true;  g1 = g2 without: false
+st112_222_10: (8|10)g1 with s1 -> -s1 equals g2: true;  g1 = g2 without: false

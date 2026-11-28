@@ -10,7 +10,7 @@ st103_1212_38,-,GF(10177) (reduction of the exact point via a degree-1 prime),"[
 st103_2022_1,F71,GF(10009) (reduction of the exact point via a degree-1 prime),"[* [ 9, 49, 27, 45 ] *]",32,6,28873,3821.040,NO_1_UP_TO_DEGREE (mod p screen),hopf/jobs/st103_2022_1.s1.gl.log
 st103_2220_15,F72,GF(10009) (reduction of the exact point via a degree-1 prime),"[* [ 9, 49, 27, 45 ] *]",32,6,44128,10110.780,NO_1_UP_TO_DEGREE (mod p screen),hopf/jobs/st103_2220_15.s1.gl.log
 st112_222_1,F81,GF(10007) (reduction of the exact point via a degree-1 prime),"[* [ 9, 49, 27, 45, 41, 44, 26, 31 ], [ 53 ] *]",42,5,4434,205.760,NO_1_UP_TO_DEGREE (mod p screen),hopf/jobs/st112_222_1.s1.gl.log
-st117_222_2,F92,GF(10009) (reduction of the exact point via a degree-1 prime),"[* [ 9, 49, 27, 45, 41, 44, 26 ] *]",80,6,50012,18889.680,NO_1_UP_TO_DEGREE (mod p screen),hopf/jobs/st117_222_2.s1.gl.log
+st117_222_2,F91,GF(10009) (reduction of the exact point via a degree-1 prime),"[* [ 9, 49, 27, 45, 41, 44, 26 ] *]",80,6,50012,18889.680,NO_1_UP_TO_DEGREE (mod p screen),hopf/jobs/st117_222_2.s1.gl.log
 st120_222_30,-,GF(10009) (reduction of the exact point via a degree-1 prime),"[* [ 9, 49, 27, 45, 41, 44 ] *]",60,6,25111,3749.680,NO_1_UP_TO_DEGREE (mod p screen),hopf/jobs/st120_222_30.s1.gl.log
 st120_222_52,-,GF(10009) (reduction of the exact point via a degree-1 prime),"[* [ 9, 49, 27, 45, 41 ] *]",72,6,25754,8506.270,NO_1_UP_TO_DEGREE (mod p screen),hopf/jobs/st120_222_52.s1.gl.log
 st120_222_6,-,GF(10009) (reduction of the exact point via a degree-1 prime),"[* [ 9, 49, 27, 45, 41, 44, 26 ] *]",66,6,38173,18108.870,NO_1_UP_TO_DEGREE (mod p screen),hopf/jobs/st120_222_6.s1.gl.log

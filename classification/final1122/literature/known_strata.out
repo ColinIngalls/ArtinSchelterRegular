@@ -1,0 +1,10 @@
+OreExtTypeHI                         eta = [ d, -d, -d, -1/d^3 ]                        |S| =  6  stratum st091
+OreExtTypeHII                        eta = [ d, -d, zeta_4*d, -1/d^3 ]                  |S| =  3  stratum st012
+OreExtTypeE1                         eta = [ (z9^5+z9^2) d, -z9^2 d, -z9^5 d, -1/d^3 ]  |S| =  3  stratum st045
+OreExtTypeE2                         eta = [ (z9^5+z9^2) d (x3), -z9^3/d^3 ]            |S| = 10  stratum st125
+OreExtTypeA1/A2/A3                   eta = [ -d, -p d, (p+1) d, -1/d^3 ]                |S| =  4  stratum st046
+AlgebraQ                             eta = [ r1/alpha^4, -r1/alpha^4, alpha^2, -alpha^2 ] |S| =  4  stratum st074
+AlgebraV                             eta = [ -r1/alpha^4, r1/alpha^4, alpha^2, -alpha^2 ] |S| =  4  stratum st074
+AlgebraF1 = F(0,-1,-1,2)(0,0,0,0)    eta = [ -w/q14^2, -q14^3, -1/q14, -1/w ]           |S| =  2  stratum st007
+OreExtTypeS1dash                     eta = [ -c^2 d alpha, -b c d, -1/(bcd)^3, -b^2 d/alpha ] |S| =  2  stratum st007
+AlgebraSd1..Sd6                      eta = [ 1, 1, -1, -1 ]                             |S| = 19  stratum st129

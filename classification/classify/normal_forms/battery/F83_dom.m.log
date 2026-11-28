@@ -1,0 +1,10 @@
+KOSZUL F83NF dual_relations=10
+KOSZUL F83NF dual hilbert [ 1, 4, 6, 4, 1, 0 ] (0.1s)
+KVERDICT F83NF NOT_PBW no quadratic GB in 48 orders (0.3s, total 0.3s)
+RTEST_D F83NF FAIL initial_spaces=12 pbw=4 pbw_wrong_dual_hilbert=4 (0.6s)
+RTEST_O F83NF FAIL x1:projections_rank_3_3_4 x2:projections_rank_3_3_4 
+x3:xi^2_term x4:xi^2_term x1op:projections_rank_3_3_4 
+x2op:projections_rank_3_3_4 x3op:xi^2_term x4op:xi^2_term (0.6s)
+RVERDICT F83NF NOT_PBW_NO_CERTIFICATE (0.6s, total 1.0s)
+DOMGEN F83NF initial_spaces_tried=13 skewpoly=false
+DOMGENVERDICT F83NF DOM_FAIL  (0.2s)

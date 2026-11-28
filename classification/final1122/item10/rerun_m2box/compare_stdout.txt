@@ -1,0 +1,33 @@
+C          DIFFERENT                      103
+C          IDENTICAL                      245
+C          SAME_VERDICTS                  462
+C          TIMEOUT/INCOMPLETE               2
+C          TIMEOUT/SAME_PARTIAL            39
+K_KS       DIFFERENT                        3
+K_KS       IDENTICAL                      512
+K_KS       TIMEOUT/SAME_PARTIAL            42
+U          DIFFERENT                       22
+U          IDENTICAL                     2294
+U          SAME_VERDICTS                  718
+U          TIMEOUT/SAME_PARTIAL             7
+cert       DIFFERENT                       99
+cert       IDENTICAL                      810
+cert       SAME_VERDICTS                  204
+cert       TIMEOUT/SAME_PARTIAL             3
+final1122  DIFFERENT                        7
+final1122  SAME_VERDICTS                  416
+final1122  TIMEOUT/INCOMPLETE               1
+final1122  TIMEOUT/SAME_PARTIAL            11
+hopf       SAME_VERDICTS                   14
+hopf       TIMEOUT/INCOMPLETE               1
+relcheck   IDENTICAL                       93
+
+TOTAL
+DIFFERENT                      234
+IDENTICAL                     3954
+SAME_VERDICTS                 1814
+TIMEOUT/INCOMPLETE               4
+TIMEOUT/SAME_PARTIAL           102
+start Mon Nov 23 08:36:59 EST 2026 P=22
+HOPF_REDO_DONE Mon Nov 23 20:39:53 EST 2026
+ALL_DONE Tue Nov 24 02:43:53 EST 2026

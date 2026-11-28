@@ -1,0 +1,47 @@
+counts: {'a': 19, 'b': 3, 'c': 62, 'c0': 16, 'd': 15, "d'": 25, 'e': 3, 'f': 7}
+
+exact partition of the 91 by the pattern (a, b, c, d, e):
+  ..c..  47  F4 F5 F6 F9 F13 F16 F17 F18 F19 F20 F21 F22 F36 F37 F38 F39 F40 F41 F42 F43 F44 F45 F46 F47 F48 F49 F50 F51 F52 F56 F57 F58 F59 F61 F62 F63 F64 F65 F67 F68 F69 F70 F82 F84 F89 F90 F91
+  a.c..  15  F1 F2 F3 F7 F8 F10 F11 F14 F15 F30 F31 F32 F60 F66 F81
+  ...d.  12  F12 F26 F27 F28 F29 F77 F78 F79 F80 F85 F87 F88
+  .....   7  F23 F54 F55 F71 F72 F83 F86
+  a....   4  F33 F34 F35 F73
+  ....e   3  F24 F25 F53
+  .b.d.   3  F74 F75 F76
+
+without a known algebra (not a): 72
+  twists/Galois conjugates of known families (b): 3
+  of the rest (not a, not b): 69
+    Ore extensions of dim-3 algebras (c): 47 (delta = 0: 8)
+    not c, NE certificate (d): 12
+    not c, not d, skew Clifford (e): 3
+    none (f): 7
+
+families in (f):
+  F23  st066_21111_11   stratum st066  T=T23  G=G23  dim 1 moduli 0  regularity cert: QGB             domain: -
+  F54  st087_21111_2    stratum st087  T=T38  G=G39  dim 1 moduli 1  regularity cert: Koszul complex  domain: -
+  F55  st087_21111_3    stratum st087  T=T38  G=G39  dim 1 moduli 1  regularity cert: Koszul complex  domain: -
+  F71  st103_2022_1     stratum st103  T=T48  G=G49  dim 0 moduli 0  regularity cert: UNCERTIFIED     domain: -
+  F72  st103_2220_15    stratum st103  T=T49  G=G50  dim 0 moduli 0  regularity cert: UNCERTIFIED     domain: -
+  F83  st112_222_8g1    stratum st112  T=T54  G=G61  dim 2 moduli 1  regularity cert: Koszul complex  domain: -
+  F86  st120_222_3      stratum st120  T=T57  G=G64  dim 2 moduli 2  regularity cert: Koszul complex  domain: -
+
+NE-certificate families (d), with their domain certificate:
+  F12  st044_21111_5    c=False  domain: Ore degeneration lambda = (0,1,0,0)
+  F26  st070_21111_3    c=False  domain: Ore degeneration lambda = (1,0,0,0)
+  F27  st070_21111_4    c=False  domain: Ore degeneration lambda = (1,0,0,0)
+  F28  st070_21111_5    c=False  domain: Ore degeneration lambda = (0,1,0,0)
+  F29  st070_21111_6    c=False  domain: Ore degeneration lambda = (0,1,0,0)
+  F74  st105_2211_3     c=False  domain: Ore degeneration after normal-element basis change x3 := z = [0,1,$.5/$.6,0] (normal element, x2 + t x3); lambda = (0,0,1,0)
+  F75  st105_2211_4     c=False  domain: Ore degeneration after normal-element basis change x3 := z = [0,1,$.5/$.6,0] (normal element, x2 + t x3); lambda = (0,0,1,0)
+  F76  st105_2211_5     c=False  domain: Ore degeneration after normal-element basis change x3 := z = [0,1,$.5/$.6,0] (normal element, x2 + t x3); lambda = (0,0,1,0)
+  F77  st108_2211_2     c=False  domain: Ore degeneration after normal-element basis change x4 := z = [0,0,1,$.5/$.6] (normal element, x3 + t x4); lambda = (0,0,0,1)
+  F78  st108_2211_3     c=False  domain: Ore degeneration after normal-element basis change x4 := z = [0,0,1,$.5/$.6] (normal element, x3 + t x4); lambda = (0,0,0,1)
+  F79  st108_2211_4     c=False  domain: Ore degeneration after normal-element basis change x4 := z = [0,0,1,$.5/$.6] (normal element, x3 + t x4); lambda = (0,0,0,1)
+  F80  st108_2211_5     c=False  domain: Ore degeneration after normal-element basis change x4 := z = [0,0,1,$.5/$.6] (normal element, x3 + t x4); lambda = (0,0,0,1)
+  F85  st120_222_1      c=False  domain: Ore degeneration after normal-element basis change x4 := z = [0,0,1,$.4/$.5] (normal element, x3 + t x4); lambda = (0,0,0,1)
+  F87  st120_222_4      c=False  domain: Ore degeneration lambda = (0,1,0,0)
+  F88  st120_222_5      c=False  domain: Ore degeneration lambda = (1,0,0,0)
+
+skew Clifford (e): F24(st069_21111_2) F25(st069_21111_3) F53(st087_21111_1)
+T-classes containing a known family: 19; families in them: 22

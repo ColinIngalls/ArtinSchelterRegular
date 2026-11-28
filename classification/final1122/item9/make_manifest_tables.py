@@ -1,5 +1,5 @@
 """final1122 item 9 (v39 handoff, section 4): manifest tables, read from the logs only.
-  domain_certificates.{csv,md}: the 79 generic-point domain certificates of the maximal families + the 3 at-a-point DOM
+  domain_certificates.{csv,md}: the generic-point domain certificates (80 since 11-28) of the maximal families + the 3 at-a-point DOM
       certificates (st120_222_6/48, st117_222_28): weight vector / basis change, resulting Ore structure, base
       (regularity) certificate, field.
   bigalois_tests.{csv,md}: every bi-Galois run [HNVVW]: field, exact input point, degree cutoff, #GB, time, status.
@@ -14,6 +14,13 @@ fld, cur, txt = {}, None, {}
 for line in open(os.path.join(PD, 'maximal_relations.txt')):
     m = re.match(r'(F\d+)\s+(\S+)\s+stratum', line)
     if m: cur = m.group(2); txt[cur] = []; continue
+    if cur and line.strip(): txt[cur].append(line.strip())
+# families printed in normal form: the certificates below are at the stage-C generic point, whose relations are kept in
+# classify/normal_forms/generic_relations.txt (same format); their field is read from there
+for line in open(os.path.join(H, '..', '..', 'classify', 'normal_forms', 'generic_relations.txt')):
+    m = re.match(r'(F\d+)\s+(\S+)\s+stratum', line)
+    if m: cur = m.group(2); txt[cur] = []; continue
+    if line.startswith('#'): cur = None
     if cur and line.strip(): txt[cur].append(line.strip())
 for f, L in txt.items():
     N = re.search(r'N=(\d+)', mx[f]['eta']).group(1)
@@ -38,14 +45,31 @@ def verdicts(pat):
             if m and m.group(5) != 'DOM_FAIL':
                 out.setdefault(lab(m.group(2, 3, 4)), (m.group(5), line.strip(), os.path.relpath(fn, F)))
     return out
-skew = verdicts('item5/skew/*.log'); g3 = verdicts('item5/jobs/*.log'); g6 = verdicts('item5/jobs6/*.log'); ne = verdicts('item5/negen/*.log')
+# certificates found on the normal forms (classify/normal_forms/battery; the file name F<n>_... carries the current
+# Appendix-B label -- the F86/F91 logs of 11-28 print the pre-merge labels F87NF/F92NF inside)
+NFB = os.path.join(H, '..', '..', 'classify', 'normal_forms', 'battery')
+byl = {r['label']: f for f, r in mx.items()}
+def nf_verdicts(pat):
+    out = {}
+    for fn in sorted(glob.glob(os.path.join(NFB, pat))):
+        for line in open(fn, errors='replace'):
+            m = re.match(r'DOMGENVERDICT (F\d+)NF (\S+)(.*)', line)
+            if m and m.group(2) != 'DOM_FAIL':
+                rest = open(fn, errors='replace').read(); i = rest.index(line)
+                full = ' '.join(' '.join(rest[i:].split('\n')[:3]).split())     # the verdict line wraps
+                out[byl[os.path.basename(fn).split('_')[0]]] = (m.group(2), full, os.path.relpath(fn, F))
+    return out
+skew = verdicts('item5/skew/*.log'); skew.update({f: v for f, v in nf_verdicts('*_skew.m.log').items() if f not in skew})
+nfd = nf_verdicts('*_dom.m.log')
+NFS = json.load(open(os.path.join(H, '..', '..', 'classify', 'normal_forms', 'nf_spec.json')))
+g3 = verdicts('item5/jobs/*.log'); g6 = verdicts('item5/jobs6/*.log'); ne = verdicts('item5/negen/*.log')
 pt = verdicts('item2/jobs*/*.dom.log')
 negz = {}
 for fn in glob.glob(os.path.join(F, 'item5/negen/*.log')):
     s = open(fn).read(); m = re.search(r'NEGEN (\d+) (\S+) (\S+) found=true k,l=<(\d+), (\d+)> z=\[(.*?)\]', s, re.S)
     if m: negz[lab(m.group(1, 2, 3))] = (m.group(4), m.group(5), ','.join(x.strip() for x in m.group(6).split(',')))
 for f in sorted(mx, key=lambda f: int(mx[f]['label'][1:])):
-    src = g3.get(f) or g6.get(f) or ne.get(f)
+    src = g3.get(f) or g6.get(f) or ne.get(f) or nfd.get(f)
     if not src: continue
     v, line, log = src; lam, st = ore(line)
     if lam == '0,0,0,0': kind, change = 'Ore extension itself (lambda = 0)', '--'
@@ -56,7 +80,7 @@ for f in sorted(mx, key=lambda f: int(mx[f]['label'][1:])):
     sk = skew.get(f)
     rows.append(dict(label=mx[f]['label'], family=f, where='generic point', kind=kind, weight_or_basis_change=change,
         structure=st + ('; also gr A = O_q (skew polynomial, %s)' % sk[2] if sk else ''), base_certificate=mx[f]['certificate'] or 'none',
-        field=fld[f], log=log))
+        field=fld[f] if f not in nfd or g3.get(f) or g6.get(f) or ne.get(f) else 'normal form over Q(z_%s)(%s)' % (re.search(r'N=(\d+)', mx[f]['eta']).group(1), ', '.join(NFS[mx[f]['label']]['coords'])), log=log))
 for f in ['st120_222_6', 'st120_222_48', 'st117_222_28']:
     v, line, log = pt[f]; lam, st = ore(line)
     pts = sorted({re.search(r'point (\S+)', l).group(1) for fn in glob.glob(os.path.join(F, 'item2/jobs*/%s.*dom.log' % f)) for l in open(fn) if l.startswith('DOM ')})
