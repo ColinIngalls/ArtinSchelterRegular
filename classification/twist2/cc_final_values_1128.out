@@ -1,0 +1,37 @@
+distinct canonical eta' up to S4xGal: 31
+q= 1 exps=(0, 0, 0, 0)  strata=37  by rank={1: 1, 2: 4, 3: 17, 4: 15}
+q= 2 exps=(0, 0, 0, 1)  strata=16  by rank={2: 1, 3: 8, 4: 7}
+q= 2 exps=(0, 0, 1, 1)  strata=14  by rank={2: 1, 3: 7, 4: 6}
+q= 2 exps=(0, 1, 1, 1)  strata=5  by rank={3: 1, 4: 4}
+q= 2 exps=(1, 1, 1, 1)  strata=10  by rank={4: 10}
+q= 4 exps=(0, 0, 1, 2)  strata=6  by rank={3: 3, 4: 3}
+q= 4 exps=(0, 1, 1, 2)  strata=2  by rank={3: 1, 4: 1}
+q= 4 exps=(0, 1, 1, 3)  strata=1  by rank={4: 1}
+q= 4 exps=(0, 1, 2, 2)  strata=1  by rank={4: 1}
+q= 4 exps=(0, 1, 2, 3)  strata=3  by rank={3: 2, 4: 1}
+q= 4 exps=(1, 1, 1, 1)  strata=8  by rank={4: 8}
+q= 4 exps=(1, 1, 1, 3)  strata=4  by rank={4: 4}
+q= 4 exps=(1, 1, 2, 3)  strata=1  by rank={4: 1}
+q= 4 exps=(1, 1, 3, 3)  strata=3  by rank={4: 3}
+q= 8 exps=(0, 1, 2, 5)  strata=2  by rank={3: 1, 4: 1}
+q= 8 exps=(0, 1, 5, 6)  strata=2  by rank={3: 1, 4: 1}
+q= 8 exps=(1, 1, 1, 5)  strata=3  by rank={4: 3}
+q= 8 exps=(1, 1, 3, 5)  strata=1  by rank={4: 1}
+q= 8 exps=(1, 1, 3, 7)  strata=1  by rank={4: 1}
+q= 8 exps=(1, 1, 5, 5)  strata=5  by rank={4: 5}
+q= 8 exps=(1, 1, 5, 7)  strata=1  by rank={4: 1}
+q= 8 exps=(1, 2, 3, 5)  strata=1  by rank={4: 1}
+q= 8 exps=(1, 2, 3, 7)  strata=1  by rank={4: 1}
+q= 8 exps=(1, 3, 5, 7)  strata=1  by rank={4: 1}
+q=16 exps=(1, 1, 5, 9)  strata=1  by rank={4: 1}
+q=16 exps=(1, 1, 5, 13)  strata=1  by rank={4: 1}
+q=16 exps=(1, 1, 9, 13)  strata=1  by rank={4: 1}
+q=16 exps=(1, 3, 5, 9)  strata=1  by rank={4: 1}
+q=16 exps=(1, 3, 9, 13)  strata=1  by rank={4: 1}
+q=16 exps=(1, 5, 9, 13)  strata=1  by rank={4: 1}
+q=32 exps=(1, 5, 21, 29)  strata=1  by rank={4: 1}
+st117_222_2 [('pipeline', 4, [(1, 1, 1, 1)]), ('adapted', 4, [(1, 1, 1, 1)])] ['1113', '1122', '1131', '1221', '1234', '1243', '1244', '1311', '1324', '1342', '1423', '1424', '1432', '1442', '2112', '2134', '2143', '2144', '2211', '2223', '2224', '2232', '2242', '2314', '2322', '2341', '2413', '2414', '2422', '2431', '2441', '3111', '3124', '3142', '3214', '3222', '3241', '3412', '3421', '3444', '4123', '4124', '4132', '4142', '4213', '4214', '4222', '4231', '4241', '4312', '4321', '4344', '4412', '4421', '4434', '4443']
+not in families.csv: []
+components 451 families 426
+order 1: (256, 248)  order <= 2: (361, 345)  order > 2: (90, 81)
+order 4: (86, 77)  order 8: (4, 4)
