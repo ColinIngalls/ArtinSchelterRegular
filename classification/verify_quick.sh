@@ -56,5 +56,9 @@ check "paper_data/ regenerated identically (except the snapshot date)" "$OUT/pd.
 check "Section 13 bound, dimension 4: max v_2 = 5" "$OUT/bound.log" "p=2: max v_p = 5"
 check "Section 13 bound, dimension 3: max v_3 = 2" "$OUT/bound.log" "p=3: max v_p = 2"
 
+# 9. The headline counts of the paper (v55), recounted from the CSV files and compared with summary.json and macros.tex.
+python3 audit_counts.py paper_data > "$OUT/audit.log" 2>&1
+check "headline counts (91 maximal, 437 families, 345/304 links, 89 cert, 80 domain, ...)" "$OUT/audit.log" "^AUDIT OK$"
+
 echo "logs in $OUT"
 exit $fail

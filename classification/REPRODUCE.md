@@ -16,7 +16,7 @@ ideals) are in `classify/stageB/*.log`, so the later stages can be rerun without
 
     ./verify_quick.sh
 
-Expected output: ten lines starting with `PASS` and exit code 0. The checks:
+Expected output: eleven lines starting with `PASS` and exit code 0. The checks:
 
 | # | check | statement |
 |---|---|---|
@@ -28,6 +28,7 @@ Expected output: ten lines starting with `PASS` and exit code 0. The checks:
 | 6 | Appendix B from the printed text, at 3 random points mod p | Appendix B |
 | 7 | regenerate `paper_data/` from the stage data and compare (all files identical except the snapshot date in `PAPER_DATA.md`) | Thm A, Conj B, Thm D, Tables 3, 4 |
 | 8 | the universal bound in dimensions 3 and 4 | Thm 13.1.2 |
+| 9 | `audit_counts.py`: the headline counts recounted from the CSV files (91 maximal, F1..F91 in order, 67 / 60 up to Galois / twist, 437 families, 462 candidate components, 1527 components, 345 closure links / 304 over completed strata, 91 Appendix B lists, 18 needing an adjoined root, 89 certified, 80 domains / 38 skew-polynomial, 87 smooth) and compared with `summary.json` and `tex/macros.tex` | abstract, Thm A, Thm 11.1.1, Tables 2, 4–6 |
 
 ## 2. Rerunning a Magma stage
 
