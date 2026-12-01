@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 title: "ArtinSchelterRegular: computations for Artin-Schelter regular algebras"
+abstract: "Code, logs and data for the classification of Koszul AS-regular algebras of dimension four (C. Ingalls, Koszul AS-regular algebras of dimension four), in the folder classification/."
 authors:
   - family-names: Ingalls
     given-names: Colin
 license: MIT
 repository-code: "https://github.com/ColinIngalls/ArtinSchelterRegular"
-version: "0.1"
-date-released: "2026-11-21"
+version: "v1.0-dim4"
+date-released: "2026-11-30"

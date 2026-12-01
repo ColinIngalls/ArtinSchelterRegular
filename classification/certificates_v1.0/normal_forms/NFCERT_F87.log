@@ -1,0 +1,5 @@
+Loading "nf_lib.m"
+NFCERT F87 OK invariants 10 jacobian 1/1 eta none
+coordinates X(p) = [
+(z*p5 - z*p6 + 2*z*L)/(p5 - p6 - 2*L)
+]

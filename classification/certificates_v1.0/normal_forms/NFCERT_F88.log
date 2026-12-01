@@ -1,0 +1,5 @@
+Loading "nf_lib.m"
+NFCERT F88 OK invariants 11 jacobian 1/1 eta none
+coordinates X(p) = [
+((-z + 1)*p3 + (z - 1)*p4 + (-2*z + 2)*L)/(p3 - p4 - 2*L)
+]

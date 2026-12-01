@@ -1,0 +1,7 @@
+Loading "nf_lib.m"
+NFCERT F84 OK invariants 8 jacobian 3/3 eta [ true ]
+coordinates X(p) = [
+s1,
+(-p4*p7*L + p5*p6*L + p6)/p7,
+-p7^2/(p4^2*p7^2*s1*L^2 - 2*p4*p5*p6*p7*s1*L^2 + p5^2*p6^2*s1*L^2 - p6^2*s1)
+]

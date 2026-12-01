@@ -2,9 +2,11 @@
 
 Companion code and data for papers on Artin-Schelter regular algebras by Colin Ingalls and coauthors.
 The repository is meant to be live: it is updated with new results and new papers.  Each tagged release
-is archived (Zenodo DOI, to be added at the first public release) so that papers can cite a fixed version.
+is archived on Zenodo, so that papers can cite a fixed version.
 
-**Status:** private, in preparation.  It becomes public when the first paper is released.
+**Releases.**
+- `v1.0-dim4` (2026-11-30): the version cited by C. Ingalls, *Koszul AS-regular algebras of dimension four*. It
+  contains `classification/` in full; the other folders are placeholders for papers in preparation.
 
 ## Layout
 

@@ -1,0 +1,5 @@
+Loading "nf_lib.m"
+NFCERT F54 OK invariants 11 jacobian 1/1 eta none
+coordinates X(p) = [
+(1/2*(z^3 - z^2 + z - 1)*p1 + 1/2*p2)/p2
+]

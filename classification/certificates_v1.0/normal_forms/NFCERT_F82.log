@@ -1,0 +1,6 @@
+Loading "nf_lib.m"
+NFCERT F82 OK invariants 8 jacobian 2/2 eta [ true ]
+coordinates X(p) = [
+s1,
+-L
+]

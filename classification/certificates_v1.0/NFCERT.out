@@ -1,0 +1,26 @@
+NFCERT F23 OK invariants 10 jacobian 1/1 eta [ true ]
+NFCERT F30 OK invariants 6 jacobian 3/3 eta [ true, true ]
+NFCERT F35 OK invariants 6 jacobian 1/1 eta [ true ]
+NFCERT F40 OK invariants 7 jacobian 1/1 eta [ true ]
+NFCERT F54 OK invariants 11 jacobian 1/1 eta none
+NFCERT F55 OK invariants 12 jacobian 1/1 eta none
+NFCERT F60 OK invariants 8 jacobian 2/2 eta [ true ]
+NFCERT F61 OK invariants 7 jacobian 1/1 eta [ true ]
+NFCERT F64 OK invariants 7 jacobian 1/1 eta [ true ]
+NFCERT F65 OK invariants 7 jacobian 1/1 eta [ true ]
+NFCERT F66 OK invariants 7 jacobian 1/1 eta [ true ]
+NFCERT F71 OK invariants 10 jacobian 0/0 eta none
+NFCERT F72 OK invariants 10 jacobian 0/0 eta none
+NFCERT F77 OK invariants 8 jacobian 0/0 eta none
+NFCERT F78 OK invariants 8 jacobian 0/0 eta none
+NFCERT F79 OK invariants 8 jacobian 0/0 eta none
+NFCERT F80 OK invariants 8 jacobian 0/0 eta none
+NFCERT F81 OK invariants 9 jacobian 4/4 eta [ true ]
+NFCERT F82 OK invariants 8 jacobian 2/2 eta [ true ]
+NFCERT F83 OK invariants 14 jacobian 2/2 eta [ true ]
+NFCERT F84 OK invariants 8 jacobian 3/3 eta [ true ]
+NFCERT F85 OK invariants 11 jacobian 3/3 eta none
+NFCERT F86 OK invariants 17 jacobian 2/2 eta none
+NFCERT F87 OK invariants 10 jacobian 1/1 eta none
+NFCERT F88 OK invariants 11 jacobian 1/1 eta none
+NFCERT F91 OK invariants 15 jacobian 1/1 eta none
