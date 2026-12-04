@@ -1,6 +1,6 @@
 # Manifest: statements of the paper → scripts → logs
 
-Paper: C. Ingalls, *Koszul AS-regular algebras of dimension four* (statement numbering of v55; the arXiv version has the same numbering). All paths are relative to this
+Paper: C. Ingalls, *A classification of four-dimensional Koszul Artin–Schelter regular algebras whose Nakayama automorphism has distinct eigenvalues* (statement numbering of v55; the arXiv version has the same numbering). All paths are relative to this
 folder (`classification/` of the repository ArtinSchelterRegular).
 
 **Field and exactness.** "generic" means a computation over the function field F_t of the generic point of the family,

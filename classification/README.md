@@ -1,6 +1,6 @@
 # classification: Koszul AS-regular algebras of dimension four
 
-Code, logs and data for C. Ingalls, *Koszul AS-regular algebras of dimension four*.
+Code, logs and data for C. Ingalls, *A classification of four-dimensional Koszul Artin–Schelter regular algebras whose Nakayama automorphism has distinct eigenvalues*.
 
 | file or folder | contents |
 |---|---|

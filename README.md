@@ -5,7 +5,7 @@ The repository is meant to be live: it is updated with new results and new paper
 is archived on Zenodo, so that papers can cite a fixed version.
 
 **Releases.**
-- `v1.0-dim4` (2026-11-30): the version cited by C. Ingalls, *Koszul AS-regular algebras of dimension four*. It
+- `v1.0-dim4` (2026-11-30): the version cited by C. Ingalls, *A classification of four-dimensional Koszul Artin–Schelter regular algebras whose Nakayama automorphism has distinct eigenvalues*. It
   contains `classification/` in full; the other folders are placeholders for papers in preparation.
   Zenodo: version DOI [10.5281/zenodo.24792643](https://doi.org/10.5281/zenodo.24792643)
   (all versions: [10.5281/zenodo.24792642](https://doi.org/10.5281/zenodo.24792642)).
